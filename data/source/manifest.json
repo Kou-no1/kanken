@@ -1,0 +1,15 @@
+{
+  "_comment": "漢字マスタ構築に使う一次データの出典と必要ファイルを記録します。",
+  "source": {
+    "repository": "https://github.com/mimneko/kanji-data",
+    "license": "CC0-1.0",
+    "revision": ""
+  },
+  "requiredFiles": [
+    "漢検漢字辞典漢字.csv",
+    "部首一覧.csv",
+    "常用漢字表本表.json",
+    "常用漢字表付表.json",
+    "教育漢字.csv"
+  ]
+}
