@@ -6,20 +6,17 @@ import { FIELD_DEFINITIONS, fieldDefinition, isAnswerCorrect, scoreMock } from '
 import { loadState, updateState } from '../store.js';
 import { recordSrsResult } from '../srs.js';
 import { registerRetry } from '../retry24.js';
+import {
+  buildMockQuestionSet,
+  questionIdsForHistory,
+  questionRefsForSession,
+  restoreQuestionsFromRefs
+} from '../mock-selection.js';
 
 function escapeHtml(value) {
   return String(value ?? '').replace(/[&<>"']/g, (character) => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
   }[character]));
-}
-
-function shuffled(values) {
-  const result = [...values];
-  for (let index = result.length - 1; index > 0; index -= 1) {
-    const swap = Math.floor(Math.random() * (index + 1));
-    [result[index], result[swap]] = [result[swap], result[index]];
-  }
-  return result;
 }
 
 function timeText(seconds) {
@@ -37,32 +34,6 @@ function localDateText(date = new Date()) {
 async function loadPools() {
   const entries = await Promise.all(FIELD_DEFINITIONS.map(async (field) => [field.id, await loadQuestions(field.id)]));
   return Object.fromEntries(entries);
-}
-
-function buildQuestionSet(config, pools) {
-  const questions = [];
-  config.fields.forEach((configuredField) => {
-    const pool = shuffled(pools[configuredField.id] || []);
-    if (!pool.length) return;
-    for (let index = 0; index < configuredField.questionCount; index += 1) {
-      const cycle = Math.floor(index / pool.length);
-      if (index && index % pool.length === 0) pool.splice(0, pool.length, ...shuffled(pool));
-      const source = pool[index % pool.length];
-      questions.push({ ...source, field: configuredField.id, instanceId: `${source.id}:${cycle}:${index}` });
-    }
-  });
-  return questions;
-}
-
-function refsFromQuestions(questions) {
-  return questions.map((question) => ({ field: question.field, id: question.id, instanceId: question.instanceId }));
-}
-
-function questionsFromRefs(refs, pools) {
-  return refs.map((reference) => {
-    const source = (pools[reference.field] || []).find((question) => question.id === reference.id);
-    return source ? { ...source, field: reference.field, instanceId: reference.instanceId } : null;
-  }).filter(Boolean);
 }
 
 export function renderMock({ outlet }) {
@@ -84,7 +55,7 @@ export function renderMock({ outlet }) {
         status,
         remainingSeconds: activeSession.remainingSeconds,
         index: activeSession.index,
-        questionRefs: refsFromQuestions(activeSession.questions),
+        questionRefs: questionRefsForSession(activeSession.questions),
         results: activeSession.results,
         startedAt: activeSession.startedAt
       };
@@ -106,9 +77,9 @@ export function renderMock({ outlet }) {
         <div class="mock-hero card">
           <p class="page-eyebrow">本番と同じ60分</p>
           <h1 id="mock-title">模擬検定</h1>
-          <p class="mock-lead">10分野・200点満点。静かな場所で、時間を計って取り組みましょう。</p>
-          <dl class="mock-facts"><div><dt>制限時間</dt><dd>60分</dd></div><div><dt>合格ライン</dt><dd>140点</dd></div><div><dt>出題</dt><dd>10分野</dd></div></dl>
-          <p class="sample-notice">現在は各分野10問のサンプル教材を組み替えて出題します。教材を追加すると、重複が少なくなります。</p>
+          <p class="mock-lead">本番構成は10分野・200点満点。静かな場所で、時間を計って取り組みましょう。</p>
+          <dl class="mock-facts"><div><dt>制限時間</dt><dd>60分</dd></div><div><dt>合格ライン</dt><dd>140点</dd></div><div><dt>出題</dt><dd>最大10分野</dd></div></dl>
+          <p class="sample-notice">準備済みの問題プールから出題し、直近3回との重複を避けます。手入力教材が空の分野は、問題追加後に自動で加わります。</p>
           <div class="button-row">
             ${saved ? '<button type="button" class="primary-button" data-resume>途中から再開</button><button type="button" class="secondary-button" data-new>新しく始める</button>' : '<button type="button" class="primary-button" data-new>模擬検定を始める</button>'}
           </div>
@@ -126,7 +97,7 @@ export function renderMock({ outlet }) {
   async function startNewSession() {
     outlet.innerHTML = '<section class="loading-card" role="status">模擬検定を準備しています</section>';
     const [config, pools] = await Promise.all([loadExamConfig(), loadPools()]);
-    const questions = buildQuestionSet(config, pools);
+    const questions = buildMockQuestionSet(config, pools, loadState().mockScores);
     if (!questions.length) throw new Error('模試問題がありません');
     activeSession = {
       id: `mock-${Date.now()}`,
@@ -148,14 +119,28 @@ export function renderMock({ outlet }) {
       renderIntro();
       return;
     }
-    const pools = await loadPools();
-    const questions = questionsFromRefs(saved.questionRefs || [], pools);
-    if (questions.length !== (saved.questionRefs || []).length) {
+    const refs = Array.isArray(saved.questionRefs) ? saved.questionRefs : [];
+    if (!refs.length) {
       updateState((state) => { delete state.mockInProgress; return state; });
       renderIntro();
       return;
     }
-    activeSession = { ...saved, questions, results: saved.results || [], remainingSeconds: Number(saved.remainingSeconds) || 3600 };
+    const pools = await loadPools();
+    const questions = restoreQuestionsFromRefs(refs, pools);
+    if (questions.length !== refs.length) {
+      updateState((state) => { delete state.mockInProgress; return state; });
+      renderIntro();
+      return;
+    }
+    const savedIndex = Number.isInteger(Number(saved.index)) ? Number(saved.index) : 0;
+    const savedSeconds = Number(saved.remainingSeconds);
+    activeSession = {
+      ...saved,
+      index: Math.max(0, Math.min(savedIndex, questions.length - 1)),
+      questions,
+      results: Array.isArray(saved.results) ? saved.results : [],
+      remainingSeconds: Number.isFinite(savedSeconds) && savedSeconds > 0 ? savedSeconds : 3600
+    };
     renderCurrent();
     startTimer();
   }
@@ -296,7 +281,13 @@ export function renderMock({ outlet }) {
     const elapsedSeconds = 3600 - Math.max(0, activeSession.remainingSeconds);
     updateState((state) => {
       delete state.mockInProgress;
-      state.mockScores.push({ date: localDateText(completedAt), total: score.total, byField: score.byField, seconds: elapsedSeconds });
+      state.mockScores.push({
+        date: localDateText(completedAt),
+        total: score.total,
+        byField: score.byField,
+        seconds: elapsedSeconds,
+        questionIds: questionIdsForHistory(activeSession.questions)
+      });
       state.stats.sessions.push({ at: completedAt.toISOString(), type: 'mock', field: 'all', count: activeSession.results.length, correct: activeSession.results.filter((item) => item.correct).length, wrong: activeSession.results.filter((item) => !item.correct).length, seconds: elapsedSeconds });
       state.stats.totalStudySeconds = (Number(state.stats.totalStudySeconds) || 0) + elapsedSeconds;
       return state;

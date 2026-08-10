@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { validatePhase9Data } from "./validate-phase9.mjs";
+import { fieldByFile, generatedTargetCounts, knownTitles } from "./lib/validation-config.mjs";
 const rootDir = fileURLToPath(new URL("..", import.meta.url));
 const errors = [];
 const warnings = [];
@@ -16,32 +17,8 @@ const elementaryKanjiSource = `
 幼 並 糖 宅 誠 縦 策 憲 危 胃 欲 陛 届 担 舌 縮 冊 源 机 異 翌 閉 難 探 宣 熟 蚕 厳 揮 遺 乱 片 乳 誕 専 純 至 己 貴 域 卵 補 認 段 泉 処 私 呼 疑 宇 覧 暮 納 暖 洗 署 姿 誤 吸 映 裏 宝 脳 値 染 諸 視 后 供 延 律 訪 派 宙 銭 除 詞 孝 胸 沿 臨 亡 拝 忠 善 承 誌 皇 郷 恩 朗 忘 背 著 奏 将 磁 紅 勤 我 論 棒 肺 庁 窓 傷 射 降 筋 灰 枚 俳 頂 創 障 捨 鋼 系 拡 幕 班 腸 装 蒸 尺 刻 敬 革 密 晩 潮 層 針 若 穀 警 閣 盟 否 賃 操 仁 樹 骨 劇 割 模 批 痛 蔵 垂 収 困 激 株 訳 秘 敵 臓 推 宗 砂 穴 干 郵 俵 展 存 寸 就 座 券 巻 優 腹 討 尊 盛 衆 済 絹 看 預 奮 党 退 聖 従 裁 権 簡
 `;
 
-const fieldByFile = new Map([
-  ["q_yomi.json", "yomi"],
-  ["q_yomi_base.json", "yomi"],
-  ["q_doon.json", "doon"],
-  ["q_shikibetsu.json", "shikibetsu"],
-  ["q_kousei.json", "kousei"],
-  ["q_bushu.json", "bushu"],
-  ["q_taigi.json", "taigi"],
-  ["q_okurigana.json", "okurigana"],
-  ["q_yoji.json", "yoji"],
-  ["q_goji.json", "goji"],
-  ["q_kakitori.json", "kakitori"]
-]);
-
-const knownTitles = new Map([
-  ["初志貫徹", "しょしかんてつ"], ["一意専心", "いちいせんしん"],
-  ["日進月歩", "にっしんげっぽ"], ["切磋琢磨", "せっさたくま"],
-  ["不撓不屈", "ふとうふくつ"], ["温故知新", "おんこちしん"],
-  ["有言実行", "ゆうげんじっこう"], ["七転八起", "しちてんはっき"],
-  ["粉骨砕身", "ふんこつさいしん"], ["臥薪嘗胆", "がしんしょうたん"],
-  ["大器晩成", "たいきばんせい"], ["完全無欠", "かんぜんむけつ"],
-  ["電光石火", "でんこうせっか"], ["一騎当千", "いっきとうせん"]
-]);
-
 function relative(filePath) {
-  return path.relative(rootDir, filePath).replaceAll("\\", "/");
+  return path.relative(rootDir, filePath).split("\\").join("/");
 }
 
 function locate(text, needle) {
@@ -268,6 +245,10 @@ function validateExceptions(record, allowed, knownWords) {
 function validateQuestionFile(record, expectedField, fieldIds, allowed, master, knownWords) {
   const questions = Array.isArray(record.data) ? record.data : record.data.questions;
   const diagnostic = path.basename(record.filePath) === "q_yomi_base.json";
+  const radicalChars = expectedField === "bushu"
+    ? new Set(master.items.flatMap((item) => kanjiChars(item.bushu)))
+    : new Set();
+  const isAllowedAnswerChar = (char) => allowed.has(char) || radicalChars.has(char);
   if (!Array.isArray(questions)) {
     report(errors, record.filePath, record.text, "ルートは配列、または questions 配列を持つオブジェクトにしてください");
     return;
@@ -284,7 +265,7 @@ function validateQuestionFile(record, expectedField, fieldIds, allowed, master, 
       if (typeof question[key] !== "string" || question[key].length === 0) report(errors, record.filePath, record.text, `問題${index + 1}の ${key} は空でない文字列が必要です`, marker);
     }
     if (!(typeof question.answer === "string" || (Array.isArray(question.answer) && question.answer.length > 0))) report(errors, record.filePath, record.text, `問題「${question.id || index + 1}」に answer がありません`, marker);
-    if (diagnostic && katakanaToHiragana(question.sourceReading || "").replaceAll("-", "") !== question.answer) report(errors, record.filePath, record.text, `診断問題「${question.id}」のanswerがsourceReadingと一致しません`, marker);
+    if (diagnostic && katakanaToHiragana(question.sourceReading || "").split("-").join("") !== question.answer) report(errors, record.filePath, record.text, `診断問題「${question.id}」のanswerがsourceReadingと一致しません`, marker);
     if (seenIds.has(question.id)) report(errors, record.filePath, record.text, `問題ID「${question.id}」が重複しています`, marker);
     seenIds.add(question.id);
     if (!fieldIds.has(question.field) || question.field !== expectedField) report(errors, record.filePath, record.text, `問題「${question.id}」の field は「${expectedField}」にしてください`, marker);
@@ -296,7 +277,7 @@ function validateQuestionFile(record, expectedField, fieldIds, allowed, master, 
     }
     for (const answer of answerValues(question.answer)) {
       for (const char of kanjiChars(answer)) {
-        if (!allowed.has(char)) report(errors, record.filePath, record.text, `問題「${question.id}」の解答字「${char}」は学習範囲外です`, marker);
+        if (!isAllowedAnswerChar(char)) report(errors, record.filePath, record.text, `問題「${question.id}」の解答字「${char}」は学習範囲外です`, marker);
       }
     }
     if (!diagnostic && question.field === "yomi" && typeof question.answer === "string") {
@@ -309,7 +290,7 @@ function validateQuestionFile(record, expectedField, fieldIds, allowed, master, 
         const item = master.items.find((entry) => entry.char === targetWord);
         const readings = new Set([
           ...(item.on || []).map(katakanaToHiragana),
-          ...(item.kun || []).map((reading) => reading.replaceAll("-", ""))
+          ...(item.kun || []).map((reading) => reading.split("-").join(""))
         ]);
         if (!readings.has(question.answer)) report(errors, record.filePath, record.text, `問題「${question.id}」の読み「${question.answer}」は「${targetWord}」の音訓表にありません`, marker);
       }
@@ -323,7 +304,7 @@ function validateQuestionFile(record, expectedField, fieldIds, allowed, master, 
         if (new Set(normalized).size !== normalized.length) report(errors, record.filePath, record.text, `問題「${question.id}」の選択肢が重複しています`, marker);
         for (const value of normalized) {
           for (const char of kanjiChars(value)) {
-            if (!allowed.has(char)) report(errors, record.filePath, record.text, `問題「${question.id}」の選択肢「${value}」に範囲外字「${char}」があります`, marker);
+            if (!isAllowedAnswerChar(char)) report(errors, record.filePath, record.text, `問題「${question.id}」の選択肢「${value}」に範囲外字「${char}」があります`, marker);
           }
         }
         const flags = question.choices.map((choice) => isObject(choice) && choice.correct === true);
@@ -369,6 +350,11 @@ function validateQuestions(fieldIds, allowed, master, knownWords) {
       continue;
     }
     validateQuestionFile(record, expectedField, fieldIds, allowed, master, knownWords);
+    const targetCount = generatedTargetCounts.get(entry.name);
+    const questions = Array.isArray(record.data) ? record.data : record.data.questions;
+    if (targetCount && Array.isArray(questions) && questions.length !== targetCount) {
+      report(errors, record.filePath, record.text, `${entry.name}は${targetCount}問必要です（${questions.length}問）`, '"questions"');
+    }
   }
   for (const fileName of fieldByFile.keys()) {
     if (!files.some((entry) => entry.name === fileName)) warnings.push(`data/questions/${fileName}: 問題ファイルはまだありません`);
@@ -440,7 +426,7 @@ function validateHeaderComments() {
   }
   roots.forEach((directory) => { if (fs.existsSync(path.join(rootDir, directory))) collect(directory); });
   for (const file of files) {
-    if (["data/kanji4.json", "data/kanji4.seed.json", "data/kanji_base1026.json", "data/exceptions_jukujikun.json", "data/source/常用漢字表本表.json", "data/source/常用漢字表付表.json"].includes(file.replaceAll("\\", "/"))) continue;
+    if (["data/kanji4.json", "data/kanji4.seed.json", "data/kanji_base1026.json", "data/jukugo_readings.json", "data/exceptions_jukujikun.json", "data/source/常用漢字表本表.json", "data/source/常用漢字表付表.json"].includes(file.split("\\").join("/"))) continue;
     const extension = path.extname(file).toLowerCase();
     if (![".js", ".mjs", ".css", ".html", ".json", ".gs", ".md", ""].includes(extension)) continue;
     const text = fs.readFileSync(path.join(rootDir, file), "utf8");
@@ -476,8 +462,9 @@ const configRecord = readJson(path.join("data", "config.json"));
 const baseRecord = readJson(path.join("data", "kanji_base1026.json"));
 const seedRecord = readJson(path.join("data", "kanji4.seed.json"));
 const jukujikunRecord = readJson(path.join("data", "exceptions_jukujikun.json"));
-const { master, allowed, baseCount } = validatePhase9Data({
-  kanjiRecord, seedRecord, baseRecord, jukujikunRecord, errors, warnings, report, kanjiChars
+const jukugoRecord = readJson(path.join("data", "jukugo_readings.json"));
+const { master, allowed, baseCount, jukugoCounts } = validatePhase9Data({
+  kanjiRecord, seedRecord, baseRecord, jukujikunRecord, jukugoRecord, errors, warnings, report, kanjiChars
 });
 const fieldIds = validateExamConfig(examRecord);
 validateSteps(stepsRecord, master);
@@ -488,7 +475,8 @@ validateAppConfig(configRecord);
 validateHeaderComments();
 validateServiceWorkerAssets();
 
-process.stdout.write(`範囲基準: ${baseCount}字 / 読みラベル検証: ${master.readingStats.labels}件 / 全体読み分解: ${master.readingStats.compounds}件（例外${master.readingStats.exceptions}件・全体読みなし${master.readingStats.unavailable}件）\n`);
+process.stdout.write(`範囲基準: ${baseCount}字 / 熟語読み: ${master.readingStats.fullReadings}件 / 問題利用可: ${master.readingStats.usable}件 / 範囲外除外: ${master.readingStats.outOfRange}件\n`);
+process.stdout.write(`読みconfidence: high ${jukugoCounts.high} / check ${jukugoCounts.check} / none ${jukugoCounts.none} / exclude ${jukugoCounts.exclude}\n`);
 process.stdout.write(`要確認部首 (${master.checkChars.length}字): ${master.checkChars.join(" ") || "なし"}\n`);
 for (const warning of warnings) process.stderr.write(`警告: ${warning}\n`);
 if (errors.length > 0) {

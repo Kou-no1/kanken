@@ -1,105 +1,22 @@
 {
-  "_comment": "四字熟語・動作確認用10問。実在する基本的な四字熟語のみを収録しています。",
-  "questions": [
-    {
-      "id": "yoji-001",
-      "field": "yoji",
-      "mode": "handwrite",
-      "term": "一石二鳥",
-      "prompt": "四字熟語「一石二□」の□に入る漢字一字を書きなさい。",
-      "answer": "鳥",
-      "reading": "いっせきにちょう",
-      "explanation": "「一石二鳥」は、一つの行動で二つの利益を得ることです。"
-    },
-    {
-      "id": "yoji-002",
-      "field": "yoji",
-      "mode": "handwrite",
-      "term": "十人十色",
-      "prompt": "四字熟語「十人十□」の□に入る漢字一字を書きなさい。",
-      "answer": "色",
-      "reading": "じゅうにんといろ",
-      "explanation": "「十人十色」は、好みや考え方が人によってそれぞれ違うことです。"
-    },
-    {
-      "id": "yoji-003",
-      "field": "yoji",
-      "mode": "handwrite",
-      "term": "温故知新",
-      "prompt": "四字熟語「温故□新」の□に入る漢字一字を書きなさい。",
-      "answer": "知",
-      "reading": "おんこちしん",
-      "explanation": "「温故知新」は、昔のことを学び、そこから新しい知識や道理を得ることです。"
-    },
-    {
-      "id": "yoji-004",
-      "field": "yoji",
-      "mode": "handwrite",
-      "term": "異口同音",
-      "prompt": "四字熟語「異口同□」の□に入る漢字一字を書きなさい。",
-      "answer": "音",
-      "reading": "いくどうおん",
-      "explanation": "「異口同音」は、多くの人が口をそろえて同じことを言うことです。"
-    },
-    {
-      "id": "yoji-005",
-      "field": "yoji",
-      "mode": "handwrite",
-      "term": "自画自賛",
-      "prompt": "四字熟語「自画自□」の□に入る漢字一字を書きなさい。",
-      "answer": "賛",
-      "reading": "じがじさん",
-      "explanation": "「自画自賛」は、自分のしたことを自分でほめることです。"
-    },
-    {
-      "id": "yoji-006",
-      "field": "yoji",
-      "mode": "handwrite",
-      "term": "電光石火",
-      "prompt": "四字熟語「電光石□」の□に入る漢字一字を書きなさい。",
-      "answer": "火",
-      "reading": "でんこうせっか",
-      "explanation": "「電光石火」は、行動が非常に速いことのたとえです。"
-    },
-    {
-      "id": "yoji-007",
-      "field": "yoji",
-      "mode": "handwrite",
-      "term": "七転八起",
-      "prompt": "四字熟語「七転八□」の□に入る漢字一字を書きなさい。",
-      "answer": "起",
-      "reading": "しちてんはっき",
-      "explanation": "「七転八起」は、何度失敗しても負けずに立ち上がることです。"
-    },
-    {
-      "id": "yoji-008",
-      "field": "yoji",
-      "mode": "handwrite",
-      "term": "日進月歩",
-      "prompt": "四字熟語「日進月□」の□に入る漢字一字を書きなさい。",
-      "answer": "歩",
-      "reading": "にっしんげっぽ",
-      "explanation": "「日進月歩」は、日ごと月ごとに絶えず進歩することです。"
-    },
-    {
-      "id": "yoji-009",
-      "field": "yoji",
-      "mode": "handwrite",
-      "term": "以心伝心",
-      "prompt": "四字熟語「以心伝□」の□に入る漢字一字を書きなさい。",
-      "answer": "心",
-      "reading": "いしんでんしん",
-      "explanation": "「以心伝心」は、言葉にしなくても互いの心が通じることです。"
-    },
-    {
-      "id": "yoji-010",
-      "field": "yoji",
-      "mode": "handwrite",
-      "term": "有名無実",
-      "prompt": "四字熟語「有名無□」の□に入る漢字一字を書きなさい。",
-      "answer": "実",
-      "reading": "ゆうめいむじつ",
-      "explanation": "「有名無実」は、名前だけで、それに見合う実質がないことです。"
-    }
-  ]
+  "metadata": {
+    "title": "四字熟語",
+    "field": "yoji",
+    "status": "manual-entry-template",
+    "targetCount": 120,
+    "count": 0,
+    "note": "内容を人が確認した問題だけをquestionsへ追加します。exampleは形式見本であり、出題されません。"
+  },
+  "schema": {
+    "id": "string: yoji-001形式の重複しないID",
+    "field": "string: yoji固定",
+    "mode": "string: handwrite固定",
+    "term": "string: 四字熟語の完全形",
+    "prompt": "string: 解答箇所を□で示した問題文",
+    "answer": "string: □に入る漢字一字",
+    "reading": "string: 四字熟語全体のひらがな読み",
+    "explanation": "string: 意味と使い方の簡潔な説明"
+  },
+  "example": { "id": "yoji-001", "field": "yoji", "mode": "handwrite", "term": "一石二鳥", "prompt": "四字熟語「一石二□」の□に入る漢字一字を書きなさい。", "answer": "鳥", "reading": "いっせきにちょう", "explanation": "「一石二鳥」は、一つの行動で二つの利益を得ることです。" },
+  "questions": []
 }

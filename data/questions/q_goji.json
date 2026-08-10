@@ -1,115 +1,23 @@
 {
-  "_comment": "誤字訂正・動作確認用10問。文は本アプリ用の自作文で、各問の誤字は一字だけです。",
-  "questions": [
-    {
-      "id": "goji-001",
-      "field": "goji",
-      "mode": "tapAndHandwrite",
-      "prompt": "明日の天気を予送で調べる。文中の誤字を正しい漢字一字に直しなさい。",
-      "wrongChar": "送",
-      "wrongWord": "予送",
-      "correctedWord": "予報",
-      "answer": "報",
-      "explanation": "天気などを前もって知らせることは「予報」です。「送」を「報」に直します。"
-    },
-    {
-      "id": "goji-002",
-      "field": "goji",
-      "mode": "tapAndHandwrite",
-      "prompt": "研究の結果をみんなの前で発票する。文中の誤字を正しい漢字一字に直しなさい。",
-      "wrongChar": "票",
-      "wrongWord": "発票",
-      "correctedWord": "発表",
-      "answer": "表",
-      "explanation": "考えや結果を人に示すことは「発表」です。「票」を「表」に直します。"
-    },
-    {
-      "id": "goji-003",
-      "field": "goji",
-      "mode": "tapAndHandwrite",
-      "prompt": "工事中の安全を各保する。文中の誤字を正しい漢字一字に直しなさい。",
-      "wrongChar": "各",
-      "wrongWord": "各保",
-      "correctedWord": "確保",
-      "answer": "確",
-      "explanation": "必要なものや状態を確実に保つことは「確保」です。「各」を「確」に直します。"
-    },
-    {
-      "id": "goji-004",
-      "field": "goji",
-      "mode": "tapAndHandwrite",
-      "prompt": "集合する時刻を確人する。文中の誤字を正しい漢字一字に直しなさい。",
-      "wrongChar": "人",
-      "wrongWord": "確人",
-      "correctedWord": "確認",
-      "answer": "認",
-      "explanation": "確かにそうだと認めたり調べたりすることは「確認」です。「人」を「認」に直します。"
-    },
-    {
-      "id": "goji-005",
-      "field": "goji",
-      "mode": "tapAndHandwrite",
-      "prompt": "実験の記緑をノートに残す。文中の誤字を正しい漢字一字に直しなさい。",
-      "wrongChar": "緑",
-      "wrongWord": "記緑",
-      "correctedWord": "記録",
-      "answer": "録",
-      "explanation": "後に残すために書き留めることは「記録」です。「緑」を「録」に直します。"
-    },
-    {
-      "id": "goji-006",
-      "field": "goji",
-      "mode": "tapAndHandwrite",
-      "prompt": "説明を聞いて内容を理会する。文中の誤字を正しい漢字一字に直しなさい。",
-      "wrongChar": "会",
-      "wrongWord": "理会",
-      "correctedWord": "理解",
-      "answer": "解",
-      "explanation": "意味や内容を正しく分かることは「理解」です。「会」を「解」に直します。"
-    },
-    {
-      "id": "goji-007",
-      "field": "goji",
-      "mode": "tapAndHandwrite",
-      "prompt": "進路について先生に相段する。文中の誤字を正しい漢字一字に直しなさい。",
-      "wrongChar": "段",
-      "wrongWord": "相段",
-      "correctedWord": "相談",
-      "answer": "談",
-      "explanation": "どうすればよいか人に話して考えることは「相談」です。「段」を「談」に直します。"
-    },
-    {
-      "id": "goji-008",
-      "field": "goji",
-      "mode": "tapAndHandwrite",
-      "prompt": "旅行に必要な物を準美する。文中の誤字を正しい漢字一字に直しなさい。",
-      "wrongChar": "美",
-      "wrongWord": "準美",
-      "correctedWord": "準備",
-      "answer": "備",
-      "explanation": "前もって必要な物をそろえることは「準備」です。「美」を「備」に直します。"
-    },
-    {
-      "id": "goji-009",
-      "field": "goji",
-      "mode": "tapAndHandwrite",
-      "prompt": "この練習には大きな効課がある。文中の誤字を正しい漢字一字に直しなさい。",
-      "wrongChar": "課",
-      "wrongWord": "効課",
-      "correctedWord": "効果",
-      "answer": "果",
-      "explanation": "働きかけによって生じる良い結果は「効果」です。「課」を「果」に直します。"
-    },
-    {
-      "id": "goji-010",
-      "field": "goji",
-      "mode": "tapAndHandwrite",
-      "prompt": "友人の立派な行動に感新する。文中の誤字を正しい漢字一字に直しなさい。",
-      "wrongChar": "新",
-      "wrongWord": "感新",
-      "correctedWord": "感心",
-      "answer": "心",
-      "explanation": "立派だと感じて心を動かされることは「感心」です。「新」を「心」に直します。"
-    }
-  ]
+  "metadata": {
+    "title": "誤字訂正",
+    "field": "goji",
+    "status": "manual-entry-template",
+    "targetCount": 60,
+    "count": 0,
+    "note": "内容を人が確認した問題だけをquestionsへ追加します。exampleは形式見本であり、出題されません。"
+  },
+  "schema": {
+    "id": "string: goji-001形式の重複しないID",
+    "field": "string: goji固定",
+    "mode": "string: tapAndHandwrite固定",
+    "prompt": "string: 誤字一字を含む自作文と訂正指示",
+    "wrongChar": "string: 問題文中の誤字一字",
+    "wrongWord": "string: 誤字を含む語",
+    "correctedWord": "string: 訂正後の正しい語",
+    "answer": "string: 手書きする正しい漢字一字",
+    "explanation": "string: 誤りと訂正理由の簡潔な説明"
+  },
+  "example": { "id": "goji-001", "field": "goji", "mode": "tapAndHandwrite", "prompt": "明日の天気を予送で調べる。文中の誤字を正しい漢字一字に直しなさい。", "wrongChar": "送", "wrongWord": "予送", "correctedWord": "予報", "answer": "報", "explanation": "天気などを前もって知らせることは「予報」です。「送」を「報」に直します。" },
+  "questions": []
 }

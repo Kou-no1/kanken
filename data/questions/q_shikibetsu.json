@@ -1,105 +1,1150 @@
 {
-  "_comment": "漢字識別・動作確認用10問。同じ音を持つ別字から、共通する漢字を見分けます。",
+  "_comment": "検証済みの漢字・熟語データから自動生成した漢字識別問題。手作業で値を補っていません。",
+  "metadata": {
+    "generatedBy": "tools/gen-questions.mjs",
+    "field": "shikibetsu",
+    "count": 60
+  },
   "questions": [
     {
-      "id": "shikibetsu-001",
+      "id": "shikibetsu-auto-001",
       "field": "shikibetsu",
       "mode": "choice",
-      "reading": "シ",
-      "prompt": "「町の様子をシサツする」の「シ」と同じ漢字を使う語を選びなさい。",
-      "choices": ["指示", "視力", "私服", "詩人", "市場"],
-      "answer": "視力",
-      "explanation": "「視察」と「視力」は、どちらも「視」を使います。"
-    },
-    {
-      "id": "shikibetsu-002",
-      "field": "shikibetsu",
-      "mode": "choice",
-      "reading": "セイ",
-      "prompt": "「時間をセイゲンする」の「セイ」と同じ漢字を使う語を選びなさい。",
-      "choices": ["正解", "政治", "成長", "制服", "星座"],
-      "answer": "制服",
-      "explanation": "「制限」と「制服」は、どちらも「制」を使います。"
-    },
-    {
-      "id": "shikibetsu-003",
-      "field": "shikibetsu",
-      "mode": "choice",
-      "reading": "ショウ",
-      "prompt": "「身分をショウメイする」の「ショウ」と同じ漢字を使う語を選びなさい。",
-      "choices": ["証人", "招待", "賞品", "商店", "消火"],
-      "answer": "証人",
-      "explanation": "「証明」と「証人」は、どちらも「証」を使います。"
-    },
-    {
-      "id": "shikibetsu-004",
-      "field": "shikibetsu",
-      "mode": "choice",
-      "reading": "カン",
-      "prompt": "「二つの言葉のカンケイ」の「カン」と同じ漢字を使う語を選びなさい。",
-      "choices": ["感想", "完成", "観客", "管理", "関心"],
-      "answer": "関心",
-      "explanation": "「関係」と「関心」は、どちらも「関」を使います。"
-    },
-    {
-      "id": "shikibetsu-005",
-      "field": "shikibetsu",
-      "mode": "choice",
+      "targetChar": "堅",
+      "word": "堅固",
       "reading": "ケン",
-      "prompt": "「体をケンサする」の「ケン」と同じ漢字を使う語を選びなさい。",
-      "choices": ["健康", "建築", "点検", "意見", "権利"],
-      "answer": "点検",
-      "explanation": "「検査」と「点検」は、どちらも「検」を使います。"
+      "prompt": "「□固」（けんご）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "堅実",
+        "圏外",
+        "圏内",
+        "遣外",
+        "派遣"
+      ],
+      "answer": "堅実",
+      "sourceConfidence": "high",
+      "explanation": "「堅固」と「堅実」は、どちらも「堅」を使います。"
     },
     {
-      "id": "shikibetsu-006",
+      "id": "shikibetsu-auto-002",
       "field": "shikibetsu",
       "mode": "choice",
-      "reading": "サイ",
-      "prompt": "「大雨のサイガイ」の「サイ」と同じ漢字を使う語を選びなさい。",
-      "choices": ["再会", "防災", "才能", "祭日", "野菜"],
-      "answer": "防災",
-      "explanation": "「災害」と「防災」は、どちらも「災」を使います。"
+      "targetChar": "壁",
+      "word": "壁面",
+      "reading": "ヘキ",
+      "prompt": "「□面」（へきめん）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "決壊",
+        "壁画",
+        "破壊",
+        "堅固",
+        "堅実"
+      ],
+      "answer": "壁画",
+      "sourceConfidence": "high",
+      "explanation": "「壁面」と「壁画」は、どちらも「壁」を使います。"
     },
     {
-      "id": "shikibetsu-007",
+      "id": "shikibetsu-auto-003",
       "field": "shikibetsu",
       "mode": "choice",
-      "reading": "ショク",
-      "prompt": "「将来のショクギョウ」の「ショク」と同じ漢字を使う語を選びなさい。",
-      "choices": ["食事", "植物", "織布", "就職", "食器"],
-      "answer": "就職",
-      "explanation": "「職業」と「就職」は、どちらも「職」を使います。"
+      "targetChar": "旨",
+      "word": "要旨",
+      "reading": "シ",
+      "prompt": "「要□」（ようし）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "伺候",
+        "刺激",
+        "趣旨",
+        "風刺",
+        "名刺"
+      ],
+      "answer": "趣旨",
+      "sourceConfidence": "high",
+      "explanation": "「要旨」と「趣旨」は、どちらも「旨」を使います。"
     },
     {
-      "id": "shikibetsu-008",
+      "id": "shikibetsu-auto-004",
       "field": "shikibetsu",
       "mode": "choice",
-      "reading": "キ",
-      "prompt": "「大切なキチョウ品」の「キ」と同じ漢字を使う語を選びなさい。",
-      "choices": ["貴族", "記録", "季節", "機械", "規則"],
-      "answer": "貴族",
-      "explanation": "「貴重」と「貴族」は、どちらも「貴」を使います。"
+      "targetChar": "偉",
+      "word": "偉大",
+      "reading": "イ",
+      "prompt": "「□大」（いだい）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "違反",
+        "違法",
+        "相違",
+        "偉人",
+        "維持"
+      ],
+      "answer": "偉人",
+      "sourceConfidence": "high",
+      "explanation": "「偉大」と「偉人」は、どちらも「偉」を使います。"
     },
     {
-      "id": "shikibetsu-009",
+      "id": "shikibetsu-auto-005",
       "field": "shikibetsu",
       "mode": "choice",
+      "targetChar": "傾",
+      "word": "傾斜",
+      "reading": "ケイ",
+      "prompt": "「□斜」（けいしゃ）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "継承",
+        "継続",
+        "中継",
+        "恩恵",
+        "傾倒"
+      ],
+      "answer": "傾倒",
+      "sourceConfidence": "high",
+      "explanation": "「傾斜」と「傾倒」は、どちらも「傾」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-006",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "与",
+      "word": "与党",
+      "reading": "ヨ",
+      "prompt": "「□党」（よとう）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "授与",
+        "栄誉",
+        "名誉",
+        "丈六",
+        "背丈"
+      ],
+      "answer": "授与",
+      "sourceConfidence": "high",
+      "explanation": "「与党」と「授与」は、どちらも「与」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-007",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "兼",
+      "word": "兼用",
+      "reading": "ケン",
+      "prompt": "「□用」（けんよう）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "剣道",
+        "兼任",
+        "剣舞",
+        "刀剣",
+        "一軒"
+      ],
+      "answer": "兼任",
+      "sourceConfidence": "high",
+      "explanation": "「兼用」と「兼任」は、どちらも「兼」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-008",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "販",
+      "word": "販売",
+      "reading": "ハン",
+      "prompt": "「□売」（はんばい）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "一般",
+        "諸般",
+        "販路",
+        "先般",
+        "運搬"
+      ],
+      "answer": "販路",
+      "sourceConfidence": "high",
+      "explanation": "「販売」と「販路」は、どちらも「販」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-009",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "離",
+      "word": "離別",
+      "reading": "リ",
+      "prompt": "「□別」（りべつ）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "雌花",
+        "雌牛",
+        "雌犬",
+        "距離",
+        "雌雄"
+      ],
+      "answer": "距離",
+      "sourceConfidence": "high",
+      "explanation": "「離別」と「距離」は、どちらも「離」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-010",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "帽",
+      "word": "帽子",
+      "reading": "ボウ",
+      "prompt": "「□子」（ぼうし）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "傍線",
+        "路傍",
+        "感冒",
+        "冒険",
+        "脱帽"
+      ],
+      "answer": "脱帽",
+      "sourceConfidence": "high",
+      "explanation": "「帽子」と「脱帽」は、どちらも「帽」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-011",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "剣",
+      "word": "剣道",
+      "reading": "ケン",
+      "prompt": "「□道」（けんどう）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "剣舞",
+        "兼職",
+        "兼任",
+        "兼用",
+        "一軒"
+      ],
+      "answer": "剣舞",
+      "sourceConfidence": "high",
+      "explanation": "「剣道」と「剣舞」は、どちらも「剣」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-012",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "尾",
+      "word": "尾行",
+      "reading": "ビ",
+      "prompt": "「□行」（びこう）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "微細",
+        "首尾",
+        "微笑",
+        "不屈",
+        "理屈"
+      ],
+      "answer": "首尾",
+      "sourceConfidence": "high",
+      "explanation": "「尾行」と「首尾」は、どちらも「尾」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-013",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "婚",
+      "word": "婚約",
+      "reading": "コン",
+      "prompt": "「□約」（こんやく）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "小娘",
+        "娘心",
+        "結婚",
+        "威圧",
+        "威力"
+      ],
+      "answer": "結婚",
+      "sourceConfidence": "high",
+      "explanation": "「婚約」と「結婚」は、どちらも「婚」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-014",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "尋",
+      "word": "尋問",
+      "reading": "ジン",
+      "prompt": "「□問」（じんもん）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "円陣",
+        "陣痛",
+        "陣頭",
+        "尋常",
+        "尽力"
+      ],
+      "answer": "尋常",
+      "sourceConfidence": "high",
+      "explanation": "「尋問」と「尋常」は、どちらも「尋」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-015",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "爆",
+      "word": "爆発",
+      "reading": "バク",
+      "prompt": "「□発」（ばくはつ）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "乾燥",
+        "高燥",
+        "煙突",
+        "煙霧",
+        "爆弾"
+      ],
+      "answer": "爆弾",
+      "sourceConfidence": "high",
+      "explanation": "「爆発」と「爆弾」は、どちらも「爆」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-016",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "狂",
+      "word": "狂気",
+      "reading": "キョウ",
+      "prompt": "「□気」（きょうき）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "狂言",
+        "実況",
+        "状況",
+        "絶叫",
+        "狭量"
+      ],
+      "answer": "狂言",
+      "sourceConfidence": "high",
+      "explanation": "「狂気」と「狂言」は、どちらも「狂」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-017",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "猛",
+      "word": "猛烈",
+      "reading": "モウ",
+      "prompt": "「□烈」（もうれつ）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "漁網",
+        "猛獣",
+        "狭量",
+        "広狭",
+        "狂気"
+      ],
+      "answer": "猛獣",
+      "sourceConfidence": "high",
+      "explanation": "「猛烈」と「猛獣」は、どちらも「猛」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-018",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "詳",
+      "word": "詳細",
       "reading": "ショウ",
-      "prompt": "「申し出をショウニンする」の「ショウ」と同じ漢字を使う語を選びなさい。",
-      "choices": ["勝利", "商売", "消毒", "証明", "承知"],
-      "answer": "承知",
-      "explanation": "「承認」と「承知」は、どちらも「承」を使います。"
+      "prompt": "「□細」（しょうさい）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "紹介",
+        "称賛",
+        "詳報",
+        "名称",
+        "百姓"
+      ],
+      "answer": "詳報",
+      "sourceConfidence": "high",
+      "explanation": "「詳細」と「詳報」は、どちらも「詳」を使います。"
     },
     {
-      "id": "shikibetsu-010",
+      "id": "shikibetsu-auto-019",
       "field": "shikibetsu",
       "mode": "choice",
-      "reading": "フク",
-      "prompt": "「形がフクザツだ」の「フク」と同じ漢字を使う語を選びなさい。",
-      "choices": ["幸福", "復習", "重複", "服装", "腹部"],
-      "answer": "重複",
-      "explanation": "「複雑」と「重複」は、どちらも「複」を使います。"
+      "targetChar": "謡",
+      "word": "謡曲",
+      "reading": "ヨウ",
+      "prompt": "「□曲」（ようきょく）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "舞踊",
+        "溶液",
+        "溶解",
+        "民謡",
+        "腰痛"
+      ],
+      "answer": "民謡",
+      "sourceConfidence": "high",
+      "explanation": "「謡曲」と「民謡」は、どちらも「謡」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-020",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "歓",
+      "word": "歓迎",
+      "reading": "カン",
+      "prompt": "「□迎」（かんげい）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "監視",
+        "総監",
+        "勧告",
+        "環境",
+        "歓声"
+      ],
+      "answer": "歓声",
+      "sourceConfidence": "high",
+      "explanation": "「歓迎」と「歓声」は、どちらも「歓」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-021",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "床",
+      "word": "起床",
+      "reading": "ショウ",
+      "prompt": "「起□」（きしょう）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "病床",
+        "百姓",
+        "湖沼",
+        "沼沢",
+        "称賛"
+      ],
+      "answer": "病床",
+      "sourceConfidence": "high",
+      "explanation": "「起床」と「病床」は、どちらも「床」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-022",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "惨",
+      "word": "惨劇",
+      "reading": "サン",
+      "prompt": "「□劇」（さんげき）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "恐縮",
+        "悲惨",
+        "恐怖",
+        "恩恵",
+        "恵贈"
+      ],
+      "answer": "悲惨",
+      "sourceConfidence": "high",
+      "explanation": "「惨劇」と「悲惨」は、どちらも「惨」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-023",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "忙",
+      "word": "忙殺",
+      "reading": "ボウ",
+      "prompt": "「□殺」（ぼうさつ）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "坊主",
+        "脂肪",
+        "多忙",
+        "感冒",
+        "冒険"
+      ],
+      "answer": "多忙",
+      "sourceConfidence": "high",
+      "explanation": "「忙殺」と「多忙」は、どちらも「忙」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-024",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "戒",
+      "word": "戒心",
+      "reading": "カイ",
+      "prompt": "「□心」（かいしん）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "皆勤",
+        "皆無",
+        "介入",
+        "戒律",
+        "紹介"
+      ],
+      "answer": "戒律",
+      "sourceConfidence": "high",
+      "explanation": "「戒心」と「戒律」は、どちらも「戒」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-025",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "更",
+      "word": "更新",
+      "reading": "コウ",
+      "prompt": "「□新」（こうしん）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "抗議",
+        "抗争",
+        "対抗",
+        "攻撃",
+        "変更"
+      ],
+      "answer": "変更",
+      "sourceConfidence": "high",
+      "explanation": "「更新」と「変更」は、どちらも「更」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-026",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "撃",
+      "word": "撃退",
+      "reading": "ゲキ",
+      "prompt": "「□退」（げきたい）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "攻撃",
+        "指摘",
+        "摘発",
+        "摘要",
+        "運搬"
+      ],
+      "answer": "攻撃",
+      "sourceConfidence": "high",
+      "explanation": "「撃退」と「攻撃」は、どちらも「撃」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-027",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "振",
+      "word": "振動",
+      "reading": "シン",
+      "prompt": "「□動」（しんどう）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "浸水",
+        "振興",
+        "浸透",
+        "侵害",
+        "侵入"
+      ],
+      "answer": "振興",
+      "sourceConfidence": "high",
+      "explanation": "「振動」と「振興」は、どちらも「振」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-028",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "拍",
+      "word": "拍手",
+      "reading": "ハク",
+      "prompt": "「□手」（はくしゅ）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "外泊",
+        "宿泊",
+        "拍車",
+        "停泊",
+        "切迫"
+      ],
+      "answer": "拍車",
+      "sourceConfidence": "high",
+      "explanation": "「拍手」と「拍車」は、どちらも「拍」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-029",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "描",
+      "word": "描写",
+      "reading": "ビョウ",
+      "prompt": "「□写」（びょうしゃ）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "採掘",
+        "発掘",
+        "握手",
+        "素描",
+        "握力"
+      ],
+      "answer": "素描",
+      "sourceConfidence": "high",
+      "explanation": "「描写」と「素描」は、どちらも「描」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-030",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "徴",
+      "word": "徴収",
+      "reading": "チョウ",
+      "prompt": "「□収」（ちょうしゅう）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "跳躍",
+        "清澄",
+        "微細",
+        "微笑",
+        "特徴"
+      ],
+      "answer": "特徴",
+      "sourceConfidence": "high",
+      "explanation": "「徴収」と「特徴」は、どちらも「徴」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-031",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "軒",
+      "word": "軒数",
+      "reading": "ケン",
+      "prompt": "「□数」（けんすう）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "一軒",
+        "兼職",
+        "兼任",
+        "兼用",
+        "剣道"
+      ],
+      "answer": "一軒",
+      "sourceConfidence": "high",
+      "explanation": "「軒数」と「一軒」は、どちらも「軒」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-032",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "輩",
+      "word": "輩出",
+      "reading": "ハイ",
+      "prompt": "「□出」（はいしゅつ）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "一杯",
+        "同輩",
+        "銀杯",
+        "祝杯",
+        "輝石"
+      ],
+      "answer": "同輩",
+      "sourceConfidence": "high",
+      "explanation": "「輩出」と「同輩」は、どちらも「輩」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-033",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "朽",
+      "word": "不朽",
+      "reading": "キュウ",
+      "prompt": "「不□」（ふきゅう）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "砂丘",
+        "及第",
+        "老朽",
+        "追及",
+        "普及"
+      ],
+      "answer": "老朽",
+      "sourceConfidence": "high",
+      "explanation": "「不朽」と「老朽」は、どちらも「朽」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-034",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "柔",
+      "word": "柔道",
+      "reading": "ジュウ",
+      "prompt": "「□道」（じゅうどう）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "獣類",
+        "鳥獣",
+        "猛獣",
+        "柔和",
+        "栄枯"
+      ],
+      "answer": "柔和",
+      "sourceConfidence": "high",
+      "explanation": "「柔道」と「柔和」は、どちらも「柔」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-035",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "柄",
+      "word": "横柄",
+      "reading": "ヘイ",
+      "prompt": "「横□」（おうへい）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "栄枯",
+        "枯死",
+        "枯淡",
+        "柔弱",
+        "家柄"
+      ],
+      "answer": "家柄",
+      "sourceConfidence": "high",
+      "explanation": "「横柄」と「家柄」は、どちらも「柄」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-036",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "殖",
+      "word": "生殖",
+      "reading": "ショク",
+      "prompt": "「生□」（せいしょく）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "利殖",
+        "触発",
+        "接触",
+        "修飾",
+        "装飾"
+      ],
+      "answer": "利殖",
+      "sourceConfidence": "high",
+      "explanation": "「生殖」と「利殖」は、どちらも「殖」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-037",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "沼",
+      "word": "沼沢",
+      "reading": "ショウ",
+      "prompt": "「□沢」（しょうたく）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "百姓",
+        "湖沼",
+        "温床",
+        "起床",
+        "病床"
+      ],
+      "answer": "湖沼",
+      "sourceConfidence": "high",
+      "explanation": "「沼沢」と「湖沼」は、どちらも「沼」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-038",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "淡",
+      "word": "淡水",
+      "reading": "タン",
+      "prompt": "「□水」（たんすい）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "驚嘆",
+        "嘆願",
+        "濃淡",
+        "嘆息",
+        "極端"
+      ],
+      "answer": "濃淡",
+      "sourceConfidence": "high",
+      "explanation": "「淡水」と「濃淡」は、どちらも「淡」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-039",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "浜",
+      "word": "海浜",
+      "reading": "ヒン",
+      "prompt": "「海□」（かいひん）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "浸水",
+        "浸透",
+        "浮沈",
+        "浜辺",
+        "浮薄"
+      ],
+      "answer": "浜辺",
+      "sourceConfidence": "high",
+      "explanation": "「海浜」と「浜辺」は、どちらも「浜」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-040",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "浮",
+      "word": "浮沈",
+      "reading": "フ",
+      "prompt": "「□沈」（ふちん）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "普通",
+        "恐怖",
+        "腐心",
+        "腐敗",
+        "浮力"
+      ],
+      "answer": "浮力",
+      "sourceConfidence": "high",
+      "explanation": "「浮沈」と「浮力」は、どちらも「浮」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-041",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "鋭",
+      "word": "鋭利",
+      "reading": "エイ",
+      "prompt": "「□利」（えいり）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "鋭敏",
+        "陰影",
+        "影響",
+        "鉛色",
+        "鉛筆"
+      ],
+      "answer": "鋭敏",
+      "sourceConfidence": "high",
+      "explanation": "「鋭利」と「鋭敏」は、どちらも「鋭」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-042",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "鑑",
+      "word": "鑑賞",
+      "reading": "カン",
+      "prompt": "「□賞」（かんしょう）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "環境",
+        "鑑定",
+        "環状",
+        "歓迎",
+        "歓声"
+      ],
+      "answer": "鑑定",
+      "sourceConfidence": "high",
+      "explanation": "「鑑賞」と「鑑定」は、どちらも「鑑」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-043",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "端",
+      "word": "端正",
+      "reading": "タン",
+      "prompt": "「□正」（たんせい）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "驚嘆",
+        "嘆願",
+        "末端",
+        "嘆息",
+        "淡水"
+      ],
+      "answer": "末端",
+      "sourceConfidence": "high",
+      "explanation": "「端正」と「末端」は、どちらも「端」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-044",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "陰",
+      "word": "陰気",
+      "reading": "イン",
+      "prompt": "「□気」（いんき）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "隠居",
+        "隠語",
+        "円陣",
+        "陰性",
+        "陣痛"
+      ],
+      "answer": "陰性",
+      "sourceConfidence": "high",
+      "explanation": "「陰気」と「陰性」は、どちらも「陰」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-045",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "隣",
+      "word": "隣室",
+      "reading": "リン",
+      "prompt": "「□室」（りんしつ）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "隠居",
+        "隠語",
+        "陰気",
+        "陰性",
+        "隣接"
+      ],
+      "answer": "隣接",
+      "sourceConfidence": "high",
+      "explanation": "「隣室」と「隣接」は、どちらも「隣」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-046",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "縁",
+      "word": "縁故",
+      "reading": "エン",
+      "prompt": "「□故」（えんこ）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "縁日",
+        "煙突",
+        "煙霧",
+        "鉛筆",
+        "黒鉛"
+      ],
+      "answer": "縁日",
+      "sourceConfidence": "high",
+      "explanation": "「縁故」と「縁日」は、どちらも「縁」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-047",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "霧",
+      "word": "霧笛",
+      "reading": "ム",
+      "prompt": "「□笛」（むてき）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "矛盾",
+        "濃霧",
+        "雨露",
+        "夜露",
+        "露出"
+      ],
+      "answer": "濃霧",
+      "sourceConfidence": "high",
+      "explanation": "「霧笛」と「濃霧」は、どちらも「霧」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-048",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "雷",
+      "word": "雷雨",
+      "reading": "ライ",
+      "prompt": "「□雨」（らいう）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "依頼",
+        "信頼",
+        "雷名",
+        "需給",
+        "需要"
+      ],
+      "answer": "雷名",
+      "sourceConfidence": "high",
+      "explanation": "「雷雨」と「雷名」は、どちらも「雷」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-049",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "脂",
+      "word": "脂肪",
+      "reading": "シ",
+      "prompt": "「□肪」（しぼう）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "刺激",
+        "風刺",
+        "名刺",
+        "油脂",
+        "紫煙"
+      ],
+      "answer": "油脂",
+      "sourceConfidence": "high",
+      "explanation": "「脂肪」と「油脂」は、どちらも「脂」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-050",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "舟",
+      "word": "舟運",
+      "reading": "シュウ",
+      "prompt": "「□運」（しゅううん）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "秀才",
+        "優秀",
+        "我執",
+        "執心",
+        "舟航"
+      ],
+      "answer": "舟航",
+      "sourceConfidence": "high",
+      "explanation": "「舟運」と「舟航」は、どちらも「舟」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-051",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "範",
+      "word": "範囲",
+      "reading": "ハン",
+      "prompt": "「□囲」（はんい）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "師範",
+        "繁栄",
+        "繁茂",
+        "運搬",
+        "搬出"
+      ],
+      "answer": "師範",
+      "sourceConfidence": "high",
+      "explanation": "「範囲」と「師範」は、どちらも「範」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-052",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "腕",
+      "word": "腕章",
+      "reading": "ワン",
+      "prompt": "「□章」（わんしょう）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "脚部",
+        "腕力",
+        "脚本",
+        "脚立",
+        "行脚"
+      ],
+      "answer": "腕力",
+      "sourceConfidence": "high",
+      "explanation": "「腕章」と「腕力」は、どちらも「腕」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-053",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "菓",
+      "word": "菓子",
+      "reading": "カ",
+      "prompt": "「□子」（かし）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "休暇",
+        "寸暇",
+        "製菓",
+        "余暇",
+        "箇所"
+      ],
+      "answer": "製菓",
+      "sourceConfidence": "high",
+      "explanation": "「菓子」と「製菓」は、どちらも「菓」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-054",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "違",
+      "word": "違反",
+      "reading": "イ",
+      "prompt": "「□反」（いはん）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "偉観",
+        "偉人",
+        "偉大",
+        "違法",
+        "維持"
+      ],
+      "answer": "違法",
+      "sourceConfidence": "high",
+      "explanation": "「違反」と「違法」は、どちらも「違」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-055",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "遅",
+      "word": "遅延",
+      "reading": "チ",
+      "prompt": "「□延」（ちえん）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "無恥",
+        "合致",
+        "風致",
+        "違反",
+        "遅刻"
+      ],
+      "answer": "遅刻",
+      "sourceConfidence": "high",
+      "explanation": "「遅延」と「遅刻」は、どちらも「遅」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-056",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "逃",
+      "word": "逃走",
+      "reading": "トウ",
+      "prompt": "「□走」（とうそう）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "逃亡",
+        "圧倒",
+        "傾倒",
+        "倒産",
+        "周到"
+      ],
+      "answer": "逃亡",
+      "sourceConfidence": "high",
+      "explanation": "「逃走」と「逃亡」は、どちらも「逃」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-057",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "趣",
+      "word": "趣向",
+      "reading": "シュ",
+      "prompt": "「□向」（しゅこう）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "朱肉",
+        "趣味",
+        "朱筆",
+        "越境",
+        "優越"
+      ],
+      "answer": "趣味",
+      "sourceConfidence": "high",
+      "explanation": "「趣向」と「趣味」は、どちらも「趣」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-058",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "飾",
+      "word": "装飾",
+      "reading": "ショク",
+      "prompt": "「装□」（そうしょく）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "触発",
+        "接触",
+        "修飾",
+        "学殖",
+        "生殖"
+      ],
+      "answer": "修飾",
+      "sourceConfidence": "high",
+      "explanation": "「装飾」と「修飾」は、どちらも「飾」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-059",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "含",
+      "word": "含有",
+      "reading": "ガン",
+      "prompt": "「□有」（がんゆう）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "鼓吹",
+        "吹奏",
+        "吹鳴",
+        "含蓄",
+        "絶叫"
+      ],
+      "answer": "含蓄",
+      "sourceConfidence": "high",
+      "explanation": "「含有」と「含蓄」は、どちらも「含」を使います。"
+    },
+    {
+      "id": "shikibetsu-auto-060",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "targetChar": "嘆",
+      "word": "嘆息",
+      "reading": "タン",
+      "prompt": "「□息」（たんそく）の□と同じ漢字を使う語を選びなさい。",
+      "choices": [
+        "極端",
+        "端正",
+        "末端",
+        "淡水",
+        "嘆願"
+      ],
+      "answer": "嘆願",
+      "sourceConfidence": "high",
+      "explanation": "「嘆息」と「嘆願」は、どちらも「嘆」を使います。"
     }
   ]
 }

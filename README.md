@@ -73,15 +73,15 @@ python -m http.server 8000
   "bushuConfidence": "high",
   "strokes": 15,
   "words": [
-    { "w": "震動", "r": "シン" },
-    { "w": "震災", "r": "シン" },
-    { "w": "震える", "r": "ふるえる" }
+    { "w": "震動", "r": "シン", "reading": "しんどう", "confidence": "high", "usableForQuestions": true },
+    { "w": "震災", "r": "シン", "reading": "しんさい", "confidence": "high", "usableForQuestions": true },
+    { "w": "震える", "r": "ふるえる", "reading": "ふるえる", "confidence": "high", "usableForQuestions": true }
   ],
   "step": 31
 }
 ```
 
-`words[].r` は熟語全体の読みではなく、その用例が属する対象字の音訓です。例えば「震災」の `r` は「シン」であり、「しんさい」ではありません。全体読みがない用例を、熟語読みとして推測しません。
+`words[].r` は用例が属する対象字の音訓、`words[].reading` はJMdictとの照合で得た語全体の読みです。`confidence` が `none` / `exclude`、または4級範囲外字を含む用例は `usableForQuestions: false` とし、元データを削除せず問題生成だけから除外します。
 
 再生成・検証は次の順で行います。
 
@@ -89,13 +89,18 @@ python -m http.server 8000
 node tools/fetch-source.mjs
 node tools/build-kanji.mjs
 node tools/build-yomi-base.mjs
+node tools/gen-questions.mjs
 node tools/validate.mjs
+node tools/test-core.mjs
 node tools/test-diagnostic.mjs
+node tools/test-mock-selection.mjs
 ```
 
-一次データの固定リビジョン、SHA-256、CC0ライセンスは [data/source/README.md](data/source/README.md) に記録しています。部首のうち `bushuConfidence: "check"` の52字は [data/bushu-check.csv](data/bushu-check.csv) で目視確認できます。
+一次データの固定リビジョン、SHA-256、CC0ライセンスは [data/source/README.md](data/source/README.md) に記録しています。KANJIDIC2とJMdictを含む全データの出典・ライセンスは [ATTRIBUTION.md](ATTRIBUTION.md) を参照してください。部首のうち `bushuConfidence: "check"` の52字は [data/bushu-check.csv](data/bushu-check.csv) で目視確認できます。
 
-問題データは `data/questions/` に10分野各10問の動作確認用サンプルがあります。模擬検定はサンプルを組み替えて既定の分野別問数まで出題するため、本運用前に問題プールを増やすと重複が減ります。
+`tools/gen-questions.mjs` は利用可能な用例だけから、読み400・書き取り400・部首313・送りがな80・漢字識別60・同音同訓150問を再現可能な順序で生成します。熟語の構成は自動分類せず、記入用の候補を `tools/out/kousei-todo.csv` に出力します。
+
+四字熟語・対義語類義語・誤字訂正も自動生成せず、人が内容を確認して追加する分野です。従来の動作確認用サンプル各10問は本番教材と誤認しないよう削除し、`q_yoji.json`、`q_taigi.json`、`q_goji.json` を目標件数・スキーマ・記入例付きの空テンプレートに置き換えています。記入例は `example` にあり、`questions` へ移すまで出題されません。この3分野が空の現時点では、模試は既存の熟語構成問題を含む7分野95問です。手入力問題を追加すると本番構成の10分野120問になります。
 
 ## よみの診断
 
@@ -111,6 +116,8 @@ node tools/test-diagnostic.mjs
 ## 模擬検定の問数について
 
 分野別設定 `30 + 15 + 5 + 10 + 10 + 10 + 5 + 10 + 5 + 20` の合計は120問です。200点の配点とも一致するため、アプリは個別分野の指定と200点満点を優先して120問を既定値にしています。構成は `data/exam_config.json` で変更できます。
+
+各模試で使った問題IDを端末内に記録し、十分な問題がある分野では直近3回に出た問題を避けます。必要数に足りない場合だけ、最後に出た回が古い問題から再利用します。
 
 ## 進捗とバックアップ
 
@@ -128,15 +135,16 @@ GASを使う場合は、スプレッドシートもGoogleドライブの「フ�
 
 ## 検証
 
-データ整合性と中核ロジックは次の3本で確認できます。
+データ整合性と中核ロジックは次の4本で確認できます。
 
 ```sh
 node tools/validate.mjs
 node tools/test-core.mjs
 node tools/test-diagnostic.mjs
+node tools/test-mock-selection.mjs
 ```
 
-`validate.mjs` は313字、1026字基準、39ステップ、音訓ラベル、問題、配点、称号、受検日を検査します。範囲外漢字を含む用例は削除せず警告し、部首要確認52字を一覧表示します。全体読みが将来追加された二字熟語だけを、連濁・促音便・半濁音化・撥音便込みで分解検査します。現在の一次データには熟語全体の読みがないため、1,467件を推測せず未実施として警告します。`test-core.mjs` はSRS・24時間リトライ・スタンプ・200点換算・オフライン送信・最終9字の出題を、`test-diagnostic.mjs` は一次データとの2,451問一致、3秒境界、用例の範囲を回帰確認します。
+`validate.mjs` は313字、1026字基準、39ステップ、熟語読み1,467件との完全一致、利用可否、問題件数、配点、称号、受検日を検査します。範囲外字を含む95用例は削除せず問題生成から外し、部首要確認52字を一覧表示します。`test-core.mjs` はSRS・24時間リトライ・スタンプ・200点換算・オフライン送信・最終9字の出題を、`test-diagnostic.mjs` は一次データとの2,451問一致、3秒境界、用例の範囲を、`test-mock-selection.mjs` は直近3回回避・中断再開・旧データ互換を回帰確認します。
 
 ## 対応画面
 

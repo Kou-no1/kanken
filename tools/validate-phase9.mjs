@@ -1,4 +1,13 @@
-// フェーズ9で導入した実測漢字データのスキーマ・範囲・読みを検証する。
+// フェーズ9・10で導入した実測漢字データと熟語読みを検証する。
+
+const EXPECTED_READING_COUNTS = Object.freeze({
+  high: 1263,
+  check: 177,
+  none: 13,
+  exclude: 14,
+  outOfRange: 95,
+  usable: 1345
+});
 
 function isObject(value) {
   return value !== null && typeof value === "object" && !Array.isArray(value);
@@ -15,42 +24,11 @@ function hiragana(value) {
 }
 
 function plainKun(value) {
-  return String(value).replaceAll("-", "");
+  return String(value).split("-").join("");
 }
 
-function secondSoundVariants(reading, firstReading) {
-  const result = new Set([reading]);
-  const voiced = new Map([
-    ["か", "が"], ["き", "ぎ"], ["く", "ぐ"], ["け", "げ"], ["こ", "ご"],
-    ["さ", "ざ"], ["し", "じ"], ["す", "ず"], ["せ", "ぜ"], ["そ", "ぞ"],
-    ["た", "だ"], ["ち", "ぢ"], ["つ", "づ"], ["て", "で"], ["と", "ど"],
-    ["は", "ば"], ["ひ", "び"], ["ふ", "ぶ"], ["へ", "べ"], ["ほ", "ぼ"]
-  ]);
-  const semiVoiced = new Map([["は", "ぱ"], ["ひ", "ぴ"], ["ふ", "ぷ"], ["へ", "ぺ"], ["ほ", "ぽ"]]);
-  const first = reading[0];
-  if (voiced.has(first)) result.add(voiced.get(first) + reading.slice(1));
-  if (/[っん]$/.test(firstReading) && semiVoiced.has(first)) result.add(semiVoiced.get(first) + reading.slice(1));
-  return result;
-}
-
-function firstSoundVariants(reading, secondReading) {
-  const result = new Set([reading]);
-  if (/[くちつ]$/.test(reading) && /^[かきくけこさしすせそたちつてとはひふへほ]/.test(secondReading)) result.add(reading.slice(0, -1) + "っ");
-  if (/[むぶぬ]$/.test(reading)) result.add(reading.slice(0, -1) + "ん");
-  return result;
-}
-
-function canDecompose(reading, firstReadings, secondReadings) {
-  for (const first of firstReadings) {
-    for (const second of secondReadings) {
-      for (const firstVariant of firstSoundVariants(first, second)) {
-        for (const secondVariant of secondSoundVariants(second, firstVariant)) {
-          if (firstVariant + secondVariant === reading) return true;
-        }
-      }
-    }
-  }
-  return false;
+function readingKey(char, word, kanjiReading) {
+  return `${char}\u0000${word}\u0000${kanjiReading}`;
 }
 
 function validateBase(record, context) {
@@ -97,22 +75,58 @@ function validateJukujikun(record, context) {
   return words;
 }
 
-function validateMaster(record, exceptionWords, context) {
+function validateJukugoSource(record, context) {
+  const { errors, report, kanjiChars } = context;
+  const entries = asArray(record, "readings").length
+    ? asArray(record, "readings")
+    : asArray(record, "items");
+  const byKey = new Map();
+  const counts = { high: 0, check: 0, none: 0, exclude: 0, outOfRange: 0, usable: 0 };
+  if (!record) return { byKey, counts };
+  if (entries.length !== 1467) report(errors, record.filePath, record.text, `熟語読みは1467件必要です（${entries.length}件）`);
+  for (const [index, entry] of entries.entries()) {
+    const marker = typeof entry?.w === "string" ? `"w": "${entry.w}"` : '"char"';
+    if (!isObject(entry)) { report(errors, record.filePath, record.text, `熟語読み[${index}]はオブジェクトではありません`, marker); continue; }
+    if (typeof entry.char !== "string" || [...entry.char].length !== 1) report(errors, record.filePath, record.text, `熟語読み[${index}]のcharが不正です`, marker);
+    if (typeof entry.w !== "string" || !entry.w || typeof entry.kanjiReading !== "string" || !entry.kanjiReading) report(errors, record.filePath, record.text, `熟語読み[${index}]のw/kanjiReadingが不正です`, marker);
+    if (typeof entry.reading !== "string") report(errors, record.filePath, record.text, `熟語読み[${index}]のreadingは文字列にしてください`, marker);
+    if (!["high", "check", "none", "exclude"].includes(entry.confidence)) report(errors, record.filePath, record.text, `熟語読み[${index}]のconfidenceが不正です`, marker);
+    if (["high", "check"].includes(entry.confidence) && !/^[ぁ-ゖー]+$/.test(entry.reading || "")) report(errors, record.filePath, record.text, `熟語「${entry.w}」の確定読みが不正です`, marker);
+    if (typeof entry.outOfRange !== "string") report(errors, record.filePath, record.text, `熟語「${entry.w}」のoutOfRangeは文字列にしてください`, marker);
+    const outsideChars = kanjiChars(entry.outOfRange || "");
+    if (entry.outOfRange && (outsideChars.join("") !== entry.outOfRange || new Set(outsideChars).size !== outsideChars.length)) {
+      report(errors, record.filePath, record.text, `熟語「${entry.w}」のoutOfRangeは重複のない範囲外漢字だけにしてください`, marker);
+    }
+    const key = readingKey(entry.char, entry.w, entry.kanjiReading);
+    if (byKey.has(key)) report(errors, record.filePath, record.text, `熟語読み「${entry.char}/${entry.w}/${entry.kanjiReading}」が重複しています`, marker);
+    byKey.set(key, entry);
+    if (Object.prototype.hasOwnProperty.call(counts, entry.confidence)) counts[entry.confidence] += 1;
+    if (entry.outOfRange) counts.outOfRange += 1;
+    if (!entry.outOfRange && ["high", "check"].includes(entry.confidence)) counts.usable += 1;
+  }
+  for (const [key, expected] of Object.entries(EXPECTED_READING_COUNTS)) {
+    if (counts[key] !== expected) report(errors, record.filePath, record.text, `熟語読みの${key}は${expected}件必要です（${counts[key]}件）`);
+  }
+  return { byKey, counts };
+}
+
+function seedComparable(item) {
+  const { step: _step, ...values } = item;
+  return {
+    ...values,
+    words: (values.words || []).map(({ reading: _reading, confidence: _confidence, usableForQuestions: _usable, ...word }) => word)
+  };
+}
+
+function validateMaster(record, context) {
   const { errors, report, kanjiChars } = context;
   const items = asArray(record, "kanji");
   const chars = new Set();
   const words = new Map();
-  const readingsByChar = new Map();
   const checkChars = [];
-  const readingStats = { labels: 0, compounds: 0, exceptions: 0, unavailable: 0 };
+  const readingStats = { labels: 0, fullReadings: 0, usable: 0, high: 0, check: 0, none: 0, exclude: 0, outOfRange: 0 };
   if (!record) return { items, chars, words, checkChars, readingStats };
   if (items.length !== 313) report(errors, record.filePath, record.text, `kanji4.jsonは313字ちょうど必要です（${items.length}字）`);
-  for (const item of items) {
-    if (!isObject(item) || typeof item.char !== "string") continue;
-    const on = Array.isArray(item.on) ? item.on : [];
-    const kun = Array.isArray(item.kun) ? item.kun.map(plainKun) : [];
-    readingsByChar.set(item.char, [...new Set([...on, ...kun])].map(hiragana));
-  }
   for (const [index, item] of items.entries()) {
     const marker = typeof item?.char === "string" ? `"char": "${item.char}"` : "\"kanji\"";
     if (!isObject(item)) { report(errors, record.filePath, record.text, `kanji[${index}]はオブジェクトではありません`, marker); continue; }
@@ -144,34 +158,29 @@ function validateMaster(record, exceptionWords, context) {
       if (!word.w.includes(item.char)) report(errors, record.filePath, record.text, `用例「${word.w}」に対象字「${item.char}」がありません`, `"w": "${word.w}"`);
       if (!readings.has(word.r)) report(errors, record.filePath, record.text, `用例「${word.w}」のr「${word.r}」は対象字「${item.char}」の音訓にありません`, `"w": "${word.w}"`);
       readingStats.labels += 1;
-      const fullReading = word.fullReading ?? word.reading;
-      if (fullReading === undefined) { readingStats.unavailable += 1; continue; }
-      if (typeof fullReading !== "string" || !/^[ぁ-ゖー]+$/.test(fullReading)) {
-        report(errors, record.filePath, record.text, `用例「${word.w}」の全体読みが不正です`, `"w": "${word.w}"`); continue;
+      if (typeof word.reading !== "string") report(errors, record.filePath, record.text, `用例「${word.w}」のreadingは文字列にしてください`, `"w": "${word.w}"`);
+      if (!["high", "check", "none", "exclude"].includes(word.confidence)) report(errors, record.filePath, record.text, `用例「${word.w}」のconfidenceが不正です`, `"w": "${word.w}"`);
+      if (typeof word.usableForQuestions !== "boolean") report(errors, record.filePath, record.text, `用例「${word.w}」のusableForQuestionsは真偽値にしてください`, `"w": "${word.w}"`);
+      if (["high", "check"].includes(word.confidence) && !/^[ぁ-ゖー]+$/.test(word.reading || "")) report(errors, record.filePath, record.text, `用例「${word.w}」の確定読みが不正です`, `"w": "${word.w}"`);
+      if (word.reading && !/^[ぁ-ゖー]+$/.test(word.reading)) report(errors, record.filePath, record.text, `用例「${word.w}」のreadingがひらがなではありません`, `"w": "${word.w}"`);
+      if (Object.prototype.hasOwnProperty.call(readingStats, word.confidence)) readingStats[word.confidence] += 1;
+      if (word.reading) {
+        readingStats.fullReadings += 1;
+        if (!words.has(word.w)) words.set(word.w, new Set());
+        words.get(word.w).add(word.reading);
       }
-      if (!words.has(word.w)) words.set(word.w, new Set());
-      words.get(word.w).add(fullReading);
-      if (exceptionWords.has(word.w)) { readingStats.exceptions += 1; continue; }
-      const compoundChars = kanjiChars(word.w);
-      if (compoundChars.length !== 2 || compoundChars.join("") !== word.w || compoundChars.some((char) => !readingsByChar.has(char))) {
-        readingStats.unavailable += 1; continue;
-      }
-      const valid = canDecompose(fullReading, readingsByChar.get(compoundChars[0]), readingsByChar.get(compoundChars[1]));
-      if (!valid) report(errors, record.filePath, record.text, `二字熟語「${word.w}」の読み「${fullReading}」を音訓・連濁・促音便・半濁音化・撥音便で分解できません`, `"w": "${word.w}"`);
-      readingStats.compounds += 1;
+      if (word.usableForQuestions) readingStats.usable += 1;
     }
   }
   return { items, chars, words, checkChars, readingStats };
 }
 
-export function validatePhase9Data({ kanjiRecord, seedRecord, baseRecord, jukujikunRecord, errors, warnings, report, kanjiChars }) {
+export function validatePhase9Data({ kanjiRecord, seedRecord, baseRecord, jukujikunRecord, jukugoRecord, errors, warnings, report, kanjiChars }) {
   const context = { errors, warnings, report, kanjiChars };
   const baseChars = validateBase(baseRecord, context);
   const exceptionWords = validateJukujikun(jukujikunRecord, context);
-  const master = validateMaster(kanjiRecord, exceptionWords, context);
-  if (master.readingStats.unavailable > 0) {
-    report(warnings, kanjiRecord.filePath, kanjiRecord.text, `用例${master.readingStats.unavailable}件に熟語全体の読みがないため、読み分解検証は未実施です（値は推測していません）`, '"words"');
-  }
+  const jukugo = validateJukugoSource(jukugoRecord, context);
+  const master = validateMaster(kanjiRecord, context);
   const allowed = new Set([...baseChars, ...master.chars]);
   for (const char of master.chars) {
     if (baseChars.has(char)) report(errors, kanjiRecord.filePath, kanjiRecord.text, `4級新出字「${char}」が1026字基準と重複しています`, `"char": "${char}"`);
@@ -179,24 +188,30 @@ export function validatePhase9Data({ kanjiRecord, seedRecord, baseRecord, jukuji
   if (kanjiRecord && allowed.size !== 1339) report(errors, kanjiRecord.filePath, kanjiRecord.text, `学習範囲の和集合は1339字必要です（${allowed.size}字）`);
   const seedItems = asArray(seedRecord, "kanji");
   if (seedRecord && seedItems.length !== master.items.length) report(errors, seedRecord.filePath, seedRecord.text, "seedとkanji4.jsonの件数が一致しません");
-  for (const seed of seedItems) {
+  for (const [index, seed] of seedItems.entries()) {
+    if (master.items[index]?.char !== seed.char) report(errors, kanjiRecord.filePath, kanjiRecord.text, `kanji4.jsonの${index + 1}字目はseedと同じ「${seed.char}」にしてください`, `"char": "${master.items[index]?.char || ""}"`);
     const actual = master.items.find((item) => item.char === seed.char);
     if (!actual) { report(errors, seedRecord.filePath, seedRecord.text, `seedの「${seed.char}」がkanji4.jsonにありません`); continue; }
-    const { step: seedStep, ...seedValues } = seed;
-    const { step: actualStep, ...actualValues } = actual;
-    if (JSON.stringify(seedValues) !== JSON.stringify(actualValues)) report(errors, kanjiRecord.filePath, kanjiRecord.text, `「${seed.char}」はstep以外の値がseedから変更されています`, `"char": "${seed.char}"`);
+    if (JSON.stringify(seedComparable(seed)) !== JSON.stringify(seedComparable(actual))) report(errors, kanjiRecord.filePath, kanjiRecord.text, `「${seed.char}」はstep・熟語読みフラグ以外の値がseedから変更されています`, `"char": "${seed.char}"`);
   }
-  const warned = new Set();
+  const usedReadingKeys = new Set();
   for (const item of master.items) {
     for (const word of item.words || []) {
-      for (const char of kanjiChars(word.w)) {
-        const key = `${word.w}:${char}`;
-        if (!allowed.has(char) && !warned.has(key)) {
-          report(warnings, kanjiRecord.filePath, kanjiRecord.text, `用例「${word.w}」の「${char}」は1026字＋4級313字の範囲外です（削除していません）`, `"w": "${word.w}"`);
-          warned.add(key);
-        }
-      }
+      const key = readingKey(item.char, word.w, word.r);
+      const source = jukugo.byKey.get(key);
+      if (!source) { report(errors, kanjiRecord.filePath, kanjiRecord.text, `用例「${item.char}/${word.w}/${word.r}」に熟語読み原本がありません`, `"w": "${word.w}"`); continue; }
+      usedReadingKeys.add(key);
+      if (word.reading !== source.reading || word.confidence !== source.confidence) report(errors, kanjiRecord.filePath, kanjiRecord.text, `用例「${word.w}」の読み・confidenceがjukugo_readings.jsonと一致しません`, `"w": "${word.w}"`);
+      const outside = [...new Set(kanjiChars(word.w).filter((char) => !allowed.has(char)))];
+      const sourceOutside = [...new Set(kanjiChars(source.outOfRange || ""))];
+      if (outside.length !== sourceOutside.length || outside.some((char) => !sourceOutside.includes(char))) report(errors, jukugoRecord.filePath, jukugoRecord.text, `熟語「${word.w}」のoutOfRangeが実範囲と一致しません`, `"w": "${word.w}"`);
+      const expectedUsable = source.outOfRange === "" && ["high", "check"].includes(source.confidence);
+      if (word.usableForQuestions !== expectedUsable) report(errors, kanjiRecord.filePath, kanjiRecord.text, `用例「${word.w}」のusableForQuestionsが不正です`, `"w": "${word.w}"`);
+      if (outside.length) master.readingStats.outOfRange += 1;
     }
   }
-  return { master, allowed, exceptionWords, baseCount: baseChars.size };
+  for (const [key, entry] of jukugo.byKey) {
+    if (!usedReadingKeys.has(key)) report(errors, jukugoRecord.filePath, jukugoRecord.text, `熟語読み「${entry.char}/${entry.w}/${entry.kanjiReading}」がkanji4.jsonで使われていません`, `"w": "${entry.w}"`);
+  }
+  return { master, allowed, exceptionWords, baseCount: baseChars.size, jukugoCounts: jukugo.counts };
 }

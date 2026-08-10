@@ -87,8 +87,16 @@ export async function renderSettings({ outlet }) {
         </div>
       </section>
 
+      <section class="card settings-card" aria-labelledby="attribution-title">
+        <div class="settings-heading"><span class="settings-index">五</span><div><h2 id="attribution-title">出典とライセンス</h2><p>教材データの提供元と利用条件を確認できます。</p></div></div>
+        <div class="settings-action-row">
+          <div><strong>教材データの出典</strong><p>KANJIDIC2・JMdictなどの帰属表示を別ページで開きます。</p></div>
+          <a class="secondary-button" href="./ATTRIBUTION.md" target="_blank" rel="noopener noreferrer">出典を開く</a>
+        </div>
+      </section>
+
       <section class="card settings-card danger-zone" aria-labelledby="reset-title">
-        <div class="settings-heading"><span class="settings-index">五</span><div><h2 id="reset-title">はじめからやり直す</h2><p>端末内の学習記録をすべて消去します。</p></div></div>
+        <div class="settings-heading"><span class="settings-index">六</span><div><h2 id="reset-title">はじめからやり直す</h2><p>端末内の学習記録をすべて消去します。</p></div></div>
         <button type="button" class="secondary-button" data-reset-first>リセットを確認</button>
         <div class="reset-confirm" data-reset-confirm hidden>
           <p><strong>本当にすべて消しますか？</strong><br>先にバックアップを書き出すことをおすすめします。</p>

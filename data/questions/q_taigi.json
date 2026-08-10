@@ -1,115 +1,23 @@
 {
-  "_comment": "対義語・類義語・動作確認用10問。対義5問、類義5問を収録しています。",
-  "questions": [
-    {
-      "id": "taigi-001",
-      "field": "taigi",
-      "mode": "handwrite",
-      "relation": "対義語",
-      "sourceWord": "起点",
-      "prompt": "「起点」の対義語を漢字で書きなさい。",
-      "answer": "終点",
-      "reading": "しゅうてん",
-      "explanation": "「起点」は物事の始まる地点、「終点」は終わる地点なので、対義語です。"
-    },
-    {
-      "id": "taigi-002",
-      "field": "taigi",
-      "mode": "handwrite",
-      "relation": "対義語",
-      "sourceWord": "増加",
-      "prompt": "「増加」の対義語を漢字で書きなさい。",
-      "answer": "減少",
-      "reading": "げんしょう",
-      "explanation": "「増加」は数や量が増えること、「減少」は減ることなので、対義語です。"
-    },
-    {
-      "id": "taigi-003",
-      "field": "taigi",
-      "mode": "handwrite",
-      "relation": "対義語",
-      "sourceWord": "許可",
-      "prompt": "「許可」の対義語を漢字で書きなさい。",
-      "answer": "禁止",
-      "reading": "きんし",
-      "explanation": "「許可」はしてよいと認めること、「禁止」はしてはいけないと止めることです。"
-    },
-    {
-      "id": "taigi-004",
-      "field": "taigi",
-      "mode": "handwrite",
-      "relation": "対義語",
-      "sourceWord": "原因",
-      "prompt": "「原因」の対義語を漢字で書きなさい。",
-      "answer": "結果",
-      "reading": "けっか",
-      "explanation": "「原因」は物事が起こるもと、「結果」はそれによって生じたことです。"
-    },
-    {
-      "id": "taigi-005",
-      "field": "taigi",
-      "mode": "handwrite",
-      "relation": "対義語",
-      "sourceWord": "安全",
-      "prompt": "「安全」の対義語を漢字で書きなさい。",
-      "answer": "危険",
-      "reading": "きけん",
-      "explanation": "「安全」は危ないことがない状態、「危険」は危ない状態なので、対義語です。"
-    },
-    {
-      "id": "taigi-006",
-      "field": "taigi",
-      "mode": "handwrite",
-      "relation": "類義語",
-      "sourceWord": "永遠",
-      "prompt": "「永遠」の類義語を漢字で書きなさい。",
-      "answer": "永久",
-      "reading": "えいきゅう",
-      "explanation": "「永遠」と「永久」は、どちらも限りなく長く続くことを表す類義語です。"
-    },
-    {
-      "id": "taigi-007",
-      "field": "taigi",
-      "mode": "handwrite",
-      "relation": "類義語",
-      "sourceWord": "方法",
-      "prompt": "「方法」の類義語を漢字で書きなさい。",
-      "answer": "手段",
-      "reading": "しゅだん",
-      "explanation": "「方法」と「手段」は、目的を実現するためのやり方を表す類義語です。"
-    },
-    {
-      "id": "taigi-008",
-      "field": "taigi",
-      "mode": "handwrite",
-      "relation": "類義語",
-      "sourceWord": "心配",
-      "prompt": "「心配」の類義語を漢字で書きなさい。",
-      "answer": "不安",
-      "reading": "ふあん",
-      "explanation": "「心配」と「不安」は、気がかりで落ち着かない気持ちを表す類義語です。"
-    },
-    {
-      "id": "taigi-009",
-      "field": "taigi",
-      "mode": "handwrite",
-      "relation": "類義語",
-      "sourceWord": "準備",
-      "prompt": "「準備」の類義語を漢字で書きなさい。",
-      "answer": "用意",
-      "reading": "ようい",
-      "explanation": "「準備」と「用意」は、前もって必要な物や状態を整えることを表します。"
-    },
-    {
-      "id": "taigi-010",
-      "field": "taigi",
-      "mode": "handwrite",
-      "relation": "類義語",
-      "sourceWord": "短所",
-      "prompt": "「短所」の類義語を漢字で書きなさい。",
-      "answer": "欠点",
-      "reading": "けってん",
-      "explanation": "「短所」と「欠点」は、十分でないところや弱いところを表す類義語です。"
-    }
-  ]
+  "metadata": {
+    "title": "対義語・類義語",
+    "field": "taigi",
+    "status": "manual-entry-template",
+    "targetCount": 120,
+    "count": 0,
+    "note": "内容を人が確認した問題だけをquestionsへ追加します。exampleは形式見本であり、出題されません。"
+  },
+  "schema": {
+    "id": "string: taigi-001形式の重複しないID",
+    "field": "string: taigi固定",
+    "mode": "string: handwrite固定",
+    "relation": "string: 対義語または類義語",
+    "sourceWord": "string: 問題として提示する語",
+    "prompt": "string: 関係と解答方法を示した問題文",
+    "answer": "string: 漢字で書く正解語",
+    "reading": "string: 正解語のひらがな読み",
+    "explanation": "string: 二語の関係を示す簡潔な説明"
+  },
+  "example": { "id": "taigi-001", "field": "taigi", "mode": "handwrite", "relation": "対義語", "sourceWord": "増加", "prompt": "「増加」の対義語を漢字で書きなさい。", "answer": "減少", "reading": "げんしょう", "explanation": "「増加」は数や量が増えること、「減少」は減ることなので、対義語です。" },
+  "questions": []
 }

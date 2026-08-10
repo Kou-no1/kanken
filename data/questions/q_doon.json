@@ -1,106 +1,2860 @@
 {
-  "_comment": "同音・同訓異字・動作確認用10問。すべて実在する語から選定しています。",
+  "_comment": "検証済みの漢字・熟語データから自動生成した同音・同訓異字問題。手作業で値を補っていません。",
+  "metadata": {
+    "generatedBy": "tools/gen-questions.mjs",
+    "field": "doon",
+    "count": 150
+  },
   "questions": [
     {
-      "id": "doon-001",
+      "id": "doon-auto-001",
       "field": "doon",
       "mode": "choice",
-      "reading": "し",
-      "prompt": "最後までやり通す強い「イシ」を持つ。「シ」に当てはまる漢字を選びなさい。",
-      "choices": ["師", "志", "史", "思", "支"],
-      "answer": "志",
-      "explanation": "何かをやり通そうとする強い気持ちは「意志」と書くので、「志」が入ります。"
+      "targetChar": "壊",
+      "word": "決壊",
+      "reading": "かい",
+      "prompt": "「決□」（けっかい）の□に入る漢字を、同じ音読み「カイ」から選びなさい。",
+      "choices": [
+        "壊",
+        "皆",
+        "戒",
+        "介",
+        "会"
+      ],
+      "answer": "壊",
+      "sourceConfidence": "high",
+      "explanation": "「決壊」は「けっかい」と読み、□には「壊」が入ります。"
     },
     {
-      "id": "doon-002",
+      "id": "doon-auto-002",
       "field": "doon",
       "mode": "choice",
-      "reading": "しょう",
-      "targetChar": "称",
-      "prompt": "左右が同じ形になる「タイショウ」の「ショウ」に当てはまる漢字を選びなさい。",
-      "choices": ["象", "照", "称", "将", "賞"],
-      "answer": "称",
-      "explanation": "中心となる点や線をはさんで形がつり合うことは「対称」と書くので、「称」が入ります。"
+      "targetChar": "堅",
+      "word": "堅実",
+      "reading": "けん",
+      "prompt": "「□実」（けんじつ）の□に入る漢字を、同じ音読み「ケン」から選びなさい。",
+      "choices": [
+        "圏",
+        "堅",
+        "遣",
+        "兼",
+        "剣"
+      ],
+      "answer": "堅",
+      "sourceConfidence": "high",
+      "explanation": "「堅実」は「けんじつ」と読み、□には「堅」が入ります。"
     },
     {
-      "id": "doon-003",
+      "id": "doon-auto-003",
       "field": "doon",
       "mode": "choice",
-      "reading": "せい",
-      "prompt": "練習の「セイカ」が試合に表れた。「セイ」に当てはまる漢字を選びなさい。",
-      "choices": ["成", "青", "正", "生", "製"],
-      "answer": "成",
-      "explanation": "努力などによって得られた結果は「成果」と書くので、「成」が入ります。"
-    },
-    {
-      "id": "doon-004",
-      "field": "doon",
-      "mode": "choice",
-      "reading": "か",
-      "prompt": "研究が進んだ「カテイ」を記録する。「カ」に当てはまる漢字を選びなさい。",
-      "choices": ["家", "仮", "課", "河", "過"],
-      "answer": "過",
-      "explanation": "物事が進んでいく道筋は「過程」と書くので、「過」が入ります。"
-    },
-    {
-      "id": "doon-005",
-      "field": "doon",
-      "mode": "choice",
-      "reading": "こう",
-      "prompt": "新しい作品を広く「コウカイ」する。「コウ」に当てはまる漢字を選びなさい。",
-      "choices": ["航", "交", "公", "校", "後"],
-      "answer": "公",
-      "explanation": "多くの人に見られるようにすることは「公開」と書くので、「公」が入ります。"
-    },
-    {
-      "id": "doon-006",
-      "field": "doon",
-      "mode": "choice",
-      "reading": "き",
-      "prompt": "春休みの「キカン」を予定表で確かめる。「キ」に当てはまる漢字を選びなさい。",
-      "choices": ["機", "期", "気", "器", "基"],
-      "answer": "期",
-      "explanation": "ある時点から別の時点までの間は「期間」と書くので、「期」が入ります。"
-    },
-    {
-      "id": "doon-007",
-      "field": "doon",
-      "mode": "choice",
+      "targetChar": "執",
+      "word": "執念",
       "reading": "しゅう",
-      "prompt": "店の一月分の「シュウシ」を記録する。「シュウ」に当てはまる漢字を選びなさい。",
-      "choices": ["終", "修", "習", "収", "週"],
-      "answer": "収",
-      "explanation": "収入と支出のつり合いは「収支」と書くので、「収」が入ります。"
+      "prompt": "「□念」（しゅうねん）の□に入る漢字を、同じ音読み「シュウ」から選びなさい。",
+      "choices": [
+        "秀",
+        "舟",
+        "執",
+        "襲",
+        "収"
+      ],
+      "answer": "執",
+      "sourceConfidence": "high",
+      "explanation": "「執念」は「しゅうねん」と読み、□には「執」が入ります。"
     },
     {
-      "id": "doon-008",
+      "id": "doon-auto-004",
       "field": "doon",
       "mode": "choice",
+      "targetChar": "堤",
+      "word": "防波堤",
+      "reading": "てい",
+      "prompt": "「防波□」（ぼうはてい）の□に入る漢字を、同じ音読み「テイ」から選びなさい。",
+      "choices": [
+        "抵",
+        "体",
+        "丁",
+        "堤",
+        "低"
+      ],
+      "answer": "堤",
+      "sourceConfidence": "high",
+      "explanation": "「防波堤」は「ぼうはてい」と読み、□には「堤」が入ります。"
+    },
+    {
+      "id": "doon-auto-005",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "暇",
+      "word": "休暇",
+      "reading": "か",
+      "prompt": "「休□」（きゅうか）の□に入る漢字を、同じ音読み「カ」から選びなさい。",
+      "choices": [
+        "箇",
+        "菓",
+        "下",
+        "化",
+        "暇"
+      ],
+      "answer": "暇",
+      "sourceConfidence": "high",
+      "explanation": "「休暇」は「きゅうか」と読み、□には「暇」が入ります。"
+    },
+    {
+      "id": "doon-auto-006",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "互",
+      "word": "互選",
+      "reading": "ご",
+      "prompt": "「□選」（ごせん）の□に入る漢字を、同じ音読み「ゴ」から選びなさい。",
+      "choices": [
+        "互",
+        "御",
+        "期",
+        "五",
+        "午"
+      ],
+      "answer": "互",
+      "sourceConfidence": "high",
+      "explanation": "「互選」は「ごせん」と読み、□には「互」が入ります。"
+    },
+    {
+      "id": "doon-auto-007",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "旨",
+      "word": "要旨",
+      "reading": "し",
+      "prompt": "「要□」（ようし）の□に入る漢字を、同じ音読み「シ」から選びなさい。",
+      "choices": [
+        "伺",
+        "旨",
+        "刺",
+        "脂",
+        "紫"
+      ],
+      "answer": "旨",
+      "sourceConfidence": "high",
+      "explanation": "「要旨」は「ようし」と読み、□には「旨」が入ります。"
+    },
+    {
+      "id": "doon-auto-008",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "依",
+      "word": "依拠",
+      "reading": "い",
+      "prompt": "「□拠」（いきょ）の□に入る漢字を、同じ音読み「イ」から選びなさい。",
+      "choices": [
+        "偉",
+        "威",
+        "依",
+        "為",
+        "違"
+      ],
+      "answer": "依",
+      "sourceConfidence": "high",
+      "explanation": "「依拠」は「いきょ」と読み、□には「依」が入ります。"
+    },
+    {
+      "id": "doon-auto-009",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "偉",
+      "word": "偉観",
+      "reading": "い",
+      "prompt": "「□観」（いかん）の□に入る漢字を、同じ音読み「イ」から選びなさい。",
+      "choices": [
+        "依",
+        "違",
+        "維",
+        "偉",
+        "威"
+      ],
+      "answer": "偉",
+      "sourceConfidence": "high",
+      "explanation": "「偉観」は「いかん」と読み、□には「偉」が入ります。"
+    },
+    {
+      "id": "doon-auto-010",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "介",
+      "word": "介する",
+      "reading": "かい",
+      "prompt": "「□する」（かいする）の□に入る漢字を、同じ音読み「カイ」から選びなさい。",
+      "choices": [
+        "戒",
+        "皆",
+        "壊",
+        "会",
+        "介"
+      ],
+      "answer": "介",
+      "sourceConfidence": "high",
+      "explanation": "「介する」は「かいする」と読み、□には「介」が入ります。"
+    },
+    {
+      "id": "doon-auto-011",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "儀",
+      "word": "儀式",
+      "reading": "ぎ",
+      "prompt": "「□式」（ぎしき）の□に入る漢字を、同じ音読み「ギ」から選びなさい。",
+      "choices": [
+        "儀",
+        "戯",
+        "技",
+        "疑",
+        "義"
+      ],
+      "answer": "儀",
+      "sourceConfidence": "high",
+      "explanation": "「儀式」は「ぎしき」と読み、□には「儀」が入ります。"
+    },
+    {
+      "id": "doon-auto-012",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "傾",
+      "word": "傾斜",
+      "reading": "けい",
+      "prompt": "「□斜」（けいしゃ）の□に入る漢字を、同じ音読み「ケイ」から選びなさい。",
+      "choices": [
+        "継",
+        "傾",
+        "恵",
+        "京",
+        "競"
+      ],
+      "answer": "傾",
+      "sourceConfidence": "high",
+      "explanation": "「傾斜」は「けいしゃ」と読み、□には「傾」が入ります。"
+    },
+    {
+      "id": "doon-auto-013",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "侵",
+      "word": "侵入",
+      "reading": "しん",
+      "prompt": "「□入」（しんにゅう）の□に入る漢字を、同じ音読み「シン」から選びなさい。",
+      "choices": [
+        "振",
+        "浸",
+        "侵",
+        "寝",
+        "慎"
+      ],
+      "answer": "侵",
+      "sourceConfidence": "high",
+      "explanation": "「侵入」は「しんにゅう」と読み、□には「侵」が入ります。"
+    },
+    {
+      "id": "doon-auto-014",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "僧",
+      "word": "僧院",
+      "reading": "そう",
+      "prompt": "「□院」（そういん）の□に入る漢字を、同じ音読み「ソウ」から選びなさい。",
+      "choices": [
+        "燥",
+        "騒",
+        "贈",
+        "僧",
+        "宗"
+      ],
+      "answer": "僧",
+      "sourceConfidence": "high",
+      "explanation": "「僧院」は「そういん」と読み、□には「僧」が入ります。"
+    },
+    {
+      "id": "doon-auto-015",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "舗",
+      "word": "店舗",
+      "reading": "ほ",
+      "prompt": "「店□」（てんぽ）の□に入る漢字を、同じ音読み「ホ」から選びなさい。",
+      "choices": [
+        "捕",
+        "保",
+        "歩",
+        "補",
+        "舗"
+      ],
+      "answer": "舗",
+      "sourceConfidence": "high",
+      "explanation": "「店舗」は「てんぽ」と読み、□には「舗」が入ります。"
+    },
+    {
+      "id": "doon-auto-016",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "与",
+      "word": "関与",
+      "reading": "よ",
+      "prompt": "「関□」（かんよ）の□に入る漢字を、同じ音読み「ヨ」から選びなさい。",
+      "choices": [
+        "与",
+        "誉",
+        "予",
+        "余",
+        "預"
+      ],
+      "answer": "与",
+      "sourceConfidence": "high",
+      "explanation": "「関与」は「かんよ」と読み、□には「与」が入ります。"
+    },
+    {
+      "id": "doon-auto-017",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "雅",
+      "word": "風雅",
+      "reading": "が",
+      "prompt": "「風□」（ふうが）の□に入る漢字を、同じ音読み「ガ」から選びなさい。",
+      "choices": [
+        "我",
+        "雅",
+        "画",
+        "芽",
+        "賀"
+      ],
+      "answer": "雅",
+      "sourceConfidence": "high",
+      "explanation": "「風雅」は「ふうが」と読み、□には「雅」が入ります。"
+    },
+    {
+      "id": "doon-auto-018",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "兼",
+      "word": "兼用",
+      "reading": "けん",
+      "prompt": "「□用」（けんよう）の□に入る漢字を、同じ音読み「ケン」から選びなさい。",
+      "choices": [
+        "剣",
+        "軒",
+        "兼",
+        "圏",
+        "堅"
+      ],
+      "answer": "兼",
+      "sourceConfidence": "high",
+      "explanation": "「兼用」は「けんよう」と読み、□には「兼」が入ります。"
+    },
+    {
+      "id": "doon-auto-019",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "贈",
+      "word": "贈与",
+      "reading": "ぞう",
+      "prompt": "「□与」（ぞうよ）の□に入る漢字を、同じ音読み「ゾウ」から選びなさい。",
+      "choices": [
+        "雑",
+        "象",
+        "像",
+        "贈",
+        "増"
+      ],
+      "answer": "贈",
+      "sourceConfidence": "high",
+      "explanation": "「贈与」は「ぞうよ」と読み、□には「贈」が入ります。"
+    },
+    {
+      "id": "doon-auto-020",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "賦",
+      "word": "月賦",
+      "reading": "ふ",
+      "prompt": "「月□」（げっぷ）の□に入る漢字を、同じ音読み「フ」から選びなさい。",
+      "choices": [
+        "敷",
+        "膚",
+        "腐",
+        "普",
+        "賦"
+      ],
+      "answer": "賦",
+      "sourceConfidence": "high",
+      "explanation": "「月賦」は「げっぷ」と読み、□には「賦」が入ります。"
+    },
+    {
+      "id": "doon-auto-021",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "雄",
+      "word": "雄大",
+      "reading": "ゆう",
+      "prompt": "「□大」（ゆうだい）の□に入る漢字を、同じ音読み「ユウ」から選びなさい。",
+      "choices": [
+        "雄",
+        "右",
+        "優",
+        "勇",
+        "友"
+      ],
+      "answer": "雄",
+      "sourceConfidence": "high",
+      "explanation": "「雄大」は「ゆうだい」と読み、□には「雄」が入ります。"
+    },
+    {
+      "id": "doon-auto-022",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "影",
+      "word": "陰影",
+      "reading": "えい",
+      "prompt": "「陰□」（いんえい）の□に入る漢字を、同じ音読み「エイ」から選びなさい。",
+      "choices": [
+        "鋭",
+        "影",
+        "営",
+        "映",
+        "栄"
+      ],
+      "answer": "影",
+      "sourceConfidence": "high",
+      "explanation": "「陰影」は「いんえい」と読み、□には「影」が入ります。"
+    },
+    {
+      "id": "doon-auto-023",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "駆",
+      "word": "駆使",
+      "reading": "く",
+      "prompt": "「□使」（くし）の□に入る漢字を、同じ音読み「ク」から選びなさい。",
+      "choices": [
+        "久",
+        "宮",
+        "駆",
+        "供",
+        "九"
+      ],
+      "answer": "駆",
+      "sourceConfidence": "high",
+      "explanation": "「駆使」は「くし」と読み、□には「駆」が入ります。"
+    },
+    {
+      "id": "doon-auto-024",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "騒",
+      "word": "騒音",
+      "reading": "そう",
+      "prompt": "「□音」（そうおん）の□に入る漢字を、同じ音読み「ソウ」から選びなさい。",
+      "choices": [
+        "贈",
+        "燥",
+        "僧",
+        "騒",
+        "宗"
+      ],
+      "answer": "騒",
+      "sourceConfidence": "high",
+      "explanation": "「騒音」は「そうおん」と読み、□には「騒」が入ります。"
+    },
+    {
+      "id": "doon-auto-025",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "幅",
+      "word": "全幅",
+      "reading": "ふく",
+      "prompt": "「全□」（ぜんぷく）の□に入る漢字を、同じ音読み「フク」から選びなさい。",
+      "choices": [
+        "副",
+        "復",
+        "服",
+        "福",
+        "幅"
+      ],
+      "answer": "幅",
+      "sourceConfidence": "high",
+      "explanation": "「全幅」は「ぜんぷく」と読み、□には「幅」が入ります。"
+    },
+    {
+      "id": "doon-auto-026",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "帽",
+      "word": "無帽",
+      "reading": "ぼう",
+      "prompt": "「無□」（むぼう）の□に入る漢字を、同じ音読み「ボウ」から選びなさい。",
+      "choices": [
+        "帽",
+        "傍",
+        "冒",
+        "肪",
+        "坊"
+      ],
+      "answer": "帽",
+      "sourceConfidence": "high",
+      "explanation": "「無帽」は「むぼう」と読み、□には「帽」が入ります。"
+    },
+    {
+      "id": "doon-auto-027",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "剣",
+      "word": "剣道",
+      "reading": "けん",
+      "prompt": "「□道」（けんどう）の□に入る漢字を、同じ音読み「ケン」から選びなさい。",
+      "choices": [
+        "兼",
+        "剣",
+        "軒",
+        "圏",
+        "堅"
+      ],
+      "answer": "剣",
+      "sourceConfidence": "high",
+      "explanation": "「剣道」は「けんどう」と読み、□には「剣」が入ります。"
+    },
+    {
+      "id": "doon-auto-028",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "剤",
+      "word": "消化剤",
+      "reading": "ざい",
+      "prompt": "「消化□」（しょうかざい）の□に入る漢字を、同じ音読み「ザイ」から選びなさい。",
+      "choices": [
+        "在",
+        "材",
+        "剤",
+        "罪",
+        "財"
+      ],
+      "answer": "剤",
+      "sourceConfidence": "high",
+      "explanation": "「消化剤」は「しょうかざい」と読み、□には「剤」が入ります。"
+    },
+    {
+      "id": "doon-auto-029",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "刺",
+      "word": "名刺",
+      "reading": "し",
+      "prompt": "「名□」（めいし）の□に入る漢字を、同じ音読み「シ」から選びなさい。",
+      "choices": [
+        "伺",
+        "旨",
+        "脂",
+        "刺",
+        "紫"
+      ],
+      "answer": "刺",
+      "sourceConfidence": "high",
+      "explanation": "「名刺」は「めいし」と読み、□には「刺」が入ります。"
+    },
+    {
+      "id": "doon-auto-030",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "到",
+      "word": "到着",
+      "reading": "とう",
+      "prompt": "「□着」（とうちゃく）の□に入る漢字を、同じ音読み「トウ」から選びなさい。",
+      "choices": [
+        "逃",
+        "倒",
+        "唐",
+        "桃",
+        "到"
+      ],
+      "answer": "到",
+      "sourceConfidence": "high",
+      "explanation": "「到着」は「とうちゃく」と読み、□には「到」が入ります。"
+    },
+    {
+      "id": "doon-auto-031",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "尾",
+      "word": "末尾",
+      "reading": "び",
+      "prompt": "「末□」（まつび）の□に入る漢字を、同じ音読み「ビ」から選びなさい。",
+      "choices": [
+        "尾",
+        "微",
+        "備",
+        "美",
+        "鼻"
+      ],
+      "answer": "尾",
+      "sourceConfidence": "high",
+      "explanation": "「末尾」は「まつび」と読み、□には「尾」が入ります。"
+    },
+    {
+      "id": "doon-auto-032",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "婚",
+      "word": "結婚",
+      "reading": "こん",
+      "prompt": "「結□」（けっこん）の□に入る漢字を、同じ音読み「コン」から選びなさい。",
+      "choices": [
+        "金",
+        "婚",
+        "建",
+        "今",
+        "困"
+      ],
+      "answer": "婚",
+      "sourceConfidence": "high",
+      "explanation": "「結婚」は「けっこん」と読み、□には「婚」が入ります。"
+    },
+    {
+      "id": "doon-auto-033",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "姓",
+      "word": "姓名",
+      "reading": "せい",
+      "prompt": "「□名」（せいめい）の□に入る漢字を、同じ音読み「セイ」から選びなさい。",
+      "choices": [
+        "征",
+        "歳",
+        "姓",
+        "井",
+        "省"
+      ],
+      "answer": "姓",
+      "sourceConfidence": "high",
+      "explanation": "「姓名」は「せいめい」と読み、□には「姓」が入ります。"
+    },
+    {
+      "id": "doon-auto-034",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "奴",
+      "word": "奴隷",
+      "reading": "ど",
+      "prompt": "「□隷」（どれい）の□に入る漢字を、同じ音読み「ド」から選びなさい。",
+      "choices": [
+        "怒",
+        "努",
+        "度",
+        "奴",
+        "土"
+      ],
+      "answer": "奴",
+      "sourceConfidence": "high",
+      "explanation": "「奴隷」は「どれい」と読み、□には「奴」が入ります。"
+    },
+    {
+      "id": "doon-auto-035",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "巨",
+      "word": "巨大",
+      "reading": "きょ",
+      "prompt": "「□大」（きょだい）の□に入る漢字を、同じ音読み「キョ」から選びなさい。",
+      "choices": [
+        "拠",
+        "距",
+        "去",
+        "居",
+        "巨"
+      ],
+      "answer": "巨",
+      "sourceConfidence": "high",
+      "explanation": "「巨大」は「きょだい」と読み、□には「巨」が入ります。"
+    },
+    {
+      "id": "doon-auto-036",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "圏",
+      "word": "成層圏",
+      "reading": "けん",
+      "prompt": "「成層□」（せいそうけん）の□に入る漢字を、同じ音読み「ケン」から選びなさい。",
+      "choices": [
+        "圏",
+        "堅",
+        "遣",
+        "兼",
+        "剣"
+      ],
+      "answer": "圏",
+      "sourceConfidence": "high",
+      "explanation": "「成層圏」は「せいそうけん」と読み、□には「圏」が入ります。"
+    },
+    {
+      "id": "doon-auto-037",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "巡",
+      "word": "巡業",
+      "reading": "じゅん",
+      "prompt": "「□業」（じゅんぎょう）の□に入る漢字を、同じ音読み「ジュン」から選びなさい。",
+      "choices": [
+        "旬",
+        "巡",
+        "盾",
+        "準",
+        "純"
+      ],
+      "answer": "巡",
+      "sourceConfidence": "high",
+      "explanation": "「巡業」は「じゅんぎょう」と読み、□には「巡」が入ります。"
+    },
+    {
+      "id": "doon-auto-038",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "占",
+      "word": "占拠",
+      "reading": "せん",
+      "prompt": "「□拠」（せんきょ）の□に入る漢字を、同じ音読み「セン」から選びなさい。",
+      "choices": [
+        "扇",
+        "鮮",
+        "占",
+        "先",
+        "千"
+      ],
+      "answer": "占",
+      "sourceConfidence": "high",
+      "explanation": "「占拠」は「せんきょ」と読み、□には「占」が入ります。"
+    },
+    {
+      "id": "doon-auto-039",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "為",
+      "word": "行為",
+      "reading": "い",
+      "prompt": "「行□」（こうい）の□に入る漢字を、同じ音読み「イ」から選びなさい。",
+      "choices": [
+        "威",
+        "依",
+        "偉",
+        "為",
+        "違"
+      ],
+      "answer": "為",
+      "sourceConfidence": "high",
+      "explanation": "「行為」は「こうい」と読み、□には「為」が入ります。"
+    },
+    {
+      "id": "doon-auto-040",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "燥",
+      "word": "乾燥",
+      "reading": "そう",
+      "prompt": "「乾□」（かんそう）の□に入る漢字を、同じ音読み「ソウ」から選びなさい。",
+      "choices": [
+        "騒",
+        "贈",
+        "僧",
+        "宗",
+        "燥"
+      ],
+      "answer": "燥",
+      "sourceConfidence": "high",
+      "explanation": "「乾燥」は「かんそう」と読み、□には「燥」が入ります。"
+    },
+    {
+      "id": "doon-auto-041",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "即",
+      "word": "即席",
+      "reading": "そく",
+      "prompt": "「□席」（そくせき）の□に入る漢字を、同じ音読み「ソク」から選びなさい。",
+      "choices": [
+        "即",
+        "側",
+        "則",
+        "息",
+        "束"
+      ],
+      "answer": "即",
+      "sourceConfidence": "high",
+      "explanation": "「即席」は「そくせき」と読み、□には「即」が入ります。"
+    },
+    {
+      "id": "doon-auto-042",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "奥",
+      "word": "深奥",
+      "reading": "おう",
+      "prompt": "「深□」（しんおう）の□に入る漢字を、同じ音読み「オウ」から選びなさい。",
+      "choices": [
+        "押",
+        "奥",
+        "央",
+        "往",
+        "応"
+      ],
+      "answer": "奥",
+      "sourceConfidence": "high",
+      "explanation": "「深奥」は「しんおう」と読み、□には「奥」が入ります。"
+    },
+    {
+      "id": "doon-auto-043",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "奇",
+      "word": "奇襲",
+      "reading": "き",
+      "prompt": "「□襲」（きしゅう）の□に入る漢字を、同じ音読み「キ」から選びなさい。",
+      "choices": [
+        "祈",
+        "鬼",
+        "奇",
+        "幾",
+        "輝"
+      ],
+      "answer": "奇",
+      "sourceConfidence": "high",
+      "explanation": "「奇襲」は「きしゅう」と読み、□には「奇」が入ります。"
+    },
+    {
+      "id": "doon-auto-044",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "狂",
+      "word": "狂言",
+      "reading": "きょう",
+      "prompt": "「□言」（きょうげん）の□に入る漢字を、同じ音読み「キョウ」から選びなさい。",
+      "choices": [
+        "狭",
+        "叫",
+        "況",
+        "狂",
+        "凶"
+      ],
+      "answer": "狂",
+      "sourceConfidence": "high",
+      "explanation": "「狂言」は「きょうげん」と読み、□には「狂」が入ります。"
+    },
+    {
+      "id": "doon-auto-045",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "獣",
+      "word": "獣類",
+      "reading": "じゅう",
+      "prompt": "「□類」（じゅうるい）の□に入る漢字を、同じ音読み「ジュウ」から選びなさい。",
+      "choices": [
+        "柔",
+        "拾",
+        "住",
+        "十",
+        "獣"
+      ],
+      "answer": "獣",
+      "sourceConfidence": "high",
+      "explanation": "「獣類」は「じゅうるい」と読み、□には「獣」が入ります。"
+    },
+    {
+      "id": "doon-auto-046",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "猛",
+      "word": "猛獣",
+      "reading": "もう",
+      "prompt": "「□獣」（もうじゅう）の□に入る漢字を、同じ音読み「モウ」から選びなさい。",
+      "choices": [
+        "猛",
+        "網",
+        "亡",
+        "望",
+        "毛"
+      ],
+      "answer": "猛",
+      "sourceConfidence": "high",
+      "explanation": "「猛獣」は「もうじゅう」と読み、□には「猛」が入ります。"
+    },
+    {
+      "id": "doon-auto-047",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "誇",
+      "word": "誇大",
+      "reading": "こ",
+      "prompt": "「□大」（こだい）の□に入る漢字を、同じ音読み「コ」から選びなさい。",
+      "choices": [
+        "鼓",
+        "誇",
+        "枯",
+        "拠",
+        "去"
+      ],
+      "answer": "誇",
+      "sourceConfidence": "high",
+      "explanation": "「誇大」は「こだい」と読み、□には「誇」が入ります。"
+    },
+    {
+      "id": "doon-auto-048",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "詳",
+      "word": "詳細",
       "reading": "しょう",
-      "prompt": "食べ物を胃で「ショウカ」する。「ショウ」に当てはまる漢字を選びなさい。",
-      "choices": ["商", "唱", "正", "賞", "消"],
-      "answer": "消",
-      "explanation": "食べ物を体に取り入れやすい形へ変えることは「消化」と書くので、「消」が入ります。"
+      "prompt": "「□細」（しょうさい）の□に入る漢字を、同じ音読み「ショウ」から選びなさい。",
+      "choices": [
+        "紹",
+        "称",
+        "詳",
+        "沼",
+        "姓"
+      ],
+      "answer": "詳",
+      "sourceConfidence": "high",
+      "explanation": "「詳細」は「しょうさい」と読み、□には「詳」が入ります。"
     },
     {
-      "id": "doon-009",
+      "id": "doon-auto-049",
       "field": "doon",
       "mode": "choice",
+      "targetChar": "寝",
+      "word": "寝具",
+      "reading": "しん",
+      "prompt": "「□具」（しんぐ）の□に入る漢字を、同じ音読み「シン」から選びなさい。",
+      "choices": [
+        "慎",
+        "震",
+        "振",
+        "寝",
+        "浸"
+      ],
+      "answer": "寝",
+      "sourceConfidence": "high",
+      "explanation": "「寝具」は「しんぐ」と読み、□には「寝」が入ります。"
+    },
+    {
+      "id": "doon-auto-050",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "誉",
+      "word": "名誉",
+      "reading": "よ",
+      "prompt": "「名□」（めいよ）の□に入る漢字を、同じ音読み「ヨ」から選びなさい。",
+      "choices": [
+        "与",
+        "予",
+        "余",
+        "預",
+        "誉"
+      ],
+      "answer": "誉",
+      "sourceConfidence": "high",
+      "explanation": "「名誉」は「めいよ」と読み、□には「誉」が入ります。"
+    },
+    {
+      "id": "doon-auto-051",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "距",
+      "word": "距離",
+      "reading": "きょ",
+      "prompt": "「□離」（きょり）の□に入る漢字を、同じ音読み「キョ」から選びなさい。",
+      "choices": [
+        "距",
+        "拠",
+        "巨",
+        "去",
+        "居"
+      ],
+      "answer": "距",
+      "sourceConfidence": "high",
+      "explanation": "「距離」は「きょり」と読み、□には「距」が入ります。"
+    },
+    {
+      "id": "doon-auto-052",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "跳",
+      "word": "跳躍",
+      "reading": "ちょう",
+      "prompt": "「□躍」（ちょうやく）の□に入る漢字を、同じ音読み「チョウ」から選びなさい。",
+      "choices": [
+        "徴",
+        "跳",
+        "澄",
+        "重",
+        "丁"
+      ],
+      "answer": "跳",
+      "sourceConfidence": "high",
+      "explanation": "「跳躍」は「ちょうやく」と読み、□には「跳」が入ります。"
+    },
+    {
+      "id": "doon-auto-053",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "峰",
+      "word": "秀峰",
+      "reading": "ほう",
+      "prompt": "「秀□」（しゅうほう）の□に入る漢字を、同じ音読み「ホウ」から選びなさい。",
+      "choices": [
+        "砲",
+        "抱",
+        "峰",
+        "包",
+        "報"
+      ],
+      "answer": "峰",
+      "sourceConfidence": "high",
+      "explanation": "「秀峰」は「しゅうほう」と読み、□には「峰」が入ります。"
+    },
+    {
+      "id": "doon-auto-054",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "躍",
+      "word": "躍起",
+      "reading": "やく",
+      "prompt": "「□起」（やっき）の□に入る漢字を、同じ音読み「ヤク」から選びなさい。",
+      "choices": [
+        "益",
+        "役",
+        "約",
+        "躍",
+        "薬"
+      ],
+      "answer": "躍",
+      "sourceConfidence": "high",
+      "explanation": "「躍起」は「やっき」と読み、□には「躍」が入ります。"
+    },
+    {
+      "id": "doon-auto-055",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "歓",
+      "word": "歓声",
+      "reading": "かん",
+      "prompt": "「□声」（かんせい）の□に入る漢字を、同じ音読み「カン」から選びなさい。",
+      "choices": [
+        "監",
+        "勧",
+        "環",
+        "乾",
+        "歓"
+      ],
+      "answer": "歓",
+      "sourceConfidence": "high",
+      "explanation": "「歓声」は「かんせい」と読み、□には「歓」が入ります。"
+    },
+    {
+      "id": "doon-auto-056",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "歳",
+      "word": "歳暮",
+      "reading": "せい",
+      "prompt": "「□暮」（せいぼ）の□に入る漢字を、同じ音読み「セイ」から選びなさい。",
+      "choices": [
+        "歳",
+        "姓",
+        "征",
+        "井",
+        "省"
+      ],
+      "answer": "歳",
+      "sourceConfidence": "high",
+      "explanation": "「歳暮」は「せいぼ」と読み、□には「歳」が入ります。"
+    },
+    {
+      "id": "doon-auto-057",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "斜",
+      "word": "斜面",
+      "reading": "しゃ",
+      "prompt": "「□面」（しゃめん）の□に入る漢字を、同じ音読み「シャ」から選びなさい。",
+      "choices": [
+        "煮",
+        "斜",
+        "砂",
+        "舎",
+        "写"
+      ],
+      "answer": "斜",
+      "sourceConfidence": "high",
+      "explanation": "「斜面」は「しゃめん」と読み、□には「斜」が入ります。"
+    },
+    {
+      "id": "doon-auto-058",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "扇",
+      "word": "扇子",
+      "reading": "せん",
+      "prompt": "「□子」（せんす）の□に入る漢字を、同じ音読み「セン」から選びなさい。",
+      "choices": [
+        "占",
+        "鮮",
+        "扇",
+        "先",
+        "千"
+      ],
+      "answer": "扇",
+      "sourceConfidence": "high",
+      "explanation": "「扇子」は「せんす」と読み、□には「扇」が入ります。"
+    },
+    {
+      "id": "doon-auto-059",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "弾",
+      "word": "弾力",
+      "reading": "だん",
+      "prompt": "「□力」（だんりょく）の□に入る漢字を、同じ音読み「ダン」から選びなさい。",
+      "choices": [
+        "団",
+        "断",
+        "暖",
+        "弾",
+        "段"
+      ],
+      "answer": "弾",
+      "sourceConfidence": "high",
+      "explanation": "「弾力」は「だんりょく」と読み、□には「弾」が入ります。"
+    },
+    {
+      "id": "doon-auto-060",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "恵",
+      "word": "恩恵",
+      "reading": "けい",
+      "prompt": "「恩□」（おんけい）の□に入る漢字を、同じ音読み「ケイ」から選びなさい。",
+      "choices": [
+        "傾",
+        "継",
+        "京",
+        "競",
+        "恵"
+      ],
+      "answer": "恵",
+      "sourceConfidence": "high",
+      "explanation": "「恩恵」は「おんけい」と読み、□には「恵」が入ります。"
+    },
+    {
+      "id": "doon-auto-061",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "恵",
+      "word": "知恵",
+      "reading": "え",
+      "prompt": "「知□」（ちえ）の□に入る漢字を、同じ音読み「エ」から選びなさい。",
+      "choices": [
+        "恵",
+        "依",
+        "会",
+        "回",
+        "絵"
+      ],
+      "answer": "恵",
+      "sourceConfidence": "high",
+      "explanation": "「知恵」は「ちえ」と読み、□には「恵」が入ります。"
+    },
+    {
+      "id": "doon-auto-062",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "惨",
+      "word": "陰惨",
+      "reading": "さん",
+      "prompt": "「陰□」（いんさん）の□に入る漢字を、同じ音読み「サン」から選びなさい。",
+      "choices": [
+        "三",
+        "惨",
+        "参",
+        "山",
+        "散"
+      ],
+      "answer": "惨",
+      "sourceConfidence": "high",
+      "explanation": "「陰惨」は「いんさん」と読み、□には「惨」が入ります。"
+    },
+    {
+      "id": "doon-auto-063",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "慎",
+      "word": "慎重",
+      "reading": "しん",
+      "prompt": "「□重」（しんちょう）の□に入る漢字を、同じ音読み「シン」から選びなさい。",
+      "choices": [
+        "寝",
+        "震",
+        "慎",
+        "振",
+        "浸"
+      ],
+      "answer": "慎",
+      "sourceConfidence": "high",
+      "explanation": "「慎重」は「しんちょう」と読み、□には「慎」が入ります。"
+    },
+    {
+      "id": "doon-auto-064",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "怒",
+      "word": "怒号",
+      "reading": "ど",
+      "prompt": "「□号」（どごう）の□に入る漢字を、同じ音読み「ド」から選びなさい。",
+      "choices": [
+        "奴",
+        "努",
+        "度",
+        "怒",
+        "土"
+      ],
+      "answer": "怒",
+      "sourceConfidence": "high",
+      "explanation": "「怒号」は「どごう」と読み、□には「怒」が入ります。"
+    },
+    {
+      "id": "doon-auto-065",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "悩",
+      "word": "苦悩",
+      "reading": "のう",
+      "prompt": "「苦□」（くのう）の□に入る漢字を、同じ音読み「ノウ」から選びなさい。",
+      "choices": [
+        "濃",
+        "納",
+        "能",
+        "脳",
+        "悩"
+      ],
+      "answer": "悩",
+      "sourceConfidence": "high",
+      "explanation": "「苦悩」は「くのう」と読み、□には「悩」が入ります。"
+    },
+    {
+      "id": "doon-auto-066",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "忙",
+      "word": "繁忙",
+      "reading": "ぼう",
+      "prompt": "「繁□」（はんぼう）の□に入る漢字を、同じ音読み「ボウ」から選びなさい。",
+      "choices": [
+        "忙",
+        "坊",
+        "肪",
+        "冒",
+        "傍"
+      ],
+      "answer": "忙",
+      "sourceConfidence": "high",
+      "explanation": "「繁忙」は「はんぼう」と読み、□には「忙」が入ります。"
+    },
+    {
+      "id": "doon-auto-067",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "戒",
+      "word": "警戒",
+      "reading": "かい",
+      "prompt": "「警□」（けいかい）の□に入る漢字を、同じ音読み「カイ」から選びなさい。",
+      "choices": [
+        "皆",
+        "戒",
+        "介",
+        "壊",
+        "会"
+      ],
+      "answer": "戒",
+      "sourceConfidence": "high",
+      "explanation": "「警戒」は「けいかい」と読み、□には「戒」が入ります。"
+    },
+    {
+      "id": "doon-auto-068",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "戯",
+      "word": "児戯",
+      "reading": "ぎ",
+      "prompt": "「児□」（じぎ）の□に入る漢字を、同じ音読み「ギ」から選びなさい。",
+      "choices": [
+        "儀",
+        "技",
+        "戯",
+        "疑",
+        "義"
+      ],
+      "answer": "戯",
+      "sourceConfidence": "high",
+      "explanation": "「児戯」は「じぎ」と読み、□には「戯」が入ります。"
+    },
+    {
+      "id": "doon-auto-069",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "疲",
+      "word": "疲労",
+      "reading": "ひ",
+      "prompt": "「□労」（ひろう）の□に入る漢字を、同じ音読み「ヒ」から選びなさい。",
+      "choices": [
+        "被",
+        "彼",
+        "避",
+        "疲",
+        "否"
+      ],
+      "answer": "疲",
+      "sourceConfidence": "high",
+      "explanation": "「疲労」は「ひろう」と読み、□には「疲」が入ります。"
+    },
+    {
+      "id": "doon-auto-070",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "援",
+      "word": "応援",
+      "reading": "えん",
+      "prompt": "「応□」（おうえん）の□に入る漢字を、同じ音読み「エン」から選びなさい。",
+      "choices": [
+        "煙",
+        "鉛",
+        "縁",
+        "円",
+        "援"
+      ],
+      "answer": "援",
+      "sourceConfidence": "high",
+      "explanation": "「応援」は「おうえん」と読み、□には「援」が入ります。"
+    },
+    {
+      "id": "doon-auto-071",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "拠",
+      "word": "拠点",
+      "reading": "きょ",
+      "prompt": "「□点」（きょてん）の□に入る漢字を、同じ音読み「キョ」から選びなさい。",
+      "choices": [
+        "拠",
+        "巨",
+        "距",
+        "去",
+        "居"
+      ],
+      "answer": "拠",
+      "sourceConfidence": "high",
+      "explanation": "「拠点」は「きょてん」と読み、□には「拠」が入ります。"
+    },
+    {
+      "id": "doon-auto-072",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "拠",
+      "word": "占拠",
+      "reading": "きょ",
+      "prompt": "「占□」（せんきょ）の□に入る漢字を、同じ音読み「キョ」から選びなさい。",
+      "choices": [
+        "巨",
+        "拠",
+        "距",
+        "去",
+        "居"
+      ],
+      "answer": "拠",
+      "sourceConfidence": "high",
+      "explanation": "「占拠」は「せんきょ」と読み、□には「拠」が入ります。"
+    },
+    {
+      "id": "doon-auto-073",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "振",
+      "word": "振興",
+      "reading": "しん",
+      "prompt": "「□興」（しんこう）の□に入る漢字を、同じ音読み「シン」から選びなさい。",
+      "choices": [
+        "浸",
+        "侵",
+        "振",
+        "寝",
+        "慎"
+      ],
+      "answer": "振",
+      "sourceConfidence": "high",
+      "explanation": "「振興」は「しんこう」と読み、□には「振」が入ります。"
+    },
+    {
+      "id": "doon-auto-074",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "抵",
+      "word": "抵抗",
+      "reading": "てい",
+      "prompt": "「□抗」（ていこう）の□に入る漢字を、同じ音読み「テイ」から選びなさい。",
+      "choices": [
+        "堤",
+        "体",
+        "丁",
+        "抵",
+        "低"
+      ],
+      "answer": "抵",
+      "sourceConfidence": "high",
+      "explanation": "「抵抗」は「ていこう」と読み、□には「抵」が入ります。"
+    },
+    {
+      "id": "doon-auto-075",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "摘",
+      "word": "摘要",
+      "reading": "てき",
+      "prompt": "「□要」（てきよう）の□に入る漢字を、同じ音読み「テキ」から選びなさい。",
+      "choices": [
+        "滴",
+        "敵",
+        "的",
+        "笛",
+        "摘"
+      ],
+      "answer": "摘",
+      "sourceConfidence": "high",
+      "explanation": "「摘要」は「てきよう」と読み、□には「摘」が入ります。"
+    },
+    {
+      "id": "doon-auto-076",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "拍",
+      "word": "拍手",
+      "reading": "はく",
+      "prompt": "「□手」（はくしゅ）の□に入る漢字を、同じ音読み「ハク」から選びなさい。",
+      "choices": [
+        "拍",
+        "泊",
+        "迫",
+        "薄",
+        "博"
+      ],
+      "answer": "拍",
+      "sourceConfidence": "high",
+      "explanation": "「拍手」は「はくしゅ」と読み、□には「拍」が入ります。"
+    },
+    {
+      "id": "doon-auto-077",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "御",
+      "word": "御殿",
+      "reading": "ご",
+      "prompt": "「□殿」（ごてん）の□に入る漢字を、同じ音読み「ゴ」から選びなさい。",
+      "choices": [
+        "互",
+        "御",
+        "期",
+        "五",
+        "午"
+      ],
+      "answer": "御",
+      "sourceConfidence": "high",
+      "explanation": "「御殿」は「ごてん」と読み、□には「御」が入ります。"
+    },
+    {
+      "id": "doon-auto-078",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "征",
+      "word": "出征",
+      "reading": "せい",
+      "prompt": "「出□」（しゅっせい）の□に入る漢字を、同じ音読み「セイ」から選びなさい。",
+      "choices": [
+        "姓",
+        "歳",
+        "征",
+        "井",
+        "省"
+      ],
+      "answer": "征",
+      "sourceConfidence": "high",
+      "explanation": "「出征」は「しゅっせい」と読み、□には「征」が入ります。"
+    },
+    {
+      "id": "doon-auto-079",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "徴",
+      "word": "特徴",
+      "reading": "ちょう",
+      "prompt": "「特□」（とくちょう）の□に入る漢字を、同じ音読み「チョウ」から選びなさい。",
+      "choices": [
+        "澄",
+        "跳",
+        "重",
+        "徴",
+        "丁"
+      ],
+      "answer": "徴",
+      "sourceConfidence": "high",
+      "explanation": "「特徴」は「とくちょう」と読み、□には「徴」が入ります。"
+    },
+    {
+      "id": "doon-auto-080",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "微",
+      "word": "微笑",
+      "reading": "び",
+      "prompt": "「□笑」（びしょう）の□に入る漢字を、同じ音読み「ビ」から選びなさい。",
+      "choices": [
+        "尾",
+        "備",
+        "美",
+        "鼻",
+        "微"
+      ],
+      "answer": "微",
+      "sourceConfidence": "high",
+      "explanation": "「微笑」は「びしょう」と読み、□には「微」が入ります。"
+    },
+    {
+      "id": "doon-auto-081",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "抱",
+      "word": "抱負",
+      "reading": "ほう",
+      "prompt": "「□負」（ほうふ）の□に入る漢字を、同じ音読み「ホウ」から選びなさい。",
+      "choices": [
+        "抱",
+        "峰",
+        "砲",
+        "包",
+        "報"
+      ],
+      "answer": "抱",
+      "sourceConfidence": "high",
+      "explanation": "「抱負」は「ほうふ」と読み、□には「抱」が入ります。"
+    },
+    {
+      "id": "doon-auto-082",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "軒",
+      "word": "一軒",
+      "reading": "けん",
+      "prompt": "「一□」（いっけん）の□に入る漢字を、同じ音読み「ケン」から選びなさい。",
+      "choices": [
+        "兼",
+        "軒",
+        "剣",
+        "圏",
+        "堅"
+      ],
+      "answer": "軒",
+      "sourceConfidence": "high",
+      "explanation": "「一軒」は「いっけん」と読み、□には「軒」が入ります。"
+    },
+    {
+      "id": "doon-auto-083",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "攻",
+      "word": "専攻",
       "reading": "こう",
-      "prompt": "文章の「コウセイ」を考えてから書く。「コウ」に当てはまる漢字を選びなさい。",
-      "choices": ["公", "構", "校", "交", "工"],
-      "answer": "構",
-      "explanation": "いくつかの部分を組み立てて全体を作ることは「構成」と書くので、「構」が入ります。"
+      "prompt": "「専□」（せんこう）の□に入る漢字を、同じ音読み「コウ」から選びなさい。",
+      "choices": [
+        "抗",
+        "更",
+        "攻",
+        "仰",
+        "恒"
+      ],
+      "answer": "攻",
+      "sourceConfidence": "high",
+      "explanation": "「専攻」は「せんこう」と読み、□には「攻」が入ります。"
     },
     {
-      "id": "doon-010",
+      "id": "doon-auto-084",
       "field": "doon",
       "mode": "choice",
-      "reading": "じょう",
-      "prompt": "水がこおった「ジョウタイ」になる。「ジョウ」に当てはまる漢字を選びなさい。",
-      "choices": ["状", "上", "常", "情", "場"],
-      "answer": "状",
-      "explanation": "その時の物事のありさまは「状態」と書くので、「状」が入ります。"
+      "targetChar": "輩",
+      "word": "同輩",
+      "reading": "はい",
+      "prompt": "「同□」（どうはい）の□に入る漢字を、同じ音読み「ハイ」から選びなさい。",
+      "choices": [
+        "杯",
+        "俳",
+        "拝",
+        "輩",
+        "敗"
+      ],
+      "answer": "輩",
+      "sourceConfidence": "high",
+      "explanation": "「同輩」は「どうはい」と読み、□には「輩」が入ります。"
+    },
+    {
+      "id": "doon-auto-085",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "朽",
+      "word": "腐朽",
+      "reading": "きゅう",
+      "prompt": "「腐□」（ふきゅう）の□に入る漢字を、同じ音読み「キュウ」から選びなさい。",
+      "choices": [
+        "丘",
+        "及",
+        "久",
+        "休",
+        "朽"
+      ],
+      "answer": "朽",
+      "sourceConfidence": "high",
+      "explanation": "「腐朽」は「ふきゅう」と読み、□には「朽」が入ります。"
+    },
+    {
+      "id": "doon-auto-086",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "枯",
+      "word": "枯淡",
+      "reading": "こ",
+      "prompt": "「□淡」（こたん）の□に入る漢字を、同じ音読み「コ」から選びなさい。",
+      "choices": [
+        "枯",
+        "拠",
+        "誇",
+        "鼓",
+        "去"
+      ],
+      "answer": "枯",
+      "sourceConfidence": "high",
+      "explanation": "「枯淡」は「こたん」と読み、□には「枯」が入ります。"
+    },
+    {
+      "id": "doon-auto-087",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "桃",
+      "word": "桜桃",
+      "reading": "とう",
+      "prompt": "「桜□」（おうとう）の□に入る漢字を、同じ音読み「トウ」から選びなさい。",
+      "choices": [
+        "倒",
+        "桃",
+        "唐",
+        "透",
+        "盗"
+      ],
+      "answer": "桃",
+      "sourceConfidence": "high",
+      "explanation": "「桜桃」は「おうとう」と読み、□には「桃」が入ります。"
+    },
+    {
+      "id": "doon-auto-088",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "杯",
+      "word": "銀杯",
+      "reading": "はい",
+      "prompt": "「銀□」（ぎんぱい）の□に入る漢字を、同じ音読み「ハイ」から選びなさい。",
+      "choices": [
+        "輩",
+        "俳",
+        "杯",
+        "拝",
+        "敗"
+      ],
+      "answer": "杯",
+      "sourceConfidence": "high",
+      "explanation": "「銀杯」は「ぎんぱい」と読み、□には「杯」が入ります。"
+    },
+    {
+      "id": "doon-auto-089",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "皆",
+      "word": "皆無",
+      "reading": "かい",
+      "prompt": "「□無」（かいむ）の□に入る漢字を、同じ音読み「カイ」から選びなさい。",
+      "choices": [
+        "戒",
+        "介",
+        "壊",
+        "皆",
+        "会"
+      ],
+      "answer": "皆",
+      "sourceConfidence": "high",
+      "explanation": "「皆無」は「かいむ」と読み、□には「皆」が入ります。"
+    },
+    {
+      "id": "doon-auto-090",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "甘",
+      "word": "甘味料",
+      "reading": "かん",
+      "prompt": "「□味料」（かんみりょう）の□に入る漢字を、同じ音読み「カン」から選びなさい。",
+      "choices": [
+        "汗",
+        "乾",
+        "勧",
+        "歓",
+        "甘"
+      ],
+      "answer": "甘",
+      "sourceConfidence": "high",
+      "explanation": "「甘味料」は「かんみりょう」と読み、□には「甘」が入ります。"
+    },
+    {
+      "id": "doon-auto-091",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "殖",
+      "word": "学殖",
+      "reading": "しょく",
+      "prompt": "「学□」（がくしょく）の□に入る漢字を、同じ音読み「ショク」から選びなさい。",
+      "choices": [
+        "殖",
+        "飾",
+        "触",
+        "植",
+        "織"
+      ],
+      "answer": "殖",
+      "sourceConfidence": "high",
+      "explanation": "「学殖」は「がくしょく」と読み、□には「殖」が入ります。"
+    },
+    {
+      "id": "doon-auto-092",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "砲",
+      "word": "大砲",
+      "reading": "ほう",
+      "prompt": "「大□」（たいほう）の□に入る漢字を、同じ音読み「ホウ」から選びなさい。",
+      "choices": [
+        "峰",
+        "砲",
+        "抱",
+        "包",
+        "報"
+      ],
+      "answer": "砲",
+      "sourceConfidence": "high",
+      "explanation": "「大砲」は「たいほう」と読み、□には「砲」が入ります。"
+    },
+    {
+      "id": "doon-auto-093",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "汗",
+      "word": "汗顔",
+      "reading": "かん",
+      "prompt": "「□顔」（かんがん）の□に入る漢字を、同じ音読み「カン」から選びなさい。",
+      "choices": [
+        "甘",
+        "乾",
+        "汗",
+        "勧",
+        "歓"
+      ],
+      "answer": "汗",
+      "sourceConfidence": "high",
+      "explanation": "「汗顔」は「かんがん」と読み、□には「汗」が入ります。"
+    },
+    {
+      "id": "doon-auto-094",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "沼",
+      "word": "湖沼",
+      "reading": "しょう",
+      "prompt": "「湖□」（こしょう）の□に入る漢字を、同じ音読み「ショウ」から選びなさい。",
+      "choices": [
+        "姓",
+        "床",
+        "称",
+        "沼",
+        "召"
+      ],
+      "answer": "沼",
+      "sourceConfidence": "high",
+      "explanation": "「湖沼」は「こしょう」と読み、□には「沼」が入ります。"
+    },
+    {
+      "id": "doon-auto-095",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "淡",
+      "word": "淡水",
+      "reading": "たん",
+      "prompt": "「□水」（たんすい）の□に入る漢字を、同じ音読み「タン」から選びなさい。",
+      "choices": [
+        "嘆",
+        "端",
+        "丹",
+        "単",
+        "淡"
+      ],
+      "answer": "淡",
+      "sourceConfidence": "high",
+      "explanation": "「淡水」は「たんすい」と読み、□には「淡」が入ります。"
+    },
+    {
+      "id": "doon-auto-096",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "滴",
+      "word": "一滴",
+      "reading": "てき",
+      "prompt": "「一□」（いってき）の□に入る漢字を、同じ音読み「テキ」から選びなさい。",
+      "choices": [
+        "滴",
+        "摘",
+        "敵",
+        "的",
+        "笛"
+      ],
+      "answer": "滴",
+      "sourceConfidence": "high",
+      "explanation": "「一滴」は「いってき」と読み、□には「滴」が入ります。"
+    },
+    {
+      "id": "doon-auto-097",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "添",
+      "word": "添付",
+      "reading": "てん",
+      "prompt": "「□付」（てんぷ）の□に入る漢字を、同じ音読み「テン」から選びなさい。",
+      "choices": [
+        "殿",
+        "添",
+        "典",
+        "天",
+        "展"
+      ],
+      "answer": "添",
+      "sourceConfidence": "high",
+      "explanation": "「添付」は「てんぷ」と読み、□には「添」が入ります。"
+    },
+    {
+      "id": "doon-auto-098",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "濃",
+      "word": "濃淡",
+      "reading": "のう",
+      "prompt": "「□淡」（のうたん）の□に入る漢字を、同じ音読み「ノウ」から選びなさい。",
+      "choices": [
+        "悩",
+        "納",
+        "濃",
+        "能",
+        "脳"
+      ],
+      "answer": "濃",
+      "sourceConfidence": "high",
+      "explanation": "「濃淡」は「のうたん」と読み、□には「濃」が入ります。"
+    },
+    {
+      "id": "doon-auto-099",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "泊",
+      "word": "停泊",
+      "reading": "はく",
+      "prompt": "「停□」（ていはく）の□に入る漢字を、同じ音読み「ハク」から選びなさい。",
+      "choices": [
+        "拍",
+        "迫",
+        "薄",
+        "泊",
+        "博"
+      ],
+      "answer": "泊",
+      "sourceConfidence": "high",
+      "explanation": "「停泊」は「ていはく」と読み、□には「泊」が入ります。"
+    },
+    {
+      "id": "doon-auto-100",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "盗",
+      "word": "盗難",
+      "reading": "とう",
+      "prompt": "「□難」（とうなん）の□に入る漢字を、同じ音読み「トウ」から選びなさい。",
+      "choices": [
+        "倒",
+        "唐",
+        "塔",
+        "桃",
+        "盗"
+      ],
+      "answer": "盗",
+      "sourceConfidence": "high",
+      "explanation": "「盗難」は「とうなん」と読み、□には「盗」が入ります。"
+    },
+    {
+      "id": "doon-auto-101",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "浮",
+      "word": "浮沈",
+      "reading": "ふ",
+      "prompt": "「□沈」（ふちん）の□に入る漢字を、同じ音読み「フ」から選びなさい。",
+      "choices": [
+        "浮",
+        "怖",
+        "普",
+        "腐",
+        "敷"
+      ],
+      "answer": "浮",
+      "sourceConfidence": "high",
+      "explanation": "「浮沈」は「ふちん」と読み、□には「浮」が入ります。"
+    },
+    {
+      "id": "doon-auto-102",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "溶",
+      "word": "溶液",
+      "reading": "よう",
+      "prompt": "「□液」（ようえき）の□に入る漢字を、同じ音読み「ヨウ」から選びなさい。",
+      "choices": [
+        "腰",
+        "溶",
+        "踊",
+        "謡",
+        "幼"
+      ],
+      "answer": "溶",
+      "sourceConfidence": "high",
+      "explanation": "「溶液」は「ようえき」と読み、□には「溶」が入ります。"
+    },
+    {
+      "id": "doon-auto-103",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "鋭",
+      "word": "精鋭",
+      "reading": "えい",
+      "prompt": "「精□」（せいえい）の□に入る漢字を、同じ音読み「エイ」から選びなさい。",
+      "choices": [
+        "影",
+        "営",
+        "鋭",
+        "映",
+        "栄"
+      ],
+      "answer": "鋭",
+      "sourceConfidence": "high",
+      "explanation": "「精鋭」は「せいえい」と読み、□には「鋭」が入ります。"
+    },
+    {
+      "id": "doon-auto-104",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "鑑",
+      "word": "鑑定",
+      "reading": "かん",
+      "prompt": "「□定」（かんてい）の□に入る漢字を、同じ音読み「カン」から選びなさい。",
+      "choices": [
+        "環",
+        "歓",
+        "監",
+        "鑑",
+        "勧"
+      ],
+      "answer": "鑑",
+      "sourceConfidence": "high",
+      "explanation": "「鑑定」は「かんてい」と読み、□には「鑑」が入ります。"
+    },
+    {
+      "id": "doon-auto-105",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "盾",
+      "word": "矛盾",
+      "reading": "じゅん",
+      "prompt": "「矛□」（むじゅん）の□に入る漢字を、同じ音読み「ジュン」から選びなさい。",
+      "choices": [
+        "旬",
+        "巡",
+        "準",
+        "純",
+        "盾"
+      ],
+      "answer": "盾",
+      "sourceConfidence": "high",
+      "explanation": "「矛盾」は「むじゅん」と読み、□には「盾」が入ります。"
+    },
+    {
+      "id": "doon-auto-106",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "耐",
+      "word": "耐久",
+      "reading": "たい",
+      "prompt": "「□久」（たいきゅう）の□に入る漢字を、同じ音読み「タイ」から選びなさい。",
+      "choices": [
+        "耐",
+        "替",
+        "太",
+        "体",
+        "対"
+      ],
+      "answer": "耐",
+      "sourceConfidence": "high",
+      "explanation": "「耐久」は「たいきゅう」と読み、□には「耐」が入ります。"
+    },
+    {
+      "id": "doon-auto-107",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "端",
+      "word": "末端",
+      "reading": "たん",
+      "prompt": "「末□」（まったん）の□に入る漢字を、同じ音読み「タン」から選びなさい。",
+      "choices": [
+        "嘆",
+        "端",
+        "淡",
+        "丹",
+        "単"
+      ],
+      "answer": "端",
+      "sourceConfidence": "high",
+      "explanation": "「末端」は「まったん」と読み、□には「端」が入ります。"
+    },
+    {
+      "id": "doon-auto-108",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "稲",
+      "word": "陸稲",
+      "reading": "とう",
+      "prompt": "「陸□」（りくとう）の□に入る漢字を、同じ音読み「トウ」から選びなさい。",
+      "choices": [
+        "踏",
+        "塔",
+        "稲",
+        "盗",
+        "倒"
+      ],
+      "answer": "稲",
+      "sourceConfidence": "high",
+      "explanation": "「陸稲」は「りくとう」と読み、□には「稲」が入ります。"
+    },
+    {
+      "id": "doon-auto-109",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "隠",
+      "word": "隠居",
+      "reading": "いん",
+      "prompt": "「□居」（いんきょ）の□に入る漢字を、同じ音読み「イン」から選びなさい。",
+      "choices": [
+        "陰",
+        "印",
+        "員",
+        "隠",
+        "因"
+      ],
+      "answer": "隠",
+      "sourceConfidence": "high",
+      "explanation": "「隠居」は「いんきょ」と読み、□には「隠」が入ります。"
+    },
+    {
+      "id": "doon-auto-110",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "稿",
+      "word": "投稿",
+      "reading": "こう",
+      "prompt": "「投□」（とうこう）の□に入る漢字を、同じ音読み「コウ」から選びなさい。",
+      "choices": [
+        "項",
+        "恒",
+        "荒",
+        "抗",
+        "稿"
+      ],
+      "answer": "稿",
+      "sourceConfidence": "high",
+      "explanation": "「投稿」は「とうこう」と読み、□には「稿」が入ります。"
+    },
+    {
+      "id": "doon-auto-111",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "称",
+      "word": "称賛",
+      "reading": "しょう",
+      "prompt": "「□賛」（しょうさん）の□に入る漢字を、同じ音読み「ショウ」から選びなさい。",
+      "choices": [
+        "称",
+        "紹",
+        "沼",
+        "姓",
+        "床"
+      ],
+      "answer": "称",
+      "sourceConfidence": "high",
+      "explanation": "「称賛」は「しょうさん」と読み、□には「称」が入ります。"
+    },
+    {
+      "id": "doon-auto-112",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "陣",
+      "word": "陣頭",
+      "reading": "じん",
+      "prompt": "「□頭」（じんとう）の□に入る漢字を、同じ音読み「ジン」から選びなさい。",
+      "choices": [
+        "尋",
+        "陣",
+        "尽",
+        "神",
+        "臣"
+      ],
+      "answer": "陣",
+      "sourceConfidence": "high",
+      "explanation": "「陣頭」は「じんとう」と読み、□には「陣」が入ります。"
+    },
+    {
+      "id": "doon-auto-113",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "緯",
+      "word": "経緯",
+      "reading": "い",
+      "prompt": "「経□」（けいい）の□に入る漢字を、同じ音読み「イ」から選びなさい。",
+      "choices": [
+        "維",
+        "違",
+        "緯",
+        "偉",
+        "威"
+      ],
+      "answer": "緯",
+      "sourceConfidence": "high",
+      "explanation": "「経緯」は「けいい」と読み、□には「緯」が入ります。"
+    },
+    {
+      "id": "doon-auto-114",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "縁",
+      "word": "血縁",
+      "reading": "えん",
+      "prompt": "「血□」（けつえん）の□に入る漢字を、同じ音読み「エン」から選びなさい。",
+      "choices": [
+        "煙",
+        "鉛",
+        "援",
+        "縁",
+        "円"
+      ],
+      "answer": "縁",
+      "sourceConfidence": "high",
+      "explanation": "「血縁」は「けつえん」と読み、□には「縁」が入ります。"
+    },
+    {
+      "id": "doon-auto-115",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "紫",
+      "word": "紫煙",
+      "reading": "し",
+      "prompt": "「□煙」（しえん）の□に入る漢字を、同じ音読み「シ」から選びなさい。",
+      "choices": [
+        "脂",
+        "雌",
+        "刺",
+        "伺",
+        "紫"
+      ],
+      "answer": "紫",
+      "sourceConfidence": "high",
+      "explanation": "「紫煙」は「しえん」と読み、□には「紫」が入ります。"
+    },
+    {
+      "id": "doon-auto-116",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "繁",
+      "word": "繁栄",
+      "reading": "はん",
+      "prompt": "「□栄」（はんえい）の□に入る漢字を、同じ音読み「ハン」から選びなさい。",
+      "choices": [
+        "繁",
+        "範",
+        "搬",
+        "販",
+        "般"
+      ],
+      "answer": "繁",
+      "sourceConfidence": "high",
+      "explanation": "「繁栄」は「はんえい」と読み、□には「繁」が入ります。"
+    },
+    {
+      "id": "doon-auto-117",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "需",
+      "word": "必需品",
+      "reading": "じゅ",
+      "prompt": "「必□品」（ひつじゅひん）の□に入る漢字を、同じ音読み「ジュ」から選びなさい。",
+      "choices": [
+        "受",
+        "需",
+        "授",
+        "樹",
+        "就"
+      ],
+      "answer": "需",
+      "sourceConfidence": "high",
+      "explanation": "「必需品」は「ひつじゅひん」と読み、□には「需」が入ります。"
+    },
+    {
+      "id": "doon-auto-118",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "霧",
+      "word": "濃霧",
+      "reading": "む",
+      "prompt": "「濃□」（のうむ）の□に入る漢字を、同じ音読み「ム」から選びなさい。",
+      "choices": [
+        "矛",
+        "武",
+        "霧",
+        "務",
+        "夢"
+      ],
+      "answer": "霧",
+      "sourceConfidence": "high",
+      "explanation": "「濃霧」は「のうむ」と読み、□には「霧」が入ります。"
+    },
+    {
+      "id": "doon-auto-119",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "網",
+      "word": "通信網",
+      "reading": "もう",
+      "prompt": "「通信□」（つうしんもう）の□に入る漢字を、同じ音読み「モウ」から選びなさい。",
+      "choices": [
+        "猛",
+        "亡",
+        "望",
+        "網",
+        "毛"
+      ],
+      "answer": "網",
+      "sourceConfidence": "high",
+      "explanation": "「通信網」は「つうしんもう」と読み、□には「網」が入ります。"
+    },
+    {
+      "id": "doon-auto-120",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "肩",
+      "word": "肩章",
+      "reading": "けん",
+      "prompt": "「□章」（けんしょう）の□に入る漢字を、同じ音読み「ケン」から選びなさい。",
+      "choices": [
+        "兼",
+        "剣",
+        "軒",
+        "圏",
+        "肩"
+      ],
+      "answer": "肩",
+      "sourceConfidence": "high",
+      "explanation": "「肩章」は「けんしょう」と読み、□には「肩」が入ります。"
+    },
+    {
+      "id": "doon-auto-121",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "脂",
+      "word": "油脂",
+      "reading": "し",
+      "prompt": "「油□」（ゆし）の□に入る漢字を、同じ音読み「シ」から選びなさい。",
+      "choices": [
+        "脂",
+        "刺",
+        "紫",
+        "伺",
+        "旨"
+      ],
+      "answer": "脂",
+      "sourceConfidence": "high",
+      "explanation": "「油脂」は「ゆし」と読み、□には「脂」が入ります。"
+    },
+    {
+      "id": "doon-auto-122",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "膚",
+      "word": "完膚",
+      "reading": "ふ",
+      "prompt": "「完□」（かんぷ）の□に入る漢字を、同じ音読み「フ」から選びなさい。",
+      "choices": [
+        "腐",
+        "膚",
+        "敷",
+        "賦",
+        "普"
+      ],
+      "answer": "膚",
+      "sourceConfidence": "high",
+      "explanation": "「完膚」は「かんぷ」と読み、□には「膚」が入ります。"
+    },
+    {
+      "id": "doon-auto-123",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "箇",
+      "word": "箇条",
+      "reading": "か",
+      "prompt": "「□条」（かじょう）の□に入る漢字を、同じ音読み「カ」から選びなさい。",
+      "choices": [
+        "暇",
+        "菓",
+        "箇",
+        "下",
+        "化"
+      ],
+      "answer": "箇",
+      "sourceConfidence": "high",
+      "explanation": "「箇条」は「かじょう」と読み、□には「箇」が入ります。"
+    },
+    {
+      "id": "doon-auto-124",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "舟",
+      "word": "舟航",
+      "reading": "しゅう",
+      "prompt": "「□航」（しゅうこう）の□に入る漢字を、同じ音読み「シュウ」から選びなさい。",
+      "choices": [
+        "秀",
+        "執",
+        "襲",
+        "舟",
+        "収"
+      ],
+      "answer": "舟",
+      "sourceConfidence": "high",
+      "explanation": "「舟航」は「しゅうこう」と読み、□には「舟」が入ります。"
+    },
+    {
+      "id": "doon-auto-125",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "襲",
+      "word": "世襲",
+      "reading": "しゅう",
+      "prompt": "「世□」（せしゅう）の□に入る漢字を、同じ音読み「シュウ」から選びなさい。",
+      "choices": [
+        "執",
+        "秀",
+        "舟",
+        "収",
+        "襲"
+      ],
+      "answer": "襲",
+      "sourceConfidence": "high",
+      "explanation": "「世襲」は「せしゅう」と読み、□には「襲」が入ります。"
+    },
+    {
+      "id": "doon-auto-126",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "範",
+      "word": "師範",
+      "reading": "はん",
+      "prompt": "「師□」（しはん）の□に入る漢字を、同じ音読み「ハン」から選びなさい。",
+      "choices": [
+        "範",
+        "繁",
+        "搬",
+        "販",
+        "般"
+      ],
+      "answer": "範",
+      "sourceConfidence": "high",
+      "explanation": "「師範」は「しはん」と読み、□には「範」が入ります。"
+    },
+    {
+      "id": "doon-auto-127",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "被",
+      "word": "被告",
+      "reading": "ひ",
+      "prompt": "「□告」（ひこく）の□に入る漢字を、同じ音読み「ヒ」から選びなさい。",
+      "choices": [
+        "疲",
+        "被",
+        "彼",
+        "避",
+        "否"
+      ],
+      "answer": "被",
+      "sourceConfidence": "high",
+      "explanation": "「被告」は「ひこく」と読み、□には「被」が入ります。"
+    },
+    {
+      "id": "doon-auto-128",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "響",
+      "word": "交響楽",
+      "reading": "きょう",
+      "prompt": "「交□楽」（こうきょうがく）の□に入る漢字を、同じ音読み「キョウ」から選びなさい。",
+      "choices": [
+        "驚",
+        "恐",
+        "響",
+        "狭",
+        "況"
+      ],
+      "answer": "響",
+      "sourceConfidence": "high",
+      "explanation": "「交響楽」は「こうきょうがく」と読み、□には「響」が入ります。"
+    },
+    {
+      "id": "doon-auto-129",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "釈",
+      "word": "解釈",
+      "reading": "しゃく",
+      "prompt": "「解□」（かいしゃく）の□に入る漢字を、同じ音読み「シャク」から選びなさい。",
+      "choices": [
+        "借",
+        "尺",
+        "昔",
+        "釈",
+        "石"
+      ],
+      "answer": "釈",
+      "sourceConfidence": "high",
+      "explanation": "「解釈」は「かいしゃく」と読み、□には「釈」が入ります。"
+    },
+    {
+      "id": "doon-auto-130",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "触",
+      "word": "接触",
+      "reading": "しょく",
+      "prompt": "「接□」（せっしょく）の□に入る漢字を、同じ音読み「ショク」から選びなさい。",
+      "choices": [
+        "飾",
+        "殖",
+        "植",
+        "織",
+        "触"
+      ],
+      "answer": "触",
+      "sourceConfidence": "high",
+      "explanation": "「接触」は「せっしょく」と読み、□には「触」が入ります。"
+    },
+    {
+      "id": "doon-auto-131",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "舞",
+      "word": "鼓舞",
+      "reading": "ぶ",
+      "prompt": "「鼓□」（こぶ）の□に入る漢字を、同じ音読み「ブ」から選びなさい。",
+      "choices": [
+        "舞",
+        "不",
+        "武",
+        "部",
+        "分"
+      ],
+      "answer": "舞",
+      "sourceConfidence": "high",
+      "explanation": "「鼓舞」は「こぶ」と読み、□には「舞」が入ります。"
+    },
+    {
+      "id": "doon-auto-132",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "隷",
+      "word": "隷書",
+      "reading": "れい",
+      "prompt": "「□書」（れいしょ）の□に入る漢字を、同じ音読み「レイ」から選びなさい。",
+      "choices": [
+        "齢",
+        "隷",
+        "麗",
+        "令",
+        "例"
+      ],
+      "answer": "隷",
+      "sourceConfidence": "high",
+      "explanation": "「隷書」は「れいしょ」と読み、□には「隷」が入ります。"
+    },
+    {
+      "id": "doon-auto-133",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "菓",
+      "word": "製菓",
+      "reading": "か",
+      "prompt": "「製□」（せいか）の□に入る漢字を、同じ音読み「カ」から選びなさい。",
+      "choices": [
+        "暇",
+        "箇",
+        "菓",
+        "下",
+        "化"
+      ],
+      "answer": "菓",
+      "sourceConfidence": "high",
+      "explanation": "「製菓」は「せいか」と読み、□には「菓」が入ります。"
+    },
+    {
+      "id": "doon-auto-134",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "薪",
+      "word": "薪炭",
+      "reading": "しん",
+      "prompt": "「□炭」（しんたん）の□に入る漢字を、同じ音読み「シン」から選びなさい。",
+      "choices": [
+        "震",
+        "寝",
+        "慎",
+        "薪",
+        "振"
+      ],
+      "answer": "薪",
+      "sourceConfidence": "high",
+      "explanation": "「薪炭」は「しんたん」と読み、□には「薪」が入ります。"
+    },
+    {
+      "id": "doon-auto-135",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "違",
+      "word": "違反",
+      "reading": "い",
+      "prompt": "「□反」（いはん）の□に入る漢字を、同じ音読み「イ」から選びなさい。",
+      "choices": [
+        "偉",
+        "維",
+        "緯",
+        "威",
+        "違"
+      ],
+      "answer": "違",
+      "sourceConfidence": "high",
+      "explanation": "「違反」は「いはん」と読み、□には「違」が入ります。"
+    },
+    {
+      "id": "doon-auto-136",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "遣",
+      "word": "派遣",
+      "reading": "けん",
+      "prompt": "「派□」（はけん）の□に入る漢字を、同じ音読み「ケン」から選びなさい。",
+      "choices": [
+        "遣",
+        "圏",
+        "堅",
+        "兼",
+        "剣"
+      ],
+      "answer": "遣",
+      "sourceConfidence": "high",
+      "explanation": "「派遣」は「はけん」と読み、□には「遣」が入ります。"
+    },
+    {
+      "id": "doon-auto-137",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "遅",
+      "word": "遅速",
+      "reading": "ち",
+      "prompt": "「□速」（ちそく）の□に入る漢字を、同じ音読み「チ」から選びなさい。",
+      "choices": [
+        "恥",
+        "遅",
+        "致",
+        "治",
+        "質"
+      ],
+      "answer": "遅",
+      "sourceConfidence": "high",
+      "explanation": "「遅速」は「ちそく」と読み、□には「遅」が入ります。"
+    },
+    {
+      "id": "doon-auto-138",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "逃",
+      "word": "逃走",
+      "reading": "とう",
+      "prompt": "「□走」（とうそう）の□に入る漢字を、同じ音読み「トウ」から選びなさい。",
+      "choices": [
+        "透",
+        "倒",
+        "逃",
+        "唐",
+        "桃"
+      ],
+      "answer": "逃",
+      "sourceConfidence": "high",
+      "explanation": "「逃走」は「とうそう」と読み、□には「逃」が入ります。"
+    },
+    {
+      "id": "doon-auto-139",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "透",
+      "word": "透写",
+      "reading": "とう",
+      "prompt": "「□写」（とうしゃ）の□に入る漢字を、同じ音読み「トウ」から選びなさい。",
+      "choices": [
+        "逃",
+        "倒",
+        "唐",
+        "透",
+        "桃"
+      ],
+      "answer": "透",
+      "sourceConfidence": "high",
+      "explanation": "「透写」は「とうしゃ」と読み、□には「透」が入ります。"
+    },
+    {
+      "id": "doon-auto-140",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "項",
+      "word": "項目",
+      "reading": "こう",
+      "prompt": "「□目」（こうもく）の□に入る漢字を、同じ音読み「コウ」から選びなさい。",
+      "choices": [
+        "恒",
+        "稿",
+        "荒",
+        "抗",
+        "項"
+      ],
+      "answer": "項",
+      "sourceConfidence": "high",
+      "explanation": "「項目」は「こうもく」と読み、□には「項」が入ります。"
+    },
+    {
+      "id": "doon-auto-141",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "趣",
+      "word": "趣向",
+      "reading": "しゅ",
+      "prompt": "「□向」（しゅこう）の□に入る漢字を、同じ音読み「シュ」から選びなさい。",
+      "choices": [
+        "趣",
+        "狩",
+        "朱",
+        "主",
+        "取"
+      ],
+      "answer": "趣",
+      "sourceConfidence": "high",
+      "explanation": "「趣向」は「しゅこう」と読み、□には「趣」が入ります。"
+    },
+    {
+      "id": "doon-auto-142",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "避",
+      "word": "逃避",
+      "reading": "ひ",
+      "prompt": "「逃□」（とうひ）の□に入る漢字を、同じ音読み「ヒ」から選びなさい。",
+      "choices": [
+        "疲",
+        "避",
+        "被",
+        "彼",
+        "否"
+      ],
+      "answer": "避",
+      "sourceConfidence": "high",
+      "explanation": "「逃避」は「とうひ」と読み、□には「避」が入ります。"
+    },
+    {
+      "id": "doon-auto-143",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "凡",
+      "word": "凡例",
+      "reading": "はん",
+      "prompt": "「□例」（はんれい）の□に入る漢字を、同じ音読み「ハン」から選びなさい。",
+      "choices": [
+        "般",
+        "販",
+        "凡",
+        "搬",
+        "範"
+      ],
+      "answer": "凡",
+      "sourceConfidence": "high",
+      "explanation": "「凡例」は「はんれい」と読み、□には「凡」が入ります。"
+    },
+    {
+      "id": "doon-auto-144",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "鼓",
+      "word": "太鼓",
+      "reading": "こ",
+      "prompt": "「太□」（たいこ）の□に入る漢字を、同じ音読み「コ」から選びなさい。",
+      "choices": [
+        "誇",
+        "枯",
+        "拠",
+        "鼓",
+        "去"
+      ],
+      "answer": "鼓",
+      "sourceConfidence": "high",
+      "explanation": "「太鼓」は「たいこ」と読み、□には「鼓」が入ります。"
+    },
+    {
+      "id": "doon-auto-145",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "鮮",
+      "word": "新鮮",
+      "reading": "せん",
+      "prompt": "「新□」（しんせん）の□に入る漢字を、同じ音読み「セン」から選びなさい。",
+      "choices": [
+        "扇",
+        "占",
+        "先",
+        "千",
+        "鮮"
+      ],
+      "answer": "鮮",
+      "sourceConfidence": "high",
+      "explanation": "「新鮮」は「しんせん」と読み、□には「鮮」が入ります。"
+    },
+    {
+      "id": "doon-auto-146",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "麗",
+      "word": "美麗",
+      "reading": "れい",
+      "prompt": "「美□」（びれい）の□に入る漢字を、同じ音読み「レイ」から選びなさい。",
+      "choices": [
+        "麗",
+        "齢",
+        "隷",
+        "令",
+        "例"
+      ],
+      "answer": "麗",
+      "sourceConfidence": "high",
+      "explanation": "「美麗」は「びれい」と読み、□には「麗」が入ります。"
+    },
+    {
+      "id": "doon-auto-147",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "齢",
+      "word": "妙齢",
+      "reading": "れい",
+      "prompt": "「妙□」（みょうれい）の□に入る漢字を、同じ音読み「レイ」から選びなさい。",
+      "choices": [
+        "隷",
+        "齢",
+        "麗",
+        "令",
+        "例"
+      ],
+      "answer": "齢",
+      "sourceConfidence": "high",
+      "explanation": "「妙齢」は「みょうれい」と読み、□には「齢」が入ります。"
+    },
+    {
+      "id": "doon-auto-148",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "叫",
+      "word": "絶叫",
+      "reading": "きょう",
+      "prompt": "「絶□」（ぜっきょう）の□に入る漢字を、同じ音読み「キョウ」から選びなさい。",
+      "choices": [
+        "狂",
+        "凶",
+        "叫",
+        "況",
+        "狭"
+      ],
+      "answer": "叫",
+      "sourceConfidence": "high",
+      "explanation": "「絶叫」は「ぜっきょう」と読み、□には「叫」が入ります。"
+    },
+    {
+      "id": "doon-auto-149",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "嘆",
+      "word": "驚嘆",
+      "reading": "たん",
+      "prompt": "「驚□」（きょうたん）の□に入る漢字を、同じ音読み「タン」から選びなさい。",
+      "choices": [
+        "端",
+        "淡",
+        "丹",
+        "嘆",
+        "単"
+      ],
+      "answer": "嘆",
+      "sourceConfidence": "high",
+      "explanation": "「驚嘆」は「きょうたん」と読み、□には「嘆」が入ります。"
+    },
+    {
+      "id": "doon-auto-150",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "吐",
+      "word": "吐血",
+      "reading": "と",
+      "prompt": "「□血」（とけつ）の□に入る漢字を、同じ音読み「ト」から選びなさい。",
+      "choices": [
+        "途",
+        "渡",
+        "図",
+        "徒",
+        "吐"
+      ],
+      "answer": "吐",
+      "sourceConfidence": "high",
+      "explanation": "「吐血」は「とけつ」と読み、□には「吐」が入ります。"
     }
   ]
 }

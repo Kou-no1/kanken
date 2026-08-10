@@ -1,9 +1,10 @@
 // 漢検4級アプリ — オフライン利用のためのService Worker
-const CACHE_NAME = 'kanken4-shell-v6';
+const CACHE_NAME = 'kanken4-shell-v7';
 const APP_SHELL = [
   './',
   './index.html',
   './manifest.json',
+  './ATTRIBUTION.md',
   './css/style.css',
   './css/learn.css',
   './css/drill.css',
@@ -16,6 +17,7 @@ const APP_SHELL = [
   './js/gamify.js',
   './js/gamify-runtime.js',
   './js/main.js',
+  './js/mock-selection.js',
   './js/data.js',
   './js/handwrite.js',
   './js/kanapad.js',

@@ -5,12 +5,23 @@ import { fileURLToPath } from 'node:url';
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const seedPath = path.join(rootDir, 'data', 'kanji4.seed.json');
+const jukugoPath = path.join(rootDir, 'data', 'jukugo_readings.json');
 const masterPath = path.join(rootDir, 'data', 'kanji4.json');
 const stepsPath = path.join(rootDir, 'data', 'steps.json');
 const STEP_SIZE = 8;
 const FINAL_STEP_SIZE = 9;
 const TOTAL_KANJI = 313;
 const TOTAL_STEPS = 39;
+const TOTAL_WORDS = 1467;
+const CONFIDENCE_VALUES = new Set(['high', 'check', 'none', 'exclude']);
+const EXPECTED_READING_COUNTS = Object.freeze({
+  high: 1263,
+  check: 177,
+  none: 13,
+  exclude: 14,
+  outOfRange: 95,
+  usable: 1345
+});
 
 function fail(message) {
   throw new Error(`漢字マスタを生成できません: ${message}`);
@@ -130,11 +141,60 @@ function makeEightCharacterBins(groups, finalGroup) {
 
 function contentWithoutStep(item) {
   const { step: _step, ...content } = item;
-  return content;
+  return {
+    ...content,
+    words: (content.words || []).map(({ reading: _reading, confidence: _confidence, usableForQuestions: _usable, ...word }) => word)
+  };
+}
+
+function readingEntries(data) {
+  if (Array.isArray(data)) return data;
+  if (Array.isArray(data?.readings)) return data.readings;
+  if (Array.isArray(data?.items)) return data.items;
+  fail('jukugo_readings.jsonは配列、またはreadings/items配列を持つ必要があります');
+}
+
+function readingKey(char, word, kanjiReading) {
+  return `${char}\u0000${word}\u0000${kanjiReading}`;
+}
+
+function prepareReadings(data) {
+  const entries = readingEntries(data);
+  if (entries.length !== TOTAL_WORDS) fail(`熟語読みは${TOTAL_WORDS}件必要です（現在${entries.length}件）`);
+  const byKey = new Map();
+  const counts = { high: 0, check: 0, none: 0, exclude: 0, outOfRange: 0, usable: 0 };
+  for (const [index, entry] of entries.entries()) {
+    if (!entry || typeof entry !== 'object') fail(`熟語読み[${index}]がオブジェクトではありません`);
+    const { char, w, kanjiReading, reading, confidence } = entry;
+    if (typeof char !== 'string' || [...char].length !== 1) fail(`熟語読み[${index}]のcharが不正です`);
+    if (typeof w !== 'string' || !w || typeof kanjiReading !== 'string' || !kanjiReading) fail(`熟語読み[${index}]のw/kanjiReadingが不正です`);
+    if (typeof reading !== 'string') fail(`熟語読み[${index}]のreadingは文字列にしてください`);
+    if (!CONFIDENCE_VALUES.has(confidence)) fail(`熟語読み[${index}]のconfidenceが不正です`);
+    if (['high', 'check'].includes(confidence) && !/^[ぁ-ゖー]+$/.test(reading)) fail(`熟語「${w}」の確定読みが不正です`);
+    if (typeof entry.outOfRange !== 'string') fail(`熟語読み[${index}]のoutOfRangeは文字列にしてください`);
+    const key = readingKey(char, w, kanjiReading);
+    if (byKey.has(key)) fail(`熟語読み「${char}/${w}/${kanjiReading}」が重複しています`);
+    const outOfRange = entry.outOfRange;
+    if (outOfRange && (!/^[\u3400-\u9fff\uf900-\ufaff]+$/.test(outOfRange) || new Set([...outOfRange]).size !== [...outOfRange].length)) {
+      fail(`熟語読み[${index}]のoutOfRangeは重複のない範囲外漢字だけにしてください`);
+    }
+    const usable = !outOfRange && ['high', 'check'].includes(confidence);
+    byKey.set(key, { entry, usable });
+    counts[confidence] += 1;
+    if (outOfRange) counts.outOfRange += 1;
+    if (usable) counts.usable += 1;
+  }
+  for (const [key, expected] of Object.entries(EXPECTED_READING_COUNTS)) {
+    if (counts[key] !== expected) fail(`熟語読みの${key}は${expected}件必要です（現在${counts[key]}件）`);
+  }
+  return { byKey, counts };
 }
 
 async function main() {
-  const seed = JSON.parse(await readFile(seedPath, 'utf8'));
+  const [seed, jukugoData] = await Promise.all([
+    readFile(seedPath, 'utf8').then(JSON.parse),
+    readFile(jukugoPath, 'utf8').then(JSON.parse)
+  ]);
   if (!Array.isArray(seed) || seed.length !== TOTAL_KANJI) {
     fail(`kanji4.seed.jsonは${TOTAL_KANJI}字必要です（現在${Array.isArray(seed) ? seed.length : '配列ではありません'}）`);
   }
@@ -166,10 +226,31 @@ async function main() {
   });
   if (assignment.size !== TOTAL_KANJI) fail(`割り当て済み漢字が${TOTAL_KANJI}字ではありません`);
 
-  const master = seed.map((item) => ({ ...item, step: assignment.get(item.char) }));
+  const { byKey: readings, counts: readingCounts } = prepareReadings(jukugoData);
+  const usedReadingKeys = new Set();
+  const master = seed.map((item) => ({
+    ...item,
+    words: (item.words || []).map((word) => {
+      const key = readingKey(item.char, word.w, word.r);
+      const matched = readings.get(key);
+      if (!matched) fail(`熟語読み「${item.char}/${word.w}/${word.r}」がありません`);
+      usedReadingKeys.add(key);
+      return {
+        ...word,
+        reading: matched.entry.reading,
+        confidence: matched.entry.confidence,
+        usableForQuestions: matched.usable
+      };
+    }),
+    step: assignment.get(item.char)
+  }));
+  if (usedReadingKeys.size !== readings.size) {
+    const extras = [...readings.keys()].filter((key) => !usedReadingKeys.has(key));
+    fail(`マスタに対応しない熟語読みがあります: ${extras.slice(0, 3).map((key) => key.split('\u0000').join('/')).join(', ')}`);
+  }
   for (let index = 0; index < seed.length; index += 1) {
     if (JSON.stringify(contentWithoutStep(seed[index])) !== JSON.stringify(contentWithoutStep(master[index]))) {
-      fail(`「${seed[index].char}」のstep以外の値が変化しました`);
+      fail(`「${seed[index].char}」のstep・熟語読みフラグ以外の値が変化しました`);
     }
   }
 
@@ -192,7 +273,8 @@ async function main() {
 
   await writeFile(masterPath, `${JSON.stringify(master, null, 2)}\n`, 'utf8');
   await writeFile(stepsPath, `${JSON.stringify(steps, null, 2)}\n`, 'utf8');
-  process.stdout.write(`生成成功: ${master.length}字 / ${steps.steps.length}ステップ（最終Stepの部首: ${finalGroup.bushu}）\n`);
+  process.stdout.write(`生成成功: ${master.length}字 / ${steps.steps.length}ステップ / 熟語${usedReadingKeys.size}件（利用可${readingCounts.usable}件）\n`);
+  process.stdout.write(`熟語読み: high ${readingCounts.high} / check ${readingCounts.check} / none ${readingCounts.none} / exclude ${readingCounts.exclude}\n`);
 }
 
 await main();
