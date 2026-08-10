@@ -15,6 +15,22 @@ const DEFAULT_STATE = Object.freeze({
     completedStepIds: [],
     today: {}
   },
+  diagnostic: {
+    cursor: 0,
+    known: [],
+    holes: [],
+    correctAnswers: [],
+    wrongAnswers: [],
+    runElapsedMs: 0,
+    runStartKnownCount: 0,
+    runStartHoleCount: 0,
+    runStartCorrectCount: 0,
+    runStartWrongCount: 0,
+    runs: 0,
+    firstRunCompleted: false,
+    completed: false,
+    lastRunAt: ''
+  },
   gamify: {
     stamps: {},
     unlockedTitles: [],
@@ -64,6 +80,7 @@ function mergeDefaults(defaults, saved) {
 
 function normalizeState(candidate) {
   const savedVersion = Number(candidate?.version) || 0;
+  const savedDiagnostic = isPlainObject(candidate?.diagnostic) ? candidate.diagnostic : null;
   const state = mergeDefaults(DEFAULT_STATE, isPlainObject(candidate) ? candidate : {});
   state.version = DEFAULT_STATE.version;
   if (savedVersion > 0 && savedVersion < 3 && state.examDate === '2026-10-18') {
@@ -77,6 +94,17 @@ function normalizeState(candidate) {
   if (!Array.isArray(state.retryQueue)) state.retryQueue = [];
   if (!Array.isArray(state.requireRelearn)) state.requireRelearn = [];
   if (!isPlainObject(state.srs)) state.srs = {};
+  if (!isPlainObject(state.diagnostic)) state.diagnostic = clone(DEFAULT_STATE.diagnostic);
+  if (!Array.isArray(state.diagnostic.known)) state.diagnostic.known = [];
+  if (!Array.isArray(state.diagnostic.holes)) state.diagnostic.holes = [];
+  if (!Array.isArray(savedDiagnostic?.correctAnswers)) state.diagnostic.correctAnswers = [...state.diagnostic.known];
+  if (!Array.isArray(savedDiagnostic?.wrongAnswers)) state.diagnostic.wrongAnswers = [...state.diagnostic.holes];
+  if (!Object.prototype.hasOwnProperty.call(savedDiagnostic || {}, 'runStartCorrectCount')) {
+    state.diagnostic.runStartCorrectCount = Number(state.diagnostic.runStartKnownCount) || 0;
+  }
+  if (!Object.prototype.hasOwnProperty.call(savedDiagnostic || {}, 'runStartWrongCount')) {
+    state.diagnostic.runStartWrongCount = Number(state.diagnostic.runStartHoleCount) || 0;
+  }
   return state;
 }
 

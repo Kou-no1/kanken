@@ -1,9 +1,9 @@
 {
-  "_comment": "漢字マスタ構築に使う一次データの出典と必要ファイルを記録します。",
+  "_comment": "漢字マスタ構築に使う一次データの出典と取得結果を記録します。",
   "source": {
     "repository": "https://github.com/mimneko/kanji-data",
     "license": "CC0-1.0",
-    "revision": ""
+    "revision": "0be3577f7939ec85d2b4e373a7a94262e7449e13"
   },
   "requiredFiles": [
     "漢検漢字辞典漢字.csv",
@@ -11,5 +11,27 @@
     "常用漢字表本表.json",
     "常用漢字表付表.json",
     "教育漢字.csv"
-  ]
+  ],
+  "files": {
+    "漢検漢字辞典漢字.csv": {
+      "bytes": 647962,
+      "sha256": "e3a3bade7bb738f6e25d2ff14ea4118ed3b18d9cd32f49dd6a90f5eb6d8ef84f"
+    },
+    "部首一覧.csv": {
+      "bytes": 5853,
+      "sha256": "ed762122791f294bba17ac9de4298599bef317dec0756de6852d7047f26ec9dc"
+    },
+    "常用漢字表本表.json": {
+      "bytes": 1442540,
+      "sha256": "e804e3fb166e2d4289c438c45a6aab13c3710da9e2eda3f7bf97ebe046d0c2a2"
+    },
+    "常用漢字表付表.json": {
+      "bytes": 10012,
+      "sha256": "e42f14ce4f5fc222633e8b5ad072c5052e4ec5a1cdf40b6bd2bb6878adbf5547"
+    },
+    "教育漢字.csv": {
+      "bytes": 7198,
+      "sha256": "cfcbbde7a59f48201d049aa811491b6b6b20756c687da1e3f6d9011c119f6c1a"
+    }
+  }
 }

@@ -2,7 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-
+import { validatePhase9Data } from "./validate-phase9.mjs";
 const rootDir = fileURLToPath(new URL("..", import.meta.url));
 const errors = [];
 const warnings = [];
@@ -16,9 +16,9 @@ const elementaryKanjiSource = `
 幼 並 糖 宅 誠 縦 策 憲 危 胃 欲 陛 届 担 舌 縮 冊 源 机 異 翌 閉 難 探 宣 熟 蚕 厳 揮 遺 乱 片 乳 誕 専 純 至 己 貴 域 卵 補 認 段 泉 処 私 呼 疑 宇 覧 暮 納 暖 洗 署 姿 誤 吸 映 裏 宝 脳 値 染 諸 視 后 供 延 律 訪 派 宙 銭 除 詞 孝 胸 沿 臨 亡 拝 忠 善 承 誌 皇 郷 恩 朗 忘 背 著 奏 将 磁 紅 勤 我 論 棒 肺 庁 窓 傷 射 降 筋 灰 枚 俳 頂 創 障 捨 鋼 系 拡 幕 班 腸 装 蒸 尺 刻 敬 革 密 晩 潮 層 針 若 穀 警 閣 盟 否 賃 操 仁 樹 骨 劇 割 模 批 痛 蔵 垂 収 困 激 株 訳 秘 敵 臓 推 宗 砂 穴 干 郵 俵 展 存 寸 就 座 券 巻 優 腹 討 尊 盛 衆 済 絹 看 預 奮 党 退 聖 従 裁 権 簡
 `;
 
-const elementaryKanji = new Set(elementaryKanjiSource.match(/[\u3400-\u9fff\uf900-\ufaff]/g) || []);
 const fieldByFile = new Map([
   ["q_yomi.json", "yomi"],
+  ["q_yomi_base.json", "yomi"],
   ["q_doon.json", "doon"],
   ["q_shikibetsu.json", "shikibetsu"],
   ["q_kousei.json", "kousei"],
@@ -267,6 +267,7 @@ function validateExceptions(record, allowed, knownWords) {
 
 function validateQuestionFile(record, expectedField, fieldIds, allowed, master, knownWords) {
   const questions = Array.isArray(record.data) ? record.data : record.data.questions;
+  const diagnostic = path.basename(record.filePath) === "q_yomi_base.json";
   if (!Array.isArray(questions)) {
     report(errors, record.filePath, record.text, "ルートは配列、または questions 配列を持つオブジェクトにしてください");
     return;
@@ -283,10 +284,11 @@ function validateQuestionFile(record, expectedField, fieldIds, allowed, master, 
       if (typeof question[key] !== "string" || question[key].length === 0) report(errors, record.filePath, record.text, `問題${index + 1}の ${key} は空でない文字列が必要です`, marker);
     }
     if (!(typeof question.answer === "string" || (Array.isArray(question.answer) && question.answer.length > 0))) report(errors, record.filePath, record.text, `問題「${question.id || index + 1}」に answer がありません`, marker);
+    if (diagnostic && katakanaToHiragana(question.sourceReading || "").replaceAll("-", "") !== question.answer) report(errors, record.filePath, record.text, `診断問題「${question.id}」のanswerがsourceReadingと一致しません`, marker);
     if (seenIds.has(question.id)) report(errors, record.filePath, record.text, `問題ID「${question.id}」が重複しています`, marker);
     seenIds.add(question.id);
     if (!fieldIds.has(question.field) || question.field !== expectedField) report(errors, record.filePath, record.text, `問題「${question.id}」の field は「${expectedField}」にしてください`, marker);
-    if (question.targetChar !== undefined && !master.chars.has(question.targetChar)) report(errors, record.filePath, record.text, `問題「${question.id}」の targetChar「${question.targetChar}」はkanji4.jsonにありません`, marker);
+    if (question.targetChar !== undefined && !allowed.has(question.targetChar)) report(errors, record.filePath, record.text, `問題「${question.id}」の targetChar「${question.targetChar}」は学習範囲にありません`, marker);
 
     const covered = furiganaText(question.furigana);
     for (const char of kanjiChars(question.prompt)) {
@@ -297,7 +299,7 @@ function validateQuestionFile(record, expectedField, fieldIds, allowed, master, 
         if (!allowed.has(char)) report(errors, record.filePath, record.text, `問題「${question.id}」の解答字「${char}」は学習範囲外です`, marker);
       }
     }
-    if (question.field === "yomi" && typeof question.answer === "string") {
+    if (!diagnostic && question.field === "yomi" && typeof question.answer === "string") {
       const explicitWord = question.word ?? question.targetWord ?? question.term;
       const mentionedWords = [...knownWords.keys()].filter((word) => question.prompt.includes(word));
       const targetWord = explicitWord || mentionedWords.find((word) => !question.targetChar || word.includes(question.targetChar));
@@ -438,6 +440,7 @@ function validateHeaderComments() {
   }
   roots.forEach((directory) => { if (fs.existsSync(path.join(rootDir, directory))) collect(directory); });
   for (const file of files) {
+    if (["data/kanji4.json", "data/kanji4.seed.json", "data/kanji_base1026.json", "data/exceptions_jukujikun.json", "data/source/常用漢字表本表.json", "data/source/常用漢字表付表.json"].includes(file.replaceAll("\\", "/"))) continue;
     const extension = path.extname(file).toLowerCase();
     if (![".js", ".mjs", ".css", ".html", ".json", ".gs", ".md", ""].includes(extension)) continue;
     const text = fs.readFileSync(path.join(rootDir, file), "utf8");
@@ -470,8 +473,12 @@ const stepsRecord = readJson(path.join("data", "steps.json"));
 const exceptionsRecord = readJson(path.join("data", "exceptions.json"));
 const titlesRecord = readJson(path.join("data", "titles.json"));
 const configRecord = readJson(path.join("data", "config.json"));
-const master = validateKanjiMaster(kanjiRecord);
-const allowed = kanjiRecord ? validateScope(kanjiRecord, master) : new Set();
+const baseRecord = readJson(path.join("data", "kanji_base1026.json"));
+const seedRecord = readJson(path.join("data", "kanji4.seed.json"));
+const jukujikunRecord = readJson(path.join("data", "exceptions_jukujikun.json"));
+const { master, allowed, baseCount } = validatePhase9Data({
+  kanjiRecord, seedRecord, baseRecord, jukujikunRecord, errors, warnings, report, kanjiChars
+});
 const fieldIds = validateExamConfig(examRecord);
 validateSteps(stepsRecord, master);
 validateExceptions(exceptionsRecord, allowed, master.words);
@@ -481,7 +488,8 @@ validateAppConfig(configRecord);
 validateHeaderComments();
 validateServiceWorkerAssets();
 
-if (elementaryKanji.size !== 1026) errors.push(`tools/validate.mjs:1:1 内蔵の小学校配当漢字が1026字ではありません（${elementaryKanji.size}字）`);
+process.stdout.write(`範囲基準: ${baseCount}字 / 読みラベル検証: ${master.readingStats.labels}件 / 全体読み分解: ${master.readingStats.compounds}件（例外${master.readingStats.exceptions}件・全体読みなし${master.readingStats.unavailable}件）\n`);
+process.stdout.write(`要確認部首 (${master.checkChars.length}字): ${master.checkChars.join(" ") || "なし"}\n`);
 for (const warning of warnings) process.stderr.write(`警告: ${warning}\n`);
 if (errors.length > 0) {
   for (const error of errors) process.stderr.write(`エラー: ${error}\n`);

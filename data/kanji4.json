@@ -1,298 +1,11446 @@
-{
-  "metadata": {
-    "title": "漢検4級新出漢字マスタ（サンプル）",
-    "version": 1,
-    "grade": 4,
-    "scope": "音読みが「シ」で始まる20字",
-    "expectedFullCount": 313,
-    "sampleCount": 20,
-    "verifiedAt": "2026-08-10",
-    "sources": [
-      "https://www.kanken.or.jp/kanken/outline/data/outline_degree_national_list20200217.pdf",
-      "https://www.kanjipedia.jp/"
+[
+  {
+    "char": "握",
+    "on": [
+      "アク"
     ],
-    "note": "残り293字は未収録。音訓は常用漢字表で扱う読みを基本とする。"
+    "kun": [
+      "にぎ-る"
+    ],
+    "bushu": "手",
+    "bushuRadical": "⼿",
+    "bushuName": "て",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "握手",
+        "r": "アク"
+      },
+      {
+        "w": "握力",
+        "r": "アク"
+      },
+      {
+        "w": "掌握",
+        "r": "アク"
+      },
+      {
+        "w": "握る",
+        "r": "にぎる"
+      },
+      {
+        "w": "握り",
+        "r": "にぎる"
+      },
+      {
+        "w": "一握り",
+        "r": "にぎる"
+      }
+    ],
+    "step": 18
   },
-  "kanji": [
-    {
-      "char": "侵",
-      "on": ["シン"],
-      "kun": ["おか-す"],
-      "bushu": "人",
-      "bushuName": "にんべん",
-      "strokes": 9,
-      "words": [
-        { "w": "侵入", "r": "しんにゅう" },
-        { "w": "侵害", "r": "しんがい" },
-        { "w": "侵略", "r": "しんりゃく" }
-      ],
-      "step": 1
-    },
-    {
-      "char": "瞬",
-      "on": ["シュン"],
-      "kun": ["またた-く"],
-      "bushu": "目",
-      "bushuName": "めへん",
-      "strokes": 18,
-      "words": [
-        { "w": "瞬間", "r": "しゅんかん" },
-        { "w": "瞬時", "r": "しゅんじ" },
-        { "w": "一瞬", "r": "いっしゅん" }
-      ],
-      "step": 1
-    },
-    {
-      "char": "執",
-      "on": ["シツ", "シュウ"],
-      "kun": ["と-る"],
-      "bushu": "土",
-      "bushuName": "つち",
-      "strokes": 11,
-      "words": [
-        { "w": "執行", "r": "しっこう" },
-        { "w": "執筆", "r": "しっぴつ" },
-        { "w": "固執", "r": "こしつ" }
-      ],
-      "step": 1
-    },
-    {
-      "char": "慎",
-      "on": ["シン"],
-      "kun": ["つつし-む"],
-      "bushu": "心",
-      "bushuName": "りっしんべん",
-      "strokes": 13,
-      "words": [
-        { "w": "慎重", "r": "しんちょう" },
-        { "w": "慎思", "r": "しんし" },
-        { "w": "慎始", "r": "しんし" }
-      ],
-      "step": 1
-    },
-    {
-      "char": "震",
-      "on": ["シン"],
-      "kun": ["ふる-う", "ふる-える"],
-      "bushu": "雨",
-      "bushuName": "あめかんむり",
-      "strokes": 15,
-      "words": [
-        { "w": "震災", "r": "しんさい" },
-        { "w": "地震", "r": "じしん" },
-        { "w": "震度", "r": "しんど" }
-      ],
-      "step": 1
-    },
-    {
-      "char": "釈",
-      "on": ["シャク"],
-      "kun": [],
-      "bushu": "釆",
-      "bushuName": "のごめ",
-      "strokes": 11,
-      "words": [
-        { "w": "解釈", "r": "かいしゃく" },
-        { "w": "注釈", "r": "ちゅうしゃく" },
-        { "w": "釈放", "r": "しゃくほう" }
-      ],
-      "step": 1
-    },
-    {
-      "char": "朱",
-      "on": ["シュ"],
-      "kun": [],
-      "bushu": "木",
-      "bushuName": "き",
-      "strokes": 6,
-      "words": [
-        { "w": "朱色", "r": "しゅいろ" },
-        { "w": "朱肉", "r": "しゅにく" },
-        { "w": "朱印", "r": "しゅいん" }
-      ],
-      "step": 1
-    },
-    {
-      "char": "称",
-      "on": ["ショウ"],
-      "kun": [],
-      "bushu": "禾",
-      "bushuName": "のぎへん",
-      "strokes": 10,
-      "words": [
-        { "w": "称号", "r": "しょうごう" },
-        { "w": "名称", "r": "めいしょう" },
-        { "w": "愛称", "r": "あいしょう" }
-      ],
-      "step": 1
-    },
-    {
-      "char": "雌",
-      "on": ["シ"],
-      "kun": ["め", "めす"],
-      "bushu": "隹",
-      "bushuName": "ふるとり",
-      "strokes": 14,
-      "words": [
-        { "w": "雌花", "r": "めばな" },
-        { "w": "雌牛", "r": "めうし" },
-        { "w": "雌鳥", "r": "めんどり" }
-      ],
-      "step": 2
-    },
-    {
-      "char": "詳",
-      "on": ["ショウ"],
-      "kun": ["くわ-しい"],
-      "bushu": "言",
-      "bushuName": "ごんべん",
-      "strokes": 13,
-      "words": [
-        { "w": "詳細", "r": "しょうさい" },
-        { "w": "詳解", "r": "しょうかい" },
-        { "w": "詳報", "r": "しょうほう" }
-      ],
-      "step": 2
-    },
-    {
-      "char": "趣",
-      "on": ["シュ"],
-      "kun": ["おもむき"],
-      "bushu": "走",
-      "bushuName": "そうにょう",
-      "strokes": 15,
-      "words": [
-        { "w": "趣味", "r": "しゅみ" },
-        { "w": "趣旨", "r": "しゅし" },
-        { "w": "趣向", "r": "しゅこう" }
-      ],
-      "step": 2
-    },
-    {
-      "char": "舟",
-      "on": ["シュウ"],
-      "kun": ["ふね", "ふな"],
-      "bushu": "舟",
-      "bushuName": "ふね",
-      "strokes": 6,
-      "words": [
-        { "w": "舟運", "r": "しゅううん" },
-        { "w": "舟歌", "r": "ふなうた" },
-        { "w": "小舟", "r": "こぶね" }
-      ],
-      "step": 2
-    },
-    {
-      "char": "旨",
-      "on": ["シ"],
-      "kun": ["むね"],
-      "bushu": "日",
-      "bushuName": "ひ",
-      "strokes": 6,
-      "words": [
-        { "w": "要旨", "r": "ようし" },
-        { "w": "趣旨", "r": "しゅし" },
-        { "w": "主旨", "r": "しゅし" }
-      ],
-      "step": 2
-    },
-    {
-      "char": "秀",
-      "on": ["シュウ"],
-      "kun": ["ひい-でる"],
-      "bushu": "禾",
-      "bushuName": "のぎ",
-      "strokes": 7,
-      "words": [
-        { "w": "優秀", "r": "ゆうしゅう" },
-        { "w": "秀才", "r": "しゅうさい" },
-        { "w": "秀作", "r": "しゅうさく" }
-      ],
-      "step": 2
-    },
-    {
-      "char": "斜",
-      "on": ["シャ"],
-      "kun": ["なな-め"],
-      "bushu": "斗",
-      "bushuName": "とます",
-      "strokes": 11,
-      "words": [
-        { "w": "斜面", "r": "しゃめん" },
-        { "w": "斜線", "r": "しゃせん" },
-        { "w": "斜陽", "r": "しゃよう" }
-      ],
-      "step": 2
-    },
-    {
-      "char": "飾",
-      "on": ["ショク"],
-      "kun": ["かざ-る"],
-      "bushu": "食",
-      "bushuName": "しょくへん",
-      "strokes": 13,
-      "words": [
-        { "w": "装飾", "r": "そうしょく" },
-        { "w": "服飾", "r": "ふくしょく" },
-        { "w": "宝飾", "r": "ほうしょく" }
-      ],
-      "step": 2
-    },
-    {
-      "char": "襲",
-      "on": ["シュウ"],
-      "kun": ["おそ-う"],
-      "bushu": "衣",
-      "bushuName": "ころも",
-      "strokes": 22,
-      "words": [
-        { "w": "世襲", "r": "せしゅう" },
-        { "w": "急襲", "r": "きゅうしゅう" },
-        { "w": "襲来", "r": "しゅうらい" }
-      ],
-      "step": 3
-    },
-    {
-      "char": "刺",
-      "on": ["シ"],
-      "kun": ["さ-す", "さ-さる"],
-      "bushu": "刀",
-      "bushuName": "りっとう",
-      "strokes": 8,
-      "words": [
-        { "w": "刺激", "r": "しげき" },
-        { "w": "刺殺", "r": "しさつ" },
-        { "w": "名刺", "r": "めいし" }
-      ],
-      "step": 3
-    },
-    {
-      "char": "触",
-      "on": ["ショク"],
-      "kun": ["ふ-れる", "さわ-る"],
-      "bushu": "角",
-      "bushuName": "つのへん",
-      "strokes": 13,
-      "words": [
-        { "w": "接触", "r": "せっしょく" },
-        { "w": "感触", "r": "かんしょく" },
-        { "w": "触覚", "r": "しょっかく" }
-      ],
-      "step": 3
-    },
-    {
-      "char": "脂",
-      "on": ["シ"],
-      "kun": ["あぶら"],
-      "bushu": "肉",
-      "bushuName": "にくづき",
-      "strokes": 10,
-      "words": [
-        { "w": "油脂", "r": "ゆし" },
-        { "w": "樹脂", "r": "じゅし" },
-        { "w": "皮脂", "r": "ひし" }
-      ],
-      "step": 3
-    }
-  ]
-}
+  {
+    "char": "扱",
+    "on": [],
+    "kun": [
+      "あつか-う"
+    ],
+    "bushu": "手",
+    "bushuRadical": "⼿",
+    "bushuName": "て",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 6,
+    "words": [
+      {
+        "w": "扱う",
+        "r": "あつかう"
+      },
+      {
+        "w": "扱い",
+        "r": "あつかう"
+      },
+      {
+        "w": "客扱い",
+        "r": "あつかう"
+      }
+    ],
+    "step": 18
+  },
+  {
+    "char": "依",
+    "on": [
+      "イ",
+      "エ"
+    ],
+    "kun": [],
+    "bushu": "人",
+    "bushuRadical": "⼈",
+    "bushuName": "ひと",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "依頼",
+        "r": "イ"
+      },
+      {
+        "w": "依拠",
+        "r": "イ"
+      },
+      {
+        "w": "依然",
+        "r": "イ"
+      },
+      {
+        "w": "帰依",
+        "r": "エ"
+      }
+    ],
+    "step": 3
+  },
+  {
+    "char": "威",
+    "on": [
+      "イ"
+    ],
+    "kun": [],
+    "bushu": "女",
+    "bushuRadical": "⼥",
+    "bushuName": "おんな",
+    "bushuStrokes": 3,
+    "bushuConfidence": "check",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "威力",
+        "r": "イ"
+      },
+      {
+        "w": "威圧",
+        "r": "イ"
+      },
+      {
+        "w": "示威",
+        "r": "イ"
+      }
+    ],
+    "step": 8
+  },
+  {
+    "char": "為",
+    "on": [
+      "イ"
+    ],
+    "kun": [],
+    "bushu": "火",
+    "bushuRadical": "⽕",
+    "bushuName": "ひ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "check",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "為政者",
+        "r": "イ"
+      },
+      {
+        "w": "行為",
+        "r": "イ"
+      },
+      {
+        "w": "作為",
+        "r": "イ"
+      }
+    ],
+    "step": 10
+  },
+  {
+    "char": "偉",
+    "on": [
+      "イ"
+    ],
+    "kun": [
+      "えら-い"
+    ],
+    "bushu": "人",
+    "bushuRadical": "⼈",
+    "bushuName": "ひと",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "偉大",
+        "r": "イ"
+      },
+      {
+        "w": "偉人",
+        "r": "イ"
+      },
+      {
+        "w": "偉観",
+        "r": "イ"
+      },
+      {
+        "w": "偉い",
+        "r": "えらい"
+      },
+      {
+        "w": "偉ぶる",
+        "r": "えらい"
+      }
+    ],
+    "step": 3
+  },
+  {
+    "char": "違",
+    "on": [
+      "イ"
+    ],
+    "kun": [
+      "ちが-う",
+      "ちが-える"
+    ],
+    "bushu": "辵",
+    "bushuRadical": "⾡",
+    "bushuName": "しんにょう",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "違反",
+        "r": "イ"
+      },
+      {
+        "w": "違法",
+        "r": "イ"
+      },
+      {
+        "w": "相違",
+        "r": "イ"
+      },
+      {
+        "w": "違う",
+        "r": "ちがう"
+      },
+      {
+        "w": "違い",
+        "r": "ちがう"
+      },
+      {
+        "w": "間違う",
+        "r": "ちがう"
+      },
+      {
+        "w": "違える",
+        "r": "ちがえる"
+      },
+      {
+        "w": "見違える",
+        "r": "ちがえる"
+      },
+      {
+        "w": "間違える",
+        "r": "ちがえる"
+      }
+    ],
+    "step": 36
+  },
+  {
+    "char": "維",
+    "on": [
+      "イ"
+    ],
+    "kun": [],
+    "bushu": "糸",
+    "bushuRadical": "⽷",
+    "bushuName": "いと",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 14,
+    "words": [
+      {
+        "w": "維持",
+        "r": "イ"
+      },
+      {
+        "w": "維新",
+        "r": "イ"
+      },
+      {
+        "w": "繊維",
+        "r": "イ"
+      }
+    ],
+    "step": 30
+  },
+  {
+    "char": "緯",
+    "on": [
+      "イ"
+    ],
+    "kun": [],
+    "bushu": "糸",
+    "bushuRadical": "⽷",
+    "bushuName": "いと",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 16,
+    "words": [
+      {
+        "w": "緯度",
+        "r": "イ"
+      },
+      {
+        "w": "北緯",
+        "r": "イ"
+      },
+      {
+        "w": "経緯",
+        "r": "イ"
+      }
+    ],
+    "step": 30
+  },
+  {
+    "char": "壱",
+    "on": [
+      "イチ"
+    ],
+    "kun": [],
+    "bushu": "士",
+    "bushuRadical": "⼠",
+    "bushuName": "さむらい",
+    "bushuStrokes": 3,
+    "bushuConfidence": "check",
+    "strokes": 7,
+    "words": [
+      {
+        "w": "壱万円",
+        "r": "イチ"
+      }
+    ],
+    "step": 9
+  },
+  {
+    "char": "芋",
+    "on": [],
+    "kun": [
+      "いも"
+    ],
+    "bushu": "艸",
+    "bushuRadical": "⾋",
+    "bushuName": "くさ",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 6,
+    "words": [
+      {
+        "w": "芋",
+        "r": "いも"
+      },
+      {
+        "w": "里芋",
+        "r": "いも"
+      },
+      {
+        "w": "焼き芋",
+        "r": "いも"
+      }
+    ],
+    "step": 35
+  },
+  {
+    "char": "陰",
+    "on": [
+      "イン"
+    ],
+    "kun": [
+      "かげ",
+      "かげ-る"
+    ],
+    "bushu": "阜",
+    "bushuRadical": "⾩",
+    "bushuName": "おか",
+    "bushuStrokes": 8,
+    "bushuConfidence": "high",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "陰気",
+        "r": "イン"
+      },
+      {
+        "w": "陰性",
+        "r": "イン"
+      },
+      {
+        "w": "光陰",
+        "r": "イン"
+      },
+      {
+        "w": "陰",
+        "r": "かげ"
+      },
+      {
+        "w": "日陰",
+        "r": "かげ"
+      },
+      {
+        "w": "陰る",
+        "r": "かげる"
+      },
+      {
+        "w": "陰り",
+        "r": "かげる"
+      }
+    ],
+    "step": 29
+  },
+  {
+    "char": "隠",
+    "on": [
+      "イン"
+    ],
+    "kun": [
+      "かく-す",
+      "かく-れる"
+    ],
+    "bushu": "阜",
+    "bushuRadical": "⾩",
+    "bushuName": "おか",
+    "bushuStrokes": 8,
+    "bushuConfidence": "high",
+    "strokes": 14,
+    "words": [
+      {
+        "w": "隠居",
+        "r": "イン"
+      },
+      {
+        "w": "隠忍",
+        "r": "イン"
+      },
+      {
+        "w": "隠語",
+        "r": "イン"
+      },
+      {
+        "w": "隠す",
+        "r": "かくす"
+      },
+      {
+        "w": "隠れる",
+        "r": "かくれる"
+      },
+      {
+        "w": "雲隠れ",
+        "r": "かくれる"
+      }
+    ],
+    "step": 29
+  },
+  {
+    "char": "影",
+    "on": [
+      "エイ"
+    ],
+    "kun": [
+      "かげ"
+    ],
+    "bushu": "彡",
+    "bushuRadical": "⼺",
+    "bushuName": "さんづくり",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "影響",
+        "r": "エイ"
+      },
+      {
+        "w": "陰影",
+        "r": "エイ"
+      },
+      {
+        "w": "撮影",
+        "r": "エイ"
+      },
+      {
+        "w": "影",
+        "r": "かげ"
+      },
+      {
+        "w": "影絵",
+        "r": "かげ"
+      },
+      {
+        "w": "人影",
+        "r": "かげ"
+      }
+    ],
+    "step": 6
+  },
+  {
+    "char": "鋭",
+    "on": [
+      "エイ"
+    ],
+    "kun": [
+      "するど-い"
+    ],
+    "bushu": "金",
+    "bushuRadical": "⾦",
+    "bushuName": "かね",
+    "bushuStrokes": 8,
+    "bushuConfidence": "high",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "鋭利",
+        "r": "エイ"
+      },
+      {
+        "w": "鋭敏",
+        "r": "エイ"
+      },
+      {
+        "w": "精鋭",
+        "r": "エイ"
+      },
+      {
+        "w": "鋭い",
+        "r": "するどい"
+      },
+      {
+        "w": "鋭さ",
+        "r": "するどい"
+      }
+    ],
+    "step": 27
+  },
+  {
+    "char": "越",
+    "on": [
+      "エツ"
+    ],
+    "kun": [
+      "こ-す",
+      "こ-える"
+    ],
+    "bushu": "走",
+    "bushuRadical": "⾛",
+    "bushuName": "はしる",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "越境",
+        "r": "エツ"
+      },
+      {
+        "w": "超越",
+        "r": "エツ"
+      },
+      {
+        "w": "優越",
+        "r": "エツ"
+      },
+      {
+        "w": "越す",
+        "r": "こす"
+      },
+      {
+        "w": "年越し",
+        "r": "こす"
+      },
+      {
+        "w": "越える",
+        "r": "こえる"
+      },
+      {
+        "w": "山越え",
+        "r": "こえる"
+      }
+    ],
+    "step": 37
+  },
+  {
+    "char": "援",
+    "on": [
+      "エン"
+    ],
+    "kun": [],
+    "bushu": "手",
+    "bushuRadical": "⼿",
+    "bushuName": "て",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "援助",
+        "r": "エン"
+      },
+      {
+        "w": "応援",
+        "r": "エン"
+      },
+      {
+        "w": "声援",
+        "r": "エン"
+      }
+    ],
+    "step": 18
+  },
+  {
+    "char": "煙",
+    "on": [
+      "エン"
+    ],
+    "kun": [
+      "けむ-る",
+      "けむり",
+      "けむ-い"
+    ],
+    "bushu": "火",
+    "bushuRadical": "⽕",
+    "bushuName": "ひ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "煙突",
+        "r": "エン"
+      },
+      {
+        "w": "煙霧",
+        "r": "エン"
+      },
+      {
+        "w": "喫煙",
+        "r": "エン"
+      },
+      {
+        "w": "煙る",
+        "r": "けむる"
+      },
+      {
+        "w": "煙",
+        "r": "けむり"
+      },
+      {
+        "w": "煙い",
+        "r": "けむい"
+      },
+      {
+        "w": "煙たい",
+        "r": "けむい"
+      },
+      {
+        "w": "煙たがる",
+        "r": "けむい"
+      }
+    ],
+    "step": 10
+  },
+  {
+    "char": "鉛",
+    "on": [
+      "エン"
+    ],
+    "kun": [
+      "なまり"
+    ],
+    "bushu": "金",
+    "bushuRadical": "⾦",
+    "bushuName": "かね",
+    "bushuStrokes": 8,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "鉛筆",
+        "r": "エン"
+      },
+      {
+        "w": "亜鉛",
+        "r": "エン"
+      },
+      {
+        "w": "黒鉛",
+        "r": "エン"
+      },
+      {
+        "w": "鉛",
+        "r": "なまり"
+      },
+      {
+        "w": "鉛色",
+        "r": "なまり"
+      }
+    ],
+    "step": 27
+  },
+  {
+    "char": "縁",
+    "on": [
+      "エン"
+    ],
+    "kun": [
+      "ふち"
+    ],
+    "bushu": "糸",
+    "bushuRadical": "⽷",
+    "bushuName": "いと",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "縁故",
+        "r": "エン"
+      },
+      {
+        "w": "縁日",
+        "r": "エン"
+      },
+      {
+        "w": "血縁",
+        "r": "エン"
+      },
+      {
+        "w": "縁",
+        "r": "ふち"
+      },
+      {
+        "w": "縁取り",
+        "r": "ふち"
+      },
+      {
+        "w": "額縁",
+        "r": "ふち"
+      }
+    ],
+    "step": 30
+  },
+  {
+    "char": "汚",
+    "on": [
+      "オ"
+    ],
+    "kun": [
+      "けが-す",
+      "けが-れる",
+      "けが-らわしい",
+      "よご-す",
+      "よご-れる",
+      "きたな-い"
+    ],
+    "bushu": "水",
+    "bushuRadical": "⽔",
+    "bushuName": "みず",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 6,
+    "words": [
+      {
+        "w": "汚点",
+        "r": "オ"
+      },
+      {
+        "w": "汚物",
+        "r": "オ"
+      },
+      {
+        "w": "汚名",
+        "r": "オ"
+      },
+      {
+        "w": "汚す",
+        "r": "けがす"
+      },
+      {
+        "w": "汚れる",
+        "r": "けがれる"
+      },
+      {
+        "w": "汚れ",
+        "r": "けがれる"
+      },
+      {
+        "w": "汚らわしい",
+        "r": "けがらわしい"
+      },
+      {
+        "w": "汚す",
+        "r": "よごす"
+      },
+      {
+        "w": "口汚し",
+        "r": "よごす"
+      },
+      {
+        "w": "汚れる",
+        "r": "よごれる"
+      },
+      {
+        "w": "汚れ",
+        "r": "よごれる"
+      },
+      {
+        "w": "汚れ物",
+        "r": "よごれる"
+      },
+      {
+        "w": "汚い",
+        "r": "きたない"
+      },
+      {
+        "w": "汚らしい",
+        "r": "きたない"
+      }
+    ],
+    "step": 24
+  },
+  {
+    "char": "押",
+    "on": [
+      "オウ"
+    ],
+    "kun": [
+      "お-す",
+      "お-さえる"
+    ],
+    "bushu": "手",
+    "bushuRadical": "⼿",
+    "bushuName": "て",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "押収",
+        "r": "オウ"
+      },
+      {
+        "w": "押印",
+        "r": "オウ"
+      },
+      {
+        "w": "押韻",
+        "r": "オウ"
+      },
+      {
+        "w": "押す",
+        "r": "おす"
+      },
+      {
+        "w": "押し",
+        "r": "おす"
+      },
+      {
+        "w": "押さえる",
+        "r": "おさえる"
+      },
+      {
+        "w": "押さえ",
+        "r": "おさえる"
+      }
+    ],
+    "step": 18
+  },
+  {
+    "char": "奥",
+    "on": [
+      "オウ"
+    ],
+    "kun": [
+      "おく"
+    ],
+    "bushu": "大",
+    "bushuRadical": "⼤",
+    "bushuName": "だい",
+    "bushuStrokes": 3,
+    "bushuConfidence": "check",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "奥義",
+        "r": "オウ"
+      },
+      {
+        "w": "深奥",
+        "r": "オウ"
+      },
+      {
+        "w": "奥",
+        "r": "おく"
+      },
+      {
+        "w": "奥底",
+        "r": "おく"
+      },
+      {
+        "w": "奥さん",
+        "r": "おく"
+      }
+    ],
+    "step": 11
+  },
+  {
+    "char": "憶",
+    "on": [
+      "オク"
+    ],
+    "kun": [],
+    "bushu": "心",
+    "bushuRadical": "⼼",
+    "bushuName": "こころ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 16,
+    "words": [
+      {
+        "w": "記憶",
+        "r": "オク"
+      },
+      {
+        "w": "追憶",
+        "r": "オク"
+      }
+    ],
+    "step": 15
+  },
+  {
+    "char": "菓",
+    "on": [
+      "カ"
+    ],
+    "kun": [],
+    "bushu": "艸",
+    "bushuRadical": "⾋",
+    "bushuName": "くさ",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "菓子",
+        "r": "カ"
+      },
+      {
+        "w": "製菓",
+        "r": "カ"
+      },
+      {
+        "w": "茶菓",
+        "r": "カ"
+      }
+    ],
+    "step": 35
+  },
+  {
+    "char": "暇",
+    "on": [
+      "カ"
+    ],
+    "kun": [
+      "ひま"
+    ],
+    "bushu": "日",
+    "bushuRadical": "⽇",
+    "bushuName": "ひ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "余暇",
+        "r": "カ"
+      },
+      {
+        "w": "休暇",
+        "r": "カ"
+      },
+      {
+        "w": "寸暇",
+        "r": "カ"
+      },
+      {
+        "w": "暇",
+        "r": "ひま"
+      },
+      {
+        "w": "暇な時",
+        "r": "ひま"
+      }
+    ],
+    "step": 2
+  },
+  {
+    "char": "箇",
+    "on": [
+      "カ"
+    ],
+    "kun": [],
+    "bushu": "竹",
+    "bushuRadical": "⽵",
+    "bushuName": "たけ",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 14,
+    "words": [
+      {
+        "w": "箇条",
+        "r": "カ"
+      },
+      {
+        "w": "箇所",
+        "r": "カ"
+      }
+    ],
+    "step": 33
+  },
+  {
+    "char": "雅",
+    "on": [
+      "ガ"
+    ],
+    "kun": [],
+    "bushu": "隹",
+    "bushuRadical": "⾫",
+    "bushuName": "ふるとり",
+    "bushuStrokes": 8,
+    "bushuConfidence": "check",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "雅趣",
+        "r": "ガ"
+      },
+      {
+        "w": "優雅",
+        "r": "ガ"
+      },
+      {
+        "w": "風雅",
+        "r": "ガ"
+      }
+    ],
+    "step": 5
+  },
+  {
+    "char": "介",
+    "on": [
+      "カイ"
+    ],
+    "kun": [],
+    "bushu": "人",
+    "bushuRadical": "⼈",
+    "bushuName": "ひと",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 4,
+    "words": [
+      {
+        "w": "介入",
+        "r": "カイ"
+      },
+      {
+        "w": "紹介",
+        "r": "カイ"
+      },
+      {
+        "w": "介する",
+        "r": "カイ"
+      }
+    ],
+    "step": 3
+  },
+  {
+    "char": "戒",
+    "on": [
+      "カイ"
+    ],
+    "kun": [
+      "いまし-める"
+    ],
+    "bushu": "戈",
+    "bushuRadical": "⼽",
+    "bushuName": "ほこ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 7,
+    "words": [
+      {
+        "w": "戒心",
+        "r": "カイ"
+      },
+      {
+        "w": "戒律",
+        "r": "カイ"
+      },
+      {
+        "w": "警戒",
+        "r": "カイ"
+      },
+      {
+        "w": "戒める",
+        "r": "いましめる"
+      },
+      {
+        "w": "戒め",
+        "r": "いましめる"
+      }
+    ],
+    "step": 17
+  },
+  {
+    "char": "皆",
+    "on": [
+      "カイ"
+    ],
+    "kun": [
+      "みな"
+    ],
+    "bushu": "白",
+    "bushuRadical": "⽩",
+    "bushuName": "しろ",
+    "bushuStrokes": 5,
+    "bushuConfidence": "check",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "皆無",
+        "r": "カイ"
+      },
+      {
+        "w": "皆勤",
+        "r": "カイ"
+      },
+      {
+        "w": "皆出席",
+        "r": "カイ"
+      },
+      {
+        "w": "皆",
+        "r": "みな"
+      },
+      {
+        "w": "皆さん",
+        "r": "みな"
+      }
+    ],
+    "step": 23
+  },
+  {
+    "char": "壊",
+    "on": [
+      "カイ"
+    ],
+    "kun": [
+      "こわ-す",
+      "こわ-れる"
+    ],
+    "bushu": "土",
+    "bushuRadical": "⼟",
+    "bushuName": "つち",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 16,
+    "words": [
+      {
+        "w": "壊滅",
+        "r": "カイ"
+      },
+      {
+        "w": "破壊",
+        "r": "カイ"
+      },
+      {
+        "w": "決壊",
+        "r": "カイ"
+      },
+      {
+        "w": "壊す",
+        "r": "こわす"
+      },
+      {
+        "w": "壊れる",
+        "r": "こわれる"
+      }
+    ],
+    "step": 1
+  },
+  {
+    "char": "較",
+    "on": [
+      "カク"
+    ],
+    "kun": [],
+    "bushu": "車",
+    "bushuRadical": "⾞",
+    "bushuName": "くるま",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "比較",
+        "r": "カク"
+      }
+    ],
+    "step": 21
+  },
+  {
+    "char": "獲",
+    "on": [
+      "カク"
+    ],
+    "kun": [
+      "え-る"
+    ],
+    "bushu": "犬",
+    "bushuRadical": "⽝",
+    "bushuName": "いぬ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 16,
+    "words": [
+      {
+        "w": "獲得",
+        "r": "カク"
+      },
+      {
+        "w": "捕獲",
+        "r": "カク"
+      },
+      {
+        "w": "漁獲高",
+        "r": "カク"
+      },
+      {
+        "w": "獲る",
+        "r": "える"
+      },
+      {
+        "w": "獲物",
+        "r": "える"
+      }
+    ],
+    "step": 11
+  },
+  {
+    "char": "刈",
+    "on": [],
+    "kun": [
+      "か-る"
+    ],
+    "bushu": "刀",
+    "bushuRadical": "⼑",
+    "bushuName": "かたな",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 4,
+    "words": [
+      {
+        "w": "刈る",
+        "r": "かる"
+      },
+      {
+        "w": "刈り入れ",
+        "r": "かる"
+      }
+    ],
+    "step": 7
+  },
+  {
+    "char": "甘",
+    "on": [
+      "カン"
+    ],
+    "kun": [
+      "あま-い",
+      "あま-える",
+      "あま-やかす"
+    ],
+    "bushu": "甘",
+    "bushuRadical": "⽢",
+    "bushuName": "かん",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 5,
+    "words": [
+      {
+        "w": "甘言",
+        "r": "カン"
+      },
+      {
+        "w": "甘受",
+        "r": "カン"
+      },
+      {
+        "w": "甘味料",
+        "r": "カン"
+      },
+      {
+        "w": "甘い",
+        "r": "あまい"
+      },
+      {
+        "w": "甘み",
+        "r": "あまい"
+      },
+      {
+        "w": "甘える",
+        "r": "あまえる"
+      },
+      {
+        "w": "甘やかす",
+        "r": "あまやかす"
+      }
+    ],
+    "step": 23
+  },
+  {
+    "char": "汗",
+    "on": [
+      "カン"
+    ],
+    "kun": [
+      "あせ"
+    ],
+    "bushu": "水",
+    "bushuRadical": "⽔",
+    "bushuName": "みず",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 6,
+    "words": [
+      {
+        "w": "汗顔",
+        "r": "カン"
+      },
+      {
+        "w": "発汗",
+        "r": "カン"
+      },
+      {
+        "w": "汗",
+        "r": "あせ"
+      },
+      {
+        "w": "汗ばむ",
+        "r": "あせ"
+      }
+    ],
+    "step": 24
+  },
+  {
+    "char": "乾",
+    "on": [
+      "カン"
+    ],
+    "kun": [
+      "かわ-く",
+      "かわ-かす"
+    ],
+    "bushu": "乙",
+    "bushuRadical": "⼄",
+    "bushuName": "おつ",
+    "bushuStrokes": 1,
+    "bushuConfidence": "check",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "乾燥",
+        "r": "カン"
+      },
+      {
+        "w": "乾杯",
+        "r": "カン"
+      },
+      {
+        "w": "乾電池",
+        "r": "カン"
+      },
+      {
+        "w": "乾く",
+        "r": "かわく"
+      },
+      {
+        "w": "乾かす",
+        "r": "かわかす"
+      }
+    ],
+    "step": 16
+  },
+  {
+    "char": "勧",
+    "on": [
+      "カン"
+    ],
+    "kun": [
+      "すす-める"
+    ],
+    "bushu": "力",
+    "bushuRadical": "⼒",
+    "bushuName": "ちから",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "勧誘",
+        "r": "カン"
+      },
+      {
+        "w": "勧奨",
+        "r": "カン"
+      },
+      {
+        "w": "勧告",
+        "r": "カン"
+      },
+      {
+        "w": "勧める",
+        "r": "すすめる"
+      },
+      {
+        "w": "勧め",
+        "r": "すすめる"
+      }
+    ],
+    "step": 8
+  },
+  {
+    "char": "歓",
+    "on": [
+      "カン"
+    ],
+    "kun": [],
+    "bushu": "欠",
+    "bushuRadical": "⽋",
+    "bushuName": "あくび",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "歓迎",
+        "r": "カン"
+      },
+      {
+        "w": "歓声",
+        "r": "カン"
+      },
+      {
+        "w": "交歓",
+        "r": "カン"
+      }
+    ],
+    "step": 14
+  },
+  {
+    "char": "監",
+    "on": [
+      "カン"
+    ],
+    "kun": [],
+    "bushu": "皿",
+    "bushuRadical": "⽫",
+    "bushuName": "さら",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "監視",
+        "r": "カン"
+      },
+      {
+        "w": "監督",
+        "r": "カン"
+      },
+      {
+        "w": "総監",
+        "r": "カン"
+      }
+    ],
+    "step": 26
+  },
+  {
+    "char": "環",
+    "on": [
+      "カン"
+    ],
+    "kun": [],
+    "bushu": "玉",
+    "bushuRadical": "⽟",
+    "bushuName": "たま",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 17,
+    "words": [
+      {
+        "w": "環状",
+        "r": "カン"
+      },
+      {
+        "w": "環境",
+        "r": "カン"
+      },
+      {
+        "w": "循環",
+        "r": "カン"
+      }
+    ],
+    "step": 17
+  },
+  {
+    "char": "鑑",
+    "on": [
+      "カン"
+    ],
+    "kun": [
+      "かんが-みる"
+    ],
+    "bushu": "金",
+    "bushuRadical": "⾦",
+    "bushuName": "かね",
+    "bushuStrokes": 8,
+    "bushuConfidence": "high",
+    "strokes": 23,
+    "words": [
+      {
+        "w": "鑑賞",
+        "r": "カン"
+      },
+      {
+        "w": "鑑定",
+        "r": "カン"
+      },
+      {
+        "w": "年鑑",
+        "r": "カン"
+      },
+      {
+        "w": "鑑みる",
+        "r": "かんがみる"
+      }
+    ],
+    "step": 27
+  },
+  {
+    "char": "含",
+    "on": [
+      "ガン"
+    ],
+    "kun": [
+      "ふく-む",
+      "ふく-める"
+    ],
+    "bushu": "口",
+    "bushuRadical": "⼝",
+    "bushuName": "くち",
+    "bushuStrokes": 3,
+    "bushuConfidence": "check",
+    "strokes": 7,
+    "words": [
+      {
+        "w": "含有",
+        "r": "ガン"
+      },
+      {
+        "w": "含蓄",
+        "r": "ガン"
+      },
+      {
+        "w": "包含",
+        "r": "ガン"
+      },
+      {
+        "w": "含む",
+        "r": "ふくむ"
+      },
+      {
+        "w": "含み",
+        "r": "ふくむ"
+      },
+      {
+        "w": "含める",
+        "r": "ふくめる"
+      }
+    ],
+    "step": 39
+  },
+  {
+    "char": "奇",
+    "on": [
+      "キ"
+    ],
+    "kun": [],
+    "bushu": "大",
+    "bushuRadical": "⼤",
+    "bushuName": "だい",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "奇襲",
+        "r": "キ"
+      },
+      {
+        "w": "奇数",
+        "r": "キ"
+      },
+      {
+        "w": "珍奇",
+        "r": "キ"
+      }
+    ],
+    "step": 11
+  },
+  {
+    "char": "祈",
+    "on": [
+      "キ"
+    ],
+    "kun": [
+      "いの-る"
+    ],
+    "bushu": "示",
+    "bushuRadical": "⽰",
+    "bushuName": "しめす",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "祈願",
+        "r": "キ"
+      },
+      {
+        "w": "祈念",
+        "r": "キ"
+      },
+      {
+        "w": "祈る",
+        "r": "いのる"
+      },
+      {
+        "w": "祈り",
+        "r": "いのる"
+      }
+    ],
+    "step": 28
+  },
+  {
+    "char": "鬼",
+    "on": [
+      "キ"
+    ],
+    "kun": [
+      "おに"
+    ],
+    "bushu": "鬼",
+    "bushuRadical": "⿁",
+    "bushuName": "おに",
+    "bushuStrokes": 10,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "鬼神",
+        "r": "キ"
+      },
+      {
+        "w": "鬼才",
+        "r": "キ"
+      },
+      {
+        "w": "餓鬼",
+        "r": "キ"
+      },
+      {
+        "w": "鬼",
+        "r": "おに"
+      },
+      {
+        "w": "鬼ごっこ",
+        "r": "おに"
+      },
+      {
+        "w": "赤鬼",
+        "r": "おに"
+      }
+    ],
+    "step": 38
+  },
+  {
+    "char": "幾",
+    "on": [
+      "キ"
+    ],
+    "kun": [
+      "いく"
+    ],
+    "bushu": "幺",
+    "bushuRadical": "⼳",
+    "bushuName": "よう",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "幾何学",
+        "r": "キ"
+      },
+      {
+        "w": "幾つ",
+        "r": "いく"
+      },
+      {
+        "w": "幾ら",
+        "r": "いく"
+      },
+      {
+        "w": "幾日",
+        "r": "いく"
+      }
+    ],
+    "step": 14
+  },
+  {
+    "char": "輝",
+    "on": [
+      "キ"
+    ],
+    "kun": [
+      "かがや-く"
+    ],
+    "bushu": "車",
+    "bushuRadical": "⾞",
+    "bushuName": "くるま",
+    "bushuStrokes": 7,
+    "bushuConfidence": "check",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "輝石",
+        "r": "キ"
+      },
+      {
+        "w": "光輝",
+        "r": "キ"
+      },
+      {
+        "w": "輝く",
+        "r": "かがやく"
+      },
+      {
+        "w": "輝き",
+        "r": "かがやく"
+      },
+      {
+        "w": "輝かしい",
+        "r": "かがやく"
+      }
+    ],
+    "step": 21
+  },
+  {
+    "char": "儀",
+    "on": [
+      "ギ"
+    ],
+    "kun": [],
+    "bushu": "人",
+    "bushuRadical": "⼈",
+    "bushuName": "ひと",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "儀式",
+        "r": "ギ"
+      },
+      {
+        "w": "威儀",
+        "r": "ギ"
+      },
+      {
+        "w": "地球儀",
+        "r": "ギ"
+      }
+    ],
+    "step": 3
+  },
+  {
+    "char": "戯",
+    "on": [
+      "ギ"
+    ],
+    "kun": [
+      "たわむ-れる"
+    ],
+    "bushu": "戈",
+    "bushuRadical": "⼽",
+    "bushuName": "ほこ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "check",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "戯曲",
+        "r": "ギ"
+      },
+      {
+        "w": "遊戯",
+        "r": "ギ"
+      },
+      {
+        "w": "児戯",
+        "r": "ギ"
+      },
+      {
+        "w": "戯れる",
+        "r": "たわむれる"
+      },
+      {
+        "w": "戯れ",
+        "r": "たわむれる"
+      }
+    ],
+    "step": 17
+  },
+  {
+    "char": "詰",
+    "on": [
+      "キツ"
+    ],
+    "kun": [
+      "つ-める",
+      "つ-まる",
+      "つ-む"
+    ],
+    "bushu": "言",
+    "bushuRadical": "⾔",
+    "bushuName": "げん",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "詰問",
+        "r": "キツ"
+      },
+      {
+        "w": "難詰",
+        "r": "キツ"
+      },
+      {
+        "w": "面詰",
+        "r": "キツ"
+      },
+      {
+        "w": "詰める",
+        "r": "つめる"
+      },
+      {
+        "w": "詰め物",
+        "r": "つめる"
+      },
+      {
+        "w": "詰まる",
+        "r": "つまる"
+      },
+      {
+        "w": "行き詰まる",
+        "r": "つまる"
+      },
+      {
+        "w": "詰む",
+        "r": "つむ"
+      },
+      {
+        "w": "詰み",
+        "r": "つむ"
+      }
+    ],
+    "step": 12
+  },
+  {
+    "char": "却",
+    "on": [
+      "キャク"
+    ],
+    "kun": [],
+    "bushu": "卩",
+    "bushuRadical": "⼙",
+    "bushuName": "わりふ",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 7,
+    "words": [
+      {
+        "w": "却下",
+        "r": "キャク"
+      },
+      {
+        "w": "退却",
+        "r": "キャク"
+      },
+      {
+        "w": "売却",
+        "r": "キャク"
+      }
+    ],
+    "step": 10
+  },
+  {
+    "char": "脚",
+    "on": [
+      "キャク",
+      "キャ"
+    ],
+    "kun": [
+      "あし"
+    ],
+    "bushu": "肉",
+    "bushuRadical": "⾁",
+    "bushuName": "にく",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "脚部",
+        "r": "キャク"
+      },
+      {
+        "w": "脚本",
+        "r": "キャク"
+      },
+      {
+        "w": "三脚",
+        "r": "キャク"
+      },
+      {
+        "w": "脚立",
+        "r": "キャ"
+      },
+      {
+        "w": "行脚",
+        "r": "キャ"
+      },
+      {
+        "w": "脚",
+        "r": "あし"
+      },
+      {
+        "w": "机の脚",
+        "r": "あし"
+      }
+    ],
+    "step": 32
+  },
+  {
+    "char": "及",
+    "on": [
+      "キュウ"
+    ],
+    "kun": [
+      "およ-ぶ",
+      "および",
+      "およ-ぼす"
+    ],
+    "bushu": "又",
+    "bushuRadical": "⼜",
+    "bushuName": "また",
+    "bushuStrokes": 2,
+    "bushuConfidence": "check",
+    "strokes": 3,
+    "words": [
+      {
+        "w": "及第",
+        "r": "キュウ"
+      },
+      {
+        "w": "追及",
+        "r": "キュウ"
+      },
+      {
+        "w": "普及",
+        "r": "キュウ"
+      },
+      {
+        "w": "及ぶ",
+        "r": "およぶ"
+      },
+      {
+        "w": "及び腰",
+        "r": "およぶ"
+      },
+      {
+        "w": "及び〔接〕",
+        "r": "および"
+      },
+      {
+        "w": "及ぼす",
+        "r": "およぼす"
+      }
+    ],
+    "step": 9
+  },
+  {
+    "char": "丘",
+    "on": [
+      "キュウ"
+    ],
+    "kun": [
+      "おか"
+    ],
+    "bushu": "一",
+    "bushuRadical": "⼀",
+    "bushuName": "いち",
+    "bushuStrokes": 1,
+    "bushuConfidence": "check",
+    "strokes": 5,
+    "words": [
+      {
+        "w": "丘陵",
+        "r": "キュウ"
+      },
+      {
+        "w": "砂丘",
+        "r": "キュウ"
+      },
+      {
+        "w": "丘",
+        "r": "おか"
+      }
+    ],
+    "step": 4
+  },
+  {
+    "char": "朽",
+    "on": [
+      "キュウ"
+    ],
+    "kun": [
+      "く-ちる"
+    ],
+    "bushu": "木",
+    "bushuRadical": "⽊",
+    "bushuName": "き",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 6,
+    "words": [
+      {
+        "w": "不朽",
+        "r": "キュウ"
+      },
+      {
+        "w": "老朽",
+        "r": "キュウ"
+      },
+      {
+        "w": "腐朽",
+        "r": "キュウ"
+      },
+      {
+        "w": "朽ちる",
+        "r": "くちる"
+      }
+    ],
+    "step": 22
+  },
+  {
+    "char": "巨",
+    "on": [
+      "キョ"
+    ],
+    "kun": [],
+    "bushu": "工",
+    "bushuRadical": "⼯",
+    "bushuName": "え",
+    "bushuStrokes": 3,
+    "bushuConfidence": "check",
+    "strokes": 5,
+    "words": [
+      {
+        "w": "巨大",
+        "r": "キョ"
+      },
+      {
+        "w": "巨匠",
+        "r": "キョ"
+      },
+      {
+        "w": "巨万",
+        "r": "キョ"
+      }
+    ],
+    "step": 9
+  },
+  {
+    "char": "拠",
+    "on": [
+      "キョ",
+      "コ"
+    ],
+    "kun": [],
+    "bushu": "手",
+    "bushuRadical": "⼿",
+    "bushuName": "て",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "拠点",
+        "r": "キョ"
+      },
+      {
+        "w": "占拠",
+        "r": "キョ"
+      },
+      {
+        "w": "根拠",
+        "r": "キョ"
+      },
+      {
+        "w": "証拠",
+        "r": "コ"
+      }
+    ],
+    "step": 18
+  },
+  {
+    "char": "距",
+    "on": [
+      "キョ"
+    ],
+    "kun": [],
+    "bushu": "足",
+    "bushuRadical": "⾜",
+    "bushuName": "あし",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "距離",
+        "r": "キョ"
+      }
+    ],
+    "step": 13
+  },
+  {
+    "char": "御",
+    "on": [
+      "ギョ",
+      "ゴ"
+    ],
+    "kun": [
+      "おん"
+    ],
+    "bushu": "彳",
+    "bushuRadical": "⼻",
+    "bushuName": "ぎょうにんべん",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "御者",
+        "r": "ギョ"
+      },
+      {
+        "w": "制御",
+        "r": "ギョ"
+      },
+      {
+        "w": "御飯",
+        "r": "ゴ"
+      },
+      {
+        "w": "御用",
+        "r": "ゴ"
+      },
+      {
+        "w": "御殿",
+        "r": "ゴ"
+      },
+      {
+        "w": "御中",
+        "r": "おん"
+      },
+      {
+        "w": "御礼",
+        "r": "おん"
+      }
+    ],
+    "step": 20
+  },
+  {
+    "char": "凶",
+    "on": [
+      "キョウ"
+    ],
+    "kun": [],
+    "bushu": "凵",
+    "bushuRadical": "⼐",
+    "bushuName": "うけばこ",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 4,
+    "words": [
+      {
+        "w": "凶悪",
+        "r": "キョウ"
+      },
+      {
+        "w": "凶作",
+        "r": "キョウ"
+      },
+      {
+        "w": "吉凶",
+        "r": "キョウ"
+      }
+    ],
+    "step": 37
+  },
+  {
+    "char": "叫",
+    "on": [
+      "キョウ"
+    ],
+    "kun": [
+      "さけ-ぶ"
+    ],
+    "bushu": "口",
+    "bushuRadical": "⼝",
+    "bushuName": "くち",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 6,
+    "words": [
+      {
+        "w": "叫喚",
+        "r": "キョウ"
+      },
+      {
+        "w": "絶叫",
+        "r": "キョウ"
+      },
+      {
+        "w": "叫ぶ",
+        "r": "さけぶ"
+      },
+      {
+        "w": "叫び",
+        "r": "さけぶ"
+      }
+    ],
+    "step": 39
+  },
+  {
+    "char": "狂",
+    "on": [
+      "キョウ"
+    ],
+    "kun": [
+      "くる-う",
+      "くる-おしい"
+    ],
+    "bushu": "犬",
+    "bushuRadical": "⽝",
+    "bushuName": "いぬ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 7,
+    "words": [
+      {
+        "w": "狂気",
+        "r": "キョウ"
+      },
+      {
+        "w": "狂言",
+        "r": "キョウ"
+      },
+      {
+        "w": "熱狂",
+        "r": "キョウ"
+      },
+      {
+        "w": "狂う",
+        "r": "くるう"
+      },
+      {
+        "w": "狂おしい",
+        "r": "くるおしい"
+      }
+    ],
+    "step": 11
+  },
+  {
+    "char": "況",
+    "on": [
+      "キョウ"
+    ],
+    "kun": [],
+    "bushu": "水",
+    "bushuRadical": "⽔",
+    "bushuName": "みず",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "状況",
+        "r": "キョウ"
+      },
+      {
+        "w": "実況",
+        "r": "キョウ"
+      },
+      {
+        "w": "概況",
+        "r": "キョウ"
+      }
+    ],
+    "step": 24
+  },
+  {
+    "char": "狭",
+    "on": [
+      "キョウ"
+    ],
+    "kun": [
+      "せま-い",
+      "せば-める",
+      "せば-まる"
+    ],
+    "bushu": "犬",
+    "bushuRadical": "⽝",
+    "bushuName": "いぬ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "狭量",
+        "r": "キョウ"
+      },
+      {
+        "w": "広狭",
+        "r": "キョウ"
+      },
+      {
+        "w": "偏狭",
+        "r": "キョウ"
+      },
+      {
+        "w": "狭い",
+        "r": "せまい"
+      },
+      {
+        "w": "狭苦しい",
+        "r": "せまい"
+      },
+      {
+        "w": "狭める",
+        "r": "せばめる"
+      },
+      {
+        "w": "狭まる",
+        "r": "せばまる"
+      }
+    ],
+    "step": 11
+  },
+  {
+    "char": "恐",
+    "on": [
+      "キョウ"
+    ],
+    "kun": [
+      "おそ-れる",
+      "おそ-ろしい"
+    ],
+    "bushu": "心",
+    "bushuRadical": "⼼",
+    "bushuName": "こころ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "恐怖",
+        "r": "キョウ"
+      },
+      {
+        "w": "恐縮",
+        "r": "キョウ"
+      },
+      {
+        "w": "恐慌",
+        "r": "キョウ"
+      },
+      {
+        "w": "恐れる",
+        "r": "おそれる"
+      },
+      {
+        "w": "恐れ",
+        "r": "おそれる"
+      },
+      {
+        "w": "恐らく",
+        "r": "おそれる"
+      },
+      {
+        "w": "恐ろしい",
+        "r": "おそろしい"
+      }
+    ],
+    "step": 15
+  },
+  {
+    "char": "響",
+    "on": [
+      "キョウ"
+    ],
+    "kun": [
+      "ひび-く"
+    ],
+    "bushu": "音",
+    "bushuRadical": "⾳",
+    "bushuName": "おと",
+    "bushuStrokes": 9,
+    "bushuConfidence": "high",
+    "strokes": 20,
+    "words": [
+      {
+        "w": "音響",
+        "r": "キョウ"
+      },
+      {
+        "w": "影響",
+        "r": "キョウ"
+      },
+      {
+        "w": "交響楽",
+        "r": "キョウ"
+      },
+      {
+        "w": "響く",
+        "r": "ひびく"
+      },
+      {
+        "w": "響き",
+        "r": "ひびく"
+      }
+    ],
+    "step": 34
+  },
+  {
+    "char": "驚",
+    "on": [
+      "キョウ"
+    ],
+    "kun": [
+      "おどろ-く",
+      "おどろ-かす"
+    ],
+    "bushu": "馬",
+    "bushuRadical": "⾺",
+    "bushuName": "うま",
+    "bushuStrokes": 10,
+    "bushuConfidence": "high",
+    "strokes": 22,
+    "words": [
+      {
+        "w": "驚異",
+        "r": "キョウ"
+      },
+      {
+        "w": "驚嘆",
+        "r": "キョウ"
+      },
+      {
+        "w": "驚く",
+        "r": "おどろく"
+      },
+      {
+        "w": "驚き",
+        "r": "おどろく"
+      },
+      {
+        "w": "驚かす",
+        "r": "おどろかす"
+      }
+    ],
+    "step": 6
+  },
+  {
+    "char": "仰",
+    "on": [
+      "ギョウ",
+      "コウ"
+    ],
+    "kun": [
+      "あお-ぐ",
+      "おお-せ"
+    ],
+    "bushu": "人",
+    "bushuRadical": "⼈",
+    "bushuName": "ひと",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 6,
+    "words": [
+      {
+        "w": "仰視",
+        "r": "ギョウ"
+      },
+      {
+        "w": "仰天",
+        "r": "ギョウ"
+      },
+      {
+        "w": "仰角",
+        "r": "ギョウ"
+      },
+      {
+        "w": "信仰",
+        "r": "コウ"
+      },
+      {
+        "w": "仰ぐ",
+        "r": "あおぐ"
+      },
+      {
+        "w": "仰せ",
+        "r": "おおせ"
+      }
+    ],
+    "step": 3
+  },
+  {
+    "char": "駆",
+    "on": [
+      "ク"
+    ],
+    "kun": [
+      "か-ける",
+      "か-る"
+    ],
+    "bushu": "馬",
+    "bushuRadical": "⾺",
+    "bushuName": "うま",
+    "bushuStrokes": 10,
+    "bushuConfidence": "high",
+    "strokes": 14,
+    "words": [
+      {
+        "w": "駆使",
+        "r": "ク"
+      },
+      {
+        "w": "駆逐",
+        "r": "ク"
+      },
+      {
+        "w": "先駆",
+        "r": "ク"
+      },
+      {
+        "w": "駆ける",
+        "r": "かける"
+      },
+      {
+        "w": "抜け駆け",
+        "r": "かける"
+      },
+      {
+        "w": "駆る",
+        "r": "かる"
+      },
+      {
+        "w": "駆り立てる",
+        "r": "かる"
+      }
+    ],
+    "step": 6
+  },
+  {
+    "char": "屈",
+    "on": [
+      "クツ"
+    ],
+    "kun": [],
+    "bushu": "尸",
+    "bushuRadical": "⼫",
+    "bushuName": "かばね",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "屈辱",
+        "r": "クツ"
+      },
+      {
+        "w": "屈伸",
+        "r": "クツ"
+      },
+      {
+        "w": "不屈",
+        "r": "クツ"
+      },
+      {
+        "w": "理屈",
+        "r": "クツ"
+      }
+    ],
+    "step": 7
+  },
+  {
+    "char": "掘",
+    "on": [
+      "クツ"
+    ],
+    "kun": [
+      "ほ-る"
+    ],
+    "bushu": "手",
+    "bushuRadical": "⼿",
+    "bushuName": "て",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "掘削",
+        "r": "クツ"
+      },
+      {
+        "w": "発掘",
+        "r": "クツ"
+      },
+      {
+        "w": "採掘",
+        "r": "クツ"
+      },
+      {
+        "w": "掘る",
+        "r": "ほる"
+      }
+    ],
+    "step": 18
+  },
+  {
+    "char": "繰",
+    "on": [],
+    "kun": [
+      "く-る"
+    ],
+    "bushu": "糸",
+    "bushuRadical": "⽷",
+    "bushuName": "いと",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 19,
+    "words": [
+      {
+        "w": "繰る",
+        "r": "くる"
+      },
+      {
+        "w": "繰り返す",
+        "r": "くる"
+      }
+    ],
+    "step": 30
+  },
+  {
+    "char": "恵",
+    "on": [
+      "ケイ",
+      "エ"
+    ],
+    "kun": [
+      "めぐ-む"
+    ],
+    "bushu": "心",
+    "bushuRadical": "⼼",
+    "bushuName": "こころ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "恵贈",
+        "r": "ケイ"
+      },
+      {
+        "w": "恵与",
+        "r": "ケイ"
+      },
+      {
+        "w": "恩恵",
+        "r": "ケイ"
+      },
+      {
+        "w": "恵方参り",
+        "r": "エ"
+      },
+      {
+        "w": "知恵",
+        "r": "エ"
+      },
+      {
+        "w": "恵む",
+        "r": "めぐむ"
+      },
+      {
+        "w": "恵み",
+        "r": "めぐむ"
+      }
+    ],
+    "step": 15
+  },
+  {
+    "char": "傾",
+    "on": [
+      "ケイ"
+    ],
+    "kun": [
+      "かたむ-く",
+      "かたむ-ける"
+    ],
+    "bushu": "人",
+    "bushuRadical": "⼈",
+    "bushuName": "ひと",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "傾斜",
+        "r": "ケイ"
+      },
+      {
+        "w": "傾倒",
+        "r": "ケイ"
+      },
+      {
+        "w": "傾向",
+        "r": "ケイ"
+      },
+      {
+        "w": "傾く",
+        "r": "かたむく"
+      },
+      {
+        "w": "傾き",
+        "r": "かたむく"
+      },
+      {
+        "w": "傾ける",
+        "r": "かたむける"
+      }
+    ],
+    "step": 3
+  },
+  {
+    "char": "継",
+    "on": [
+      "ケイ"
+    ],
+    "kun": [
+      "つ-ぐ"
+    ],
+    "bushu": "糸",
+    "bushuRadical": "⽷",
+    "bushuName": "いと",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "継続",
+        "r": "ケイ"
+      },
+      {
+        "w": "継承",
+        "r": "ケイ"
+      },
+      {
+        "w": "中継",
+        "r": "ケイ"
+      },
+      {
+        "w": "継ぐ",
+        "r": "つぐ"
+      },
+      {
+        "w": "継ぎ",
+        "r": "つぐ"
+      }
+    ],
+    "step": 30
+  },
+  {
+    "char": "迎",
+    "on": [
+      "ゲイ"
+    ],
+    "kun": [
+      "むか-える"
+    ],
+    "bushu": "辵",
+    "bushuRadical": "⾡",
+    "bushuName": "しんにょう",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 7,
+    "words": [
+      {
+        "w": "迎合",
+        "r": "ゲイ"
+      },
+      {
+        "w": "歓迎",
+        "r": "ゲイ"
+      },
+      {
+        "w": "送迎",
+        "r": "ゲイ"
+      },
+      {
+        "w": "迎える",
+        "r": "むかえる"
+      },
+      {
+        "w": "出迎え",
+        "r": "むかえる"
+      }
+    ],
+    "step": 36
+  },
+  {
+    "char": "撃",
+    "on": [
+      "ゲキ"
+    ],
+    "kun": [
+      "う-つ"
+    ],
+    "bushu": "手",
+    "bushuRadical": "⼿",
+    "bushuName": "て",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "撃退",
+        "r": "ゲキ"
+      },
+      {
+        "w": "攻撃",
+        "r": "ゲキ"
+      },
+      {
+        "w": "打撃",
+        "r": "ゲキ"
+      },
+      {
+        "w": "撃つ",
+        "r": "うつ"
+      },
+      {
+        "w": "早撃ち",
+        "r": "うつ"
+      }
+    ],
+    "step": 18
+  },
+  {
+    "char": "肩",
+    "on": [
+      "ケン"
+    ],
+    "kun": [
+      "かた"
+    ],
+    "bushu": "肉",
+    "bushuRadical": "⾁",
+    "bushuName": "にく",
+    "bushuStrokes": 6,
+    "bushuConfidence": "check",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "肩章",
+        "r": "ケン"
+      },
+      {
+        "w": "双肩",
+        "r": "ケン"
+      },
+      {
+        "w": "比肩",
+        "r": "ケン"
+      },
+      {
+        "w": "肩",
+        "r": "かた"
+      }
+    ],
+    "step": 32
+  },
+  {
+    "char": "兼",
+    "on": [
+      "ケン"
+    ],
+    "kun": [
+      "か-ねる"
+    ],
+    "bushu": "八",
+    "bushuRadical": "⼋",
+    "bushuName": "はち",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "兼用",
+        "r": "ケン"
+      },
+      {
+        "w": "兼任",
+        "r": "ケン"
+      },
+      {
+        "w": "兼職",
+        "r": "ケン"
+      },
+      {
+        "w": "兼ねる",
+        "r": "かねる"
+      }
+    ],
+    "step": 5
+  },
+  {
+    "char": "剣",
+    "on": [
+      "ケン"
+    ],
+    "kun": [
+      "つるぎ"
+    ],
+    "bushu": "刀",
+    "bushuRadical": "⼑",
+    "bushuName": "かたな",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "剣道",
+        "r": "ケン"
+      },
+      {
+        "w": "剣舞",
+        "r": "ケン"
+      },
+      {
+        "w": "刀剣",
+        "r": "ケン"
+      },
+      {
+        "w": "剣",
+        "r": "つるぎ"
+      }
+    ],
+    "step": 7
+  },
+  {
+    "char": "軒",
+    "on": [
+      "ケン"
+    ],
+    "kun": [
+      "のき"
+    ],
+    "bushu": "車",
+    "bushuRadical": "⾞",
+    "bushuName": "くるま",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "軒数",
+        "r": "ケン"
+      },
+      {
+        "w": "一軒",
+        "r": "ケン"
+      },
+      {
+        "w": "軒",
+        "r": "のき"
+      },
+      {
+        "w": "軒先",
+        "r": "のき"
+      }
+    ],
+    "step": 21
+  },
+  {
+    "char": "圏",
+    "on": [
+      "ケン"
+    ],
+    "kun": [],
+    "bushu": "囗",
+    "bushuRadical": "⼞",
+    "bushuName": "くにがまえ",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "圏内",
+        "r": "ケン"
+      },
+      {
+        "w": "圏外",
+        "r": "ケン"
+      },
+      {
+        "w": "成層圏",
+        "r": "ケン"
+      }
+    ],
+    "step": 9
+  },
+  {
+    "char": "堅",
+    "on": [
+      "ケン"
+    ],
+    "kun": [
+      "かた-い"
+    ],
+    "bushu": "土",
+    "bushuRadical": "⼟",
+    "bushuName": "つち",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "堅固",
+        "r": "ケン"
+      },
+      {
+        "w": "堅実",
+        "r": "ケン"
+      },
+      {
+        "w": "中堅",
+        "r": "ケン"
+      },
+      {
+        "w": "堅い",
+        "r": "かたい"
+      }
+    ],
+    "step": 1
+  },
+  {
+    "char": "遣",
+    "on": [
+      "ケン"
+    ],
+    "kun": [
+      "つか-う",
+      "つか-わす"
+    ],
+    "bushu": "辵",
+    "bushuRadical": "⾡",
+    "bushuName": "しんにょう",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "遣外",
+        "r": "ケン"
+      },
+      {
+        "w": "派遣",
+        "r": "ケン"
+      },
+      {
+        "w": "分遣",
+        "r": "ケン"
+      },
+      {
+        "w": "遣う",
+        "r": "つかう"
+      },
+      {
+        "w": "金遣い",
+        "r": "つかう"
+      },
+      {
+        "w": "遣わす",
+        "r": "つかわす"
+      }
+    ],
+    "step": 36
+  },
+  {
+    "char": "玄",
+    "on": [
+      "ゲン"
+    ],
+    "kun": [],
+    "bushu": "玄",
+    "bushuRadical": "⽞",
+    "bushuName": "げん",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 5,
+    "words": [
+      {
+        "w": "玄米",
+        "r": "ゲン"
+      },
+      {
+        "w": "玄関",
+        "r": "ゲン"
+      },
+      {
+        "w": "幽玄",
+        "r": "ゲン"
+      }
+    ],
+    "step": 23
+  },
+  {
+    "char": "枯",
+    "on": [
+      "コ"
+    ],
+    "kun": [
+      "か-れる",
+      "か-らす"
+    ],
+    "bushu": "木",
+    "bushuRadical": "⽊",
+    "bushuName": "き",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "枯死",
+        "r": "コ"
+      },
+      {
+        "w": "枯淡",
+        "r": "コ"
+      },
+      {
+        "w": "栄枯",
+        "r": "コ"
+      },
+      {
+        "w": "枯れる",
+        "r": "かれる"
+      },
+      {
+        "w": "枯れ木",
+        "r": "かれる"
+      },
+      {
+        "w": "枯らす",
+        "r": "からす"
+      },
+      {
+        "w": "木枯らし",
+        "r": "からす"
+      }
+    ],
+    "step": 22
+  },
+  {
+    "char": "誇",
+    "on": [
+      "コ"
+    ],
+    "kun": [
+      "ほこ-る"
+    ],
+    "bushu": "言",
+    "bushuRadical": "⾔",
+    "bushuName": "げん",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "誇示",
+        "r": "コ"
+      },
+      {
+        "w": "誇大",
+        "r": "コ"
+      },
+      {
+        "w": "誇張",
+        "r": "コ"
+      },
+      {
+        "w": "誇る",
+        "r": "ほこる"
+      },
+      {
+        "w": "誇り",
+        "r": "ほこる"
+      },
+      {
+        "w": "誇らしい",
+        "r": "ほこる"
+      }
+    ],
+    "step": 12
+  },
+  {
+    "char": "鼓",
+    "on": [
+      "コ"
+    ],
+    "kun": [
+      "つづみ"
+    ],
+    "bushu": "鼓",
+    "bushuRadical": "⿎",
+    "bushuName": "つづみ",
+    "bushuStrokes": 13,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "鼓動",
+        "r": "コ"
+      },
+      {
+        "w": "鼓舞",
+        "r": "コ"
+      },
+      {
+        "w": "太鼓",
+        "r": "コ"
+      },
+      {
+        "w": "鼓",
+        "r": "つづみ"
+      },
+      {
+        "w": "小鼓",
+        "r": "つづみ"
+      }
+    ],
+    "step": 38
+  },
+  {
+    "char": "互",
+    "on": [
+      "ゴ"
+    ],
+    "kun": [
+      "たが-い"
+    ],
+    "bushu": "二",
+    "bushuRadical": "⼆",
+    "bushuName": "に",
+    "bushuStrokes": 2,
+    "bushuConfidence": "check",
+    "strokes": 4,
+    "words": [
+      {
+        "w": "互角",
+        "r": "ゴ"
+      },
+      {
+        "w": "互選",
+        "r": "ゴ"
+      },
+      {
+        "w": "相互",
+        "r": "ゴ"
+      },
+      {
+        "w": "互い",
+        "r": "たがい"
+      },
+      {
+        "w": "互いに",
+        "r": "たがい"
+      },
+      {
+        "w": "互い違い",
+        "r": "たがい"
+      }
+    ],
+    "step": 2
+  },
+  {
+    "char": "抗",
+    "on": [
+      "コウ"
+    ],
+    "kun": [],
+    "bushu": "手",
+    "bushuRadical": "⼿",
+    "bushuName": "て",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 7,
+    "words": [
+      {
+        "w": "抗争",
+        "r": "コウ"
+      },
+      {
+        "w": "抗議",
+        "r": "コウ"
+      },
+      {
+        "w": "対抗",
+        "r": "コウ"
+      }
+    ],
+    "step": 18
+  },
+  {
+    "char": "攻",
+    "on": [
+      "コウ"
+    ],
+    "kun": [
+      "せ-める"
+    ],
+    "bushu": "攴",
+    "bushuRadical": "⽁",
+    "bushuName": "のぶん",
+    "bushuStrokes": 4,
+    "bushuConfidence": "check",
+    "strokes": 7,
+    "words": [
+      {
+        "w": "攻守",
+        "r": "コウ"
+      },
+      {
+        "w": "攻撃",
+        "r": "コウ"
+      },
+      {
+        "w": "専攻",
+        "r": "コウ"
+      },
+      {
+        "w": "攻める",
+        "r": "せめる"
+      }
+    ],
+    "step": 21
+  },
+  {
+    "char": "更",
+    "on": [
+      "コウ"
+    ],
+    "kun": [
+      "さら",
+      "ふ-ける",
+      "ふ-かす"
+    ],
+    "bushu": "曰",
+    "bushuRadical": "⽈",
+    "bushuName": "ひらび",
+    "bushuStrokes": 4,
+    "bushuConfidence": "check",
+    "strokes": 7,
+    "words": [
+      {
+        "w": "更新",
+        "r": "コウ"
+      },
+      {
+        "w": "更迭",
+        "r": "コウ"
+      },
+      {
+        "w": "変更",
+        "r": "コウ"
+      },
+      {
+        "w": "更に",
+        "r": "さら"
+      },
+      {
+        "w": "今更",
+        "r": "さら"
+      },
+      {
+        "w": "更ける",
+        "r": "ふける"
+      },
+      {
+        "w": "夜更け",
+        "r": "ふける"
+      },
+      {
+        "w": "更かす",
+        "r": "ふかす"
+      },
+      {
+        "w": "夜更かし",
+        "r": "ふかす"
+      }
+    ],
+    "step": 17
+  },
+  {
+    "char": "恒",
+    "on": [
+      "コウ"
+    ],
+    "kun": [],
+    "bushu": "心",
+    "bushuRadical": "⼼",
+    "bushuName": "こころ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "恒常",
+        "r": "コウ"
+      },
+      {
+        "w": "恒例",
+        "r": "コウ"
+      },
+      {
+        "w": "恒久",
+        "r": "コウ"
+      }
+    ],
+    "step": 15
+  },
+  {
+    "char": "荒",
+    "on": [
+      "コウ"
+    ],
+    "kun": [
+      "あら-い",
+      "あ-れる",
+      "あ-らす"
+    ],
+    "bushu": "艸",
+    "bushuRadical": "⾋",
+    "bushuName": "くさ",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "荒天",
+        "r": "コウ"
+      },
+      {
+        "w": "荒廃",
+        "r": "コウ"
+      },
+      {
+        "w": "荒涼",
+        "r": "コウ"
+      },
+      {
+        "w": "荒い",
+        "r": "あらい"
+      },
+      {
+        "w": "荒波",
+        "r": "あらい"
+      },
+      {
+        "w": "荒々しい",
+        "r": "あらい"
+      },
+      {
+        "w": "荒れる",
+        "r": "あれる"
+      },
+      {
+        "w": "荒れ地",
+        "r": "あれる"
+      },
+      {
+        "w": "大荒れ",
+        "r": "あれる"
+      },
+      {
+        "w": "荒らす",
+        "r": "あらす"
+      },
+      {
+        "w": "倉庫荒らし",
+        "r": "あらす"
+      }
+    ],
+    "step": 35
+  },
+  {
+    "char": "項",
+    "on": [
+      "コウ"
+    ],
+    "kun": [],
+    "bushu": "頁",
+    "bushuRadical": "⾴",
+    "bushuName": "おおがい",
+    "bushuStrokes": 9,
+    "bushuConfidence": "check",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "項目",
+        "r": "コウ"
+      },
+      {
+        "w": "事項",
+        "r": "コウ"
+      },
+      {
+        "w": "条項",
+        "r": "コウ"
+      }
+    ],
+    "step": 37
+  },
+  {
+    "char": "稿",
+    "on": [
+      "コウ"
+    ],
+    "kun": [],
+    "bushu": "禾",
+    "bushuRadical": "⽲",
+    "bushuName": "のぎ",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "草稿",
+        "r": "コウ"
+      },
+      {
+        "w": "原稿",
+        "r": "コウ"
+      },
+      {
+        "w": "投稿",
+        "r": "コウ"
+      }
+    ],
+    "step": 29
+  },
+  {
+    "char": "豪",
+    "on": [
+      "ゴウ"
+    ],
+    "kun": [],
+    "bushu": "豕",
+    "bushuRadical": "⾗",
+    "bushuName": "ぶた",
+    "bushuStrokes": 7,
+    "bushuConfidence": "check",
+    "strokes": 14,
+    "words": [
+      {
+        "w": "豪遊",
+        "r": "ゴウ"
+      },
+      {
+        "w": "豪雨",
+        "r": "ゴウ"
+      },
+      {
+        "w": "文豪",
+        "r": "ゴウ"
+      }
+    ],
+    "step": 34
+  },
+  {
+    "char": "込",
+    "on": [],
+    "kun": [
+      "こ-む",
+      "こ-める"
+    ],
+    "bushu": "辵",
+    "bushuRadical": "⾡",
+    "bushuName": "しんにょう",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 5,
+    "words": [
+      {
+        "w": "込む",
+        "r": "こむ"
+      },
+      {
+        "w": "込める",
+        "r": "こめる"
+      },
+      {
+        "w": "やり込める",
+        "r": "こめる"
+      }
+    ],
+    "step": 36
+  },
+  {
+    "char": "婚",
+    "on": [
+      "コン"
+    ],
+    "kun": [],
+    "bushu": "女",
+    "bushuRadical": "⼥",
+    "bushuName": "おんな",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "婚約",
+        "r": "コン"
+      },
+      {
+        "w": "結婚",
+        "r": "コン"
+      },
+      {
+        "w": "新婚",
+        "r": "コン"
+      }
+    ],
+    "step": 8
+  },
+  {
+    "char": "鎖",
+    "on": [
+      "サ"
+    ],
+    "kun": [
+      "くさり"
+    ],
+    "bushu": "金",
+    "bushuRadical": "⾦",
+    "bushuName": "かね",
+    "bushuStrokes": 8,
+    "bushuConfidence": "high",
+    "strokes": 18,
+    "words": [
+      {
+        "w": "鎖国",
+        "r": "サ"
+      },
+      {
+        "w": "連鎖",
+        "r": "サ"
+      },
+      {
+        "w": "封鎖",
+        "r": "サ"
+      },
+      {
+        "w": "鎖",
+        "r": "くさり"
+      }
+    ],
+    "step": 27
+  },
+  {
+    "char": "彩",
+    "on": [
+      "サイ"
+    ],
+    "kun": [
+      "いろど-る"
+    ],
+    "bushu": "彡",
+    "bushuRadical": "⼺",
+    "bushuName": "さんづくり",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "彩色",
+        "r": "サイ"
+      },
+      {
+        "w": "色彩",
+        "r": "サイ"
+      },
+      {
+        "w": "淡彩",
+        "r": "サイ"
+      },
+      {
+        "w": "彩る",
+        "r": "いろどる"
+      },
+      {
+        "w": "彩り",
+        "r": "いろどる"
+      }
+    ],
+    "step": 6
+  },
+  {
+    "char": "歳",
+    "on": [
+      "サイ",
+      "セイ"
+    ],
+    "kun": [],
+    "bushu": "止",
+    "bushuRadical": "⽌",
+    "bushuName": "とめる",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "歳末",
+        "r": "サイ"
+      },
+      {
+        "w": "歳月",
+        "r": "サイ"
+      },
+      {
+        "w": "二十歳",
+        "r": "サイ"
+      },
+      {
+        "w": "歳暮",
+        "r": "セイ"
+      }
+    ],
+    "step": 14
+  },
+  {
+    "char": "載",
+    "on": [
+      "サイ"
+    ],
+    "kun": [
+      "の-せる",
+      "の-る"
+    ],
+    "bushu": "車",
+    "bushuRadical": "⾞",
+    "bushuName": "くるま",
+    "bushuStrokes": 7,
+    "bushuConfidence": "check",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "積載",
+        "r": "サイ"
+      },
+      {
+        "w": "掲載",
+        "r": "サイ"
+      },
+      {
+        "w": "記載",
+        "r": "サイ"
+      },
+      {
+        "w": "載せる",
+        "r": "のせる"
+      },
+      {
+        "w": "載る",
+        "r": "のる"
+      }
+    ],
+    "step": 21
+  },
+  {
+    "char": "剤",
+    "on": [
+      "ザイ"
+    ],
+    "kun": [],
+    "bushu": "刀",
+    "bushuRadical": "⼑",
+    "bushuName": "かたな",
+    "bushuStrokes": 2,
+    "bushuConfidence": "check",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "薬剤師",
+        "r": "ザイ"
+      },
+      {
+        "w": "錠剤",
+        "r": "ザイ"
+      },
+      {
+        "w": "消化剤",
+        "r": "ザイ"
+      }
+    ],
+    "step": 7
+  },
+  {
+    "char": "咲",
+    "on": [],
+    "kun": [
+      "さ-く"
+    ],
+    "bushu": "口",
+    "bushuRadical": "⼝",
+    "bushuName": "くち",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "咲く",
+        "r": "さく"
+      },
+      {
+        "w": "遅咲き",
+        "r": "さく"
+      }
+    ],
+    "step": 39
+  },
+  {
+    "char": "惨",
+    "on": [
+      "サン",
+      "ザン"
+    ],
+    "kun": [
+      "みじめ"
+    ],
+    "bushu": "心",
+    "bushuRadical": "⼼",
+    "bushuName": "こころ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "惨劇",
+        "r": "サン"
+      },
+      {
+        "w": "悲惨",
+        "r": "サン"
+      },
+      {
+        "w": "陰惨",
+        "r": "サン"
+      },
+      {
+        "w": "惨死",
+        "r": "ザン"
+      },
+      {
+        "w": "惨殺",
+        "r": "ザン"
+      },
+      {
+        "w": "惨めだ",
+        "r": "みじめ"
+      }
+    ],
+    "step": 15
+  },
+  {
+    "char": "旨",
+    "on": [
+      "シ"
+    ],
+    "kun": [
+      "むね"
+    ],
+    "bushu": "日",
+    "bushuRadical": "⽇",
+    "bushuName": "ひ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "check",
+    "strokes": 6,
+    "words": [
+      {
+        "w": "要旨",
+        "r": "シ"
+      },
+      {
+        "w": "趣旨",
+        "r": "シ"
+      },
+      {
+        "w": "本旨",
+        "r": "シ"
+      },
+      {
+        "w": "旨",
+        "r": "むね"
+      }
+    ],
+    "step": 2
+  },
+  {
+    "char": "伺",
+    "on": [
+      "シ"
+    ],
+    "kun": [
+      "うかが-う"
+    ],
+    "bushu": "人",
+    "bushuRadical": "⼈",
+    "bushuName": "ひと",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 7,
+    "words": [
+      {
+        "w": "伺候",
+        "r": "シ"
+      },
+      {
+        "w": "伺う",
+        "r": "うかがう"
+      },
+      {
+        "w": "伺い",
+        "r": "うかがう"
+      }
+    ],
+    "step": 3
+  },
+  {
+    "char": "刺",
+    "on": [
+      "シ"
+    ],
+    "kun": [
+      "さ-す",
+      "さ-さる"
+    ],
+    "bushu": "刀",
+    "bushuRadical": "⼑",
+    "bushuName": "かたな",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "刺激",
+        "r": "シ"
+      },
+      {
+        "w": "名刺",
+        "r": "シ"
+      },
+      {
+        "w": "風刺",
+        "r": "シ"
+      },
+      {
+        "w": "刺す",
+        "r": "さす"
+      },
+      {
+        "w": "刺し殺す",
+        "r": "さす"
+      },
+      {
+        "w": "刺さる",
+        "r": "ささる"
+      }
+    ],
+    "step": 7
+  },
+  {
+    "char": "脂",
+    "on": [
+      "シ"
+    ],
+    "kun": [
+      "あぶら"
+    ],
+    "bushu": "肉",
+    "bushuRadical": "⾁",
+    "bushuName": "にく",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "脂肪",
+        "r": "シ"
+      },
+      {
+        "w": "油脂",
+        "r": "シ"
+      },
+      {
+        "w": "樹脂",
+        "r": "シ"
+      },
+      {
+        "w": "脂",
+        "r": "あぶら"
+      },
+      {
+        "w": "脂ぎる",
+        "r": "あぶら"
+      }
+    ],
+    "step": 32
+  },
+  {
+    "char": "紫",
+    "on": [
+      "シ"
+    ],
+    "kun": [
+      "むらさき"
+    ],
+    "bushu": "糸",
+    "bushuRadical": "⽷",
+    "bushuName": "いと",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "紫紺",
+        "r": "シ"
+      },
+      {
+        "w": "紫煙",
+        "r": "シ"
+      },
+      {
+        "w": "紫外線",
+        "r": "シ"
+      },
+      {
+        "w": "紫",
+        "r": "むらさき"
+      },
+      {
+        "w": "紫色",
+        "r": "むらさき"
+      }
+    ],
+    "step": 30
+  },
+  {
+    "char": "雌",
+    "on": [
+      "シ"
+    ],
+    "kun": [
+      "め",
+      "めす"
+    ],
+    "bushu": "隹",
+    "bushuRadical": "⾫",
+    "bushuName": "ふるとり",
+    "bushuStrokes": 8,
+    "bushuConfidence": "check",
+    "strokes": 14,
+    "words": [
+      {
+        "w": "雌雄",
+        "r": "シ"
+      },
+      {
+        "w": "雌伏",
+        "r": "シ"
+      },
+      {
+        "w": "雌花",
+        "r": "め"
+      },
+      {
+        "w": "雌牛",
+        "r": "め"
+      },
+      {
+        "w": "雌しべ",
+        "r": "め"
+      },
+      {
+        "w": "雌",
+        "r": "めす"
+      },
+      {
+        "w": "雌犬",
+        "r": "めす"
+      }
+    ],
+    "step": 5
+  },
+  {
+    "char": "執",
+    "on": [
+      "シツ",
+      "シュウ"
+    ],
+    "kun": [
+      "と-る"
+    ],
+    "bushu": "土",
+    "bushuRadical": "⼟",
+    "bushuName": "つち",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "執務",
+        "r": "シツ"
+      },
+      {
+        "w": "執筆",
+        "r": "シツ"
+      },
+      {
+        "w": "確執",
+        "r": "シツ"
+      },
+      {
+        "w": "執念",
+        "r": "シュウ"
+      },
+      {
+        "w": "執心",
+        "r": "シュウ"
+      },
+      {
+        "w": "我執",
+        "r": "シュウ"
+      },
+      {
+        "w": "執る",
+        "r": "とる"
+      }
+    ],
+    "step": 1
+  },
+  {
+    "char": "芝",
+    "on": [],
+    "kun": [
+      "しば"
+    ],
+    "bushu": "艸",
+    "bushuRadical": "⾋",
+    "bushuName": "くさ",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 6,
+    "words": [
+      {
+        "w": "芝",
+        "r": "しば"
+      },
+      {
+        "w": "芝居",
+        "r": "しば"
+      }
+    ],
+    "step": 35
+  },
+  {
+    "char": "斜",
+    "on": [
+      "シャ"
+    ],
+    "kun": [
+      "なな-め"
+    ],
+    "bushu": "斗",
+    "bushuRadical": "⽃",
+    "bushuName": "とます",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "斜面",
+        "r": "シャ"
+      },
+      {
+        "w": "斜線",
+        "r": "シャ"
+      },
+      {
+        "w": "傾斜",
+        "r": "シャ"
+      },
+      {
+        "w": "斜め",
+        "r": "ななめ"
+      }
+    ],
+    "step": 14
+  },
+  {
+    "char": "煮",
+    "on": [
+      "シャ"
+    ],
+    "kun": [
+      "に-る",
+      "に-える",
+      "にやす"
+    ],
+    "bushu": "火",
+    "bushuRadical": "⽕",
+    "bushuName": "ひ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "煮沸",
+        "r": "シャ"
+      },
+      {
+        "w": "煮る",
+        "r": "にる"
+      },
+      {
+        "w": "雑煮",
+        "r": "にる"
+      },
+      {
+        "w": "煮える",
+        "r": "にえる"
+      },
+      {
+        "w": "生煮え",
+        "r": "にえる"
+      },
+      {
+        "w": "業を煮やす",
+        "r": "にやす"
+      }
+    ],
+    "step": 10
+  },
+  {
+    "char": "釈",
+    "on": [
+      "シャク"
+    ],
+    "kun": [],
+    "bushu": "釆",
+    "bushuRadical": "⾤",
+    "bushuName": "のごめ",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "釈明",
+        "r": "シャク"
+      },
+      {
+        "w": "釈放",
+        "r": "シャク"
+      },
+      {
+        "w": "解釈",
+        "r": "シャク"
+      }
+    ],
+    "step": 34
+  },
+  {
+    "char": "寂",
+    "on": [
+      "ジャク",
+      "セキ"
+    ],
+    "kun": [
+      "さび",
+      "さび-しい",
+      "さび-れる"
+    ],
+    "bushu": "宀",
+    "bushuRadical": "⼧",
+    "bushuName": "うかんむり",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "寂滅",
+        "r": "ジャク"
+      },
+      {
+        "w": "静寂",
+        "r": "ジャク"
+      },
+      {
+        "w": "閑寂",
+        "r": "ジャク"
+      },
+      {
+        "w": "寂然",
+        "r": "セキ"
+      },
+      {
+        "w": "寂として",
+        "r": "セキ"
+      },
+      {
+        "w": "寂",
+        "r": "さび"
+      },
+      {
+        "w": "寂しい",
+        "r": "さびしい"
+      },
+      {
+        "w": "寂しがる",
+        "r": "さびしい"
+      },
+      {
+        "w": "寂れる",
+        "r": "さびれる"
+      }
+    ],
+    "step": 12
+  },
+  {
+    "char": "朱",
+    "on": [
+      "シュ"
+    ],
+    "kun": [],
+    "bushu": "木",
+    "bushuRadical": "⽊",
+    "bushuName": "き",
+    "bushuStrokes": 4,
+    "bushuConfidence": "check",
+    "strokes": 6,
+    "words": [
+      {
+        "w": "朱肉",
+        "r": "シュ"
+      },
+      {
+        "w": "朱筆",
+        "r": "シュ"
+      },
+      {
+        "w": "朱塗り",
+        "r": "シュ"
+      }
+    ],
+    "step": 22
+  },
+  {
+    "char": "狩",
+    "on": [
+      "シュ"
+    ],
+    "kun": [
+      "か-る",
+      "か-り"
+    ],
+    "bushu": "犬",
+    "bushuRadical": "⽝",
+    "bushuName": "いぬ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "狩猟",
+        "r": "シュ"
+      },
+      {
+        "w": "狩る",
+        "r": "かる"
+      },
+      {
+        "w": "狩り込み",
+        "r": "かる"
+      },
+      {
+        "w": "狩り",
+        "r": "かり"
+      },
+      {
+        "w": "ぶどう狩り",
+        "r": "かり"
+      }
+    ],
+    "step": 11
+  },
+  {
+    "char": "趣",
+    "on": [
+      "シュ"
+    ],
+    "kun": [
+      "おもむき"
+    ],
+    "bushu": "走",
+    "bushuRadical": "⾛",
+    "bushuName": "はしる",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "趣向",
+        "r": "シュ"
+      },
+      {
+        "w": "趣味",
+        "r": "シュ"
+      },
+      {
+        "w": "興趣",
+        "r": "シュ"
+      },
+      {
+        "w": "趣",
+        "r": "おもむき"
+      }
+    ],
+    "step": 37
+  },
+  {
+    "char": "需",
+    "on": [
+      "ジュ"
+    ],
+    "kun": [],
+    "bushu": "雨",
+    "bushuRadical": "⾬",
+    "bushuName": "あめ",
+    "bushuStrokes": 8,
+    "bushuConfidence": "high",
+    "strokes": 14,
+    "words": [
+      {
+        "w": "需要",
+        "r": "ジュ"
+      },
+      {
+        "w": "需給",
+        "r": "ジュ"
+      },
+      {
+        "w": "必需品",
+        "r": "ジュ"
+      }
+    ],
+    "step": 31
+  },
+  {
+    "char": "舟",
+    "on": [
+      "シュウ"
+    ],
+    "kun": [
+      "ふね",
+      "ふな"
+    ],
+    "bushu": "舟",
+    "bushuRadical": "⾈",
+    "bushuName": "ふね",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 6,
+    "words": [
+      {
+        "w": "舟運",
+        "r": "シュウ"
+      },
+      {
+        "w": "舟艇",
+        "r": "シュウ"
+      },
+      {
+        "w": "舟航",
+        "r": "シュウ"
+      },
+      {
+        "w": "舟",
+        "r": "ふね"
+      },
+      {
+        "w": "小舟",
+        "r": "ふね"
+      },
+      {
+        "w": "渡し舟",
+        "r": "ふね"
+      },
+      {
+        "w": "舟遊び",
+        "r": "ふな"
+      },
+      {
+        "w": "舟宿",
+        "r": "ふな"
+      },
+      {
+        "w": "舟歌",
+        "r": "ふな"
+      }
+    ],
+    "step": 33
+  },
+  {
+    "char": "秀",
+    "on": [
+      "シュウ"
+    ],
+    "kun": [
+      "ひい-でる"
+    ],
+    "bushu": "禾",
+    "bushuRadical": "⽲",
+    "bushuName": "のぎ",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 7,
+    "words": [
+      {
+        "w": "秀逸",
+        "r": "シュウ"
+      },
+      {
+        "w": "秀才",
+        "r": "シュウ"
+      },
+      {
+        "w": "優秀",
+        "r": "シュウ"
+      },
+      {
+        "w": "秀でる",
+        "r": "ひいでる"
+      }
+    ],
+    "step": 29
+  },
+  {
+    "char": "襲",
+    "on": [
+      "シュウ"
+    ],
+    "kun": [
+      "おそ-う"
+    ],
+    "bushu": "衣",
+    "bushuRadical": "⾐",
+    "bushuName": "ころも",
+    "bushuStrokes": 6,
+    "bushuConfidence": "check",
+    "strokes": 22,
+    "words": [
+      {
+        "w": "襲撃",
+        "r": "シュウ"
+      },
+      {
+        "w": "襲名",
+        "r": "シュウ"
+      },
+      {
+        "w": "世襲",
+        "r": "シュウ"
+      },
+      {
+        "w": "襲う",
+        "r": "おそう"
+      }
+    ],
+    "step": 33
+  },
+  {
+    "char": "柔",
+    "on": [
+      "ジュウ",
+      "ニュウ"
+    ],
+    "kun": [
+      "やわらか",
+      "やわ-らかい"
+    ],
+    "bushu": "木",
+    "bushuRadical": "⽊",
+    "bushuName": "き",
+    "bushuStrokes": 4,
+    "bushuConfidence": "check",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "柔軟",
+        "r": "ジュウ"
+      },
+      {
+        "w": "柔道",
+        "r": "ジュウ"
+      },
+      {
+        "w": "懐柔",
+        "r": "ジュウ"
+      },
+      {
+        "w": "柔和",
+        "r": "ニュウ"
+      },
+      {
+        "w": "柔弱",
+        "r": "ニュウ"
+      },
+      {
+        "w": "柔らかだ",
+        "r": "やわらか"
+      },
+      {
+        "w": "柔らかい",
+        "r": "やわらかい"
+      }
+    ],
+    "step": 22
+  },
+  {
+    "char": "獣",
+    "on": [
+      "ジュウ"
+    ],
+    "kun": [
+      "けもの"
+    ],
+    "bushu": "犬",
+    "bushuRadical": "⽝",
+    "bushuName": "いぬ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 16,
+    "words": [
+      {
+        "w": "獣類",
+        "r": "ジュウ"
+      },
+      {
+        "w": "猛獣",
+        "r": "ジュウ"
+      },
+      {
+        "w": "鳥獣",
+        "r": "ジュウ"
+      },
+      {
+        "w": "獣",
+        "r": "けもの"
+      }
+    ],
+    "step": 11
+  },
+  {
+    "char": "瞬",
+    "on": [
+      "シュン"
+    ],
+    "kun": [
+      "またた-く"
+    ],
+    "bushu": "目",
+    "bushuRadical": "⽬",
+    "bushuName": "め",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 18,
+    "words": [
+      {
+        "w": "瞬間",
+        "r": "シュン"
+      },
+      {
+        "w": "瞬時",
+        "r": "シュン"
+      },
+      {
+        "w": "一瞬",
+        "r": "シュン"
+      },
+      {
+        "w": "瞬く",
+        "r": "またたく"
+      },
+      {
+        "w": "瞬き",
+        "r": "またたく"
+      }
+    ],
+    "step": 27
+  },
+  {
+    "char": "巡",
+    "on": [
+      "ジュン"
+    ],
+    "kun": [
+      "めぐ-る"
+    ],
+    "bushu": "巛",
+    "bushuRadical": "⼮",
+    "bushuName": "かわ",
+    "bushuStrokes": 3,
+    "bushuConfidence": "check",
+    "strokes": 6,
+    "words": [
+      {
+        "w": "巡回",
+        "r": "ジュン"
+      },
+      {
+        "w": "巡業",
+        "r": "ジュン"
+      },
+      {
+        "w": "一巡",
+        "r": "ジュン"
+      },
+      {
+        "w": "巡る",
+        "r": "めぐる"
+      },
+      {
+        "w": "巡り歩く",
+        "r": "めぐる"
+      }
+    ],
+    "step": 9
+  },
+  {
+    "char": "旬",
+    "on": [
+      "ジュン",
+      "シュン"
+    ],
+    "kun": [],
+    "bushu": "日",
+    "bushuRadical": "⽇",
+    "bushuName": "ひ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "check",
+    "strokes": 6,
+    "words": [
+      {
+        "w": "旬刊",
+        "r": "ジュン"
+      },
+      {
+        "w": "上旬",
+        "r": "ジュン"
+      },
+      {
+        "w": "旬",
+        "r": "シュン"
+      },
+      {
+        "w": "旬の野菜",
+        "r": "シュン"
+      }
+    ],
+    "step": 2
+  },
+  {
+    "char": "盾",
+    "on": [
+      "ジュン"
+    ],
+    "kun": [
+      "たて"
+    ],
+    "bushu": "目",
+    "bushuRadical": "⽬",
+    "bushuName": "め",
+    "bushuStrokes": 5,
+    "bushuConfidence": "check",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "矛盾",
+        "r": "ジュン"
+      },
+      {
+        "w": "盾",
+        "r": "たて"
+      },
+      {
+        "w": "後ろ盾",
+        "r": "たて"
+      }
+    ],
+    "step": 27
+  },
+  {
+    "char": "召",
+    "on": [
+      "ショウ"
+    ],
+    "kun": [
+      "め-す"
+    ],
+    "bushu": "口",
+    "bushuRadical": "⼝",
+    "bushuName": "くち",
+    "bushuStrokes": 3,
+    "bushuConfidence": "check",
+    "strokes": 5,
+    "words": [
+      {
+        "w": "召喚",
+        "r": "ショウ"
+      },
+      {
+        "w": "国会の召集",
+        "r": "ショウ"
+      },
+      {
+        "w": "召す",
+        "r": "めす"
+      },
+      {
+        "w": "召し上がる",
+        "r": "めす"
+      }
+    ],
+    "step": 39
+  },
+  {
+    "char": "床",
+    "on": [
+      "ショウ"
+    ],
+    "kun": [
+      "とこ",
+      "ゆか"
+    ],
+    "bushu": "广",
+    "bushuRadical": "⼴",
+    "bushuName": "まだれ",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 7,
+    "words": [
+      {
+        "w": "起床",
+        "r": "ショウ"
+      },
+      {
+        "w": "病床",
+        "r": "ショウ"
+      },
+      {
+        "w": "温床",
+        "r": "ショウ"
+      },
+      {
+        "w": "床",
+        "r": "とこ"
+      },
+      {
+        "w": "床の間",
+        "r": "とこ"
+      },
+      {
+        "w": "寝床",
+        "r": "とこ"
+      },
+      {
+        "w": "床",
+        "r": "ゆか"
+      },
+      {
+        "w": "床下",
+        "r": "ゆか"
+      }
+    ],
+    "step": 14
+  },
+  {
+    "char": "沼",
+    "on": [
+      "ショウ"
+    ],
+    "kun": [
+      "ぬま"
+    ],
+    "bushu": "水",
+    "bushuRadical": "⽔",
+    "bushuName": "みず",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "沼沢",
+        "r": "ショウ"
+      },
+      {
+        "w": "湖沼",
+        "r": "ショウ"
+      },
+      {
+        "w": "沼",
+        "r": "ぬま"
+      },
+      {
+        "w": "沼地",
+        "r": "ぬま"
+      }
+    ],
+    "step": 24
+  },
+  {
+    "char": "称",
+    "on": [
+      "ショウ"
+    ],
+    "kun": [],
+    "bushu": "禾",
+    "bushuRadical": "⽲",
+    "bushuName": "のぎ",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "称賛",
+        "r": "ショウ"
+      },
+      {
+        "w": "名称",
+        "r": "ショウ"
+      },
+      {
+        "w": "称する",
+        "r": "ショウ"
+      }
+    ],
+    "step": 29
+  },
+  {
+    "char": "紹",
+    "on": [
+      "ショウ"
+    ],
+    "kun": [],
+    "bushu": "糸",
+    "bushuRadical": "⽷",
+    "bushuName": "いと",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "紹介",
+        "r": "ショウ"
+      }
+    ],
+    "step": 30
+  },
+  {
+    "char": "詳",
+    "on": [
+      "ショウ"
+    ],
+    "kun": [
+      "くわ-しい"
+    ],
+    "bushu": "言",
+    "bushuRadical": "⾔",
+    "bushuName": "げん",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "詳細",
+        "r": "ショウ"
+      },
+      {
+        "w": "詳報",
+        "r": "ショウ"
+      },
+      {
+        "w": "未詳",
+        "r": "ショウ"
+      },
+      {
+        "w": "詳しい",
+        "r": "くわしい"
+      },
+      {
+        "w": "詳しさ",
+        "r": "くわしい"
+      }
+    ],
+    "step": 12
+  },
+  {
+    "char": "丈",
+    "on": [
+      "ジョウ"
+    ],
+    "kun": [
+      "たけ"
+    ],
+    "bushu": "一",
+    "bushuRadical": "⼀",
+    "bushuName": "いち",
+    "bushuStrokes": 1,
+    "bushuConfidence": "check",
+    "strokes": 3,
+    "words": [
+      {
+        "w": "丈六",
+        "r": "ジョウ"
+      },
+      {
+        "w": "丈夫な体",
+        "r": "ジョウ"
+      },
+      {
+        "w": "丈",
+        "r": "たけ"
+      },
+      {
+        "w": "背丈",
+        "r": "たけ"
+      }
+    ],
+    "step": 4
+  },
+  {
+    "char": "畳",
+    "on": [
+      "ジョウ"
+    ],
+    "kun": [
+      "たた-む",
+      "たたみ"
+    ],
+    "bushu": "田",
+    "bushuRadical": "⽥",
+    "bushuName": "た",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "畳語",
+        "r": "ジョウ"
+      },
+      {
+        "w": "重畳",
+        "r": "ジョウ"
+      },
+      {
+        "w": "畳む",
+        "r": "たたむ"
+      },
+      {
+        "w": "折り畳み",
+        "r": "たたむ"
+      },
+      {
+        "w": "畳",
+        "r": "たたみ"
+      },
+      {
+        "w": "畳表",
+        "r": "たたみ"
+      },
+      {
+        "w": "青畳",
+        "r": "たたみ"
+      }
+    ],
+    "step": 23
+  },
+  {
+    "char": "殖",
+    "on": [
+      "ショク"
+    ],
+    "kun": [
+      "ふ-える",
+      "ふ-やす"
+    ],
+    "bushu": "歹",
+    "bushuRadical": "⽍",
+    "bushuName": "かばねへん",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "生殖",
+        "r": "ショク"
+      },
+      {
+        "w": "利殖",
+        "r": "ショク"
+      },
+      {
+        "w": "学殖",
+        "r": "ショク"
+      },
+      {
+        "w": "殖える",
+        "r": "ふえる"
+      },
+      {
+        "w": "殖やす",
+        "r": "ふやす"
+      }
+    ],
+    "step": 23
+  },
+  {
+    "char": "触",
+    "on": [
+      "ショク"
+    ],
+    "kun": [
+      "ふ-れる",
+      "さわ-る"
+    ],
+    "bushu": "角",
+    "bushuRadical": "⾓",
+    "bushuName": "かく",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "触媒",
+        "r": "ショク"
+      },
+      {
+        "w": "触発",
+        "r": "ショク"
+      },
+      {
+        "w": "接触",
+        "r": "ショク"
+      },
+      {
+        "w": "触れる",
+        "r": "ふれる"
+      },
+      {
+        "w": "触る",
+        "r": "さわる"
+      }
+    ],
+    "step": 34
+  },
+  {
+    "char": "飾",
+    "on": [
+      "ショク"
+    ],
+    "kun": [
+      "かざ-る"
+    ],
+    "bushu": "食",
+    "bushuRadical": "⾷",
+    "bushuName": "しょく",
+    "bushuStrokes": 9,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "装飾",
+        "r": "ショク"
+      },
+      {
+        "w": "修飾",
+        "r": "ショク"
+      },
+      {
+        "w": "服飾",
+        "r": "ショク"
+      },
+      {
+        "w": "飾る",
+        "r": "かざる"
+      },
+      {
+        "w": "飾り",
+        "r": "かざる"
+      }
+    ],
+    "step": 38
+  },
+  {
+    "char": "侵",
+    "on": [
+      "シン"
+    ],
+    "kun": [
+      "おか-す"
+    ],
+    "bushu": "人",
+    "bushuRadical": "⼈",
+    "bushuName": "ひと",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "侵入",
+        "r": "シン"
+      },
+      {
+        "w": "侵害",
+        "r": "シン"
+      },
+      {
+        "w": "不可侵",
+        "r": "シン"
+      },
+      {
+        "w": "侵す",
+        "r": "おかす"
+      }
+    ],
+    "step": 3
+  },
+  {
+    "char": "振",
+    "on": [
+      "シン"
+    ],
+    "kun": [
+      "ふ-る",
+      "ふ-るう",
+      "ふ-れる"
+    ],
+    "bushu": "手",
+    "bushuRadical": "⼿",
+    "bushuName": "て",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "振動",
+        "r": "シン"
+      },
+      {
+        "w": "振興",
+        "r": "シン"
+      },
+      {
+        "w": "不振",
+        "r": "シン"
+      },
+      {
+        "w": "振る",
+        "r": "ふる"
+      },
+      {
+        "w": "振り",
+        "r": "ふる"
+      },
+      {
+        "w": "振るう",
+        "r": "ふるう"
+      },
+      {
+        "w": "振れる",
+        "r": "ふれる"
+      }
+    ],
+    "step": 19
+  },
+  {
+    "char": "浸",
+    "on": [
+      "シン"
+    ],
+    "kun": [
+      "ひた-す",
+      "ひた-る"
+    ],
+    "bushu": "水",
+    "bushuRadical": "⽔",
+    "bushuName": "みず",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "浸水",
+        "r": "シン"
+      },
+      {
+        "w": "浸透",
+        "r": "シン"
+      },
+      {
+        "w": "浸す",
+        "r": "ひたす"
+      },
+      {
+        "w": "水浸し",
+        "r": "ひたす"
+      },
+      {
+        "w": "浸る",
+        "r": "ひたる"
+      }
+    ],
+    "step": 24
+  },
+  {
+    "char": "寝",
+    "on": [
+      "シン"
+    ],
+    "kun": [
+      "ね-る",
+      "ね-かす"
+    ],
+    "bushu": "宀",
+    "bushuRadical": "⼧",
+    "bushuName": "うかんむり",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "寝室",
+        "r": "シン"
+      },
+      {
+        "w": "寝具",
+        "r": "シン"
+      },
+      {
+        "w": "就寝",
+        "r": "シン"
+      },
+      {
+        "w": "寝る",
+        "r": "ねる"
+      },
+      {
+        "w": "寝入る",
+        "r": "ねる"
+      },
+      {
+        "w": "昼寝",
+        "r": "ねる"
+      },
+      {
+        "w": "寝かす",
+        "r": "ねかす"
+      }
+    ],
+    "step": 12
+  },
+  {
+    "char": "慎",
+    "on": [
+      "シン"
+    ],
+    "kun": [
+      "つつし-む"
+    ],
+    "bushu": "心",
+    "bushuRadical": "⼼",
+    "bushuName": "こころ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "慎重",
+        "r": "シン"
+      },
+      {
+        "w": "謹慎",
+        "r": "シン"
+      },
+      {
+        "w": "慎む",
+        "r": "つつしむ"
+      },
+      {
+        "w": "慎み",
+        "r": "つつしむ"
+      }
+    ],
+    "step": 15
+  },
+  {
+    "char": "震",
+    "on": [
+      "シン"
+    ],
+    "kun": [
+      "ふる-う",
+      "ふる-える"
+    ],
+    "bushu": "雨",
+    "bushuRadical": "⾬",
+    "bushuName": "あめ",
+    "bushuStrokes": 8,
+    "bushuConfidence": "high",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "震動",
+        "r": "シン"
+      },
+      {
+        "w": "震災",
+        "r": "シン"
+      },
+      {
+        "w": "地震",
+        "r": "シン"
+      },
+      {
+        "w": "震う",
+        "r": "ふるう"
+      },
+      {
+        "w": "身震い",
+        "r": "ふるう"
+      },
+      {
+        "w": "震える",
+        "r": "ふるえる"
+      },
+      {
+        "w": "震え",
+        "r": "ふるえる"
+      }
+    ],
+    "step": 31
+  },
+  {
+    "char": "薪",
+    "on": [
+      "シン"
+    ],
+    "kun": [
+      "たきぎ"
+    ],
+    "bushu": "艸",
+    "bushuRadical": "⾋",
+    "bushuName": "くさ",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 16,
+    "words": [
+      {
+        "w": "薪炭",
+        "r": "シン"
+      },
+      {
+        "w": "薪水",
+        "r": "シン"
+      },
+      {
+        "w": "薪",
+        "r": "たきぎ"
+      }
+    ],
+    "step": 35
+  },
+  {
+    "char": "尽",
+    "on": [
+      "ジン"
+    ],
+    "kun": [
+      "つ-くす",
+      "つ-きる",
+      "つかす"
+    ],
+    "bushu": "尸",
+    "bushuRadical": "⼫",
+    "bushuName": "かばね",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 6,
+    "words": [
+      {
+        "w": "尽力",
+        "r": "ジン"
+      },
+      {
+        "w": "無尽蔵",
+        "r": "ジン"
+      },
+      {
+        "w": "尽くす",
+        "r": "つくす"
+      },
+      {
+        "w": "心尽くし",
+        "r": "つくす"
+      },
+      {
+        "w": "尽きる",
+        "r": "つきる"
+      },
+      {
+        "w": "愛想を尽かす",
+        "r": "つかす"
+      }
+    ],
+    "step": 7
+  },
+  {
+    "char": "陣",
+    "on": [
+      "ジン"
+    ],
+    "kun": [],
+    "bushu": "阜",
+    "bushuRadical": "⾩",
+    "bushuName": "おか",
+    "bushuStrokes": 8,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "陣頭",
+        "r": "ジン"
+      },
+      {
+        "w": "陣痛",
+        "r": "ジン"
+      },
+      {
+        "w": "円陣",
+        "r": "ジン"
+      }
+    ],
+    "step": 29
+  },
+  {
+    "char": "尋",
+    "on": [
+      "ジン"
+    ],
+    "kun": [
+      "たず-ねる"
+    ],
+    "bushu": "寸",
+    "bushuRadical": "⼨",
+    "bushuName": "すん",
+    "bushuStrokes": 3,
+    "bushuConfidence": "check",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "尋問",
+        "r": "ジン"
+      },
+      {
+        "w": "尋常",
+        "r": "ジン"
+      },
+      {
+        "w": "千尋",
+        "r": "ジン"
+      },
+      {
+        "w": "尋ねる",
+        "r": "たずねる"
+      },
+      {
+        "w": "尋ね人",
+        "r": "たずねる"
+      }
+    ],
+    "step": 9
+  },
+  {
+    "char": "吹",
+    "on": [
+      "スイ"
+    ],
+    "kun": [
+      "ふ-く"
+    ],
+    "bushu": "口",
+    "bushuRadical": "⼝",
+    "bushuName": "くち",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 7,
+    "words": [
+      {
+        "w": "吹奏",
+        "r": "スイ"
+      },
+      {
+        "w": "吹鳴",
+        "r": "スイ"
+      },
+      {
+        "w": "鼓吹",
+        "r": "スイ"
+      },
+      {
+        "w": "吹く",
+        "r": "ふく"
+      }
+    ],
+    "step": 39
+  },
+  {
+    "char": "是",
+    "on": [
+      "ゼ"
+    ],
+    "kun": [],
+    "bushu": "日",
+    "bushuRadical": "⽇",
+    "bushuName": "ひ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "是非",
+        "r": "ゼ"
+      },
+      {
+        "w": "是認",
+        "r": "ゼ"
+      },
+      {
+        "w": "国是",
+        "r": "ゼ"
+      }
+    ],
+    "step": 2
+  },
+  {
+    "char": "姓",
+    "on": [
+      "セイ",
+      "ショウ"
+    ],
+    "kun": [],
+    "bushu": "女",
+    "bushuRadical": "⼥",
+    "bushuName": "おんな",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "姓名",
+        "r": "セイ"
+      },
+      {
+        "w": "改姓",
+        "r": "セイ"
+      },
+      {
+        "w": "同姓",
+        "r": "セイ"
+      },
+      {
+        "w": "百姓",
+        "r": "ショウ"
+      }
+    ],
+    "step": 8
+  },
+  {
+    "char": "征",
+    "on": [
+      "セイ"
+    ],
+    "kun": [],
+    "bushu": "彳",
+    "bushuRadical": "⼻",
+    "bushuName": "ぎょうにんべん",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "征服",
+        "r": "セイ"
+      },
+      {
+        "w": "遠征",
+        "r": "セイ"
+      },
+      {
+        "w": "出征",
+        "r": "セイ"
+      }
+    ],
+    "step": 20
+  },
+  {
+    "char": "跡",
+    "on": [
+      "セキ"
+    ],
+    "kun": [
+      "あと"
+    ],
+    "bushu": "足",
+    "bushuRadical": "⾜",
+    "bushuName": "あし",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "追跡",
+        "r": "セキ"
+      },
+      {
+        "w": "旧跡",
+        "r": "セキ"
+      },
+      {
+        "w": "遺跡",
+        "r": "セキ"
+      },
+      {
+        "w": "跡",
+        "r": "あと"
+      },
+      {
+        "w": "足跡",
+        "r": "あと"
+      },
+      {
+        "w": "屋敷跡",
+        "r": "あと"
+      }
+    ],
+    "step": 13
+  },
+  {
+    "char": "占",
+    "on": [
+      "セン"
+    ],
+    "kun": [
+      "し-める",
+      "うらな-う"
+    ],
+    "bushu": "卜",
+    "bushuRadical": "⼘",
+    "bushuName": "ぼく",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 5,
+    "words": [
+      {
+        "w": "占拠",
+        "r": "セン"
+      },
+      {
+        "w": "占星術",
+        "r": "セン"
+      },
+      {
+        "w": "独占",
+        "r": "セン"
+      },
+      {
+        "w": "占める",
+        "r": "しめる"
+      },
+      {
+        "w": "買い占め",
+        "r": "しめる"
+      },
+      {
+        "w": "占う",
+        "r": "うらなう"
+      },
+      {
+        "w": "占い",
+        "r": "うらなう"
+      }
+    ],
+    "step": 9
+  },
+  {
+    "char": "扇",
+    "on": [
+      "セン"
+    ],
+    "kun": [
+      "おうぎ"
+    ],
+    "bushu": "戶",
+    "bushuRadical": "⼾",
+    "bushuName": "と",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "扇子",
+        "r": "セン"
+      },
+      {
+        "w": "扇風機",
+        "r": "セン"
+      },
+      {
+        "w": "扇状地",
+        "r": "セン"
+      },
+      {
+        "w": "扇",
+        "r": "おうぎ"
+      },
+      {
+        "w": "舞扇",
+        "r": "おうぎ"
+      }
+    ],
+    "step": 14
+  },
+  {
+    "char": "鮮",
+    "on": [
+      "セン"
+    ],
+    "kun": [
+      "あざやか"
+    ],
+    "bushu": "魚",
+    "bushuRadical": "⿂",
+    "bushuName": "うお",
+    "bushuStrokes": 11,
+    "bushuConfidence": "high",
+    "strokes": 17,
+    "words": [
+      {
+        "w": "鮮魚",
+        "r": "セン"
+      },
+      {
+        "w": "鮮明",
+        "r": "セン"
+      },
+      {
+        "w": "新鮮",
+        "r": "セン"
+      },
+      {
+        "w": "鮮やかだ",
+        "r": "あざやか"
+      }
+    ],
+    "step": 38
+  },
+  {
+    "char": "訴",
+    "on": [
+      "ソ"
+    ],
+    "kun": [
+      "うった-える"
+    ],
+    "bushu": "言",
+    "bushuRadical": "⾔",
+    "bushuName": "げん",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "訴訟",
+        "r": "ソ"
+      },
+      {
+        "w": "告訴",
+        "r": "ソ"
+      },
+      {
+        "w": "哀訴",
+        "r": "ソ"
+      },
+      {
+        "w": "訴える",
+        "r": "うったえる"
+      },
+      {
+        "w": "訴え",
+        "r": "うったえる"
+      }
+    ],
+    "step": 12
+  },
+  {
+    "char": "僧",
+    "on": [
+      "ソウ"
+    ],
+    "kun": [],
+    "bushu": "人",
+    "bushuRadical": "⼈",
+    "bushuName": "ひと",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "僧院",
+        "r": "ソウ"
+      },
+      {
+        "w": "高僧",
+        "r": "ソウ"
+      },
+      {
+        "w": "尼僧",
+        "r": "ソウ"
+      }
+    ],
+    "step": 4
+  },
+  {
+    "char": "燥",
+    "on": [
+      "ソウ"
+    ],
+    "kun": [],
+    "bushu": "火",
+    "bushuRadical": "⽕",
+    "bushuName": "ひ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 17,
+    "words": [
+      {
+        "w": "乾燥",
+        "r": "ソウ"
+      },
+      {
+        "w": "焦燥",
+        "r": "ソウ"
+      },
+      {
+        "w": "高燥",
+        "r": "ソウ"
+      }
+    ],
+    "step": 10
+  },
+  {
+    "char": "騒",
+    "on": [
+      "ソウ"
+    ],
+    "kun": [
+      "さわ-ぐ"
+    ],
+    "bushu": "馬",
+    "bushuRadical": "⾺",
+    "bushuName": "うま",
+    "bushuStrokes": 10,
+    "bushuConfidence": "high",
+    "strokes": 18,
+    "words": [
+      {
+        "w": "騒動",
+        "r": "ソウ"
+      },
+      {
+        "w": "騒音",
+        "r": "ソウ"
+      },
+      {
+        "w": "物騒",
+        "r": "ソウ"
+      },
+      {
+        "w": "騒ぐ",
+        "r": "さわぐ"
+      },
+      {
+        "w": "騒ぎ",
+        "r": "さわぐ"
+      },
+      {
+        "w": "騒がしい",
+        "r": "さわぐ"
+      }
+    ],
+    "step": 6
+  },
+  {
+    "char": "贈",
+    "on": [
+      "ゾウ",
+      "ソウ"
+    ],
+    "kun": [
+      "おく-る"
+    ],
+    "bushu": "貝",
+    "bushuRadical": "⾙",
+    "bushuName": "かい",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 18,
+    "words": [
+      {
+        "w": "贈与",
+        "r": "ゾウ"
+      },
+      {
+        "w": "贈呈",
+        "r": "ゾウ"
+      },
+      {
+        "w": "贈答",
+        "r": "ゾウ"
+      },
+      {
+        "w": "寄贈",
+        "r": "ソウ"
+      },
+      {
+        "w": "贈る",
+        "r": "おくる"
+      },
+      {
+        "w": "贈り物",
+        "r": "おくる"
+      }
+    ],
+    "step": 5
+  },
+  {
+    "char": "即",
+    "on": [
+      "ソク"
+    ],
+    "kun": [],
+    "bushu": "卩",
+    "bushuRadical": "⼙",
+    "bushuName": "わりふ",
+    "bushuStrokes": 2,
+    "bushuConfidence": "check",
+    "strokes": 7,
+    "words": [
+      {
+        "w": "即応",
+        "r": "ソク"
+      },
+      {
+        "w": "即席",
+        "r": "ソク"
+      },
+      {
+        "w": "即興",
+        "r": "ソク"
+      }
+    ],
+    "step": 10
+  },
+  {
+    "char": "俗",
+    "on": [
+      "ゾク"
+    ],
+    "kun": [],
+    "bushu": "人",
+    "bushuRadical": "⼈",
+    "bushuName": "ひと",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "俗事",
+        "r": "ゾク"
+      },
+      {
+        "w": "風俗",
+        "r": "ゾク"
+      },
+      {
+        "w": "民俗",
+        "r": "ゾク"
+      }
+    ],
+    "step": 4
+  },
+  {
+    "char": "耐",
+    "on": [
+      "タイ"
+    ],
+    "kun": [
+      "た-える"
+    ],
+    "bushu": "而",
+    "bushuRadical": "⽽",
+    "bushuName": "しかして",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "耐久",
+        "r": "タイ"
+      },
+      {
+        "w": "耐火",
+        "r": "タイ"
+      },
+      {
+        "w": "忍耐",
+        "r": "タイ"
+      },
+      {
+        "w": "耐える",
+        "r": "たえる"
+      }
+    ],
+    "step": 28
+  },
+  {
+    "char": "替",
+    "on": [
+      "タイ"
+    ],
+    "kun": [
+      "か-える",
+      "か-わる"
+    ],
+    "bushu": "曰",
+    "bushuRadical": "⽈",
+    "bushuName": "ひらび",
+    "bushuStrokes": 4,
+    "bushuConfidence": "check",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "代替",
+        "r": "タイ"
+      },
+      {
+        "w": "替える",
+        "r": "かえる"
+      },
+      {
+        "w": "両替",
+        "r": "かえる"
+      },
+      {
+        "w": "替わる",
+        "r": "かわる"
+      }
+    ],
+    "step": 17
+  },
+  {
+    "char": "沢",
+    "on": [
+      "タク"
+    ],
+    "kun": [
+      "さわ"
+    ],
+    "bushu": "水",
+    "bushuRadical": "⽔",
+    "bushuName": "みず",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 7,
+    "words": [
+      {
+        "w": "光沢",
+        "r": "タク"
+      },
+      {
+        "w": "潤沢",
+        "r": "タク"
+      },
+      {
+        "w": "沢",
+        "r": "さわ"
+      }
+    ],
+    "step": 24
+  },
+  {
+    "char": "拓",
+    "on": [
+      "タク"
+    ],
+    "kun": [],
+    "bushu": "手",
+    "bushuRadical": "⼿",
+    "bushuName": "て",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "拓本",
+        "r": "タク"
+      },
+      {
+        "w": "開拓",
+        "r": "タク"
+      }
+    ],
+    "step": 19
+  },
+  {
+    "char": "濁",
+    "on": [
+      "ダク"
+    ],
+    "kun": [
+      "にご-る",
+      "にご-す"
+    ],
+    "bushu": "水",
+    "bushuRadical": "⽔",
+    "bushuName": "みず",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 16,
+    "words": [
+      {
+        "w": "濁流",
+        "r": "ダク"
+      },
+      {
+        "w": "濁音",
+        "r": "ダク"
+      },
+      {
+        "w": "清濁",
+        "r": "ダク"
+      },
+      {
+        "w": "濁る",
+        "r": "にごる"
+      },
+      {
+        "w": "濁り",
+        "r": "にごる"
+      },
+      {
+        "w": "濁す",
+        "r": "にごす"
+      }
+    ],
+    "step": 24
+  },
+  {
+    "char": "脱",
+    "on": [
+      "ダツ"
+    ],
+    "kun": [
+      "ぬ-ぐ",
+      "ぬ-げる"
+    ],
+    "bushu": "肉",
+    "bushuRadical": "⾁",
+    "bushuName": "にく",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "脱衣",
+        "r": "ダツ"
+      },
+      {
+        "w": "脱出",
+        "r": "ダツ"
+      },
+      {
+        "w": "虚脱",
+        "r": "ダツ"
+      },
+      {
+        "w": "脱ぐ",
+        "r": "ぬぐ"
+      },
+      {
+        "w": "脱げる",
+        "r": "ぬげる"
+      }
+    ],
+    "step": 32
+  },
+  {
+    "char": "丹",
+    "on": [
+      "タン"
+    ],
+    "kun": [],
+    "bushu": "丶",
+    "bushuRadical": "⼂",
+    "bushuName": "てん",
+    "bushuStrokes": 1,
+    "bushuConfidence": "check",
+    "strokes": 4,
+    "words": [
+      {
+        "w": "丹念",
+        "r": "タン"
+      },
+      {
+        "w": "丹精",
+        "r": "タン"
+      }
+    ],
+    "step": 1
+  },
+  {
+    "char": "淡",
+    "on": [
+      "タン"
+    ],
+    "kun": [
+      "あわ-い"
+    ],
+    "bushu": "水",
+    "bushuRadical": "⽔",
+    "bushuName": "みず",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "淡水",
+        "r": "タン"
+      },
+      {
+        "w": "濃淡",
+        "r": "タン"
+      },
+      {
+        "w": "冷淡",
+        "r": "タン"
+      },
+      {
+        "w": "淡い",
+        "r": "あわい"
+      },
+      {
+        "w": "淡雪",
+        "r": "あわい"
+      }
+    ],
+    "step": 24
+  },
+  {
+    "char": "嘆",
+    "on": [
+      "タン"
+    ],
+    "kun": [
+      "なげ-く",
+      "なげ-かわしい"
+    ],
+    "bushu": "口",
+    "bushuRadical": "⼝",
+    "bushuName": "くち",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "嘆息",
+        "r": "タン"
+      },
+      {
+        "w": "嘆願",
+        "r": "タン"
+      },
+      {
+        "w": "驚嘆",
+        "r": "タン"
+      },
+      {
+        "w": "嘆く",
+        "r": "なげく"
+      },
+      {
+        "w": "嘆き",
+        "r": "なげく"
+      },
+      {
+        "w": "嘆かわしい",
+        "r": "なげかわしい"
+      }
+    ],
+    "step": 39
+  },
+  {
+    "char": "端",
+    "on": [
+      "タン"
+    ],
+    "kun": [
+      "はし",
+      "は",
+      "はた"
+    ],
+    "bushu": "立",
+    "bushuRadical": "⽴",
+    "bushuName": "たつ",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 14,
+    "words": [
+      {
+        "w": "端正",
+        "r": "タン"
+      },
+      {
+        "w": "末端",
+        "r": "タン"
+      },
+      {
+        "w": "極端",
+        "r": "タン"
+      },
+      {
+        "w": "端",
+        "r": "はし"
+      },
+      {
+        "w": "片端",
+        "r": "はし"
+      },
+      {
+        "w": "端数",
+        "r": "は"
+      },
+      {
+        "w": "半端",
+        "r": "は"
+      },
+      {
+        "w": "軒端",
+        "r": "は"
+      },
+      {
+        "w": "端",
+        "r": "はた"
+      },
+      {
+        "w": "川端",
+        "r": "はた"
+      },
+      {
+        "w": "道端",
+        "r": "はた"
+      }
+    ],
+    "step": 28
+  },
+  {
+    "char": "弾",
+    "on": [
+      "ダン"
+    ],
+    "kun": [
+      "ひ-く",
+      "はず-む",
+      "たま"
+    ],
+    "bushu": "弓",
+    "bushuRadical": "⼸",
+    "bushuName": "ゆみ",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "弾力",
+        "r": "ダン"
+      },
+      {
+        "w": "弾圧",
+        "r": "ダン"
+      },
+      {
+        "w": "爆弾",
+        "r": "ダン"
+      },
+      {
+        "w": "弾く",
+        "r": "ひく"
+      },
+      {
+        "w": "弾き手",
+        "r": "ひく"
+      },
+      {
+        "w": "弾む",
+        "r": "はずむ"
+      },
+      {
+        "w": "弾み",
+        "r": "はずむ"
+      },
+      {
+        "w": "弾",
+        "r": "たま"
+      }
+    ],
+    "step": 14
+  },
+  {
+    "char": "恥",
+    "on": [
+      "チ"
+    ],
+    "kun": [
+      "は-じる",
+      "はじ",
+      "は-じらう",
+      "は-ずかしい"
+    ],
+    "bushu": "心",
+    "bushuRadical": "⼼",
+    "bushuName": "こころ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "check",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "恥辱",
+        "r": "チ"
+      },
+      {
+        "w": "無恥",
+        "r": "チ"
+      },
+      {
+        "w": "破廉恥",
+        "r": "チ"
+      },
+      {
+        "w": "恥じる",
+        "r": "はじる"
+      },
+      {
+        "w": "恥じ入る",
+        "r": "はじる"
+      },
+      {
+        "w": "恥",
+        "r": "はじ"
+      },
+      {
+        "w": "生き恥",
+        "r": "はじ"
+      },
+      {
+        "w": "恥じらう",
+        "r": "はじらう"
+      },
+      {
+        "w": "恥じらい",
+        "r": "はじらう"
+      },
+      {
+        "w": "恥ずかしい",
+        "r": "はずかしい"
+      }
+    ],
+    "step": 15
+  },
+  {
+    "char": "致",
+    "on": [
+      "チ"
+    ],
+    "kun": [
+      "いた-す"
+    ],
+    "bushu": "至",
+    "bushuRadical": "⾄",
+    "bushuName": "いたる",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "誘致",
+        "r": "チ"
+      },
+      {
+        "w": "合致",
+        "r": "チ"
+      },
+      {
+        "w": "風致",
+        "r": "チ"
+      },
+      {
+        "w": "致す",
+        "r": "いたす"
+      }
+    ],
+    "step": 28
+  },
+  {
+    "char": "遅",
+    "on": [
+      "チ"
+    ],
+    "kun": [
+      "おく-れる",
+      "おく-らす",
+      "おそ-い"
+    ],
+    "bushu": "辵",
+    "bushuRadical": "⾡",
+    "bushuName": "しんにょう",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "遅延",
+        "r": "チ"
+      },
+      {
+        "w": "遅刻",
+        "r": "チ"
+      },
+      {
+        "w": "遅速",
+        "r": "チ"
+      },
+      {
+        "w": "遅れる",
+        "r": "おくれる"
+      },
+      {
+        "w": "遅れ",
+        "r": "おくれる"
+      },
+      {
+        "w": "遅らす",
+        "r": "おくらす"
+      },
+      {
+        "w": "遅い",
+        "r": "おそい"
+      },
+      {
+        "w": "遅咲き",
+        "r": "おそい"
+      }
+    ],
+    "step": 36
+  },
+  {
+    "char": "蓄",
+    "on": [
+      "チク"
+    ],
+    "kun": [
+      "たくわ-える"
+    ],
+    "bushu": "艸",
+    "bushuRadical": "⾋",
+    "bushuName": "くさ",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "蓄積",
+        "r": "チク"
+      },
+      {
+        "w": "蓄電池",
+        "r": "チク"
+      },
+      {
+        "w": "貯蓄",
+        "r": "チク"
+      },
+      {
+        "w": "蓄える",
+        "r": "たくわえる"
+      },
+      {
+        "w": "蓄え",
+        "r": "たくわえる"
+      }
+    ],
+    "step": 35
+  },
+  {
+    "char": "跳",
+    "on": [
+      "チョウ"
+    ],
+    "kun": [
+      "は-ねる",
+      "と-ぶ"
+    ],
+    "bushu": "足",
+    "bushuRadical": "⾜",
+    "bushuName": "あし",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "跳躍",
+        "r": "チョウ"
+      },
+      {
+        "w": "跳ねる",
+        "r": "はねる"
+      },
+      {
+        "w": "跳ぶ",
+        "r": "とぶ"
+      },
+      {
+        "w": "縄跳び",
+        "r": "とぶ"
+      }
+    ],
+    "step": 13
+  },
+  {
+    "char": "徴",
+    "on": [
+      "チョウ"
+    ],
+    "kun": [],
+    "bushu": "彳",
+    "bushuRadical": "⼻",
+    "bushuName": "ぎょうにんべん",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 14,
+    "words": [
+      {
+        "w": "徴収",
+        "r": "チョウ"
+      },
+      {
+        "w": "特徴",
+        "r": "チョウ"
+      },
+      {
+        "w": "象徴",
+        "r": "チョウ"
+      }
+    ],
+    "step": 20
+  },
+  {
+    "char": "澄",
+    "on": [
+      "チョウ"
+    ],
+    "kun": [
+      "す-む",
+      "す-ます"
+    ],
+    "bushu": "水",
+    "bushuRadical": "⽔",
+    "bushuName": "みず",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "清澄",
+        "r": "チョウ"
+      },
+      {
+        "w": "澄む",
+        "r": "すむ"
+      },
+      {
+        "w": "上澄み",
+        "r": "すむ"
+      },
+      {
+        "w": "澄ます",
+        "r": "すます"
+      },
+      {
+        "w": "澄まし顔",
+        "r": "すます"
+      }
+    ],
+    "step": 25
+  },
+  {
+    "char": "沈",
+    "on": [
+      "チン"
+    ],
+    "kun": [
+      "しず-む",
+      "しず-める"
+    ],
+    "bushu": "水",
+    "bushuRadical": "⽔",
+    "bushuName": "みず",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 7,
+    "words": [
+      {
+        "w": "沈滞",
+        "r": "チン"
+      },
+      {
+        "w": "沈黙",
+        "r": "チン"
+      },
+      {
+        "w": "浮沈",
+        "r": "チン"
+      },
+      {
+        "w": "沈む",
+        "r": "しずむ"
+      },
+      {
+        "w": "浮き沈み",
+        "r": "しずむ"
+      },
+      {
+        "w": "沈める",
+        "r": "しずめる"
+      }
+    ],
+    "step": 25
+  },
+  {
+    "char": "珍",
+    "on": [
+      "チン"
+    ],
+    "kun": [
+      "めずら-しい"
+    ],
+    "bushu": "玉",
+    "bushuRadical": "⽟",
+    "bushuName": "たま",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "珍客",
+        "r": "チン"
+      },
+      {
+        "w": "珍重",
+        "r": "チン"
+      },
+      {
+        "w": "珍妙",
+        "r": "チン"
+      },
+      {
+        "w": "珍しい",
+        "r": "めずらしい"
+      },
+      {
+        "w": "珍しさ",
+        "r": "めずらしい"
+      },
+      {
+        "w": "珍しがる",
+        "r": "めずらしい"
+      }
+    ],
+    "step": 17
+  },
+  {
+    "char": "抵",
+    "on": [
+      "テイ"
+    ],
+    "kun": [],
+    "bushu": "手",
+    "bushuRadical": "⼿",
+    "bushuName": "て",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "抵抗",
+        "r": "テイ"
+      },
+      {
+        "w": "抵触",
+        "r": "テイ"
+      },
+      {
+        "w": "大抵",
+        "r": "テイ"
+      }
+    ],
+    "step": 19
+  },
+  {
+    "char": "堤",
+    "on": [
+      "テイ"
+    ],
+    "kun": [
+      "つつみ"
+    ],
+    "bushu": "土",
+    "bushuRadical": "⼟",
+    "bushuName": "つち",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "堤防",
+        "r": "テイ"
+      },
+      {
+        "w": "防波堤",
+        "r": "テイ"
+      },
+      {
+        "w": "堤",
+        "r": "つつみ"
+      }
+    ],
+    "step": 1
+  },
+  {
+    "char": "摘",
+    "on": [
+      "テキ"
+    ],
+    "kun": [
+      "つ-む"
+    ],
+    "bushu": "手",
+    "bushuRadical": "⼿",
+    "bushuName": "て",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 14,
+    "words": [
+      {
+        "w": "摘要",
+        "r": "テキ"
+      },
+      {
+        "w": "摘発",
+        "r": "テキ"
+      },
+      {
+        "w": "指摘",
+        "r": "テキ"
+      },
+      {
+        "w": "摘む",
+        "r": "つむ"
+      },
+      {
+        "w": "摘み草",
+        "r": "つむ"
+      }
+    ],
+    "step": 19
+  },
+  {
+    "char": "滴",
+    "on": [
+      "テキ"
+    ],
+    "kun": [
+      "しずく",
+      "したた-る"
+    ],
+    "bushu": "水",
+    "bushuRadical": "⽔",
+    "bushuName": "みず",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 14,
+    "words": [
+      {
+        "w": "水滴",
+        "r": "テキ"
+      },
+      {
+        "w": "点滴",
+        "r": "テキ"
+      },
+      {
+        "w": "一滴",
+        "r": "テキ"
+      },
+      {
+        "w": "滴",
+        "r": "しずく"
+      },
+      {
+        "w": "滴る",
+        "r": "したたる"
+      },
+      {
+        "w": "滴り",
+        "r": "したたる"
+      }
+    ],
+    "step": 25
+  },
+  {
+    "char": "添",
+    "on": [
+      "テン"
+    ],
+    "kun": [
+      "そ-える",
+      "そ-う"
+    ],
+    "bushu": "水",
+    "bushuRadical": "⽔",
+    "bushuName": "みず",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "添加",
+        "r": "テン"
+      },
+      {
+        "w": "添付",
+        "r": "テン"
+      },
+      {
+        "w": "添削",
+        "r": "テン"
+      },
+      {
+        "w": "添える",
+        "r": "そえる"
+      },
+      {
+        "w": "添え手紙",
+        "r": "そえる"
+      },
+      {
+        "w": "添う",
+        "r": "そう"
+      },
+      {
+        "w": "付き添う",
+        "r": "そう"
+      }
+    ],
+    "step": 25
+  },
+  {
+    "char": "殿",
+    "on": [
+      "デン",
+      "テン"
+    ],
+    "kun": [
+      "との",
+      "どの"
+    ],
+    "bushu": "殳",
+    "bushuRadical": "⽎",
+    "bushuName": "るまた",
+    "bushuStrokes": 4,
+    "bushuConfidence": "check",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "殿堂",
+        "r": "デン"
+      },
+      {
+        "w": "宮殿",
+        "r": "デン"
+      },
+      {
+        "w": "貴殿",
+        "r": "デン"
+      },
+      {
+        "w": "御殿",
+        "r": "テン"
+      },
+      {
+        "w": "殿様",
+        "r": "との"
+      },
+      {
+        "w": "殿方",
+        "r": "との"
+      },
+      {
+        "w": "○○殿",
+        "r": "どの"
+      }
+    ],
+    "step": 23
+  },
+  {
+    "char": "吐",
+    "on": [
+      "ト"
+    ],
+    "kun": [
+      "は-く"
+    ],
+    "bushu": "口",
+    "bushuRadical": "⼝",
+    "bushuName": "くち",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 6,
+    "words": [
+      {
+        "w": "吐露",
+        "r": "ト"
+      },
+      {
+        "w": "吐血",
+        "r": "ト"
+      },
+      {
+        "w": "音吐朗々",
+        "r": "ト"
+      },
+      {
+        "w": "吐く",
+        "r": "はく"
+      },
+      {
+        "w": "吐き気",
+        "r": "はく"
+      }
+    ],
+    "step": 39
+  },
+  {
+    "char": "途",
+    "on": [
+      "ト"
+    ],
+    "kun": [],
+    "bushu": "辵",
+    "bushuRadical": "⾡",
+    "bushuName": "しんにょう",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "途上",
+        "r": "ト"
+      },
+      {
+        "w": "帰途",
+        "r": "ト"
+      },
+      {
+        "w": "前途",
+        "r": "ト"
+      }
+    ],
+    "step": 36
+  },
+  {
+    "char": "渡",
+    "on": [
+      "ト"
+    ],
+    "kun": [
+      "わた-る",
+      "わた-す"
+    ],
+    "bushu": "水",
+    "bushuRadical": "⽔",
+    "bushuName": "みず",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "渡航",
+        "r": "ト"
+      },
+      {
+        "w": "渡河",
+        "r": "ト"
+      },
+      {
+        "w": "譲渡",
+        "r": "ト"
+      },
+      {
+        "w": "渡る",
+        "r": "わたる"
+      },
+      {
+        "w": "渡り",
+        "r": "わたる"
+      },
+      {
+        "w": "渡す",
+        "r": "わたす"
+      },
+      {
+        "w": "渡し",
+        "r": "わたす"
+      }
+    ],
+    "step": 25
+  },
+  {
+    "char": "奴",
+    "on": [
+      "ド"
+    ],
+    "kun": [],
+    "bushu": "女",
+    "bushuRadical": "⼥",
+    "bushuName": "おんな",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 5,
+    "words": [
+      {
+        "w": "奴隷",
+        "r": "ド"
+      },
+      {
+        "w": "守銭奴",
+        "r": "ド"
+      }
+    ],
+    "step": 8
+  },
+  {
+    "char": "怒",
+    "on": [
+      "ド"
+    ],
+    "kun": [
+      "いか-る",
+      "おこ-る"
+    ],
+    "bushu": "心",
+    "bushuRadical": "⼼",
+    "bushuName": "こころ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "怒号",
+        "r": "ド"
+      },
+      {
+        "w": "怒気",
+        "r": "ド"
+      },
+      {
+        "w": "激怒",
+        "r": "ド"
+      },
+      {
+        "w": "怒る",
+        "r": "いかる"
+      },
+      {
+        "w": "怒り",
+        "r": "いかる"
+      },
+      {
+        "w": "怒り狂う",
+        "r": "いかる"
+      },
+      {
+        "w": "怒る",
+        "r": "おこる"
+      }
+    ],
+    "step": 15
+  },
+  {
+    "char": "到",
+    "on": [
+      "トウ"
+    ],
+    "kun": [],
+    "bushu": "刀",
+    "bushuRadical": "⼑",
+    "bushuName": "かたな",
+    "bushuStrokes": 2,
+    "bushuConfidence": "check",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "到着",
+        "r": "トウ"
+      },
+      {
+        "w": "到底",
+        "r": "トウ"
+      },
+      {
+        "w": "周到",
+        "r": "トウ"
+      }
+    ],
+    "step": 7
+  },
+  {
+    "char": "逃",
+    "on": [
+      "トウ"
+    ],
+    "kun": [
+      "に-げる",
+      "に-がす",
+      "のが-す",
+      "のが-れる"
+    ],
+    "bushu": "辵",
+    "bushuRadical": "⾡",
+    "bushuName": "しんにょう",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "逃走",
+        "r": "トウ"
+      },
+      {
+        "w": "逃亡",
+        "r": "トウ"
+      },
+      {
+        "w": "逃避",
+        "r": "トウ"
+      },
+      {
+        "w": "逃げる",
+        "r": "にげる"
+      },
+      {
+        "w": "夜逃げ",
+        "r": "にげる"
+      },
+      {
+        "w": "逃がす",
+        "r": "にがす"
+      },
+      {
+        "w": "逃す",
+        "r": "のがす"
+      },
+      {
+        "w": "見逃す",
+        "r": "のがす"
+      },
+      {
+        "w": "逃れる",
+        "r": "のがれる"
+      },
+      {
+        "w": "一時逃れ",
+        "r": "のがれる"
+      }
+    ],
+    "step": 36
+  },
+  {
+    "char": "倒",
+    "on": [
+      "トウ"
+    ],
+    "kun": [
+      "たお-れる",
+      "たお-す"
+    ],
+    "bushu": "人",
+    "bushuRadical": "⼈",
+    "bushuName": "ひと",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "倒産",
+        "r": "トウ"
+      },
+      {
+        "w": "圧倒",
+        "r": "トウ"
+      },
+      {
+        "w": "傾倒",
+        "r": "トウ"
+      },
+      {
+        "w": "倒れる",
+        "r": "たおれる"
+      },
+      {
+        "w": "共倒れ",
+        "r": "たおれる"
+      },
+      {
+        "w": "倒す",
+        "r": "たおす"
+      }
+    ],
+    "step": 4
+  },
+  {
+    "char": "唐",
+    "on": [
+      "トウ"
+    ],
+    "kun": [
+      "から"
+    ],
+    "bushu": "口",
+    "bushuRadical": "⼝",
+    "bushuName": "くち",
+    "bushuStrokes": 3,
+    "bushuConfidence": "check",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "唐本",
+        "r": "トウ"
+      },
+      {
+        "w": "唐突",
+        "r": "トウ"
+      },
+      {
+        "w": "唐織",
+        "r": "から"
+      },
+      {
+        "w": "唐草模様",
+        "r": "から"
+      }
+    ],
+    "step": 39
+  },
+  {
+    "char": "桃",
+    "on": [
+      "トウ"
+    ],
+    "kun": [
+      "もも"
+    ],
+    "bushu": "木",
+    "bushuRadical": "⽊",
+    "bushuName": "き",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "桃源郷",
+        "r": "トウ"
+      },
+      {
+        "w": "白桃",
+        "r": "トウ"
+      },
+      {
+        "w": "桜桃",
+        "r": "トウ"
+      },
+      {
+        "w": "桃",
+        "r": "もも"
+      },
+      {
+        "w": "桃色",
+        "r": "もも"
+      }
+    ],
+    "step": 22
+  },
+  {
+    "char": "透",
+    "on": [
+      "トウ"
+    ],
+    "kun": [
+      "す-く",
+      "す-かす",
+      "す-ける"
+    ],
+    "bushu": "辵",
+    "bushuRadical": "⾡",
+    "bushuName": "しんにょう",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "透写",
+        "r": "トウ"
+      },
+      {
+        "w": "透明",
+        "r": "トウ"
+      },
+      {
+        "w": "浸透",
+        "r": "トウ"
+      },
+      {
+        "w": "透く",
+        "r": "すく"
+      },
+      {
+        "w": "透かす",
+        "r": "すかす"
+      },
+      {
+        "w": "透かし",
+        "r": "すかす"
+      },
+      {
+        "w": "透ける",
+        "r": "すける"
+      }
+    ],
+    "step": 36
+  },
+  {
+    "char": "盗",
+    "on": [
+      "トウ"
+    ],
+    "kun": [
+      "ぬす-む"
+    ],
+    "bushu": "皿",
+    "bushuRadical": "⽫",
+    "bushuName": "さら",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "盗難",
+        "r": "トウ"
+      },
+      {
+        "w": "盗用",
+        "r": "トウ"
+      },
+      {
+        "w": "強盗",
+        "r": "トウ"
+      },
+      {
+        "w": "盗む",
+        "r": "ぬすむ"
+      },
+      {
+        "w": "盗み",
+        "r": "ぬすむ"
+      }
+    ],
+    "step": 26
+  },
+  {
+    "char": "塔",
+    "on": [
+      "トウ"
+    ],
+    "kun": [],
+    "bushu": "土",
+    "bushuRadical": "⼟",
+    "bushuName": "つち",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "五重の塔",
+        "r": "トウ"
+      },
+      {
+        "w": "石塔",
+        "r": "トウ"
+      }
+    ],
+    "step": 1
+  },
+  {
+    "char": "稲",
+    "on": [
+      "トウ"
+    ],
+    "kun": [
+      "いね",
+      "いな"
+    ],
+    "bushu": "禾",
+    "bushuRadical": "⽲",
+    "bushuName": "のぎ",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 14,
+    "words": [
+      {
+        "w": "水稲",
+        "r": "トウ"
+      },
+      {
+        "w": "陸稲",
+        "r": "トウ"
+      },
+      {
+        "w": "稲",
+        "r": "いね"
+      },
+      {
+        "w": "稲刈り",
+        "r": "いね"
+      },
+      {
+        "w": "稲作",
+        "r": "いな"
+      },
+      {
+        "w": "稲穂",
+        "r": "いな"
+      }
+    ],
+    "step": 29
+  },
+  {
+    "char": "踏",
+    "on": [
+      "トウ"
+    ],
+    "kun": [
+      "ふ-む",
+      "ふ-まえる"
+    ],
+    "bushu": "足",
+    "bushuRadical": "⾜",
+    "bushuName": "あし",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "踏破",
+        "r": "トウ"
+      },
+      {
+        "w": "踏襲",
+        "r": "トウ"
+      },
+      {
+        "w": "高踏的",
+        "r": "トウ"
+      },
+      {
+        "w": "踏む",
+        "r": "ふむ"
+      },
+      {
+        "w": "足踏み",
+        "r": "ふむ"
+      },
+      {
+        "w": "踏まえる",
+        "r": "ふまえる"
+      }
+    ],
+    "step": 13
+  },
+  {
+    "char": "闘",
+    "on": [
+      "トウ"
+    ],
+    "kun": [
+      "たたか-う"
+    ],
+    "bushu": "門",
+    "bushuRadical": "⾨",
+    "bushuName": "もん",
+    "bushuStrokes": 8,
+    "bushuConfidence": "high",
+    "strokes": 18,
+    "words": [
+      {
+        "w": "闘争",
+        "r": "トウ"
+      },
+      {
+        "w": "闘志",
+        "r": "トウ"
+      },
+      {
+        "w": "戦闘",
+        "r": "トウ"
+      },
+      {
+        "w": "闘う",
+        "r": "たたかう"
+      },
+      {
+        "w": "闘い",
+        "r": "たたかう"
+      }
+    ],
+    "step": 34
+  },
+  {
+    "char": "胴",
+    "on": [
+      "ドウ"
+    ],
+    "kun": [],
+    "bushu": "肉",
+    "bushuRadical": "⾁",
+    "bushuName": "にく",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "胴体",
+        "r": "ドウ"
+      },
+      {
+        "w": "双胴船",
+        "r": "ドウ"
+      }
+    ],
+    "step": 32
+  },
+  {
+    "char": "峠",
+    "on": [],
+    "kun": [
+      "とうげ"
+    ],
+    "bushu": "山",
+    "bushuRadical": "⼭",
+    "bushuName": "やま",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "峠",
+        "r": "とうげ"
+      },
+      {
+        "w": "峠道",
+        "r": "とうげ"
+      }
+    ],
+    "step": 13
+  },
+  {
+    "char": "突",
+    "on": [
+      "トツ"
+    ],
+    "kun": [
+      "つ-く"
+    ],
+    "bushu": "穴",
+    "bushuRadical": "⽳",
+    "bushuName": "あな",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "突然",
+        "r": "トツ"
+      },
+      {
+        "w": "突端",
+        "r": "トツ"
+      },
+      {
+        "w": "衝突",
+        "r": "トツ"
+      },
+      {
+        "w": "突く",
+        "r": "つく"
+      },
+      {
+        "w": "一突き",
+        "r": "つく"
+      }
+    ],
+    "step": 28
+  },
+  {
+    "char": "鈍",
+    "on": [
+      "ドン"
+    ],
+    "kun": [
+      "にぶ-い",
+      "にぶ-る"
+    ],
+    "bushu": "金",
+    "bushuRadical": "⾦",
+    "bushuName": "かね",
+    "bushuStrokes": 8,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "鈍感",
+        "r": "ドン"
+      },
+      {
+        "w": "鈍角",
+        "r": "ドン"
+      },
+      {
+        "w": "愚鈍",
+        "r": "ドン"
+      },
+      {
+        "w": "鈍い",
+        "r": "にぶい"
+      },
+      {
+        "w": "鈍さ",
+        "r": "にぶい"
+      },
+      {
+        "w": "鈍る",
+        "r": "にぶる"
+      }
+    ],
+    "step": 27
+  },
+  {
+    "char": "曇",
+    "on": [
+      "ドン"
+    ],
+    "kun": [
+      "くも-る"
+    ],
+    "bushu": "日",
+    "bushuRadical": "⽇",
+    "bushuName": "ひ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 16,
+    "words": [
+      {
+        "w": "曇天",
+        "r": "ドン"
+      },
+      {
+        "w": "曇る",
+        "r": "くもる"
+      },
+      {
+        "w": "曇り",
+        "r": "くもる"
+      }
+    ],
+    "step": 2
+  },
+  {
+    "char": "弐",
+    "on": [
+      "ニ"
+    ],
+    "kun": [],
+    "bushu": "弋",
+    "bushuRadical": "⼷",
+    "bushuName": "しきがまえ",
+    "bushuStrokes": 3,
+    "bushuConfidence": "check",
+    "strokes": 6,
+    "words": [
+      {
+        "w": "弐万円",
+        "r": "ニ"
+      }
+    ],
+    "step": 14
+  },
+  {
+    "char": "悩",
+    "on": [
+      "ノウ"
+    ],
+    "kun": [
+      "なや-む",
+      "なや-ます"
+    ],
+    "bushu": "心",
+    "bushuRadical": "⼼",
+    "bushuName": "こころ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "悩殺",
+        "r": "ノウ"
+      },
+      {
+        "w": "苦悩",
+        "r": "ノウ"
+      },
+      {
+        "w": "煩悩",
+        "r": "ノウ"
+      },
+      {
+        "w": "悩む",
+        "r": "なやむ"
+      },
+      {
+        "w": "悩み",
+        "r": "なやむ"
+      },
+      {
+        "w": "悩ましい",
+        "r": "なやむ"
+      },
+      {
+        "w": "悩ます",
+        "r": "なやます"
+      }
+    ],
+    "step": 16
+  },
+  {
+    "char": "濃",
+    "on": [
+      "ノウ"
+    ],
+    "kun": [
+      "こ-い"
+    ],
+    "bushu": "水",
+    "bushuRadical": "⽔",
+    "bushuName": "みず",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 16,
+    "words": [
+      {
+        "w": "濃厚",
+        "r": "ノウ"
+      },
+      {
+        "w": "濃紺",
+        "r": "ノウ"
+      },
+      {
+        "w": "濃淡",
+        "r": "ノウ"
+      },
+      {
+        "w": "濃い",
+        "r": "こい"
+      },
+      {
+        "w": "濃さ",
+        "r": "こい"
+      }
+    ],
+    "step": 25
+  },
+  {
+    "char": "杯",
+    "on": [
+      "ハイ"
+    ],
+    "kun": [
+      "さかずき"
+    ],
+    "bushu": "木",
+    "bushuRadical": "⽊",
+    "bushuName": "き",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "祝杯",
+        "r": "ハイ"
+      },
+      {
+        "w": "銀杯",
+        "r": "ハイ"
+      },
+      {
+        "w": "一杯",
+        "r": "ハイ"
+      },
+      {
+        "w": "杯",
+        "r": "さかずき"
+      }
+    ],
+    "step": 22
+  },
+  {
+    "char": "輩",
+    "on": [
+      "ハイ"
+    ],
+    "kun": [],
+    "bushu": "車",
+    "bushuRadical": "⾞",
+    "bushuName": "くるま",
+    "bushuStrokes": 7,
+    "bushuConfidence": "check",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "輩出",
+        "r": "ハイ"
+      },
+      {
+        "w": "同輩",
+        "r": "ハイ"
+      },
+      {
+        "w": "先輩",
+        "r": "ハイ"
+      }
+    ],
+    "step": 21
+  },
+  {
+    "char": "拍",
+    "on": [
+      "ハク",
+      "ヒョウ"
+    ],
+    "kun": [],
+    "bushu": "手",
+    "bushuRadical": "⼿",
+    "bushuName": "て",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "拍手",
+        "r": "ハク"
+      },
+      {
+        "w": "拍車",
+        "r": "ハク"
+      },
+      {
+        "w": "一拍",
+        "r": "ハク"
+      },
+      {
+        "w": "拍子",
+        "r": "ヒョウ"
+      }
+    ],
+    "step": 19
+  },
+  {
+    "char": "泊",
+    "on": [
+      "ハク"
+    ],
+    "kun": [
+      "と-まる",
+      "と-める"
+    ],
+    "bushu": "水",
+    "bushuRadical": "⽔",
+    "bushuName": "みず",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "宿泊",
+        "r": "ハク"
+      },
+      {
+        "w": "停泊",
+        "r": "ハク"
+      },
+      {
+        "w": "外泊",
+        "r": "ハク"
+      },
+      {
+        "w": "泊まる",
+        "r": "とまる"
+      },
+      {
+        "w": "泊まり",
+        "r": "とまる"
+      },
+      {
+        "w": "泊める",
+        "r": "とめる"
+      }
+    ],
+    "step": 25
+  },
+  {
+    "char": "迫",
+    "on": [
+      "ハク"
+    ],
+    "kun": [
+      "せま-る"
+    ],
+    "bushu": "辵",
+    "bushuRadical": "⾡",
+    "bushuName": "しんにょう",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "迫害",
+        "r": "ハク"
+      },
+      {
+        "w": "脅迫",
+        "r": "ハク"
+      },
+      {
+        "w": "切迫",
+        "r": "ハク"
+      },
+      {
+        "w": "迫る",
+        "r": "せまる"
+      }
+    ],
+    "step": 37
+  },
+  {
+    "char": "薄",
+    "on": [
+      "ハク"
+    ],
+    "kun": [
+      "うす-い",
+      "うす-める",
+      "うす-まる",
+      "うす-らぐ",
+      "うす-れる"
+    ],
+    "bushu": "艸",
+    "bushuRadical": "⾋",
+    "bushuName": "くさ",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 16,
+    "words": [
+      {
+        "w": "薄情",
+        "r": "ハク"
+      },
+      {
+        "w": "薄謝",
+        "r": "ハク"
+      },
+      {
+        "w": "軽薄",
+        "r": "ハク"
+      },
+      {
+        "w": "薄い",
+        "r": "うすい"
+      },
+      {
+        "w": "薄着",
+        "r": "うすい"
+      },
+      {
+        "w": "品薄",
+        "r": "うすい"
+      },
+      {
+        "w": "薄める",
+        "r": "うすめる"
+      },
+      {
+        "w": "薄まる",
+        "r": "うすまる"
+      },
+      {
+        "w": "薄らぐ",
+        "r": "うすらぐ"
+      },
+      {
+        "w": "薄れる",
+        "r": "うすれる"
+      }
+    ],
+    "step": 35
+  },
+  {
+    "char": "爆",
+    "on": [
+      "バク"
+    ],
+    "kun": [],
+    "bushu": "火",
+    "bushuRadical": "⽕",
+    "bushuName": "ひ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 19,
+    "words": [
+      {
+        "w": "爆発",
+        "r": "バク"
+      },
+      {
+        "w": "爆弾",
+        "r": "バク"
+      },
+      {
+        "w": "原爆",
+        "r": "バク"
+      }
+    ],
+    "step": 10
+  },
+  {
+    "char": "髪",
+    "on": [
+      "ハツ"
+    ],
+    "kun": [
+      "かみ"
+    ],
+    "bushu": "髟",
+    "bushuRadical": "⾽",
+    "bushuName": "かみがしら",
+    "bushuStrokes": 10,
+    "bushuConfidence": "high",
+    "strokes": 14,
+    "words": [
+      {
+        "w": "頭髪",
+        "r": "ハツ"
+      },
+      {
+        "w": "白髪",
+        "r": "ハツ"
+      },
+      {
+        "w": "整髪",
+        "r": "ハツ"
+      },
+      {
+        "w": "髪",
+        "r": "かみ"
+      },
+      {
+        "w": "髪結い",
+        "r": "かみ"
+      },
+      {
+        "w": "日本髪",
+        "r": "かみ"
+      }
+    ],
+    "step": 38
+  },
+  {
+    "char": "抜",
+    "on": [
+      "バツ"
+    ],
+    "kun": [
+      "ぬ-く",
+      "ぬ-ける",
+      "ぬ-かす",
+      "ぬ-かる"
+    ],
+    "bushu": "手",
+    "bushuRadical": "⼿",
+    "bushuName": "て",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 7,
+    "words": [
+      {
+        "w": "抜群",
+        "r": "バツ"
+      },
+      {
+        "w": "選抜",
+        "r": "バツ"
+      },
+      {
+        "w": "抜く",
+        "r": "ぬく"
+      },
+      {
+        "w": "くぎ抜き",
+        "r": "ぬく"
+      },
+      {
+        "w": "抜ける",
+        "r": "ぬける"
+      },
+      {
+        "w": "気抜け",
+        "r": "ぬける"
+      },
+      {
+        "w": "抜かす",
+        "r": "ぬかす"
+      },
+      {
+        "w": "抜かる",
+        "r": "ぬかる"
+      },
+      {
+        "w": "抜かり",
+        "r": "ぬかる"
+      }
+    ],
+    "step": 19
+  },
+  {
+    "char": "罰",
+    "on": [
+      "バツ",
+      "バチ"
+    ],
+    "kun": [],
+    "bushu": "网",
+    "bushuRadical": "⽹",
+    "bushuName": "あみがしら",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 14,
+    "words": [
+      {
+        "w": "罰金",
+        "r": "バツ"
+      },
+      {
+        "w": "処罰",
+        "r": "バツ"
+      },
+      {
+        "w": "天罰",
+        "r": "バツ"
+      },
+      {
+        "w": "罰当たり",
+        "r": "バチ"
+      }
+    ],
+    "step": 28
+  },
+  {
+    "char": "般",
+    "on": [
+      "ハン"
+    ],
+    "kun": [],
+    "bushu": "舟",
+    "bushuRadical": "⾈",
+    "bushuName": "ふね",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "諸般",
+        "r": "ハン"
+      },
+      {
+        "w": "一般",
+        "r": "ハン"
+      },
+      {
+        "w": "先般",
+        "r": "ハン"
+      }
+    ],
+    "step": 33
+  },
+  {
+    "char": "販",
+    "on": [
+      "ハン"
+    ],
+    "kun": [],
+    "bushu": "貝",
+    "bushuRadical": "⾙",
+    "bushuName": "かい",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "販売",
+        "r": "ハン"
+      },
+      {
+        "w": "販路",
+        "r": "ハン"
+      },
+      {
+        "w": "市販",
+        "r": "ハン"
+      }
+    ],
+    "step": 5
+  },
+  {
+    "char": "搬",
+    "on": [
+      "ハン"
+    ],
+    "kun": [],
+    "bushu": "手",
+    "bushuRadical": "⼿",
+    "bushuName": "て",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "搬入",
+        "r": "ハン"
+      },
+      {
+        "w": "搬出",
+        "r": "ハン"
+      },
+      {
+        "w": "運搬",
+        "r": "ハン"
+      }
+    ],
+    "step": 19
+  },
+  {
+    "char": "範",
+    "on": [
+      "ハン"
+    ],
+    "kun": [],
+    "bushu": "竹",
+    "bushuRadical": "⽵",
+    "bushuName": "たけ",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "範囲",
+        "r": "ハン"
+      },
+      {
+        "w": "師範",
+        "r": "ハン"
+      },
+      {
+        "w": "模範",
+        "r": "ハン"
+      }
+    ],
+    "step": 33
+  },
+  {
+    "char": "繁",
+    "on": [
+      "ハン"
+    ],
+    "kun": [],
+    "bushu": "糸",
+    "bushuRadical": "⽷",
+    "bushuName": "いと",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 16,
+    "words": [
+      {
+        "w": "繁栄",
+        "r": "ハン"
+      },
+      {
+        "w": "繁茂",
+        "r": "ハン"
+      },
+      {
+        "w": "繁華街",
+        "r": "ハン"
+      }
+    ],
+    "step": 30
+  },
+  {
+    "char": "盤",
+    "on": [
+      "バン"
+    ],
+    "kun": [],
+    "bushu": "皿",
+    "bushuRadical": "⽫",
+    "bushuName": "さら",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "基盤",
+        "r": "バン"
+      },
+      {
+        "w": "円盤",
+        "r": "バン"
+      },
+      {
+        "w": "碁盤",
+        "r": "バン"
+      }
+    ],
+    "step": 26
+  },
+  {
+    "char": "彼",
+    "on": [
+      "ヒ"
+    ],
+    "kun": [
+      "かれ",
+      "かの"
+    ],
+    "bushu": "彳",
+    "bushuRadical": "⼻",
+    "bushuName": "ぎょうにんべん",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "彼我",
+        "r": "ヒ"
+      },
+      {
+        "w": "彼岸",
+        "r": "ヒ"
+      },
+      {
+        "w": "彼",
+        "r": "かれ"
+      },
+      {
+        "w": "彼ら",
+        "r": "かれ"
+      },
+      {
+        "w": "彼女",
+        "r": "かの"
+      }
+    ],
+    "step": 20
+  },
+  {
+    "char": "疲",
+    "on": [
+      "ヒ"
+    ],
+    "kun": [
+      "つか-れる"
+    ],
+    "bushu": "疒",
+    "bushuRadical": "⽧",
+    "bushuName": "やまいだれ",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "疲労",
+        "r": "ヒ"
+      },
+      {
+        "w": "疲弊",
+        "r": "ヒ"
+      },
+      {
+        "w": "疲れる",
+        "r": "つかれる"
+      },
+      {
+        "w": "疲れ",
+        "r": "つかれる"
+      }
+    ],
+    "step": 17
+  },
+  {
+    "char": "被",
+    "on": [
+      "ヒ"
+    ],
+    "kun": [
+      "こうむ-る"
+    ],
+    "bushu": "衣",
+    "bushuRadical": "⾐",
+    "bushuName": "ころも",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "被服",
+        "r": "ヒ"
+      },
+      {
+        "w": "被害",
+        "r": "ヒ"
+      },
+      {
+        "w": "被告",
+        "r": "ヒ"
+      },
+      {
+        "w": "被る",
+        "r": "こうむる"
+      }
+    ],
+    "step": 33
+  },
+  {
+    "char": "避",
+    "on": [
+      "ヒ"
+    ],
+    "kun": [
+      "さ-ける"
+    ],
+    "bushu": "辵",
+    "bushuRadical": "⾡",
+    "bushuName": "しんにょう",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 16,
+    "words": [
+      {
+        "w": "避難",
+        "r": "ヒ"
+      },
+      {
+        "w": "逃避",
+        "r": "ヒ"
+      },
+      {
+        "w": "不可避",
+        "r": "ヒ"
+      },
+      {
+        "w": "避ける",
+        "r": "さける"
+      }
+    ],
+    "step": 37
+  },
+  {
+    "char": "尾",
+    "on": [
+      "ビ"
+    ],
+    "kun": [
+      "お"
+    ],
+    "bushu": "尸",
+    "bushuRadical": "⼫",
+    "bushuName": "かばね",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 7,
+    "words": [
+      {
+        "w": "尾行",
+        "r": "ビ"
+      },
+      {
+        "w": "首尾",
+        "r": "ビ"
+      },
+      {
+        "w": "末尾",
+        "r": "ビ"
+      },
+      {
+        "w": "尾",
+        "r": "お"
+      },
+      {
+        "w": "尾頭付き",
+        "r": "お"
+      },
+      {
+        "w": "尾根",
+        "r": "お"
+      }
+    ],
+    "step": 7
+  },
+  {
+    "char": "微",
+    "on": [
+      "ビ"
+    ],
+    "kun": [],
+    "bushu": "彳",
+    "bushuRadical": "⼻",
+    "bushuName": "ぎょうにんべん",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "微細",
+        "r": "ビ"
+      },
+      {
+        "w": "微笑",
+        "r": "ビ"
+      },
+      {
+        "w": "衰微",
+        "r": "ビ"
+      }
+    ],
+    "step": 20
+  },
+  {
+    "char": "匹",
+    "on": [
+      "ヒツ"
+    ],
+    "kun": [
+      "ひき"
+    ],
+    "bushu": "匸",
+    "bushuRadical": "⼖",
+    "bushuName": "かくしがまえ",
+    "bushuStrokes": 2,
+    "bushuConfidence": "check",
+    "strokes": 4,
+    "words": [
+      {
+        "w": "匹敵",
+        "r": "ヒツ"
+      },
+      {
+        "w": "匹夫",
+        "r": "ヒツ"
+      },
+      {
+        "w": "馬匹",
+        "r": "ヒツ"
+      },
+      {
+        "w": "数匹",
+        "r": "ひき"
+      }
+    ],
+    "step": 9
+  },
+  {
+    "char": "描",
+    "on": [
+      "ビョウ"
+    ],
+    "kun": [
+      "えが-く",
+      "か-く"
+    ],
+    "bushu": "手",
+    "bushuRadical": "⼿",
+    "bushuName": "て",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "描写",
+        "r": "ビョウ"
+      },
+      {
+        "w": "素描",
+        "r": "ビョウ"
+      },
+      {
+        "w": "点描",
+        "r": "ビョウ"
+      },
+      {
+        "w": "描く",
+        "r": "えがく"
+      },
+      {
+        "w": "描き出す",
+        "r": "えがく"
+      },
+      {
+        "w": "描く",
+        "r": "かく"
+      },
+      {
+        "w": "絵描き",
+        "r": "かく"
+      }
+    ],
+    "step": 19
+  },
+  {
+    "char": "浜",
+    "on": [
+      "ヒン"
+    ],
+    "kun": [
+      "はま"
+    ],
+    "bushu": "水",
+    "bushuRadical": "⽔",
+    "bushuName": "みず",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "海浜",
+        "r": "ヒン"
+      },
+      {
+        "w": "浜",
+        "r": "はま"
+      },
+      {
+        "w": "浜辺",
+        "r": "はま"
+      },
+      {
+        "w": "砂浜",
+        "r": "はま"
+      }
+    ],
+    "step": 25
+  },
+  {
+    "char": "敏",
+    "on": [
+      "ビン"
+    ],
+    "kun": [],
+    "bushu": "攴",
+    "bushuRadical": "⽁",
+    "bushuName": "のぶん",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "敏速",
+        "r": "ビン"
+      },
+      {
+        "w": "機敏",
+        "r": "ビン"
+      },
+      {
+        "w": "鋭敏",
+        "r": "ビン"
+      }
+    ],
+    "step": 21
+  },
+  {
+    "char": "怖",
+    "on": [
+      "フ"
+    ],
+    "kun": [
+      "こわ-い"
+    ],
+    "bushu": "心",
+    "bushuRadical": "⼼",
+    "bushuName": "こころ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "恐怖",
+        "r": "フ"
+      },
+      {
+        "w": "怖い",
+        "r": "こわい"
+      },
+      {
+        "w": "怖がる",
+        "r": "こわい"
+      }
+    ],
+    "step": 16
+  },
+  {
+    "char": "浮",
+    "on": [
+      "フ"
+    ],
+    "kun": [
+      "う-く",
+      "う-かれる",
+      "う-かぶ",
+      "う-かべる"
+    ],
+    "bushu": "水",
+    "bushuRadical": "⽔",
+    "bushuName": "みず",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "浮沈",
+        "r": "フ"
+      },
+      {
+        "w": "浮力",
+        "r": "フ"
+      },
+      {
+        "w": "浮薄",
+        "r": "フ"
+      },
+      {
+        "w": "浮く",
+        "r": "うく"
+      },
+      {
+        "w": "浮き",
+        "r": "うく"
+      },
+      {
+        "w": "浮世絵",
+        "r": "うく"
+      },
+      {
+        "w": "浮かれる",
+        "r": "うかれる"
+      },
+      {
+        "w": "浮かぶ",
+        "r": "うかぶ"
+      },
+      {
+        "w": "浮かべる",
+        "r": "うかべる"
+      }
+    ],
+    "step": 26
+  },
+  {
+    "char": "普",
+    "on": [
+      "フ"
+    ],
+    "kun": [],
+    "bushu": "日",
+    "bushuRadical": "⽇",
+    "bushuName": "ひ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "check",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "普通",
+        "r": "フ"
+      },
+      {
+        "w": "普遍",
+        "r": "フ"
+      },
+      {
+        "w": "普請",
+        "r": "フ"
+      }
+    ],
+    "step": 2
+  },
+  {
+    "char": "腐",
+    "on": [
+      "フ"
+    ],
+    "kun": [
+      "くさ-る",
+      "くされる",
+      "くさ-らす"
+    ],
+    "bushu": "肉",
+    "bushuRadical": "⾁",
+    "bushuName": "にく",
+    "bushuStrokes": 6,
+    "bushuConfidence": "check",
+    "strokes": 14,
+    "words": [
+      {
+        "w": "腐心",
+        "r": "フ"
+      },
+      {
+        "w": "腐敗",
+        "r": "フ"
+      },
+      {
+        "w": "陳腐",
+        "r": "フ"
+      },
+      {
+        "w": "腐る",
+        "r": "くさる"
+      },
+      {
+        "w": "腐れ縁",
+        "r": "くされる"
+      },
+      {
+        "w": "ふて腐れる",
+        "r": "くされる"
+      },
+      {
+        "w": "腐らす",
+        "r": "くさらす"
+      }
+    ],
+    "step": 32
+  },
+  {
+    "char": "敷",
+    "on": [
+      "フ"
+    ],
+    "kun": [
+      "し-く"
+    ],
+    "bushu": "攴",
+    "bushuRadical": "⽁",
+    "bushuName": "のぶん",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "敷設",
+        "r": "フ"
+      },
+      {
+        "w": "敷く",
+        "r": "しく"
+      },
+      {
+        "w": "敷石",
+        "r": "しく"
+      },
+      {
+        "w": "屋敷",
+        "r": "しく"
+      }
+    ],
+    "step": 21
+  },
+  {
+    "char": "膚",
+    "on": [
+      "フ"
+    ],
+    "kun": [],
+    "bushu": "肉",
+    "bushuRadical": "⾁",
+    "bushuName": "にく",
+    "bushuStrokes": 6,
+    "bushuConfidence": "check",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "皮膚",
+        "r": "フ"
+      },
+      {
+        "w": "完膚",
+        "r": "フ"
+      }
+    ],
+    "step": 32
+  },
+  {
+    "char": "賦",
+    "on": [
+      "フ"
+    ],
+    "kun": [],
+    "bushu": "貝",
+    "bushuRadical": "⾙",
+    "bushuName": "かい",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "賦役",
+        "r": "フ"
+      },
+      {
+        "w": "月賦",
+        "r": "フ"
+      },
+      {
+        "w": "天賦",
+        "r": "フ"
+      }
+    ],
+    "step": 5
+  },
+  {
+    "char": "舞",
+    "on": [
+      "ブ"
+    ],
+    "kun": [
+      "ま-う",
+      "まい"
+    ],
+    "bushu": "舛",
+    "bushuRadical": "⾇",
+    "bushuName": "まいあし",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "舞踏",
+        "r": "ブ"
+      },
+      {
+        "w": "舞台",
+        "r": "ブ"
+      },
+      {
+        "w": "鼓舞",
+        "r": "ブ"
+      },
+      {
+        "w": "舞う",
+        "r": "まう"
+      },
+      {
+        "w": "舞い上がる",
+        "r": "まう"
+      },
+      {
+        "w": "舞",
+        "r": "まい"
+      },
+      {
+        "w": "舞扇",
+        "r": "まい"
+      }
+    ],
+    "step": 34
+  },
+  {
+    "char": "幅",
+    "on": [
+      "フク"
+    ],
+    "kun": [
+      "はば"
+    ],
+    "bushu": "巾",
+    "bushuRadical": "⼱",
+    "bushuName": "はば",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "幅員",
+        "r": "フク"
+      },
+      {
+        "w": "振幅",
+        "r": "フク"
+      },
+      {
+        "w": "全幅",
+        "r": "フク"
+      },
+      {
+        "w": "幅",
+        "r": "はば"
+      },
+      {
+        "w": "横幅",
+        "r": "はば"
+      }
+    ],
+    "step": 6
+  },
+  {
+    "char": "払",
+    "on": [
+      "フツ"
+    ],
+    "kun": [
+      "はら-う"
+    ],
+    "bushu": "手",
+    "bushuRadical": "⼿",
+    "bushuName": "て",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 5,
+    "words": [
+      {
+        "w": "払暁",
+        "r": "フツ"
+      },
+      {
+        "w": "払底",
+        "r": "フツ"
+      },
+      {
+        "w": "払う",
+        "r": "はらう"
+      },
+      {
+        "w": "払い",
+        "r": "はらう"
+      },
+      {
+        "w": "月払い",
+        "r": "はらう"
+      }
+    ],
+    "step": 20
+  },
+  {
+    "char": "噴",
+    "on": [
+      "フン"
+    ],
+    "kun": [
+      "ふ-く"
+    ],
+    "bushu": "口",
+    "bushuRadical": "⼝",
+    "bushuName": "くち",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "噴火",
+        "r": "フン"
+      },
+      {
+        "w": "噴出",
+        "r": "フン"
+      },
+      {
+        "w": "噴水",
+        "r": "フン"
+      },
+      {
+        "w": "噴く",
+        "r": "ふく"
+      },
+      {
+        "w": "噴き出す",
+        "r": "ふく"
+      }
+    ],
+    "step": 39
+  },
+  {
+    "char": "柄",
+    "on": [
+      "ヘイ"
+    ],
+    "kun": [
+      "がら",
+      "え"
+    ],
+    "bushu": "木",
+    "bushuRadical": "⽊",
+    "bushuName": "き",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "横柄",
+        "r": "ヘイ"
+      },
+      {
+        "w": "権柄ずく",
+        "r": "ヘイ"
+      },
+      {
+        "w": "柄",
+        "r": "がら"
+      },
+      {
+        "w": "家柄",
+        "r": "がら"
+      },
+      {
+        "w": "身柄",
+        "r": "がら"
+      },
+      {
+        "w": "柄",
+        "r": "え"
+      }
+    ],
+    "step": 22
+  },
+  {
+    "char": "壁",
+    "on": [
+      "ヘキ"
+    ],
+    "kun": [
+      "かべ"
+    ],
+    "bushu": "土",
+    "bushuRadical": "⼟",
+    "bushuName": "つち",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 16,
+    "words": [
+      {
+        "w": "壁面",
+        "r": "ヘキ"
+      },
+      {
+        "w": "壁画",
+        "r": "ヘキ"
+      },
+      {
+        "w": "岸壁",
+        "r": "ヘキ"
+      },
+      {
+        "w": "壁",
+        "r": "かべ"
+      },
+      {
+        "w": "壁土",
+        "r": "かべ"
+      },
+      {
+        "w": "白壁",
+        "r": "かべ"
+      }
+    ],
+    "step": 1
+  },
+  {
+    "char": "捕",
+    "on": [
+      "ホ"
+    ],
+    "kun": [
+      "と-らえる",
+      "と-らわれる",
+      "と-る",
+      "つか-まえる",
+      "つか-まる"
+    ],
+    "bushu": "手",
+    "bushuRadical": "⼿",
+    "bushuName": "て",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "捕獲",
+        "r": "ホ"
+      },
+      {
+        "w": "捕虜",
+        "r": "ホ"
+      },
+      {
+        "w": "逮捕",
+        "r": "ホ"
+      },
+      {
+        "w": "捕らえる",
+        "r": "とらえる"
+      },
+      {
+        "w": "捕らわれる",
+        "r": "とらわれる"
+      },
+      {
+        "w": "捕る",
+        "r": "とる"
+      },
+      {
+        "w": "捕り物",
+        "r": "とる"
+      },
+      {
+        "w": "捕まえる",
+        "r": "つかまえる"
+      },
+      {
+        "w": "捕まる",
+        "r": "つかまる"
+      }
+    ],
+    "step": 20
+  },
+  {
+    "char": "舗",
+    "on": [
+      "ホ"
+    ],
+    "kun": [],
+    "bushu": "人",
+    "bushuRadical": "⼈",
+    "bushuName": "ひと",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "舗装",
+        "r": "ホ"
+      },
+      {
+        "w": "店舗",
+        "r": "ホ"
+      }
+    ],
+    "step": 4
+  },
+  {
+    "char": "抱",
+    "on": [
+      "ホウ"
+    ],
+    "kun": [
+      "だ-く",
+      "いだ-く",
+      "かか-える"
+    ],
+    "bushu": "手",
+    "bushuRadical": "⼿",
+    "bushuName": "て",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "抱負",
+        "r": "ホウ"
+      },
+      {
+        "w": "抱懐",
+        "r": "ホウ"
+      },
+      {
+        "w": "介抱",
+        "r": "ホウ"
+      },
+      {
+        "w": "抱く",
+        "r": "だく"
+      },
+      {
+        "w": "抱く",
+        "r": "いだく"
+      },
+      {
+        "w": "抱える",
+        "r": "かかえる"
+      },
+      {
+        "w": "一抱え",
+        "r": "かかえる"
+      }
+    ],
+    "step": 20
+  },
+  {
+    "char": "峰",
+    "on": [
+      "ホウ"
+    ],
+    "kun": [
+      "みね"
+    ],
+    "bushu": "山",
+    "bushuRadical": "⼭",
+    "bushuName": "やま",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "秀峰",
+        "r": "ホウ"
+      },
+      {
+        "w": "霊峰",
+        "r": "ホウ"
+      },
+      {
+        "w": "連峰",
+        "r": "ホウ"
+      },
+      {
+        "w": "峰",
+        "r": "みね"
+      },
+      {
+        "w": "剣が峰",
+        "r": "みね"
+      }
+    ],
+    "step": 13
+  },
+  {
+    "char": "砲",
+    "on": [
+      "ホウ"
+    ],
+    "kun": [],
+    "bushu": "石",
+    "bushuRadical": "⽯",
+    "bushuName": "いし",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "砲撃",
+        "r": "ホウ"
+      },
+      {
+        "w": "大砲",
+        "r": "ホウ"
+      },
+      {
+        "w": "鉄砲",
+        "r": "ホウ"
+      }
+    ],
+    "step": 23
+  },
+  {
+    "char": "忙",
+    "on": [
+      "ボウ"
+    ],
+    "kun": [
+      "いそが-しい"
+    ],
+    "bushu": "心",
+    "bushuRadical": "⼼",
+    "bushuName": "こころ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 6,
+    "words": [
+      {
+        "w": "忙殺",
+        "r": "ボウ"
+      },
+      {
+        "w": "多忙",
+        "r": "ボウ"
+      },
+      {
+        "w": "繁忙",
+        "r": "ボウ"
+      },
+      {
+        "w": "忙しい",
+        "r": "いそがしい"
+      },
+      {
+        "w": "忙しさ",
+        "r": "いそがしい"
+      }
+    ],
+    "step": 16
+  },
+  {
+    "char": "坊",
+    "on": [
+      "ボウ",
+      "ボッ"
+    ],
+    "kun": [],
+    "bushu": "土",
+    "bushuRadical": "⼟",
+    "bushuName": "つち",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 7,
+    "words": [
+      {
+        "w": "坊主",
+        "r": "ボウ"
+      },
+      {
+        "w": "朝寝坊",
+        "r": "ボウ"
+      },
+      {
+        "w": "赤ん坊",
+        "r": "ボウ"
+      },
+      {
+        "w": "坊ちゃん",
+        "r": "ボッ"
+      }
+    ],
+    "step": 1
+  },
+  {
+    "char": "肪",
+    "on": [
+      "ボウ"
+    ],
+    "kun": [],
+    "bushu": "肉",
+    "bushuRadical": "⾁",
+    "bushuName": "にく",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "脂肪",
+        "r": "ボウ"
+      }
+    ],
+    "step": 32
+  },
+  {
+    "char": "冒",
+    "on": [
+      "ボウ"
+    ],
+    "kun": [
+      "おか-す"
+    ],
+    "bushu": "冂",
+    "bushuRadical": "⼌",
+    "bushuName": "どうがまえ",
+    "bushuStrokes": 2,
+    "bushuConfidence": "check",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "冒険",
+        "r": "ボウ"
+      },
+      {
+        "w": "冒頭",
+        "r": "ボウ"
+      },
+      {
+        "w": "感冒",
+        "r": "ボウ"
+      },
+      {
+        "w": "冒す",
+        "r": "おかす"
+      }
+    ],
+    "step": 6
+  },
+  {
+    "char": "傍",
+    "on": [
+      "ボウ"
+    ],
+    "kun": [
+      "かたわ-ら"
+    ],
+    "bushu": "人",
+    "bushuRadical": "⼈",
+    "bushuName": "ひと",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "傍線",
+        "r": "ボウ"
+      },
+      {
+        "w": "傍聴",
+        "r": "ボウ"
+      },
+      {
+        "w": "路傍",
+        "r": "ボウ"
+      },
+      {
+        "w": "傍ら",
+        "r": "かたわら"
+      }
+    ],
+    "step": 4
+  },
+  {
+    "char": "帽",
+    "on": [
+      "ボウ"
+    ],
+    "kun": [],
+    "bushu": "巾",
+    "bushuRadical": "⼱",
+    "bushuName": "はば",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "帽子",
+        "r": "ボウ"
+      },
+      {
+        "w": "脱帽",
+        "r": "ボウ"
+      },
+      {
+        "w": "無帽",
+        "r": "ボウ"
+      }
+    ],
+    "step": 6
+  },
+  {
+    "char": "凡",
+    "on": [
+      "ボン",
+      "ハン"
+    ],
+    "kun": [],
+    "bushu": "几",
+    "bushuRadical": "⼏",
+    "bushuName": "つくえ",
+    "bushuStrokes": 2,
+    "bushuConfidence": "high",
+    "strokes": 3,
+    "words": [
+      {
+        "w": "凡人",
+        "r": "ボン"
+      },
+      {
+        "w": "凡百",
+        "r": "ボン"
+      },
+      {
+        "w": "平凡",
+        "r": "ボン"
+      },
+      {
+        "w": "凡例",
+        "r": "ハン"
+      }
+    ],
+    "step": 37
+  },
+  {
+    "char": "盆",
+    "on": [
+      "ボン"
+    ],
+    "kun": [],
+    "bushu": "皿",
+    "bushuRadical": "⽫",
+    "bushuName": "さら",
+    "bushuStrokes": 5,
+    "bushuConfidence": "check",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "盆栽",
+        "r": "ボン"
+      },
+      {
+        "w": "盆地",
+        "r": "ボン"
+      },
+      {
+        "w": "旧盆",
+        "r": "ボン"
+      }
+    ],
+    "step": 26
+  },
+  {
+    "char": "慢",
+    "on": [
+      "マン"
+    ],
+    "kun": [],
+    "bushu": "心",
+    "bushuRadical": "⼼",
+    "bushuName": "こころ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 14,
+    "words": [
+      {
+        "w": "慢性",
+        "r": "マン"
+      },
+      {
+        "w": "怠慢",
+        "r": "マン"
+      },
+      {
+        "w": "自慢",
+        "r": "マン"
+      }
+    ],
+    "step": 16
+  },
+  {
+    "char": "漫",
+    "on": [
+      "マン"
+    ],
+    "kun": [],
+    "bushu": "水",
+    "bushuRadical": "⽔",
+    "bushuName": "みず",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 14,
+    "words": [
+      {
+        "w": "漫画",
+        "r": "マン"
+      },
+      {
+        "w": "漫歩",
+        "r": "マン"
+      },
+      {
+        "w": "散漫",
+        "r": "マン"
+      }
+    ],
+    "step": 26
+  },
+  {
+    "char": "妙",
+    "on": [
+      "ミョウ"
+    ],
+    "kun": [],
+    "bushu": "女",
+    "bushuRadical": "⼥",
+    "bushuName": "おんな",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 7,
+    "words": [
+      {
+        "w": "妙案",
+        "r": "ミョウ"
+      },
+      {
+        "w": "奇妙",
+        "r": "ミョウ"
+      },
+      {
+        "w": "巧妙",
+        "r": "ミョウ"
+      }
+    ],
+    "step": 8
+  },
+  {
+    "char": "眠",
+    "on": [
+      "ミン"
+    ],
+    "kun": [
+      "ねむ-る",
+      "ねむ-い"
+    ],
+    "bushu": "目",
+    "bushuRadical": "⽬",
+    "bushuName": "め",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "不眠",
+        "r": "ミン"
+      },
+      {
+        "w": "安眠",
+        "r": "ミン"
+      },
+      {
+        "w": "睡眠",
+        "r": "ミン"
+      },
+      {
+        "w": "眠る",
+        "r": "ねむる"
+      },
+      {
+        "w": "眠り",
+        "r": "ねむる"
+      },
+      {
+        "w": "眠い",
+        "r": "ねむい"
+      },
+      {
+        "w": "眠たい",
+        "r": "ねむい"
+      },
+      {
+        "w": "眠気",
+        "r": "ねむい"
+      }
+    ],
+    "step": 27
+  },
+  {
+    "char": "矛",
+    "on": [
+      "ム"
+    ],
+    "kun": [
+      "ほこ"
+    ],
+    "bushu": "矛",
+    "bushuRadical": "⽭",
+    "bushuName": "ほこ",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 5,
+    "words": [
+      {
+        "w": "矛盾",
+        "r": "ム"
+      },
+      {
+        "w": "矛",
+        "r": "ほこ"
+      },
+      {
+        "w": "矛先",
+        "r": "ほこ"
+      }
+    ],
+    "step": 23
+  },
+  {
+    "char": "霧",
+    "on": [
+      "ム"
+    ],
+    "kun": [
+      "きり"
+    ],
+    "bushu": "雨",
+    "bushuRadical": "⾬",
+    "bushuName": "あめ",
+    "bushuStrokes": 8,
+    "bushuConfidence": "high",
+    "strokes": 19,
+    "words": [
+      {
+        "w": "霧笛",
+        "r": "ム"
+      },
+      {
+        "w": "濃霧",
+        "r": "ム"
+      },
+      {
+        "w": "噴霧器",
+        "r": "ム"
+      },
+      {
+        "w": "霧",
+        "r": "きり"
+      },
+      {
+        "w": "霧雨",
+        "r": "きり"
+      },
+      {
+        "w": "朝霧",
+        "r": "きり"
+      }
+    ],
+    "step": 31
+  },
+  {
+    "char": "娘",
+    "on": [],
+    "kun": [
+      "むすめ"
+    ],
+    "bushu": "女",
+    "bushuRadical": "⼥",
+    "bushuName": "おんな",
+    "bushuStrokes": 3,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "娘",
+        "r": "むすめ"
+      },
+      {
+        "w": "娘心",
+        "r": "むすめ"
+      },
+      {
+        "w": "小娘",
+        "r": "むすめ"
+      }
+    ],
+    "step": 8
+  },
+  {
+    "char": "茂",
+    "on": [
+      "モ"
+    ],
+    "kun": [
+      "しげ-る"
+    ],
+    "bushu": "艸",
+    "bushuRadical": "⾋",
+    "bushuName": "くさ",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 8,
+    "words": [
+      {
+        "w": "繁茂",
+        "r": "モ"
+      },
+      {
+        "w": "茂る",
+        "r": "しげる"
+      },
+      {
+        "w": "茂み",
+        "r": "しげる"
+      }
+    ],
+    "step": 35
+  },
+  {
+    "char": "猛",
+    "on": [
+      "モウ"
+    ],
+    "kun": [],
+    "bushu": "犬",
+    "bushuRadical": "⽝",
+    "bushuName": "いぬ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "猛烈",
+        "r": "モウ"
+      },
+      {
+        "w": "猛獣",
+        "r": "モウ"
+      },
+      {
+        "w": "勇猛",
+        "r": "モウ"
+      }
+    ],
+    "step": 11
+  },
+  {
+    "char": "網",
+    "on": [
+      "モウ"
+    ],
+    "kun": [
+      "あみ"
+    ],
+    "bushu": "糸",
+    "bushuRadical": "⽷",
+    "bushuName": "いと",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 14,
+    "words": [
+      {
+        "w": "網膜",
+        "r": "モウ"
+      },
+      {
+        "w": "漁網",
+        "r": "モウ"
+      },
+      {
+        "w": "通信網",
+        "r": "モウ"
+      },
+      {
+        "w": "網",
+        "r": "あみ"
+      },
+      {
+        "w": "網戸",
+        "r": "あみ"
+      }
+    ],
+    "step": 31
+  },
+  {
+    "char": "黙",
+    "on": [
+      "モク"
+    ],
+    "kun": [
+      "だま-る"
+    ],
+    "bushu": "黑",
+    "bushuRadical": "⿊",
+    "bushuName": "くろ",
+    "bushuStrokes": 12,
+    "bushuConfidence": "check",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "黙殺",
+        "r": "モク"
+      },
+      {
+        "w": "暗黙",
+        "r": "モク"
+      },
+      {
+        "w": "沈黙",
+        "r": "モク"
+      },
+      {
+        "w": "黙る",
+        "r": "だまる"
+      },
+      {
+        "w": "黙り込む",
+        "r": "だまる"
+      }
+    ],
+    "step": 38
+  },
+  {
+    "char": "紋",
+    "on": [
+      "モン"
+    ],
+    "kun": [],
+    "bushu": "糸",
+    "bushuRadical": "⽷",
+    "bushuName": "いと",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "紋章",
+        "r": "モン"
+      },
+      {
+        "w": "指紋",
+        "r": "モン"
+      },
+      {
+        "w": "波紋",
+        "r": "モン"
+      }
+    ],
+    "step": 31
+  },
+  {
+    "char": "躍",
+    "on": [
+      "ヤク"
+    ],
+    "kun": [
+      "おど-る"
+    ],
+    "bushu": "足",
+    "bushuRadical": "⾜",
+    "bushuName": "あし",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 21,
+    "words": [
+      {
+        "w": "躍動",
+        "r": "ヤク"
+      },
+      {
+        "w": "躍起",
+        "r": "ヤク"
+      },
+      {
+        "w": "飛躍",
+        "r": "ヤク"
+      },
+      {
+        "w": "躍る",
+        "r": "おどる"
+      },
+      {
+        "w": "躍り上がる",
+        "r": "おどる"
+      }
+    ],
+    "step": 13
+  },
+  {
+    "char": "雄",
+    "on": [
+      "ユウ"
+    ],
+    "kun": [
+      "お",
+      "おす"
+    ],
+    "bushu": "隹",
+    "bushuRadical": "⾫",
+    "bushuName": "ふるとり",
+    "bushuStrokes": 8,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "雄大",
+        "r": "ユウ"
+      },
+      {
+        "w": "英雄",
+        "r": "ユウ"
+      },
+      {
+        "w": "雌雄",
+        "r": "ユウ"
+      },
+      {
+        "w": "雄しべ",
+        "r": "お"
+      },
+      {
+        "w": "雄牛",
+        "r": "お"
+      },
+      {
+        "w": "雄々しい",
+        "r": "お"
+      },
+      {
+        "w": "雄",
+        "r": "おす"
+      },
+      {
+        "w": "雄犬",
+        "r": "おす"
+      }
+    ],
+    "step": 5
+  },
+  {
+    "char": "与",
+    "on": [
+      "ヨ"
+    ],
+    "kun": [
+      "あた-える"
+    ],
+    "bushu": "一",
+    "bushuRadical": "⼀",
+    "bushuName": "いち",
+    "bushuStrokes": 1,
+    "bushuConfidence": "high",
+    "strokes": 3,
+    "words": [
+      {
+        "w": "与党",
+        "r": "ヨ"
+      },
+      {
+        "w": "授与",
+        "r": "ヨ"
+      },
+      {
+        "w": "関与",
+        "r": "ヨ"
+      },
+      {
+        "w": "与える",
+        "r": "あたえる"
+      }
+    ],
+    "step": 4
+  },
+  {
+    "char": "誉",
+    "on": [
+      "ヨ"
+    ],
+    "kun": [
+      "ほま-れ"
+    ],
+    "bushu": "言",
+    "bushuRadical": "⾔",
+    "bushuName": "げん",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "名誉",
+        "r": "ヨ"
+      },
+      {
+        "w": "栄誉",
+        "r": "ヨ"
+      },
+      {
+        "w": "誉れ",
+        "r": "ほまれ"
+      }
+    ],
+    "step": 12
+  },
+  {
+    "char": "溶",
+    "on": [
+      "ヨウ"
+    ],
+    "kun": [
+      "と-ける",
+      "と-かす",
+      "と-く"
+    ],
+    "bushu": "水",
+    "bushuRadical": "⽔",
+    "bushuName": "みず",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "溶解",
+        "r": "ヨウ"
+      },
+      {
+        "w": "溶液",
+        "r": "ヨウ"
+      },
+      {
+        "w": "水溶液",
+        "r": "ヨウ"
+      },
+      {
+        "w": "溶ける",
+        "r": "とける"
+      },
+      {
+        "w": "溶かす",
+        "r": "とかす"
+      },
+      {
+        "w": "溶く",
+        "r": "とく"
+      }
+    ],
+    "step": 26
+  },
+  {
+    "char": "腰",
+    "on": [
+      "ヨウ"
+    ],
+    "kun": [
+      "こし"
+    ],
+    "bushu": "肉",
+    "bushuRadical": "⾁",
+    "bushuName": "にく",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "腰痛",
+        "r": "ヨウ"
+      },
+      {
+        "w": "腰部",
+        "r": "ヨウ"
+      },
+      {
+        "w": "腰",
+        "r": "こし"
+      },
+      {
+        "w": "腰だめ",
+        "r": "こし"
+      },
+      {
+        "w": "物腰",
+        "r": "こし"
+      }
+    ],
+    "step": 33
+  },
+  {
+    "char": "踊",
+    "on": [
+      "ヨウ"
+    ],
+    "kun": [
+      "おど-る",
+      "おど-り"
+    ],
+    "bushu": "足",
+    "bushuRadical": "⾜",
+    "bushuName": "あし",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 14,
+    "words": [
+      {
+        "w": "舞踊",
+        "r": "ヨウ"
+      },
+      {
+        "w": "踊る",
+        "r": "おどる"
+      },
+      {
+        "w": "踊り",
+        "r": "おどり"
+      }
+    ],
+    "step": 13
+  },
+  {
+    "char": "謡",
+    "on": [
+      "ヨウ"
+    ],
+    "kun": [
+      "うたい",
+      "うた-う"
+    ],
+    "bushu": "言",
+    "bushuRadical": "⾔",
+    "bushuName": "げん",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 16,
+    "words": [
+      {
+        "w": "謡曲",
+        "r": "ヨウ"
+      },
+      {
+        "w": "民謡",
+        "r": "ヨウ"
+      },
+      {
+        "w": "歌謡",
+        "r": "ヨウ"
+      },
+      {
+        "w": "謡",
+        "r": "うたい"
+      },
+      {
+        "w": "素謡",
+        "r": "うたい"
+      },
+      {
+        "w": "謡う",
+        "r": "うたう"
+      }
+    ],
+    "step": 12
+  },
+  {
+    "char": "翼",
+    "on": [
+      "ヨク"
+    ],
+    "kun": [
+      "つばさ"
+    ],
+    "bushu": "羽",
+    "bushuRadical": "⽻",
+    "bushuName": "はね",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 17,
+    "words": [
+      {
+        "w": "左翼",
+        "r": "ヨク"
+      },
+      {
+        "w": "尾翼",
+        "r": "ヨク"
+      },
+      {
+        "w": "翼",
+        "r": "つばさ"
+      }
+    ],
+    "step": 28
+  },
+  {
+    "char": "雷",
+    "on": [
+      "ライ"
+    ],
+    "kun": [
+      "かみなり"
+    ],
+    "bushu": "雨",
+    "bushuRadical": "⾬",
+    "bushuName": "あめ",
+    "bushuStrokes": 8,
+    "bushuConfidence": "high",
+    "strokes": 13,
+    "words": [
+      {
+        "w": "雷雨",
+        "r": "ライ"
+      },
+      {
+        "w": "雷名",
+        "r": "ライ"
+      },
+      {
+        "w": "魚雷",
+        "r": "ライ"
+      },
+      {
+        "w": "雷",
+        "r": "かみなり"
+      }
+    ],
+    "step": 31
+  },
+  {
+    "char": "頼",
+    "on": [
+      "ライ"
+    ],
+    "kun": [
+      "たの-む",
+      "たの-もしい",
+      "たよ-る"
+    ],
+    "bushu": "頁",
+    "bushuRadical": "⾴",
+    "bushuName": "おおがい",
+    "bushuStrokes": 9,
+    "bushuConfidence": "high",
+    "strokes": 16,
+    "words": [
+      {
+        "w": "依頼",
+        "r": "ライ"
+      },
+      {
+        "w": "信頼",
+        "r": "ライ"
+      },
+      {
+        "w": "無頼漢",
+        "r": "ライ"
+      },
+      {
+        "w": "頼む",
+        "r": "たのむ"
+      },
+      {
+        "w": "頼み",
+        "r": "たのむ"
+      },
+      {
+        "w": "頼もしい",
+        "r": "たのもしい"
+      },
+      {
+        "w": "頼る",
+        "r": "たよる"
+      },
+      {
+        "w": "頼り",
+        "r": "たよる"
+      }
+    ],
+    "step": 37
+  },
+  {
+    "char": "絡",
+    "on": [
+      "ラク"
+    ],
+    "kun": [
+      "から-む",
+      "から-まる",
+      "から-める"
+    ],
+    "bushu": "糸",
+    "bushuRadical": "⽷",
+    "bushuName": "いと",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "連絡",
+        "r": "ラク"
+      },
+      {
+        "w": "脈絡",
+        "r": "ラク"
+      },
+      {
+        "w": "絡む",
+        "r": "からむ"
+      },
+      {
+        "w": "絡み付く",
+        "r": "からむ"
+      },
+      {
+        "w": "絡まる",
+        "r": "からまる"
+      },
+      {
+        "w": "絡める",
+        "r": "からめる"
+      }
+    ],
+    "step": 31
+  },
+  {
+    "char": "欄",
+    "on": [
+      "ラン"
+    ],
+    "kun": [],
+    "bushu": "木",
+    "bushuRadical": "⽊",
+    "bushuName": "き",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 20,
+    "words": [
+      {
+        "w": "欄干",
+        "r": "ラン"
+      },
+      {
+        "w": "欄外",
+        "r": "ラン"
+      },
+      {
+        "w": "空欄",
+        "r": "ラン"
+      }
+    ],
+    "step": 22
+  },
+  {
+    "char": "離",
+    "on": [
+      "リ"
+    ],
+    "kun": [
+      "はな-れる",
+      "はな-す"
+    ],
+    "bushu": "隹",
+    "bushuRadical": "⾫",
+    "bushuName": "ふるとり",
+    "bushuStrokes": 8,
+    "bushuConfidence": "high",
+    "strokes": 19,
+    "words": [
+      {
+        "w": "離別",
+        "r": "リ"
+      },
+      {
+        "w": "距離",
+        "r": "リ"
+      },
+      {
+        "w": "分離",
+        "r": "リ"
+      },
+      {
+        "w": "離れる",
+        "r": "はなれる"
+      },
+      {
+        "w": "離れ",
+        "r": "はなれる"
+      },
+      {
+        "w": "乳離れ",
+        "r": "はなれる"
+      },
+      {
+        "w": "離す",
+        "r": "はなす"
+      }
+    ],
+    "step": 5
+  },
+  {
+    "char": "粒",
+    "on": [
+      "リュウ"
+    ],
+    "kun": [
+      "つぶ"
+    ],
+    "bushu": "米",
+    "bushuRadical": "⽶",
+    "bushuName": "こめ",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 11,
+    "words": [
+      {
+        "w": "粒子",
+        "r": "リュウ"
+      },
+      {
+        "w": "粒々辛苦",
+        "r": "リュウ"
+      },
+      {
+        "w": "粒",
+        "r": "つぶ"
+      },
+      {
+        "w": "豆粒",
+        "r": "つぶ"
+      }
+    ],
+    "step": 28
+  },
+  {
+    "char": "慮",
+    "on": [
+      "リョ"
+    ],
+    "kun": [],
+    "bushu": "心",
+    "bushuRadical": "⼼",
+    "bushuName": "こころ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "check",
+    "strokes": 15,
+    "words": [
+      {
+        "w": "遠慮",
+        "r": "リョ"
+      },
+      {
+        "w": "考慮",
+        "r": "リョ"
+      },
+      {
+        "w": "無慮",
+        "r": "リョ"
+      }
+    ],
+    "step": 16
+  },
+  {
+    "char": "療",
+    "on": [
+      "リョウ"
+    ],
+    "kun": [],
+    "bushu": "疒",
+    "bushuRadical": "⽧",
+    "bushuName": "やまいだれ",
+    "bushuStrokes": 5,
+    "bushuConfidence": "high",
+    "strokes": 17,
+    "words": [
+      {
+        "w": "療養",
+        "r": "リョウ"
+      },
+      {
+        "w": "医療",
+        "r": "リョウ"
+      },
+      {
+        "w": "治療",
+        "r": "リョウ"
+      }
+    ],
+    "step": 17
+  },
+  {
+    "char": "隣",
+    "on": [
+      "リン"
+    ],
+    "kun": [
+      "となる",
+      "となり"
+    ],
+    "bushu": "阜",
+    "bushuRadical": "⾩",
+    "bushuName": "おか",
+    "bushuStrokes": 8,
+    "bushuConfidence": "high",
+    "strokes": 16,
+    "words": [
+      {
+        "w": "隣室",
+        "r": "リン"
+      },
+      {
+        "w": "隣接",
+        "r": "リン"
+      },
+      {
+        "w": "近隣",
+        "r": "リン"
+      },
+      {
+        "w": "隣り合う",
+        "r": "となる"
+      },
+      {
+        "w": "隣",
+        "r": "となり"
+      },
+      {
+        "w": "両隣",
+        "r": "となり"
+      }
+    ],
+    "step": 29
+  },
+  {
+    "char": "涙",
+    "on": [
+      "ルイ"
+    ],
+    "kun": [
+      "なみだ"
+    ],
+    "bushu": "水",
+    "bushuRadical": "⽔",
+    "bushuName": "みず",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "感涙",
+        "r": "ルイ"
+      },
+      {
+        "w": "声涙",
+        "r": "ルイ"
+      },
+      {
+        "w": "落涙",
+        "r": "ルイ"
+      },
+      {
+        "w": "涙",
+        "r": "なみだ"
+      },
+      {
+        "w": "涙ぐむ",
+        "r": "なみだ"
+      },
+      {
+        "w": "涙ぐましい",
+        "r": "なみだ"
+      }
+    ],
+    "step": 26
+  },
+  {
+    "char": "隷",
+    "on": [
+      "レイ"
+    ],
+    "kun": [],
+    "bushu": "隶",
+    "bushuRadical": "⾪",
+    "bushuName": "れいづくり",
+    "bushuStrokes": 8,
+    "bushuConfidence": "high",
+    "strokes": 16,
+    "words": [
+      {
+        "w": "隷書",
+        "r": "レイ"
+      },
+      {
+        "w": "隷属",
+        "r": "レイ"
+      },
+      {
+        "w": "奴隷",
+        "r": "レイ"
+      }
+    ],
+    "step": 34
+  },
+  {
+    "char": "齢",
+    "on": [
+      "レイ"
+    ],
+    "kun": [],
+    "bushu": "齒",
+    "bushuRadical": "⿒",
+    "bushuName": "は",
+    "bushuStrokes": 15,
+    "bushuConfidence": "high",
+    "strokes": 17,
+    "words": [
+      {
+        "w": "樹齢",
+        "r": "レイ"
+      },
+      {
+        "w": "年齢",
+        "r": "レイ"
+      },
+      {
+        "w": "妙齢",
+        "r": "レイ"
+      }
+    ],
+    "step": 38
+  },
+  {
+    "char": "麗",
+    "on": [
+      "レイ"
+    ],
+    "kun": [
+      "うるわ-しい"
+    ],
+    "bushu": "鹿",
+    "bushuRadical": "⿅",
+    "bushuName": "しか",
+    "bushuStrokes": 11,
+    "bushuConfidence": "high",
+    "strokes": 19,
+    "words": [
+      {
+        "w": "麗人",
+        "r": "レイ"
+      },
+      {
+        "w": "端麗",
+        "r": "レイ"
+      },
+      {
+        "w": "美麗",
+        "r": "レイ"
+      },
+      {
+        "w": "麗しい",
+        "r": "うるわしい"
+      },
+      {
+        "w": "麗しさ",
+        "r": "うるわしい"
+      }
+    ],
+    "step": 38
+  },
+  {
+    "char": "暦",
+    "on": [
+      "レキ"
+    ],
+    "kun": [
+      "こよみ"
+    ],
+    "bushu": "日",
+    "bushuRadical": "⽇",
+    "bushuName": "ひ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "check",
+    "strokes": 14,
+    "words": [
+      {
+        "w": "暦年",
+        "r": "レキ"
+      },
+      {
+        "w": "還暦",
+        "r": "レキ"
+      },
+      {
+        "w": "太陽暦",
+        "r": "レキ"
+      },
+      {
+        "w": "暦",
+        "r": "こよみ"
+      },
+      {
+        "w": "花暦",
+        "r": "こよみ"
+      }
+    ],
+    "step": 2
+  },
+  {
+    "char": "劣",
+    "on": [
+      "レツ"
+    ],
+    "kun": [
+      "おと-る"
+    ],
+    "bushu": "力",
+    "bushuRadical": "⼒",
+    "bushuName": "ちから",
+    "bushuStrokes": 2,
+    "bushuConfidence": "check",
+    "strokes": 6,
+    "words": [
+      {
+        "w": "劣等",
+        "r": "レツ"
+      },
+      {
+        "w": "卑劣",
+        "r": "レツ"
+      },
+      {
+        "w": "優劣",
+        "r": "レツ"
+      },
+      {
+        "w": "劣る",
+        "r": "おとる"
+      }
+    ],
+    "step": 8
+  },
+  {
+    "char": "烈",
+    "on": [
+      "レツ"
+    ],
+    "kun": [],
+    "bushu": "火",
+    "bushuRadical": "⽕",
+    "bushuName": "ひ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "烈火",
+        "r": "レツ"
+      },
+      {
+        "w": "壮烈",
+        "r": "レツ"
+      },
+      {
+        "w": "猛烈",
+        "r": "レツ"
+      }
+    ],
+    "step": 10
+  },
+  {
+    "char": "恋",
+    "on": [
+      "レン"
+    ],
+    "kun": [
+      "こう",
+      "こい",
+      "こい-しい"
+    ],
+    "bushu": "心",
+    "bushuRadical": "⼼",
+    "bushuName": "こころ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "check",
+    "strokes": 10,
+    "words": [
+      {
+        "w": "恋愛",
+        "r": "レン"
+      },
+      {
+        "w": "恋慕",
+        "r": "レン"
+      },
+      {
+        "w": "失恋",
+        "r": "レン"
+      },
+      {
+        "w": "恋い慕う",
+        "r": "こう"
+      },
+      {
+        "w": "恋い焦がれる",
+        "r": "こう"
+      },
+      {
+        "w": "恋",
+        "r": "こい"
+      },
+      {
+        "w": "初恋",
+        "r": "こい"
+      },
+      {
+        "w": "恋する",
+        "r": "こい"
+      },
+      {
+        "w": "恋しい",
+        "r": "こいしい"
+      },
+      {
+        "w": "恋しがる",
+        "r": "こいしい"
+      }
+    ],
+    "step": 16
+  },
+  {
+    "char": "露",
+    "on": [
+      "ロ",
+      "ロウ"
+    ],
+    "kun": [
+      "つゆ"
+    ],
+    "bushu": "雨",
+    "bushuRadical": "⾬",
+    "bushuName": "あめ",
+    "bushuStrokes": 8,
+    "bushuConfidence": "high",
+    "strokes": 21,
+    "words": [
+      {
+        "w": "露出",
+        "r": "ロ"
+      },
+      {
+        "w": "露店",
+        "r": "ロ"
+      },
+      {
+        "w": "雨露",
+        "r": "ロ"
+      },
+      {
+        "w": "披露",
+        "r": "ロウ"
+      },
+      {
+        "w": "露",
+        "r": "つゆ"
+      },
+      {
+        "w": "夜露",
+        "r": "つゆ"
+      }
+    ],
+    "step": 31
+  },
+  {
+    "char": "郎",
+    "on": [
+      "ロウ"
+    ],
+    "kun": [],
+    "bushu": "邑",
+    "bushuRadical": "⾢",
+    "bushuName": "おおざと",
+    "bushuStrokes": 7,
+    "bushuConfidence": "high",
+    "strokes": 9,
+    "words": [
+      {
+        "w": "新郎",
+        "r": "ロウ"
+      }
+    ],
+    "step": 34
+  },
+  {
+    "char": "惑",
+    "on": [
+      "ワク"
+    ],
+    "kun": [
+      "まど-う"
+    ],
+    "bushu": "心",
+    "bushuRadical": "⼼",
+    "bushuName": "こころ",
+    "bushuStrokes": 4,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "惑星",
+        "r": "ワク"
+      },
+      {
+        "w": "迷惑",
+        "r": "ワク"
+      },
+      {
+        "w": "誘惑",
+        "r": "ワク"
+      },
+      {
+        "w": "惑う",
+        "r": "まどう"
+      },
+      {
+        "w": "惑い",
+        "r": "まどう"
+      }
+    ],
+    "step": 16
+  },
+  {
+    "char": "腕",
+    "on": [
+      "ワン"
+    ],
+    "kun": [
+      "うで"
+    ],
+    "bushu": "肉",
+    "bushuRadical": "⾁",
+    "bushuName": "にく",
+    "bushuStrokes": 6,
+    "bushuConfidence": "high",
+    "strokes": 12,
+    "words": [
+      {
+        "w": "腕章",
+        "r": "ワン"
+      },
+      {
+        "w": "腕力",
+        "r": "ワン"
+      },
+      {
+        "w": "敏腕",
+        "r": "ワン"
+      },
+      {
+        "w": "腕",
+        "r": "うで"
+      },
+      {
+        "w": "腕前",
+        "r": "うで"
+      },
+      {
+        "w": "細腕",
+        "r": "うで"
+      }
+    ],
+    "step": 33
+  }
+]

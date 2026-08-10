@@ -7,6 +7,7 @@ import { renderMock } from './views/mock.js';
 import { renderStats } from './views/stats.js';
 import { renderSettings } from './views/settings.js';
 import { renderReview } from './views/review.js';
+import { renderDiagnostic } from './views/diagnostic.js';
 import { initializeGamification } from './gamify-runtime.js';
 import { startNotificationWatcher } from './notifications.js';
 import { initializeConfiguration } from './config-runtime.js';
@@ -38,6 +39,7 @@ const router = createRouter({
   outlet,
   routes: {
     home: renderHome,
+    diagnostic: renderDiagnostic,
     step: renderStep,
     drill: renderDrill,
     review: renderReview,

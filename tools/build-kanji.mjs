@@ -1,938 +1,198 @@
-[
- {
-  "読み": [
-   "あす"
-  ],
-  "語": [
-   "明日"
-  ]
- },
- {
-  "読み": [
-   "あずき"
-  ],
-  "語": [
-   "小豆"
-  ]
- },
- {
-  "読み": [
-   "あま"
-  ],
-  "語": [
-   "海女",
-   "海士"
-  ]
- },
- {
-  "読み": [
-   "いおう"
-  ],
-  "語": [
-   "硫黄"
-  ]
- },
- {
-  "読み": [
-   "いくじ"
-  ],
-  "語": [
-   "意気地"
-  ]
- },
- {
-  "読み": [
-   "いなか"
-  ],
-  "語": [
-   "田舎"
-  ]
- },
- {
-  "読み": [
-   "いぶき"
-  ],
-  "語": [
-   "息吹"
-  ]
- },
- {
-  "読み": [
-   "うなばら"
-  ],
-  "語": [
-   "海原"
-  ]
- },
- {
-  "読み": [
-   "うば"
-  ],
-  "語": [
-   "乳母"
-  ]
- },
- {
-  "読み": [
-   "うわき"
-  ],
-  "語": [
-   "浮気"
-  ]
- },
- {
-  "読み": [
-   "うわつく"
-  ],
-  "語": [
-   "浮つく"
-  ]
- },
- {
-  "読み": [
-   "えがお"
-  ],
-  "語": [
-   "笑顔"
-  ]
- },
- {
-  "読み": [
-   "おじ"
-  ],
-  "語": [
-   "叔父",
-   "伯父"
-  ]
- },
- {
-  "読み": [
-   "おとな"
-  ],
-  "語": [
-   "大人"
-  ]
- },
- {
-  "読み": [
-   "おとめ"
-  ],
-  "語": [
-   "乙女"
-  ]
- },
- {
-  "読み": [
-   "おば"
-  ],
-  "語": [
-   "叔母",
-   "伯母"
-  ]
- },
- {
-  "読み": [
-   "おまわりさん"
-  ],
-  "語": [
-   "お巡りさん"
-  ]
- },
- {
-  "読み": [
-   "おみき"
-  ],
-  "語": [
-   "お神酒"
-  ]
- },
- {
-  "読み": [
-   "おもや"
-  ],
-  "語": [
-   "母屋",
-   "母家"
-  ]
- },
- {
-  "読み": [
-   "かあさん"
-  ],
-  "語": [
-   "母さん"
-  ]
- },
- {
-  "読み": [
-   "かじ"
-  ],
-  "語": [
-   "神楽"
-  ]
- },
- {
-  "読み": [
-   "かし"
-  ],
-  "語": [
-   "河岸"
-  ]
- },
- {
-  "読み": [
-   "かじ"
-  ],
-  "語": [
-   "鍛治"
-  ]
- },
- {
-  "読み": [
-   "かぜ"
-  ],
-  "語": [
-   "風邪"
-  ]
- },
- {
-  "読み": [
-   "かたず"
-  ],
-  "語": [
-   "固唾"
-  ]
- },
- {
-  "読み": [
-   "かな"
-  ],
-  "語": [
-   "仮名"
-  ]
- },
- {
-  "読み": [
-   "かや"
-  ],
-  "語": [
-   "蚊帳"
-  ]
- },
- {
-  "読み": [
-   "かわせ"
-  ],
-  "語": [
-   "為替"
-  ]
- },
- {
-  "読み": [
-   "かわら"
-  ],
-  "語": [
-   "河原",
-   "川原"
-  ]
- },
- {
-  "読み": [
-   "きのう"
-  ],
-  "語": [
-   "昨日"
-  ]
- },
- {
-  "読み": [
-   "きょう"
-  ],
-  "語": [
-   "今日"
-  ]
- },
- {
-  "読み": [
-   "くだもの"
-  ],
-  "語": [
-   "果物"
-  ]
- },
- {
-  "読み": [
-   "くろう"
-  ],
-  "語": [
-   "玄人"
-  ]
- },
- {
-  "読み": [
-   "けさ"
-  ],
-  "語": [
-   "今朝"
-  ]
- },
- {
-  "読み": [
-   "けしき"
-  ],
-  "語": [
-   "景色"
-  ]
- },
- {
-  "読み": [
-   "ここち"
-  ],
-  "語": [
-   "心地"
-  ]
- },
- {
-  "読み": [
-   "こじ"
-  ],
-  "語": [
-   "居士"
-  ]
- },
- {
-  "読み": [
-   "こじ"
-  ],
-  "語": [
-   "今年"
-  ]
- },
- {
-  "読み": [
-   "さおとめ"
-  ],
-  "語": [
-   "早乙女"
-  ]
- },
- {
-  "読み": [
-   "ざこ"
-  ],
-  "語": [
-   "雑魚"
-  ]
- },
- {
-  "読み": [
-   "さじき"
-  ],
-  "語": [
-   "桟敷"
-  ]
- },
- {
-  "読み": [
-   "さしつかえる"
-  ],
-  "語": [
-   "差し支える"
-  ]
- },
- {
-  "読み": [
-   "さつき"
-  ],
-  "語": [
-   "五月"
-  ]
- },
- {
-  "読み": [
-   "さなえ"
-  ],
-  "語": [
-   "早苗"
-  ]
- },
- {
-  "読み": [
-   "さみだれ"
-  ],
-  "語": [
-   "五月雨"
-  ]
- },
- {
-  "読み": [
-   "しぐれ"
-  ],
-  "語": [
-   "時雨"
-  ]
- },
- {
-  "読み": [
-   "しっぽ"
-  ],
-  "語": [
-   "尻尾"
-  ]
- },
- {
-  "読み": [
-   "しない"
-  ],
-  "語": [
-   "竹刀"
-  ]
- },
- {
-  "読み": [
-   "しにせ"
-  ],
-  "語": [
-   "老舗"
-  ]
- },
- {
-  "読み": [
-   "しばふ"
-  ],
-  "語": [
-   "芝生"
-  ]
- },
- {
-  "読み": [
-   "しみず"
-  ],
-  "語": [
-   "清水"
-  ]
- },
- {
-  "読み": [
-   "しゃみせん"
-  ],
-  "語": [
-   "三味線"
-  ]
- },
- {
-  "読み": [
-   "じゃり"
-  ],
-  "語": [
-   "砂利"
-  ]
- },
- {
-  "読み": [
-   "じゅず"
-  ],
-  "語": [
-   "数珠"
-  ]
- },
- {
-  "読み": [
-   "じょうず"
-  ],
-  "語": [
-   "上手"
-  ]
- },
- {
-  "読み": [
-   "しらが"
-  ],
-  "語": [
-   "白髪"
-  ]
- },
- {
-  "読み": [
-   "しろうと"
-  ],
-  "語": [
-   "素人"
-  ]
- },
- {
-  "読み": [
-   "しわす",
-   "しはす"
-  ],
-  "語": [
-   "師走"
-  ]
- },
- {
-  "読み": [
-   "すきや"
-  ],
-  "語": [
-   "数寄屋",
-   "数奇屋"
-  ]
- },
- {
-  "読み": [
-   "すもう"
-  ],
-  "語": [
-   "相撲"
-  ]
- },
- {
-  "読み": [
-   "ぞうり"
-  ],
-  "語": [
-   "草履"
-  ]
- },
- {
-  "読み": [
-   "だし"
-  ],
-  "語": [
-   "山車"
-  ]
- },
- {
-  "読み": [
-   "たち"
-  ],
-  "語": [
-   "太刀"
-  ]
- },
- {
-  "読み": [
-   "たちのく"
-  ],
-  "語": [
-   "立ち退く"
-  ]
- },
- {
-  "読み": [
-   "たなばた"
-  ],
-  "語": [
-   "七夕"
-  ]
- },
- {
-  "読み": [
-   "たび"
-  ],
-  "語": [
-   "足袋"
-  ]
- },
- {
-  "読み": [
-   "ちご"
-  ],
-  "語": [
-   "稚児"
-  ]
- },
- {
-  "読み": [
-   "ついたち"
-  ],
-  "語": [
-   "一日"
-  ]
- },
- {
-  "読み": [
-   "つきやま"
-  ],
-  "語": [
-   "築山"
-  ]
- },
- {
-  "読み": [
-   "つゆ"
-  ],
-  "語": [
-   "梅雨"
-  ]
- },
- {
-  "読み": [
-   "でこぼこ"
-  ],
-  "語": [
-   "凸凹"
-  ]
- },
- {
-  "読み": [
-   "てつだう"
-  ],
-  "語": [
-   "手伝う"
-  ]
- },
- {
-  "読み": [
-   "てんません"
-  ],
-  "語": [
-   "伝馬船"
-  ]
- },
- {
-  "読み": [
-   "とあみ"
-  ],
-  "語": [
-   "投網"
-  ]
- },
- {
-  "読み": [
-   "とうさん"
-  ],
-  "語": [
-   "父さん"
-  ]
- },
- {
-  "読み": [
-   "とえはたえ"
-  ],
-  "語": [
-   "十重二十重"
-  ]
- },
- {
-  "読み": [
-   "どきょう"
-  ],
-  "語": [
-   "読経"
-  ]
- },
- {
-  "読み": [
-   "とけい"
-  ],
-  "語": [
-   "時計"
-  ]
- },
- {
-  "読み": [
-   "ともだち"
-  ],
-  "語": [
-   "友達"
-  ]
- },
- {
-  "読み": [
-   "なこうど"
-  ],
-  "語": [
-   "仲人"
-  ]
- },
- {
-  "読み": [
-   "なごり"
-  ],
-  "語": [
-   "名残"
-  ]
- },
- {
-  "読み": [
-   "なだれ"
-  ],
-  "語": [
-   "雪崩"
-  ]
- },
- {
-  "読み": [
-   "にいさん"
-  ],
-  "語": [
-   "兄さん"
-  ]
- },
- {
-  "読み": [
-   "ねえさん"
-  ],
-  "語": [
-   "姉さん"
-  ]
- },
- {
-  "読み": [
-   "のら"
-  ],
-  "語": [
-   "野良"
-  ]
- },
- {
-  "読み": [
-   "のりと"
-  ],
-  "語": [
-   "祝詞"
-  ]
- },
- {
-  "読み": [
-   "はかせ"
-  ],
-  "語": [
-   "博士"
-  ]
- },
- {
-  "読み": [
-   "はたち"
-  ],
-  "語": [
-   "二十",
-   "二十歳"
-  ]
- },
- {
-  "読み": [
-   "はつか"
-  ],
-  "語": [
-   "二十日"
-  ]
- },
- {
-  "読み": [
-   "はとば"
-  ],
-  "語": [
-   "波止場"
-  ]
- },
- {
-  "読み": [
-   "ひとり"
-  ],
-  "語": [
-   "一人"
-  ]
- },
- {
-  "読み": [
-   "ひより"
-  ],
-  "語": [
-   "日和"
-  ]
- },
- {
-  "読み": [
-   "ふたり"
-  ],
-  "語": [
-   "二人"
-  ]
- },
- {
-  "読み": [
-   "ふつか"
-  ],
-  "語": [
-   "二日"
-  ]
- },
- {
-  "読み": [
-   "ふぶき"
-  ],
-  "語": [
-   "吹雪"
-  ]
- },
- {
-  "読み": [
-   "へた"
-  ],
-  "語": [
-   "下手"
-  ]
- },
- {
-  "読み": [
-   "へや"
-  ],
-  "語": [
-   "部屋"
-  ]
- },
- {
-  "読み": [
-   "まいご"
-  ],
-  "語": [
-   "迷子"
-  ]
- },
- {
-  "読み": [
-   "まじめ"
-  ],
-  "語": [
-   "真面目"
-  ]
- },
- {
-  "読み": [
-   "まっか"
-  ],
-  "語": [
-   "真っ赤"
-  ]
- },
- {
-  "読み": [
-   "まっさお"
-  ],
-  "語": [
-   "真っ青"
-  ]
- },
- {
-  "読み": [
-   "みやげ"
-  ],
-  "語": [
-   "土産"
-  ]
- },
- {
-  "読み": [
-   "むすこ"
-  ],
-  "語": [
-   "息子"
-  ]
- },
- {
-  "読み": [
-   "めがね"
-  ],
-  "語": [
-   "眼鏡"
-  ]
- },
- {
-  "読み": [
-   "もさ"
-  ],
-  "語": [
-   "猛者"
-  ]
- },
- {
-  "読み": [
-   "もみじ"
-  ],
-  "語": [
-   "紅葉"
-  ]
- },
- {
-  "読み": [
-   "もめん"
-  ],
-  "語": [
-   "木綿"
-  ]
- },
- {
-  "読み": [
-   "もより"
-  ],
-  "語": [
-   "最寄り"
-  ]
- },
- {
-  "読み": [
-   "やおちょう"
-  ],
-  "語": [
-   "八百長"
-  ]
- },
- {
-  "読み": [
-   "やおや"
-  ],
-  "語": [
-   "八百屋"
-  ]
- },
- {
-  "読み": [
-   "やまと"
-  ],
-  "語": [
-   "大和"
-  ]
- },
- {
-  "読み": [
-   "やよい"
-  ],
-  "語": [
-   "弥生"
-  ]
- },
- {
-  "読み": [
-   "ゆかた"
-  ],
-  "語": [
-   "浴衣"
-  ]
- },
- {
-  "読み": [
-   "ゆくえ"
-  ],
-  "語": [
-   "行方"
-  ]
- },
- {
-  "読み": [
-   "よせ"
-  ],
-  "語": [
-   "寄席"
-  ]
- },
- {
-  "読み": [
-   "わこうど"
-  ],
-  "語": [
-   "若人"
-  ]
- }
-]
+// 漢検4級アプリ — 検証済みseedを部首ごとの39ステップへ割り当てる
+import { readFile, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const seedPath = path.join(rootDir, 'data', 'kanji4.seed.json');
+const masterPath = path.join(rootDir, 'data', 'kanji4.json');
+const stepsPath = path.join(rootDir, 'data', 'steps.json');
+const STEP_SIZE = 8;
+const FINAL_STEP_SIZE = 9;
+const TOTAL_KANJI = 313;
+const TOTAL_STEPS = 39;
+
+function fail(message) {
+  throw new Error(`漢字マスタを生成できません: ${message}`);
+}
+
+function compareGroups(left, right) {
+  return left.bushuStrokes - right.bushuStrokes
+    || left.bushuRadical.codePointAt(0) - right.bushuRadical.codePointAt(0)
+    || left.bushu.localeCompare(right.bushu, 'ja');
+}
+
+function groupByBushu(seed) {
+  const byBushu = new Map();
+
+  seed.forEach((item, seedIndex) => {
+    if (typeof item.bushu !== 'string' || !item.bushu) fail(`${item.char || seedIndex} のbushuが空です`);
+    if (typeof item.bushuRadical !== 'string' || !item.bushuRadical) fail(`${item.char || seedIndex} のbushuRadicalが空です`);
+    if (!Number.isInteger(item.bushuStrokes)) fail(`${item.char || seedIndex} のbushuStrokesが不正です`);
+
+    const existing = byBushu.get(item.bushu);
+    if (existing) {
+      if (existing.bushuRadical !== item.bushuRadical
+        || existing.bushuName !== item.bushuName
+        || existing.bushuStrokes !== item.bushuStrokes) {
+        fail(`部首「${item.bushu}」の情報が字によって一致しません`);
+      }
+      existing.items.push({ item, seedIndex });
+      return;
+    }
+
+    byBushu.set(item.bushu, {
+      bushu: item.bushu,
+      bushuRadical: item.bushuRadical,
+      bushuName: item.bushuName,
+      bushuStrokes: item.bushuStrokes,
+      items: [{ item, seedIndex }]
+    });
+  });
+
+  return [...byBushu.values()].sort(compareGroups).map((group, groupIndex) => ({
+    ...group,
+    groupIndex,
+    originalSize: group.items.length
+  }));
+}
+
+function chooseFinalGroup(groups) {
+  const exact = groups.find((group) => group.items.length === FINAL_STEP_SIZE);
+  if (exact) return exact;
+  const splittable = groups.find((group) => group.items.length > FINAL_STEP_SIZE);
+  if (splittable) return splittable;
+  fail('Step 39へ同じ部首の9字を割り当てられません');
+}
+
+function makeEightCharacterBins(groups, finalGroup) {
+  const fixedBins = [];
+  const remainderUnits = [];
+
+  for (const group of groups) {
+    const available = group === finalGroup
+      ? group.items.slice(FINAL_STEP_SIZE)
+      : group.items.slice();
+    let offset = 0;
+    let chunkIndex = 0;
+
+    while (available.length - offset >= STEP_SIZE) {
+      fixedBins.push({
+        anchorIndex: group.groupIndex,
+        kind: 'fixed',
+        chunkIndex,
+        units: [{ group, items: available.slice(offset, offset + STEP_SIZE) }]
+      });
+      offset += STEP_SIZE;
+      chunkIndex += 1;
+    }
+
+    const remainder = available.slice(offset);
+    if (remainder.length) remainderUnits.push({ group, items: remainder });
+  }
+
+  // 大きい単位からFirst Fitで詰める。現在の実測データでは全ビンが8字ちょうどになる。
+  remainderUnits.sort((left, right) => (
+    right.items.length - left.items.length
+    || left.group.groupIndex - right.group.groupIndex
+  ));
+  const packedBins = [];
+
+  for (const unit of remainderUnits) {
+    let bin = packedBins.find((candidate) => (
+      candidate.size + unit.items.length <= STEP_SIZE
+    ));
+    if (!bin) {
+      bin = { size: 0, units: [] };
+      packedBins.push(bin);
+    }
+    bin.units.push(unit);
+    bin.size += unit.items.length;
+  }
+
+  for (const bin of packedBins) {
+    if (bin.size !== STEP_SIZE) fail(`部首グループを分割せず8字に詰められません（${bin.size}字）`);
+    bin.units.sort((left, right) => left.group.groupIndex - right.group.groupIndex);
+    const largeRemainders = bin.units.filter((unit) => unit.group.originalSize > STEP_SIZE);
+    bin.anchorIndex = largeRemainders.length
+      ? Math.min(...largeRemainders.map((unit) => unit.group.groupIndex))
+      : Math.min(...bin.units.map((unit) => unit.group.groupIndex));
+    bin.kind = 'packed';
+    bin.chunkIndex = Number.MAX_SAFE_INTEGER;
+  }
+
+  return [...fixedBins, ...packedBins].sort((left, right) => (
+    left.anchorIndex - right.anchorIndex
+    || (left.kind === 'fixed' ? 0 : 1) - (right.kind === 'fixed' ? 0 : 1)
+    || left.chunkIndex - right.chunkIndex
+  ));
+}
+
+function contentWithoutStep(item) {
+  const { step: _step, ...content } = item;
+  return content;
+}
+
+async function main() {
+  const seed = JSON.parse(await readFile(seedPath, 'utf8'));
+  if (!Array.isArray(seed) || seed.length !== TOTAL_KANJI) {
+    fail(`kanji4.seed.jsonは${TOTAL_KANJI}字必要です（現在${Array.isArray(seed) ? seed.length : '配列ではありません'}）`);
+  }
+
+  const chars = new Set();
+  for (const item of seed) {
+    if (typeof item.char !== 'string' || [...item.char].length !== 1) fail('charが1文字ではありません');
+    if (chars.has(item.char)) fail(`「${item.char}」が重複しています`);
+    chars.add(item.char);
+  }
+
+  const groups = groupByBushu(seed);
+  const finalGroup = chooseFinalGroup(groups);
+  const eightCharacterBins = makeEightCharacterBins(groups, finalGroup);
+  if (eightCharacterBins.length !== TOTAL_STEPS - 1) {
+    fail(`8字ステップが${TOTAL_STEPS - 1}件ではありません（現在${eightCharacterBins.length}件）`);
+  }
+
+  const stepItems = eightCharacterBins.map((bin) => bin.units.flatMap((unit) => unit.items));
+  stepItems.push(finalGroup.items.slice(0, FINAL_STEP_SIZE));
+  const assignment = new Map();
+  stepItems.forEach((items, index) => {
+    const expected = index === TOTAL_STEPS - 1 ? FINAL_STEP_SIZE : STEP_SIZE;
+    if (items.length !== expected) fail(`Step ${index + 1} が${expected}字ではありません`);
+    items.forEach(({ item }) => {
+      if (assignment.has(item.char)) fail(`「${item.char}」が複数ステップに割り当てられました`);
+      assignment.set(item.char, index + 1);
+    });
+  });
+  if (assignment.size !== TOTAL_KANJI) fail(`割り当て済み漢字が${TOTAL_KANJI}字ではありません`);
+
+  const master = seed.map((item) => ({ ...item, step: assignment.get(item.char) }));
+  for (let index = 0; index < seed.length; index += 1) {
+    if (JSON.stringify(contentWithoutStep(seed[index])) !== JSON.stringify(contentWithoutStep(master[index]))) {
+      fail(`「${seed[index].char}」のstep以外の値が変化しました`);
+    }
+  }
+
+  const steps = {
+    metadata: {
+      title: '新出313字のステップ割り当て',
+      version: 2,
+      totalSteps: TOTAL_STEPS,
+      expectedTotalKanji: TOTAL_KANJI,
+      populatedCount: TOTAL_KANJI,
+      note: '同じ部首の字を近くにまとめ、Step 1〜38は各8字、Step 39は9字。tools/build-kanji.mjsで決定論的に生成。'
+    },
+    steps: stepItems.map((items, index) => ({
+      id: index + 1,
+      label: `Step ${index + 1}`,
+      capacity: index === TOTAL_STEPS - 1 ? FINAL_STEP_SIZE : STEP_SIZE,
+      chars: items.map(({ item }) => item.char)
+    }))
+  };
+
+  await writeFile(masterPath, `${JSON.stringify(master, null, 2)}\n`, 'utf8');
+  await writeFile(stepsPath, `${JSON.stringify(steps, null, 2)}\n`, 'utf8');
+  process.stdout.write(`生成成功: ${master.length}字 / ${steps.steps.length}ステップ（最終Stepの部首: ${finalGroup.bushu}）\n`);
+}
+
+await main();

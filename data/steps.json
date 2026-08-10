@@ -1,51 +1,598 @@
 {
   "metadata": {
     "title": "新出313字のステップ割り当て",
-    "version": 1,
+    "version": 2,
     "totalSteps": 39,
     "expectedTotalKanji": 313,
-    "populatedCount": 20,
-    "note": "Step 1〜38は各8字、Step 39は9字で313字。現在はサンプル20字だけを割り当てている。"
+    "populatedCount": 313,
+    "note": "同じ部首の字を近くにまとめ、Step 1〜38は各8字、Step 39は9字。tools/build-kanji.mjsで決定論的に生成。"
   },
   "steps": [
-    { "id": 1, "label": "Step 1", "capacity": 8, "chars": ["侵", "瞬", "執", "慎", "震", "釈", "朱", "称"] },
-    { "id": 2, "label": "Step 2", "capacity": 8, "chars": ["雌", "詳", "趣", "舟", "旨", "秀", "斜", "飾"] },
-    { "id": 3, "label": "Step 3", "capacity": 8, "chars": ["襲", "刺", "触", "脂"] },
-    { "id": 4, "label": "Step 4", "capacity": 8, "chars": [] },
-    { "id": 5, "label": "Step 5", "capacity": 8, "chars": [] },
-    { "id": 6, "label": "Step 6", "capacity": 8, "chars": [] },
-    { "id": 7, "label": "Step 7", "capacity": 8, "chars": [] },
-    { "id": 8, "label": "Step 8", "capacity": 8, "chars": [] },
-    { "id": 9, "label": "Step 9", "capacity": 8, "chars": [] },
-    { "id": 10, "label": "Step 10", "capacity": 8, "chars": [] },
-    { "id": 11, "label": "Step 11", "capacity": 8, "chars": [] },
-    { "id": 12, "label": "Step 12", "capacity": 8, "chars": [] },
-    { "id": 13, "label": "Step 13", "capacity": 8, "chars": [] },
-    { "id": 14, "label": "Step 14", "capacity": 8, "chars": [] },
-    { "id": 15, "label": "Step 15", "capacity": 8, "chars": [] },
-    { "id": 16, "label": "Step 16", "capacity": 8, "chars": [] },
-    { "id": 17, "label": "Step 17", "capacity": 8, "chars": [] },
-    { "id": 18, "label": "Step 18", "capacity": 8, "chars": [] },
-    { "id": 19, "label": "Step 19", "capacity": 8, "chars": [] },
-    { "id": 20, "label": "Step 20", "capacity": 8, "chars": [] },
-    { "id": 21, "label": "Step 21", "capacity": 8, "chars": [] },
-    { "id": 22, "label": "Step 22", "capacity": 8, "chars": [] },
-    { "id": 23, "label": "Step 23", "capacity": 8, "chars": [] },
-    { "id": 24, "label": "Step 24", "capacity": 8, "chars": [] },
-    { "id": 25, "label": "Step 25", "capacity": 8, "chars": [] },
-    { "id": 26, "label": "Step 26", "capacity": 8, "chars": [] },
-    { "id": 27, "label": "Step 27", "capacity": 8, "chars": [] },
-    { "id": 28, "label": "Step 28", "capacity": 8, "chars": [] },
-    { "id": 29, "label": "Step 29", "capacity": 8, "chars": [] },
-    { "id": 30, "label": "Step 30", "capacity": 8, "chars": [] },
-    { "id": 31, "label": "Step 31", "capacity": 8, "chars": [] },
-    { "id": 32, "label": "Step 32", "capacity": 8, "chars": [] },
-    { "id": 33, "label": "Step 33", "capacity": 8, "chars": [] },
-    { "id": 34, "label": "Step 34", "capacity": 8, "chars": [] },
-    { "id": 35, "label": "Step 35", "capacity": 8, "chars": [] },
-    { "id": 36, "label": "Step 36", "capacity": 8, "chars": [] },
-    { "id": 37, "label": "Step 37", "capacity": 8, "chars": [] },
-    { "id": 38, "label": "Step 38", "capacity": 8, "chars": [] },
-    { "id": 39, "label": "Step 39", "capacity": 9, "chars": [] }
+    {
+      "id": 1,
+      "label": "Step 1",
+      "capacity": 8,
+      "chars": [
+        "丹",
+        "壊",
+        "堅",
+        "執",
+        "堤",
+        "塔",
+        "壁",
+        "坊"
+      ]
+    },
+    {
+      "id": 2,
+      "label": "Step 2",
+      "capacity": 8,
+      "chars": [
+        "互",
+        "暇",
+        "旨",
+        "旬",
+        "是",
+        "曇",
+        "普",
+        "暦"
+      ]
+    },
+    {
+      "id": 3,
+      "label": "Step 3",
+      "capacity": 8,
+      "chars": [
+        "依",
+        "偉",
+        "介",
+        "儀",
+        "仰",
+        "傾",
+        "伺",
+        "侵"
+      ]
+    },
+    {
+      "id": 4,
+      "label": "Step 4",
+      "capacity": 8,
+      "chars": [
+        "丘",
+        "丈",
+        "与",
+        "僧",
+        "俗",
+        "倒",
+        "舗",
+        "傍"
+      ]
+    },
+    {
+      "id": 5,
+      "label": "Step 5",
+      "capacity": 8,
+      "chars": [
+        "兼",
+        "贈",
+        "販",
+        "賦",
+        "雅",
+        "雌",
+        "雄",
+        "離"
+      ]
+    },
+    {
+      "id": 6,
+      "label": "Step 6",
+      "capacity": 8,
+      "chars": [
+        "冒",
+        "幅",
+        "帽",
+        "影",
+        "彩",
+        "驚",
+        "駆",
+        "騒"
+      ]
+    },
+    {
+      "id": 7,
+      "label": "Step 7",
+      "capacity": 8,
+      "chars": [
+        "刈",
+        "剣",
+        "剤",
+        "刺",
+        "到",
+        "屈",
+        "尽",
+        "尾"
+      ]
+    },
+    {
+      "id": 8,
+      "label": "Step 8",
+      "capacity": 8,
+      "chars": [
+        "勧",
+        "劣",
+        "威",
+        "婚",
+        "姓",
+        "奴",
+        "妙",
+        "娘"
+      ]
+    },
+    {
+      "id": 9,
+      "label": "Step 9",
+      "capacity": 8,
+      "chars": [
+        "匹",
+        "占",
+        "及",
+        "圏",
+        "壱",
+        "尋",
+        "巡",
+        "巨"
+      ]
+    },
+    {
+      "id": 10,
+      "label": "Step 10",
+      "capacity": 8,
+      "chars": [
+        "却",
+        "即",
+        "為",
+        "煙",
+        "煮",
+        "燥",
+        "爆",
+        "烈"
+      ]
+    },
+    {
+      "id": 11,
+      "label": "Step 11",
+      "capacity": 8,
+      "chars": [
+        "奥",
+        "奇",
+        "獲",
+        "狂",
+        "狭",
+        "狩",
+        "獣",
+        "猛"
+      ]
+    },
+    {
+      "id": 12,
+      "label": "Step 12",
+      "capacity": 8,
+      "chars": [
+        "寂",
+        "寝",
+        "詰",
+        "誇",
+        "詳",
+        "訴",
+        "誉",
+        "謡"
+      ]
+    },
+    {
+      "id": 13,
+      "label": "Step 13",
+      "capacity": 8,
+      "chars": [
+        "峠",
+        "峰",
+        "距",
+        "跡",
+        "跳",
+        "踏",
+        "躍",
+        "踊"
+      ]
+    },
+    {
+      "id": 14,
+      "label": "Step 14",
+      "capacity": 8,
+      "chars": [
+        "幾",
+        "床",
+        "弐",
+        "弾",
+        "扇",
+        "斜",
+        "歓",
+        "歳"
+      ]
+    },
+    {
+      "id": 15,
+      "label": "Step 15",
+      "capacity": 8,
+      "chars": [
+        "憶",
+        "恐",
+        "恵",
+        "恒",
+        "惨",
+        "慎",
+        "恥",
+        "怒"
+      ]
+    },
+    {
+      "id": 16,
+      "label": "Step 16",
+      "capacity": 8,
+      "chars": [
+        "乾",
+        "悩",
+        "怖",
+        "忙",
+        "慢",
+        "慮",
+        "恋",
+        "惑"
+      ]
+    },
+    {
+      "id": 17,
+      "label": "Step 17",
+      "capacity": 8,
+      "chars": [
+        "戒",
+        "戯",
+        "更",
+        "替",
+        "環",
+        "珍",
+        "疲",
+        "療"
+      ]
+    },
+    {
+      "id": 18,
+      "label": "Step 18",
+      "capacity": 8,
+      "chars": [
+        "握",
+        "扱",
+        "援",
+        "押",
+        "拠",
+        "掘",
+        "撃",
+        "抗"
+      ]
+    },
+    {
+      "id": 19,
+      "label": "Step 19",
+      "capacity": 8,
+      "chars": [
+        "振",
+        "拓",
+        "抵",
+        "摘",
+        "拍",
+        "抜",
+        "搬",
+        "描"
+      ]
+    },
+    {
+      "id": 20,
+      "label": "Step 20",
+      "capacity": 8,
+      "chars": [
+        "御",
+        "征",
+        "徴",
+        "彼",
+        "微",
+        "払",
+        "捕",
+        "抱"
+      ]
+    },
+    {
+      "id": 21,
+      "label": "Step 21",
+      "capacity": 8,
+      "chars": [
+        "攻",
+        "敏",
+        "敷",
+        "較",
+        "輝",
+        "軒",
+        "載",
+        "輩"
+      ]
+    },
+    {
+      "id": 22,
+      "label": "Step 22",
+      "capacity": 8,
+      "chars": [
+        "朽",
+        "枯",
+        "朱",
+        "柔",
+        "桃",
+        "杯",
+        "柄",
+        "欄"
+      ]
+    },
+    {
+      "id": 23,
+      "label": "Step 23",
+      "capacity": 8,
+      "chars": [
+        "殖",
+        "殿",
+        "玄",
+        "甘",
+        "畳",
+        "皆",
+        "矛",
+        "砲"
+      ]
+    },
+    {
+      "id": 24,
+      "label": "Step 24",
+      "capacity": 8,
+      "chars": [
+        "汚",
+        "汗",
+        "況",
+        "沼",
+        "浸",
+        "沢",
+        "濁",
+        "淡"
+      ]
+    },
+    {
+      "id": 25,
+      "label": "Step 25",
+      "capacity": 8,
+      "chars": [
+        "澄",
+        "沈",
+        "滴",
+        "添",
+        "渡",
+        "濃",
+        "泊",
+        "浜"
+      ]
+    },
+    {
+      "id": 26,
+      "label": "Step 26",
+      "capacity": 8,
+      "chars": [
+        "浮",
+        "漫",
+        "溶",
+        "涙",
+        "監",
+        "盗",
+        "盤",
+        "盆"
+      ]
+    },
+    {
+      "id": 27,
+      "label": "Step 27",
+      "capacity": 8,
+      "chars": [
+        "瞬",
+        "盾",
+        "眠",
+        "鋭",
+        "鉛",
+        "鑑",
+        "鎖",
+        "鈍"
+      ]
+    },
+    {
+      "id": 28,
+      "label": "Step 28",
+      "capacity": 8,
+      "chars": [
+        "祈",
+        "突",
+        "端",
+        "粒",
+        "罰",
+        "翼",
+        "耐",
+        "致"
+      ]
+    },
+    {
+      "id": 29,
+      "label": "Step 29",
+      "capacity": 8,
+      "chars": [
+        "稿",
+        "秀",
+        "称",
+        "稲",
+        "陰",
+        "隠",
+        "陣",
+        "隣"
+      ]
+    },
+    {
+      "id": 30,
+      "label": "Step 30",
+      "capacity": 8,
+      "chars": [
+        "維",
+        "緯",
+        "縁",
+        "繰",
+        "継",
+        "紫",
+        "紹",
+        "繁"
+      ]
+    },
+    {
+      "id": 31,
+      "label": "Step 31",
+      "capacity": 8,
+      "chars": [
+        "網",
+        "紋",
+        "絡",
+        "需",
+        "震",
+        "霧",
+        "雷",
+        "露"
+      ]
+    },
+    {
+      "id": 32,
+      "label": "Step 32",
+      "capacity": 8,
+      "chars": [
+        "脚",
+        "肩",
+        "脂",
+        "脱",
+        "胴",
+        "腐",
+        "膚",
+        "肪"
+      ]
+    },
+    {
+      "id": 33,
+      "label": "Step 33",
+      "capacity": 8,
+      "chars": [
+        "箇",
+        "範",
+        "腰",
+        "腕",
+        "舟",
+        "般",
+        "襲",
+        "被"
+      ]
+    },
+    {
+      "id": 34,
+      "label": "Step 34",
+      "capacity": 8,
+      "chars": [
+        "舞",
+        "触",
+        "豪",
+        "郎",
+        "釈",
+        "闘",
+        "隷",
+        "響"
+      ]
+    },
+    {
+      "id": 35,
+      "label": "Step 35",
+      "capacity": 8,
+      "chars": [
+        "芋",
+        "菓",
+        "荒",
+        "芝",
+        "薪",
+        "蓄",
+        "薄",
+        "茂"
+      ]
+    },
+    {
+      "id": 36,
+      "label": "Step 36",
+      "capacity": 8,
+      "chars": [
+        "違",
+        "迎",
+        "遣",
+        "込",
+        "遅",
+        "途",
+        "逃",
+        "透"
+      ]
+    },
+    {
+      "id": 37,
+      "label": "Step 37",
+      "capacity": 8,
+      "chars": [
+        "凡",
+        "凶",
+        "越",
+        "趣",
+        "迫",
+        "避",
+        "項",
+        "頼"
+      ]
+    },
+    {
+      "id": 38,
+      "label": "Step 38",
+      "capacity": 8,
+      "chars": [
+        "飾",
+        "髪",
+        "鬼",
+        "鮮",
+        "麗",
+        "黙",
+        "鼓",
+        "齢"
+      ]
+    },
+    {
+      "id": 39,
+      "label": "Step 39",
+      "capacity": 9,
+      "chars": [
+        "含",
+        "叫",
+        "咲",
+        "召",
+        "吹",
+        "嘆",
+        "吐",
+        "唐",
+        "噴"
+      ]
+    }
   ]
 }

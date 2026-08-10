@@ -161,6 +161,9 @@ export async function renderHome({ outlet }) {
   await refreshGamification({ checkMission: true });
   const [titles, config] = await Promise.all([loadTitles(), loadConfig()]);
   const state = loadState();
+  const diagnostic = state.diagnostic || {};
+  const diagnosedCount = new Set([...(diagnostic.known || []), ...(diagnostic.holes || [])]).size;
+  const diagnosticDone = diagnostic.completed === true;
   const examDate = state.examDate || config.examDate;
   const summary = getGamifySummary(state);
   const gamify = summary.gamify;
@@ -185,6 +188,12 @@ export async function renderHome({ outlet }) {
   outlet.innerHTML = `
     <section class="home-page" aria-labelledby="home-title">
       <div class="page-heading"><div><p class="page-eyebrow">きょうの学び</p><h1 id="home-title">一歩ずつ、合格へ。</h1></div><p class="date-label">${DATE_FORMAT.format(new Date())}</p></div>
+
+      <article class="card diagnostic-home-card" aria-label="よみの診断">
+        <div class="diagnostic-seal" aria-hidden="true">診</div>
+        <div><p class="page-eyebrow">${diagnosticDone ? '診断完了' : '最初にやること'}</p><h2>よみの診断</h2><p>${diagnosticDone ? `全問の診断が完了しました。見つかった穴は${(diagnostic.holes || []).length}問です。` : diagnosedCount ? `${diagnosedCount}問診断済み。続きから読みの穴を探せます。` : '15分の速射診断で、教育漢字の読みの穴だけを見つけます。'}</p></div>
+        <a class="primary-button" href="#/diagnostic">${diagnosticDone ? '結果を見る' : diagnosedCount ? '診断を続ける' : '診断を始める'}</a>
+      </article>
 
       <article class="card countdown-card final-countdown" aria-label="受検日まであと${remaining}日">
         <div><p class="countdown-kicker">受検日まで</p><p class="countdown-number">${remaining}<small>日</small></p><p class="countdown-date">${examDate.split('-').join('.')}</p></div>

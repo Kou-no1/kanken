@@ -5,6 +5,7 @@ import { createHandwriteCanvas } from '../handwrite.js';
 import { recordSrsResult } from '../srs.js';
 import { getRequireRelearnItems, registerRetry } from '../retry24.js';
 import { refreshGamification } from '../gamify-runtime.js';
+import { chooseStepItems } from '../step-plan.js';
 
 function todayText(date = new Date()) {
   const year = date.getFullYear();
@@ -15,14 +16,6 @@ function todayText(date = new Date()) {
 
 function readingList(values) {
   return Array.isArray(values) && values.length ? values.join('・') : '—';
-}
-
-function chooseItems(kanji, count, completedSteps) {
-  const currentStep = Math.max(1, Number(completedSteps) + 1);
-  const exact = kanji.filter((item) => Number(item.step) === currentStep);
-  if (exact.length) return { step: currentStep, items: exact.slice(0, count) };
-  const offset = Number(completedSteps) * count;
-  return { step: currentStep, items: kanji.slice(offset, offset + count) };
 }
 
 function scoreLabel(score) {
@@ -45,7 +38,7 @@ export async function renderStep({ outlet }) {
     return undefined;
   }
   const completedSteps = Number(initialState.learning?.completedSteps) || 0;
-  const selection = chooseItems(allKanji, initialState.dailyNewCount, completedSteps);
+  const selection = chooseStepItems(allKanji, initialState.dailyNewCount, completedSteps);
 
   if (!selection.items.length) {
     outlet.innerHTML = `
@@ -95,7 +88,7 @@ export async function renderStep({ outlet }) {
               </dl>
               <h2>ことばで覚える</h2>
               <ul class="word-list">
-                ${(item.words || []).slice(0, 3).map((word) => `<li><strong>${word.w}</strong><span>${word.r}</span></li>`).join('')}
+                ${(item.words || []).slice(0, 3).map((word) => `<li><strong>${word.w}</strong><span>この字：${word.r}</span></li>`).join('')}
               </ul>
             </div>
           </article>

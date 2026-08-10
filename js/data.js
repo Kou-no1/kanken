@@ -57,6 +57,11 @@ export async function loadQuestions(field) {
   return Array.isArray(data) ? data : (data.questions || data.items || []);
 }
 
+export async function loadBaseYomiQuestions() {
+  const data = await loadJson('./data/questions/q_yomi_base.json');
+  return Array.isArray(data) ? data : (data.questions || data.items || []);
+}
+
 export function clearDataCache() {
   cache.clear();
 }

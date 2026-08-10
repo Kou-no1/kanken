@@ -1,5 +1,5 @@
 // 漢検4級アプリ — オフライン利用のためのService Worker
-const CACHE_NAME = 'kanken4-shell-v5';
+const CACHE_NAME = 'kanken4-shell-v6';
 const APP_SHELL = [
   './',
   './index.html',
@@ -10,6 +10,7 @@ const APP_SHELL = [
   './css/mock-review.css',
   './css/stats-settings.css',
   './css/gamify.css',
+  './css/diagnostic.css',
   './js/charts.js',
   './js/config-runtime.js',
   './js/gamify.js',
@@ -25,8 +26,10 @@ const APP_SHELL = [
   './js/scoring.js',
   './js/srs.js',
   './js/store.js',
+  './js/step-plan.js',
   './js/sync.js',
   './js/views/home.js',
+  './js/views/diagnostic.js',
   './js/views/step.js',
   './js/views/drill.js',
   './js/views/mock.js',
@@ -40,6 +43,7 @@ const APP_SHELL = [
   './data/config.json',
   './data/titles.json',
   './data/questions/q_yomi.json',
+  './data/questions/q_yomi_base.json',
   './data/questions/q_doon.json',
   './data/questions/q_shikibetsu.json',
   './data/questions/q_kousei.json',

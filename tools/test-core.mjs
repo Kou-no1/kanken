@@ -36,20 +36,26 @@ globalThis.localStorage = new MemoryStorage();
 const storeUrl = dataUrl(source("js/store.js"));
 const srsUrl = dataUrl(replaceImport(source("js/srs.js"), "./store.js", storeUrl));
 const scoringUrl = dataUrl(source("js/scoring.js"));
+const stepPlanUrl = dataUrl(source("js/step-plan.js"));
 let retryCode = replaceImport(source("js/retry24.js"), "./store.js", storeUrl);
 retryCode = replaceImport(retryCode, "./srs.js", srsUrl);
-const [store, srs, retry, gamify, scoring] = await Promise.all([
+const [store, srs, retry, gamify, scoring, stepPlan] = await Promise.all([
   import(storeUrl),
   import(srsUrl),
   import(dataUrl(retryCode)),
   import(dataUrl(source("js/gamify.js"))),
-  import(scoringUrl)
+  import(scoringUrl),
+  import(stepPlanUrl)
 ]);
 
 // localStorageが空または破損していても既定状態へ戻る。
 assert(store.loadState().version === 3, "空のlocalStorageを初期化できません");
 localStorage.setItem(store.getStorageKey(), "{broken");
 assert(store.loadState().version === 3, "壊れたlocalStorageを修復できません");
+localStorage.setItem(store.getStorageKey(), JSON.stringify({ version: 3, diagnostic: { known: ['fast'], holes: ['slow'] } }));
+const migratedDiagnostic = store.loadState().diagnostic;
+assert(migratedDiagnostic.correctAnswers.includes('fast'), "旧診断の正解記録を移行できません");
+assert(migratedDiagnostic.wrongAnswers.includes('slow'), "旧診断の穴記録を安全側で移行できません");
 localStorage.clear();
 
 // SRSの○・△・×を確認する。
@@ -87,6 +93,13 @@ assert(gamify.getStampTier(2).id === "bronze" && gamify.getStampTier(3).id === "
 // 分野別配点をすべて正解したとき200点になる。
 const allCorrect = Object.fromEntries(scoring.FIELD_DEFINITIONS.map((field) => [field.id, Array.from({ length: field.count }, () => ({ correct: true }))]));
 assert(scoring.scoreMock(allCorrect).total === 200, "模試満点が200点になりません");
+
+// 割り当て済みステップは最終9字まで出し切り、完了後に重複出題しない。
+const assignedSteps = JSON.parse(source("data/steps.json")).steps;
+const assignedKanji = assignedSteps.flatMap((step) => step.chars.map((char) => ({ char, step: step.id })));
+assert(stepPlan.chooseStepItems(assignedKanji, 8, 38).items.length === 9, "Step 39の9字目が切り捨てられました");
+assert(stepPlan.chooseStepItems(assignedKanji, 8, 39).items.length === 0, "Step 39完了後に重複出題しました");
+assert(stepPlan.chooseStepItems(assignedKanji, 4, 0).items.length === 8, "割り当て済みStep 1が分割されました");
 
 // オフライン時は送信キューを保持し、オンライン復帰後に正常送信する。
 globalThis.window = new EventTarget();
