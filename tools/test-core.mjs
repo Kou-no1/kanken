@@ -1,0 +1,122 @@
+// 漢検4級アプリ — 依存追加なしで中核ロジックを回帰確認する
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const rootDir = fileURLToPath(new URL("..", import.meta.url));
+let passed = 0;
+
+function assert(condition, message) {
+  if (!condition) throw new Error(message);
+  passed += 1;
+}
+
+function source(file) {
+  return fs.readFileSync(path.join(rootDir, file), "utf8");
+}
+
+function dataUrl(code) {
+  return `data:text/javascript;base64,${Buffer.from(code).toString("base64")}`;
+}
+
+function replaceImport(code, request, url) {
+  return code.replaceAll(`'${request}'`, `'${url}'`).replaceAll(`"${request}"`, `"${url}"`);
+}
+
+class MemoryStorage {
+  constructor() { this.values = new Map(); }
+  getItem(key) { return this.values.has(key) ? this.values.get(key) : null; }
+  setItem(key, value) { this.values.set(key, String(value)); }
+  removeItem(key) { this.values.delete(key); }
+  clear() { this.values.clear(); }
+}
+
+globalThis.localStorage = new MemoryStorage();
+
+const storeUrl = dataUrl(source("js/store.js"));
+const srsUrl = dataUrl(replaceImport(source("js/srs.js"), "./store.js", storeUrl));
+const scoringUrl = dataUrl(source("js/scoring.js"));
+let retryCode = replaceImport(source("js/retry24.js"), "./store.js", storeUrl);
+retryCode = replaceImport(retryCode, "./srs.js", srsUrl);
+const [store, srs, retry, gamify, scoring] = await Promise.all([
+  import(storeUrl),
+  import(srsUrl),
+  import(dataUrl(retryCode)),
+  import(dataUrl(source("js/gamify.js"))),
+  import(scoringUrl)
+]);
+
+// localStorageが空または破損していても既定状態へ戻る。
+assert(store.loadState().version === 3, "空のlocalStorageを初期化できません");
+localStorage.setItem(store.getStorageKey(), "{broken");
+assert(store.loadState().version === 3, "壊れたlocalStorageを修復できません");
+localStorage.clear();
+
+// SRSの○・△・×を確認する。
+const base = { level: 2, due: "2026-08-10", wrong: 0, seen: 1 };
+assert(srs.calculateNext(base, "good", new Date("2026-08-10T12:00:00")).level === 3, "SRSの○で段階が上がりません");
+assert(srs.calculateNext(base, "again", new Date("2026-08-10T12:00:00")).level === 2, "SRSの△で段階が変わりました");
+assert(srs.calculateNext(base, "wrong", new Date("2026-08-10T12:00:00")).level === 0, "SRSの×で段階0に戻りません");
+
+// 24時間リトライは日付境界でなく86,400,000msを使う。
+const wrongAt = Date.parse("2026-08-10T23:59:30+09:00");
+retry.registerRetry("kanji:震", "kakitori", wrongAt);
+assert(retry.getDueRetries(wrongAt + retry.RETRY_DELAY_MS - 1).length === 0, "24時間より前に期限到来しました");
+assert(retry.getDueRetries(wrongAt + retry.RETRY_DELAY_MS).length === 1, "正確な24時間後に期限到来しません");
+store.updateState((state) => { state.srs["kanji:震"] = { level: 5, due: "2026-08-10", wrong: 3, seen: 5 }; return state; });
+retry.recordRetryResult("kanji:震", true, wrongAt + retry.RETRY_DELAY_MS);
+assert(store.loadState().srs["kanji:震"].level === 1, "24時間リトライ正解がSRS段階1になりません");
+
+retry.registerRetry("question:test", "yomi", wrongAt);
+let dueAt = wrongAt + retry.RETRY_DELAY_MS;
+for (let count = 0; count < 3; count += 1) {
+  const result = retry.recordRetryResult("question:test", false, dueAt);
+  if (count < 2) dueAt = result.item.dueAt;
+}
+assert(retry.getRequireRelearnItems().some((item) => item.itemId === "question:test"), "3回失敗が要注意リストへ移りません");
+
+// スタンプはミッション未達で押さず、日付をまたいだ達成は別日にする。
+let game = gamify.createGamifyState(new Date("2026-08-10T09:00:00"));
+assert(!gamify.awardMissionStamp(game, { newStepDone: true, dueReviews: 1 }, new Date("2026-08-10T10:00:00")).awarded, "復習が残っているのに押印しました");
+let award = gamify.awardMissionStamp(game, { newStepDone: true, dueReviews: 0 }, new Date("2026-08-10T23:59:00"));
+assert(award.awarded && Object.keys(award.state.stamps).length === 1, "ミッション達成で押印できません");
+award = gamify.awardMissionStamp(award.state, { newStepDone: true, dueReviews: 0 }, new Date("2026-08-11T00:01:00"));
+assert(award.awarded && Object.keys(award.state.stamps).length === 2, "日付をまたいだ押印判定が不正です");
+assert(gamify.getStampTier(2).id === "bronze" && gamify.getStampTier(3).id === "silver" && gamify.getStampTier(7).id === "gold" && gamify.getStampTier(14).id === "rainbow", "スタンプ色の段階が不正です");
+
+// 分野別配点をすべて正解したとき200点になる。
+const allCorrect = Object.fromEntries(scoring.FIELD_DEFINITIONS.map((field) => [field.id, Array.from({ length: field.count }, () => ({ correct: true }))]));
+assert(scoring.scoreMock(allCorrect).total === 200, "模試満点が200点になりません");
+
+// オフライン時は送信キューを保持し、オンライン復帰後に正常送信する。
+globalThis.window = new EventTarget();
+Object.defineProperty(globalThis, "navigator", {
+  value: { onLine: false },
+  configurable: true
+});
+const dataStubUrl = dataUrl(`
+  export async function loadConfig() {
+    return { gasUrl: "https://example.invalid/gas", syncToken: "test-token" };
+  }
+  export async function loadKanji() { return []; }
+  export async function loadQuestions() { return []; }
+  export async function loadTitles() { return []; }
+`);
+let syncCode = replaceImport(source("js/sync.js"), "./data.js", dataStubUrl);
+syncCode = replaceImport(syncCode, "./store.js", storeUrl);
+syncCode = replaceImport(syncCode, "./scoring.js", scoringUrl);
+const sync = await import(dataUrl(syncCode));
+sync.enqueuePayload({ token: "test-token", sessions: [] }, false);
+assert(sync.getPendingCount() === 1, "送信対象が一度キューへ積まれません");
+let fetchCalls = 0;
+globalThis.fetch = async () => {
+  fetchCalls += 1;
+  return { ok: true, text: async () => '{"ok":true}' };
+};
+await sync.flushQueue({ force: true });
+assert(sync.getPendingCount() === 1 && fetchCalls === 0, "オフライン中に送信してしまいました");
+navigator.onLine = true;
+await sync.flushQueue({ force: true });
+assert(sync.getPendingCount() === 0 && fetchCalls === 1, "オンライン復帰後にキューが空になりません");
+
+process.stdout.write(`中核テスト成功: ${passed}件\n`);

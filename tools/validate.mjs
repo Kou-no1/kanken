@@ -30,6 +30,16 @@ const fieldByFile = new Map([
   ["q_kakitori.json", "kakitori"]
 ]);
 
+const knownTitles = new Map([
+  ["初志貫徹", "しょしかんてつ"], ["一意専心", "いちいせんしん"],
+  ["日進月歩", "にっしんげっぽ"], ["切磋琢磨", "せっさたくま"],
+  ["不撓不屈", "ふとうふくつ"], ["温故知新", "おんこちしん"],
+  ["有言実行", "ゆうげんじっこう"], ["七転八起", "しちてんはっき"],
+  ["粉骨砕身", "ふんこつさいしん"], ["臥薪嘗胆", "がしんしょうたん"],
+  ["大器晩成", "たいきばんせい"], ["完全無欠", "かんぜんむけつ"],
+  ["電光石火", "でんこうせっか"], ["一騎当千", "いっきとうせん"]
+]);
+
 function relative(filePath) {
   return path.relative(rootDir, filePath).replaceAll("\\", "/");
 }
@@ -363,16 +373,113 @@ function validateQuestions(fieldIds, allowed, master, knownWords) {
   }
 }
 
+function validateTitles(record) {
+  if (!record) return;
+  const titles = Array.isArray(record.data) ? record.data : record.data.titles;
+  if (!Array.isArray(titles)) {
+    report(errors, record.filePath, record.text, "ルートは配列、または titles 配列を持つオブジェクトにしてください");
+    return;
+  }
+  if (titles.length !== 14) report(errors, record.filePath, record.text, `称号は14段必要です（${titles.length}段）`, "\"titles\"");
+  const ranks = new Set();
+  const words = new Set();
+  const conditions = new Set();
+  const allowedTypes = new Set(["firstLaunch", "streak", "masteredKanji", "retryCount", "mockCompleted", "mockScore", "mockTimeAndScore"]);
+  for (const [index, title] of titles.entries()) {
+    const marker = isObject(title) && title.word ? `"word": "${title.word}"` : "\"titles\"";
+    if (!isObject(title)) { report(errors, record.filePath, record.text, `titles[${index}] はオブジェクトではありません`, marker); continue; }
+    const rank = Number(title.rank);
+    if (!Number.isInteger(rank) || rank < 1 || rank > 14 || ranks.has(rank)) report(errors, record.filePath, record.text, `称号「${title.word || index + 1}」のrankが不正または重複しています`, marker);
+    ranks.add(rank);
+    if ([...String(title.word || "")].length !== 4 || kanjiChars(title.word).length !== 4) report(errors, record.filePath, record.text, `称号「${title.word || index + 1}」は四字熟語にしてください`, marker);
+    if (!knownTitles.has(title.word)) report(errors, record.filePath, record.text, `称号「${title.word}」は検証済み四字熟語一覧にありません`, marker);
+    else if (knownTitles.get(title.word) !== title.reading) report(errors, record.filePath, record.text, `称号「${title.word}」の読みは「${knownTitles.get(title.word)}」です`, marker);
+    if (words.has(title.word)) report(errors, record.filePath, record.text, `称号「${title.word}」が重複しています`, marker);
+    words.add(title.word);
+    for (const key of ["meaning", "example"]) if (typeof title[key] !== "string" || !title[key].trim()) report(errors, record.filePath, record.text, `称号「${title.word}」の${key}が空です`, marker);
+    const condition = title.condition;
+    if (!isObject(condition) || !allowedTypes.has(condition.type)) { report(errors, record.filePath, record.text, `称号「${title.word}」の獲得条件が不正です`, marker); continue; }
+    const signature = JSON.stringify(condition);
+    if (conditions.has(signature)) report(errors, record.filePath, record.text, `称号「${title.word}」の獲得条件が他と重複しています`, marker);
+    conditions.add(signature);
+    const value = condition.value;
+    if (condition.type === "firstLaunch" && Number(value) !== 1) report(errors, record.filePath, record.text, "firstLaunchの値は1にしてください", marker);
+    if (condition.type === "masteredKanji" && (!Number.isFinite(Number(value)) || Number(value) < 1 || Number(value) > 313)) report(errors, record.filePath, record.text, `称号「${title.word}」の習得字数は1〜313にしてください`, marker);
+    if (condition.type === "mockScore" && (!Number.isFinite(Number(value)) || Number(value) < 1 || Number(value) > 200)) report(errors, record.filePath, record.text, `称号「${title.word}」の模試得点は1〜200にしてください`, marker);
+    if (["streak", "retryCount", "mockCompleted"].includes(condition.type) && (!Number.isFinite(Number(value)) || Number(value) < 1)) report(errors, record.filePath, record.text, `称号「${title.word}」の条件値は正の数にしてください`, marker);
+    if (condition.type === "mockTimeAndScore" && (!isObject(value) || Number(value.minScore) < 1 || Number(value.minScore) > 200 || Number(value.maxSeconds) < 1 || Number(value.maxSeconds) > 3600)) report(errors, record.filePath, record.text, `称号「${title.word}」の時間・得点条件は到達可能な値にしてください`, marker);
+  }
+  for (let rank = 1; rank <= 14; rank += 1) if (!ranks.has(rank)) report(errors, record.filePath, record.text, `称号rank ${rank} がありません`, "\"titles\"");
+  if (titles.find((title) => Number(title.rank) === 14)?.word !== "一騎当千") report(errors, record.filePath, record.text, "14段は一騎当千にしてください", "\"rank\": 14");
+}
+
+function validateAppConfig(record) {
+  if (!record) return;
+  const config = record.data;
+  if (!isObject(config)) { report(errors, record.filePath, record.text, "config.jsonはオブジェクトにしてください"); return; }
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(config.examDate || "")) report(errors, record.filePath, record.text, "examDateはYYYY-MM-DD形式にしてください", "\"examDate\"");
+  else {
+    const exam = new Date(`${config.examDate}T00:00:00`);
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    if (Number.isNaN(exam.getTime()) || exam <= today) report(errors, record.filePath, record.text, "examDateは未来日にしてください", "\"examDate\"");
+  }
+  for (const key of ["gasUrl", "syncToken"]) if (typeof config[key] !== "string") report(errors, record.filePath, record.text, `${key}は文字列にしてください`, `"${key}"`);
+  if (Number(config.totalKanji) !== 313) report(errors, record.filePath, record.text, "totalKanjiは313にしてください", "\"totalKanji\"");
+}
+
+function validateHeaderComments() {
+  const roots = ["css", "js", "data", "gas", "tools"];
+  const files = ["index.html", "manifest.json", "sw.js", ".gitignore", "AGENTS.md", "README.md"];
+  function collect(directory) {
+    for (const entry of fs.readdirSync(path.join(rootDir, directory), { withFileTypes: true })) {
+      const name = path.join(directory, entry.name);
+      if (entry.isDirectory()) collect(name); else files.push(name);
+    }
+  }
+  roots.forEach((directory) => { if (fs.existsSync(path.join(rootDir, directory))) collect(directory); });
+  for (const file of files) {
+    const extension = path.extname(file).toLowerCase();
+    if (![".js", ".mjs", ".css", ".html", ".json", ".gs", ".md", ""].includes(extension)) continue;
+    const text = fs.readFileSync(path.join(rootDir, file), "utf8");
+    let valid = false;
+    if ([".js", ".mjs", ".css", ".gs"].includes(extension)) valid = /^\s*\/[/\*]/.test(text);
+    else if (extension === ".html") valid = text.slice(0, 200).includes("<!--");
+    else if (extension === ".json") {
+      try { const data = JSON.parse(text); valid = isObject(data) && (typeof data._comment === "string" || isObject(data.metadata)); } catch { valid = false; }
+    } else valid = /^\s*#/.test(text);
+    if (!valid) errors.push(`${file}:1:1 簡潔な日本語のヘッダーコメントまたはメタデータがありません`);
+  }
+}
+
+function validateServiceWorkerAssets() {
+  const file = "sw.js";
+  const text = fs.readFileSync(path.join(rootDir, file), "utf8");
+  const block = text.match(/const APP_SHELL\s*=\s*\[([\s\S]*?)\];/);
+  if (!block) { errors.push(`${file}:1:1 APP_SHELLが見つかりません`); return; }
+  const assets = [...block[1].matchAll(/['"](\.\/[^'"]*)['"]/g)].map((match) => match[1]);
+  if (new Set(assets).size !== assets.length) errors.push(`${file}:1:1 APP_SHELLに重複があります`);
+  for (const asset of assets) {
+    const target = path.join(rootDir, asset.replace(/^\.\//, ""));
+    if (!fs.existsSync(target)) errors.push(`${file}:1:1 キャッシュ対象がありません: ${asset}`);
+  }
+}
+
 const kanjiRecord = readJson(path.join("data", "kanji4.json"));
 const examRecord = readJson(path.join("data", "exam_config.json"));
 const stepsRecord = readJson(path.join("data", "steps.json"));
 const exceptionsRecord = readJson(path.join("data", "exceptions.json"));
+const titlesRecord = readJson(path.join("data", "titles.json"));
+const configRecord = readJson(path.join("data", "config.json"));
 const master = validateKanjiMaster(kanjiRecord);
 const allowed = kanjiRecord ? validateScope(kanjiRecord, master) : new Set();
 const fieldIds = validateExamConfig(examRecord);
 validateSteps(stepsRecord, master);
 validateExceptions(exceptionsRecord, allowed, master.words);
 validateQuestions(fieldIds, allowed, master, master.words);
+validateTitles(titlesRecord);
+validateAppConfig(configRecord);
+validateHeaderComments();
+validateServiceWorkerAssets();
 
 if (elementaryKanji.size !== 1026) errors.push(`tools/validate.mjs:1:1 内蔵の小学校配当漢字が1026字ではありません（${elementaryKanji.size}字）`);
 for (const warning of warnings) process.stderr.write(`警告: ${warning}\n`);
