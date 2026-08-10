@@ -1,6 +1,14 @@
 // 漢検4級アプリ — 日程・目標・バックアップの設定画面
 import { getDefaultState, loadState, resetState, saveState, updateState } from '../store.js';
 import { notificationSupport, requestNotificationPermission } from '../notifications.js';
+import { clearSyncQueue, getPendingCount, getSyncSettings, initSync, syncAllNow, testConnection } from '../sync.js';
+import { initializeConfiguration } from '../config-runtime.js';
+
+function escapeAttribute(value) {
+  return String(value ?? '').replace(/[&<>"']/g, (character) => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[character]));
+}
 
 function showMessage(outlet, message, type = 'success') {
   const region = outlet.querySelector('[data-settings-message]');
@@ -21,9 +29,14 @@ function downloadState(state) {
   setTimeout(() => URL.revokeObjectURL(url), 0);
 }
 
-export function renderSettings({ outlet }) {
+export async function renderSettings({ outlet }) {
   const state = loadState();
+  const effectiveSync = await getSyncSettings();
   const notification = notificationSupport();
+  const pendingCount = getPendingCount();
+  const lastSyncLabel = state.sync?.lastSyncAt
+    ? new Intl.DateTimeFormat('ja-JP', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' }).format(new Date(state.sync.lastSyncAt))
+    : 'まだ同期していません';
   outlet.innerHTML = `
     <section class="settings-page" aria-labelledby="settings-title">
       <div class="page-heading"><div><p class="page-eyebrow">自分に合わせる</p><h1 id="settings-title">設定</h1></div></div>
@@ -49,8 +62,21 @@ export function renderSettings({ outlet }) {
         </div>
       </section>
 
+      <form class="card settings-card" data-sync-settings>
+        <div class="settings-heading"><span class="settings-index">三</span><div><h2>保護者レポート（GAS）</h2><p>設定した場合だけ、匿名の学習記録をGoogle Apps Scriptへ送ります。</p></div></div>
+        <label class="form-field"><span>WebアプリURL</span><input type="url" inputmode="url" name="gasUrl" value="${escapeAttribute(effectiveSync.gasUrl)}" placeholder="https://script.google.com/macros/s/.../exec" autocomplete="off"></label>
+        <label class="form-field"><span>共有トークン</span><input type="password" name="syncToken" value="${escapeAttribute(effectiveSync.syncToken)}" placeholder="GAS側と同じ文字列" autocomplete="new-password"></label>
+        <p class="privacy-note">氏名・メールアドレスは送信しません。送信先メールはGAS側だけに設定します。URLを空にして保存すると同期は完全に無効になります。</p>
+        <div class="sync-status-grid">
+          <div><span>未送信</span><strong data-pending-count>${pendingCount}件</strong></div>
+          <div><span>最終同期</span><strong>${lastSyncLabel}</strong></div>
+        </div>
+        <div class="button-row sync-buttons"><button type="submit" class="primary-button">同期設定を保存</button><button type="button" class="secondary-button" data-test-sync>接続テスト</button><button type="button" class="secondary-button" data-sync-now>今すぐ同期</button></div>
+        <p class="inline-result" data-sync-result role="status" hidden></p>
+      </form>
+
       <section class="card settings-card" aria-labelledby="backup-title">
-        <div class="settings-heading"><span class="settings-index">三</span><div><h2 id="backup-title">バックアップ</h2><p>端末の移行や、もしものときに備えます。</p></div></div>
+        <div class="settings-heading"><span class="settings-index">四</span><div><h2 id="backup-title">バックアップ</h2><p>端末の移行や、もしものときに備えます。</p></div></div>
         <div class="settings-action-row">
           <div><strong>進捗を書き出す</strong><p>学習記録をJSONファイルに保存します。</p></div>
           <button type="button" class="secondary-button" data-export>書き出す</button>
@@ -62,7 +88,7 @@ export function renderSettings({ outlet }) {
       </section>
 
       <section class="card settings-card danger-zone" aria-labelledby="reset-title">
-        <div class="settings-heading"><span class="settings-index">四</span><div><h2 id="reset-title">はじめからやり直す</h2><p>端末内の学習記録をすべて消去します。</p></div></div>
+        <div class="settings-heading"><span class="settings-index">五</span><div><h2 id="reset-title">はじめからやり直す</h2><p>端末内の学習記録をすべて消去します。</p></div></div>
         <button type="button" class="secondary-button" data-reset-first>リセットを確認</button>
         <div class="reset-confirm" data-reset-confirm hidden>
           <p><strong>本当にすべて消しますか？</strong><br>先にバックアップを書き出すことをおすすめします。</p>
@@ -111,8 +137,63 @@ export function renderSettings({ outlet }) {
   if (notificationButton && !notificationButton.disabled) notificationButton.addEventListener('click', async () => {
     notificationButton.disabled = true;
     const result = await requestNotificationPermission();
-    renderSettings({ outlet });
+    await renderSettings({ outlet });
     showMessage(outlet, result.granted ? '学び直し通知を有効にしました。' : '通知は有効になりませんでした。ブラウザの設定を確認できます。', result.granted ? 'success' : 'error');
+  });
+
+  const syncForm = outlet.querySelector('[data-sync-settings]');
+  const syncResult = outlet.querySelector('[data-sync-result]');
+  const showSyncResult = (message, success) => {
+    syncResult.textContent = message;
+    syncResult.dataset.type = success ? 'success' : 'error';
+    syncResult.hidden = false;
+    outlet.querySelector('[data-pending-count]').textContent = `${getPendingCount()}件`;
+  };
+  const syncValues = () => {
+    const formData = new FormData(syncForm);
+    return { gasUrl: String(formData.get('gasUrl') || '').trim(), syncToken: String(formData.get('syncToken') || '').trim() };
+  };
+  const saveSyncValues = () => {
+    const values = syncValues();
+    updateState((current) => {
+      current.sync = current.sync || {};
+      current.sync.gasUrl = values.gasUrl;
+      current.sync.syncToken = values.syncToken;
+      current.sync.customized = true;
+      return current;
+    });
+    return values;
+  };
+  syncForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const values = saveSyncValues();
+    showSyncResult(values.gasUrl ? '同期設定を保存しました。' : '同期を無効にしました。学習機能はそのまま使えます。', true);
+    if (values.gasUrl && values.syncToken) initSync().catch(() => undefined);
+  });
+  outlet.querySelector('[data-test-sync]').addEventListener('click', async (event) => {
+    const values = syncValues();
+    event.currentTarget.disabled = true;
+    showSyncResult('接続を確認しています…', true);
+    try {
+      await testConnection(values.gasUrl, values.syncToken);
+      showSyncResult('接続に成功しました。', true);
+    } catch (error) {
+      showSyncResult(error.message || '接続に失敗しました。', false);
+    } finally {
+      event.currentTarget.disabled = false;
+    }
+  });
+  outlet.querySelector('[data-sync-now]').addEventListener('click', async (event) => {
+    const values = saveSyncValues();
+    if (!values.gasUrl || !values.syncToken) {
+      showSyncResult('URLとトークンを入力してください。', false);
+      return;
+    }
+    event.currentTarget.disabled = true;
+    showSyncResult('バックグラウンドで送信しています…', true);
+    const result = await syncAllNow();
+    showSyncResult(result.pending ? `送信を試みました。未送信は${result.pending}件です。` : 'すべて同期しました。', result.pending === 0);
+    event.currentTarget.disabled = false;
   });
 
   outlet.querySelector('[data-import]').addEventListener('change', async (event) => {
@@ -124,7 +205,7 @@ export function renderSettings({ outlet }) {
       const confirmed = window.confirm('現在の進捗を、選んだバックアップで置き換えますか？');
       if (!confirmed) return;
       saveState({ ...getDefaultState(), ...imported });
-      renderSettings({ outlet });
+      await renderSettings({ outlet });
       showMessage(outlet, 'バックアップを読み込みました。');
     } catch (_error) {
       showMessage(outlet, 'このファイルは読み込めません。バックアップJSONを確認してください。', 'error');
@@ -140,9 +221,11 @@ export function renderSettings({ outlet }) {
     confirmArea.hidden = true;
     outlet.querySelector('[data-reset-first]').hidden = false;
   });
-  outlet.querySelector('[data-reset-final]').addEventListener('click', () => {
+  outlet.querySelector('[data-reset-final]').addEventListener('click', async () => {
     resetState();
-    renderSettings({ outlet });
+    clearSyncQueue();
+    await initializeConfiguration();
+    await renderSettings({ outlet });
     showMessage(outlet, '学習記録を消去しました。新しい一歩を始められます。');
   });
 }

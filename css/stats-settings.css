@@ -50,6 +50,15 @@
 .switch-label input:focus-visible + span { outline: 3px solid #3b8ab7; outline-offset: 3px; }
 .switch-label b { min-width: 30px; font-size: .76rem; }
 .settings-action-row button:disabled { opacity: .55; }
+.privacy-note { margin: -4px 0 0; padding: 12px 14px; border-radius: 12px; color: var(--muted); background: rgb(23 63 95 / 6%); font-size: .78rem; line-height: 1.65; }
+.sync-status-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.sync-status-grid > div { padding: 14px; border: 1px solid var(--line); border-radius: 13px; }
+.sync-status-grid span, .sync-status-grid strong { display: block; }
+.sync-status-grid span { margin-bottom: 5px; color: var(--muted); font-size: .72rem; }
+.sync-buttons { justify-content: end; margin-top: 0; }
+.sync-buttons .primary-button { border: 0; }
+.inline-result { margin: 0; padding: 10px 13px; border-radius: 10px; color: #214f3c; background: #dceee4; font-size: .82rem; }
+.inline-result[data-type="error"] { color: #74322b; background: #f2dfdc; }
 
 @media (max-width: 800px) {
   .summary-grid { grid-template-columns: repeat(2, 1fr); }

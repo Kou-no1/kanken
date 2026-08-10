@@ -10,6 +10,7 @@ import { renderReview } from './views/review.js';
 import { initializeGamification } from './gamify-runtime.js';
 import { startNotificationWatcher } from './notifications.js';
 import { initializeConfiguration } from './config-runtime.js';
+import { initSync } from './sync.js';
 
 const outlet = document.querySelector('#app-main');
 
@@ -56,6 +57,7 @@ async function startApp() {
   }
   router.start();
   startNotificationWatcher();
+  initSync().catch(() => undefined);
 }
 
 startApp();

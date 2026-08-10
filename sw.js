@@ -1,5 +1,5 @@
 // 漢検4級アプリ — オフライン利用のためのService Worker
-const CACHE_NAME = 'kanken4-shell-v4';
+const CACHE_NAME = 'kanken4-shell-v5';
 const APP_SHELL = [
   './',
   './index.html',
@@ -25,6 +25,7 @@ const APP_SHELL = [
   './js/scoring.js',
   './js/srs.js',
   './js/store.js',
+  './js/sync.js',
   './js/views/home.js',
   './js/views/step.js',
   './js/views/drill.js',

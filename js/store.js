@@ -30,6 +30,7 @@ const DEFAULT_STATE = Object.freeze({
   sync: {
     gasUrl: '',
     syncToken: '',
+    customized: false,
     lastSyncAt: '',
     lastDailyFinalized: ''
   },
