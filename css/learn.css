@@ -1,0 +1,132 @@
+/* 漢検4級アプリ — ステップ学習と手書き画面 */
+.learn-page { width: 100%; }
+
+.learn-topline {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.learn-topline h1 { margin: 0; font-family: "Yu Mincho", serif; font-size: clamp(1.6rem, 3vw, 2.25rem); }
+
+.question-progress {
+  min-width: 86px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper-raised);
+  text-align: center;
+  font-weight: 800;
+}
+
+.question-progress span { color: var(--indigo-900); font-size: 1.35rem; }
+
+.progress-track {
+  height: 7px;
+  margin: 16px 0 22px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #dfe6e2;
+}
+
+.progress-track span { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--green), #72a77f); transition: width .25s ease; }
+
+.learn-layout {
+  display: grid;
+  grid-template-columns: minmax(300px, .8fr) minmax(380px, 1.2fr);
+  gap: 22px;
+  align-items: stretch;
+}
+
+.kanji-profile { display: grid; grid-template-rows: auto 1fr; }
+
+.kanji-glyph {
+  display: grid;
+  min-height: 220px;
+  place-items: center;
+  color: var(--indigo-950);
+  background:
+    linear-gradient(90deg, transparent 49.7%, rgb(23 63 95 / 8%) 50%, transparent 50.3%),
+    linear-gradient(transparent 49.7%, rgb(23 63 95 / 8%) 50%, transparent 50.3%);
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: clamp(7rem, 16vw, 11rem);
+  line-height: 1;
+}
+
+.kanji-facts { padding: 22px; }
+.kanji-facts dl { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 22px; }
+.kanji-facts dl div { min-height: 64px; padding: 10px 12px; border-radius: 12px; background: rgb(23 63 95 / 6%); }
+.kanji-facts dt { margin-bottom: 3px; color: var(--muted); font-size: .72rem; font-weight: 800; }
+.kanji-facts dd { margin: 0; font-weight: 750; }
+.kanji-facts dd small { display: block; color: var(--muted); font-weight: 500; }
+.kanji-facts h2, .practice-heading h2 { margin: 0; font-size: 1rem; }
+
+.word-list { display: grid; gap: 8px; margin: 12px 0 0; padding: 0; list-style: none; }
+.word-list li { display: flex; min-height: 48px; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 12px; border-bottom: 1px solid var(--line); }
+.word-list strong { font-size: 1.08rem; }
+.word-list span { color: var(--muted); }
+
+.practice-card { padding: clamp(18px, 3vw, 28px); }
+.practice-heading { display: flex; align-items: start; justify-content: space-between; gap: 14px; }
+.practice-heading p { margin: 5px 0 0; color: var(--muted); font-size: .86rem; }
+.canvas-tools { display: flex; flex-wrap: wrap; justify-content: end; gap: 8px; }
+.tool-button { min-height: 48px; padding: 8px 13px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper-raised); cursor: pointer; font-size: .8rem; font-weight: 750; }
+
+.handwrite-canvas {
+  display: block;
+  width: min(100%, 430px);
+  aspect-ratio: 1;
+  margin: 18px auto;
+  border: 3px solid var(--indigo-900);
+  border-radius: 14px;
+  background: #fffefa;
+  box-shadow: inset 0 0 24px rgb(23 63 95 / 6%);
+  touch-action: none;
+  cursor: crosshair;
+}
+
+.practice-actions { min-height: 132px; text-align: center; }
+.practice-actions > .primary-button { width: min(100%, 360px); border: 0; }
+.self-score p { margin: 5px 0 12px; color: var(--muted); }
+.score-buttons { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.score-buttons button { min-height: 68px; border: 2px solid transparent; border-radius: 15px; color: var(--ink); background: #eef2ef; cursor: pointer; font-size: 1.55rem; font-weight: 850; }
+.score-buttons button span { display: block; font-size: .72rem; }
+.score-buttons .score-good { background: #dfefe7; }
+.score-buttons .score-again { background: #f3ead0; }
+.score-buttons .score-wrong { background: #f1dfdc; }
+.score-buttons button.is-selected { border-color: var(--indigo-900); transform: translateY(-2px); }
+.next-button { margin-top: 12px; }
+
+.completion-card { max-width: 680px; margin: 5vh auto; padding: clamp(28px, 6vw, 56px); text-align: center; }
+.completion-card h1 { margin: 8px 0 14px; font-family: "Yu Mincho", serif; }
+.completion-card p { color: var(--muted); line-height: 1.75; }
+.completion-card .button-row { justify-content: center; }
+.completion-mark { display: grid; width: 84px; height: 84px; margin: 0 auto 18px; place-items: center; border: 3px double var(--vermillion); border-radius: 50%; color: var(--vermillion) !important; font-family: "Yu Mincho", serif; font-size: 2rem; font-weight: 800; transform: rotate(-5deg); }
+
+@media (max-width: 900px) {
+  .learn-layout { grid-template-columns: 1fr 1fr; }
+  .kanji-glyph { min-height: 190px; }
+  .kanji-facts dl { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 720px) {
+  .learn-layout { grid-template-columns: 1fr; }
+  .kanji-profile { grid-template-columns: .72fr 1fr; grid-template-rows: auto; }
+  .kanji-glyph { min-height: 100%; }
+}
+
+@media (max-width: 520px) {
+  .kanji-profile { grid-template-columns: 1fr; }
+  .kanji-facts dl { grid-template-columns: 1fr 1fr; }
+  .practice-heading { flex-direction: column; }
+  .canvas-tools { width: 100%; justify-content: stretch; }
+  .canvas-tools button { flex: 1; }
+}
+
+@media (prefers-color-scheme: dark) {
+  .progress-track { background: #344246; }
+  .kanji-glyph { color: #f2eee2; }
+  .score-buttons button { color: #172126; }
+}
+

@@ -1,6 +1,7 @@
 // 漢検4級アプリ — 起動と画面ルーティング
 import { createRouter } from './router.js';
 import { renderHome } from './views/home.js';
+import { renderStep } from './views/step.js';
 
 const outlet = document.querySelector('#app-main');
 
@@ -28,7 +29,7 @@ const router = createRouter({
   outlet,
   routes: {
     home: renderHome,
-    step: renderPreparing,
+    step: renderStep,
     drill: renderPreparing,
     review: renderPreparing,
     mock: renderPreparing,
@@ -45,4 +46,3 @@ if ('serviceWorker' in navigator && window.location.protocol.startsWith('http'))
     navigator.serviceWorker.register('./sw.js').catch(() => undefined);
   });
 }
-

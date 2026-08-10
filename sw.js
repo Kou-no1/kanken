@@ -5,10 +5,15 @@ const APP_SHELL = [
   './index.html',
   './manifest.json',
   './css/style.css',
+  './css/learn.css',
   './js/main.js',
+  './js/data.js',
+  './js/handwrite.js',
   './js/router.js',
+  './js/srs.js',
   './js/store.js',
-  './js/views/home.js'
+  './js/views/home.js',
+  './js/views/step.js'
 ];
 
 self.addEventListener('install', (event) => {
