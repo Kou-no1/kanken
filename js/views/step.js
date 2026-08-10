@@ -3,6 +3,8 @@ import { loadKanji } from '../data.js';
 import { loadState, updateState } from '../store.js';
 import { createHandwriteCanvas } from '../handwrite.js';
 import { recordSrsResult } from '../srs.js';
+import { getRequireRelearnItems, registerRetry } from '../retry24.js';
+import { refreshGamification } from '../gamify-runtime.js';
 
 function todayText(date = new Date()) {
   const year = date.getFullYear();
@@ -31,6 +33,17 @@ export async function renderStep({ outlet }) {
   outlet.innerHTML = '<section class="loading-card" role="status">教材を準備しています</section>';
   const allKanji = await loadKanji();
   const initialState = loadState();
+  const attentionItems = getRequireRelearnItems(initialState);
+  if (attentionItems.length) {
+    outlet.innerHTML = `
+      <section class="attention-before-step card">
+        <p class="page-eyebrow">要注意の学び直し</p>
+        <h1>新しい漢字の前に、${attentionItems.length}問をつなぎ直そう</h1>
+        <p>24時間後の学び直しで3回むずかしかった問題です。解説を見ながら、もう一度ゆっくり取り組めます。</p>
+        <div class="button-row"><a class="primary-button" href="#/review">要注意問題を学ぶ</a><a class="secondary-button" href="#/home">ホームへ</a></div>
+      </section>`;
+    return undefined;
+  }
   const completedSteps = Number(initialState.learning?.completedSteps) || 0;
   const selection = chooseItems(allKanji, initialState.dailyNewCount, completedSteps);
 
@@ -42,14 +55,21 @@ export async function renderStep({ outlet }) {
 
   let index = 0;
   let canvasApi = null;
+  let copyCanvasApi = null;
   let selectedScore = '';
   const sessionStartedAt = Date.now();
   const results = [];
+  const studyQueue = selection.items.map((item) => ({ ...item, immediateAttempt: 0 }));
+  const baseCount = selection.items.length;
 
   function renderCurrent() {
-    const item = selection.items[index];
+    const item = studyQueue[index];
     selectedScore = '';
     if (canvasApi) canvasApi.destroy();
+    if (copyCanvasApi) {
+      copyCanvasApi.destroy();
+      copyCanvasApi = null;
+    }
     outlet.innerHTML = `
       <section class="learn-page" aria-labelledby="step-title">
         <div class="learn-topline">
@@ -57,11 +77,11 @@ export async function renderStep({ outlet }) {
             <p class="page-eyebrow">STEP ${selection.step}</p>
             <h1 id="step-title">新しい漢字</h1>
           </div>
-          <div class="question-progress" aria-label="${selection.items.length}字中${index + 1}字目">
-            <span>${index + 1}</span> / ${selection.items.length}
+          <div class="question-progress" aria-label="${studyQueue.length}字中${index + 1}字目">
+            <span>${index + 1}</span> / ${studyQueue.length}
           </div>
         </div>
-        <div class="progress-track" aria-hidden="true"><span style="width:${((index + 1) / selection.items.length) * 100}%"></span></div>
+        <div class="progress-track" aria-hidden="true"><span style="width:${((index + 1) / studyQueue.length) * 100}%"></span></div>
 
         <div class="learn-layout">
           <article class="card kanji-profile">
@@ -121,11 +141,22 @@ export async function renderStep({ outlet }) {
         candidate.classList.toggle('is-selected', candidate === button);
         candidate.disabled = true;
       });
-      results.push({ itemId: `kanji:${item.char}`, char: item.char, rating: selectedScore });
-      recordSrsResult(`kanji:${item.char}`, selectedScore);
+      const isImmediateRetry = Number(item.immediateAttempt) > 0;
+      results.push({ itemId: `kanji:${item.char}`, char: item.char, rating: selectedScore, isImmediateRetry });
+      if (!isImmediateRetry) {
+        recordSrsResult(`kanji:${item.char}`, selectedScore);
+        if (selectedScore === 'wrong') {
+          registerRetry(`kanji:${item.char}`, 'kakitori');
+          studyQueue.push({ ...item, immediateAttempt: 1 });
+        }
+      }
       const nextButton = outlet.querySelector('[data-action="next"]');
-      nextButton.hidden = false;
-      nextButton.textContent = index === selection.items.length - 1 ? 'ステップを完了' : '次へ';
+      if (isImmediateRetry && selectedScore === 'wrong') {
+        renderCopyTwice(item, nextButton);
+      } else {
+        nextButton.hidden = false;
+        nextButton.textContent = index === studyQueue.length - 1 ? 'ステップを完了' : '次へ';
+      }
       button.setAttribute('aria-label', `${scoreLabel(selectedScore)}を選択済み`);
     }));
     outlet.querySelector('[data-action="next"]').addEventListener('click', finishOrContinue);
@@ -133,45 +164,81 @@ export async function renderStep({ outlet }) {
 
   function finishOrContinue() {
     if (!selectedScore) return;
-    if (index < selection.items.length - 1) {
+    if (index < studyQueue.length - 1) {
       index += 1;
       renderCurrent();
       return;
     }
 
     const finishedAt = Date.now();
-    const correct = results.filter((item) => item.rating === 'good').length;
+    const firstAttempts = results.filter((item) => !item.isImmediateRetry).slice(0, baseCount);
+    const correct = firstAttempts.filter((item) => item.rating === 'good').length;
     updateState((state) => {
       state.learning = state.learning || { completedSteps: 0, completedStepIds: [], today: {} };
       state.learning.completedSteps = Math.max(Number(state.learning.completedSteps) || 0, selection.step);
       state.learning.completedStepIds = Array.from(new Set([...(state.learning.completedStepIds || []), selection.step]));
-      state.learning.today = { date: todayText(), newStepDone: true, newKanji: selection.items.length };
+      state.learning.today = { date: todayText(), newStepDone: true, newKanji: baseCount };
       state.stats.sessions = Array.isArray(state.stats.sessions) ? state.stats.sessions : [];
       state.stats.sessions.push({
         at: new Date(finishedAt).toISOString(),
         type: 'step',
         field: 'kanji',
-        count: results.length,
+        count: baseCount,
         correct,
-        wrong: results.length - correct,
+        wrong: baseCount - correct,
         seconds: Math.max(1, Math.round((finishedAt - sessionStartedAt) / 1000))
       });
       state.stats.totalStudySeconds = (Number(state.stats.totalStudySeconds) || 0) + Math.round((finishedAt - sessionStartedAt) / 1000);
       return state;
     });
+    const completedSession = {
+      at: new Date(finishedAt).toISOString(), type: 'step', field: 'kanji', count: baseCount,
+      correct, wrong: baseCount - correct,
+      seconds: Math.max(1, Math.round((finishedAt - sessionStartedAt) / 1000))
+    };
+    window.dispatchEvent(new CustomEvent('k4:session-complete', { detail: completedSession }));
+    refreshGamification({ checkMission: true }).catch(() => undefined);
     if (canvasApi) canvasApi.destroy();
     outlet.innerHTML = `
       <section class="completion-card card">
         <p class="completion-mark" aria-hidden="true">花</p>
         <p class="page-eyebrow">STEP ${selection.step} 完了</p>
-        <h1>${selection.items.length}字、よく取り組みました</h1>
+        <h1>${baseCount}字、よく取り組みました</h1>
         <p>○は${correct}字。△と×は復習に入り、明日また会えます。</p>
         <div class="button-row"><a class="primary-button" href="#/review">復習を見る</a><a class="secondary-button" href="#/home">ホームへ</a></div>
       </section>`;
   }
 
+  function renderCopyTwice(item, nextButton) {
+    const actions = outlet.querySelector('.practice-actions');
+    let copies = 0;
+    const gate = document.createElement('div');
+    gate.className = 'copy-twice step-copy-twice';
+    gate.innerHTML = `<strong>解説を見て、もう2回書こう</strong><p>「${item.char}」の形をゆっくり確かめます。</p><canvas class="handwrite-canvas copy-canvas" width="240" height="240" aria-label="${item.char}の書き直し欄"></canvas><button type="button" class="primary-button">1回目を書いた</button>`;
+    actions.appendChild(gate);
+    copyCanvasApi = createHandwriteCanvas(gate.querySelector('canvas'));
+    copyCanvasApi.showAnswer(item.char);
+    const button = gate.querySelector('button');
+    button.addEventListener('click', () => {
+      if (!copyCanvasApi.hasInk()) return;
+      copies += 1;
+      if (copies === 1) {
+        copyCanvasApi.clear();
+        copyCanvasApi.showAnswer(item.char);
+        button.textContent = '2回目を書いた';
+        return;
+      }
+      copyCanvasApi.destroy();
+      copyCanvasApi = null;
+      gate.remove();
+      nextButton.hidden = false;
+      nextButton.textContent = index === studyQueue.length - 1 ? 'ステップを完了' : '次へ';
+    });
+  }
+
   renderCurrent();
   return () => {
     if (canvasApi) canvasApi.destroy();
+    if (copyCanvasApi) copyCanvasApi.destroy();
   };
 }

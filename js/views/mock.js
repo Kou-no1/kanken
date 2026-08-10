@@ -5,6 +5,7 @@ import { createHandwriteCanvas } from '../handwrite.js';
 import { FIELD_DEFINITIONS, fieldDefinition, isAnswerCorrect, scoreMock } from '../scoring.js';
 import { loadState, updateState } from '../store.js';
 import { recordSrsResult } from '../srs.js';
+import { registerRetry } from '../retry24.js';
 
 function escapeHtml(value) {
   return String(value ?? '').replace(/[&<>"']/g, (character) => ({
@@ -211,7 +212,10 @@ export function renderMock({ outlet }) {
   function nextWithResult(question, result) {
     const stored = { field: question.field, itemId: question.id, ...result };
     activeSession.results.push(stored);
-    if (!result.correct) recordSrsResult(`question:${question.id}`, result.rating || 'wrong');
+    if (!result.correct) {
+      recordSrsResult(`question:${question.id}`, result.rating || 'wrong');
+      if (result.rating !== 'again') registerRetry(`question:${question.id}`, question.field);
+    }
     const bottom = outlet.querySelector('[data-mock-bottom]');
     bottom.innerHTML = `<button type="button" class="primary-button" data-mock-next>${activeSession.index === activeSession.questions.length - 1 ? '採点する' : '次の問題へ'}</button>`;
     bottom.querySelector('[data-mock-next]').addEventListener('click', () => {

@@ -1,12 +1,24 @@
-// 漢検4級アプリ — ホーム画面
+// 漢検4級アプリ — カウントダウンと継続の仕組みを集めたホーム画面
+import { loadConfig, loadTitles } from '../data.js';
+import { FIELD_DEFINITIONS } from '../scoring.js';
+import { getDueItems } from '../srs.js';
+import { getDueRetries } from '../retry24.js';
 import { loadState } from '../store.js';
+import { getGamifySummary, refreshGamification, takePendingCelebrations, useYesterdayRestTicket } from '../gamify-runtime.js';
 
-const DATE_FORMAT = new Intl.DateTimeFormat('ja-JP', {
-  month: 'long', day: 'numeric', weekday: 'short'
-});
+const DATE_FORMAT = new Intl.DateTimeFormat('ja-JP', { month: 'long', day: 'numeric', weekday: 'short' });
 
-function localMidnight(date = new Date()) {
-  return new Date(date.getFullYear(), date.getMonth(), date.getDate());
+function escapeHtml(value) {
+  return String(value ?? '').replace(/[&<>"']/g, (character) => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[character]));
+}
+
+function dateKey(date = new Date()) {
+  const year = date.getFullYear();
+  const month = String(date.getMonth() + 1).padStart(2, '0');
+  const day = String(date.getDate()).padStart(2, '0');
+  return `${year}-${month}-${day}`;
 }
 
 function parseLocalDate(value) {
@@ -15,97 +27,212 @@ function parseLocalDate(value) {
 }
 
 function daysUntil(dateText, now = new Date()) {
-  const difference = parseLocalDate(dateText).getTime() - localMidnight(now).getTime();
-  return Math.max(0, Math.ceil(difference / 86400000));
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  return Math.max(0, Math.ceil((parseLocalDate(dateText).getTime() - today.getTime()) / 86400000));
 }
 
-function latestMock(scores) {
-  return scores.length ? scores[scores.length - 1] : null;
+function bestMockScore(scores) {
+  return Math.max(0, ...(scores || []).map((score) => Number(score.total) || 0));
 }
 
-export function renderHome({ outlet }) {
+function titleConditionProgress(title, state, summary) {
+  if (!title) return { ratio: 1, text: 'すべての称号を獲得しました' };
+  const condition = title.condition || {};
+  let current = 0;
+  let target = Number(condition.value) || 1;
+  let unit = '';
+  switch (condition.type) {
+    case 'firstLaunch': current = 1; break;
+    case 'streak': current = summary.streak; unit = '日'; break;
+    case 'masteredKanji': current = summary.masteredKanji; unit = '字'; break;
+    case 'retryCount': current = Number(state.gamify?.retryCompleted) || 0; unit = '問'; break;
+    case 'mockCompleted': current = state.mockScores.length; unit = '回'; break;
+    case 'mockScore': current = bestMockScore(state.mockScores); unit = '点'; break;
+    case 'mockTimeAndScore': {
+      target = Number(condition.value?.minScore) || 140;
+      current = bestMockScore(state.mockScores);
+      unit = '点＋50分以内';
+      break;
+    }
+    default: current = 0;
+  }
+  return { ratio: Math.min(1, current / Math.max(1, target)), text: `${Math.min(current, target)}${unit} / ${target}${unit}` };
+}
+
+function calendarHtml(gamify, now = new Date()) {
+  const year = now.getFullYear();
+  const month = now.getMonth();
+  const firstWeekday = new Date(year, month, 1).getDay();
+  const lastDay = new Date(year, month + 1, 0).getDate();
+  const today = dateKey(now);
+  const usedTickets = new Set(gamify.restTickets.usedDates || []);
+  const weeklyDates = new Set((gamify.milestones.weekly || []).map((item) => item.date));
+  const cells = [];
+  for (let blank = 0; blank < firstWeekday; blank += 1) cells.push('<span class="calendar-day is-blank" aria-hidden="true"></span>');
+  for (let day = 1; day <= lastDay; day += 1) {
+    const key = dateKey(new Date(year, month, day, 12));
+    const stamp = gamify.stamps[key];
+    const classes = ['calendar-day'];
+    if (key === today) classes.push('is-today');
+    if (key < today && !stamp && !usedTickets.has(key)) classes.push('is-quiet');
+    if (stamp) classes.push('has-stamp', `stamp-${stamp.tier || 'bronze'}`);
+    if (usedTickets.has(key)) classes.push('has-ticket');
+    const label = stamp ? `${day}日、${stamp.count > 1 ? '復帰ボーナス' : `${stamp.tier || 'bronze'}スタンプ`}` : usedTickets.has(key) ? `${day}日、お休み券` : `${day}日`;
+    cells.push(`<span class="${classes.join(' ')}" aria-label="${label}"><small>${day}</small>${stamp ? `<b class="calendar-stamp">${stamp.count > 1 ? '復' : '学'}</b>` : usedTickets.has(key) ? '<b class="ticket-mark">休</b>' : ''}${weeklyDates.has(key) ? '<i>週</i>' : ''}</span>`);
+  }
+  return `<div class="calendar-weekdays" aria-hidden="true">${['日', '月', '火', '水', '木', '金', '土'].map((day) => `<span>${day}</span>`).join('')}</div><div class="calendar-grid">${cells.join('')}</div>`;
+}
+
+function badgeHtml(gamify) {
+  return FIELD_DEFINITIONS.map((field) => {
+    const badge = gamify.badges[field.id] || { level: 'none' };
+    const level = badge.level || 'none';
+    return `<div class="mini-badge badge-${level}"><span aria-hidden="true">${level === 'none' ? '・' : level === 'bronze' ? '銅' : level === 'silver' ? '銀' : '金'}</span><small>${field.label}</small></div>`;
+  }).join('');
+}
+
+function masteryGrid(count) {
+  return Array.from({ length: 313 }, (_unused, index) => `<span class="${index < count ? 'is-mastered' : ''}" aria-hidden="true"></span>`).join('');
+}
+
+function celebrationContent(event) {
+  if (event.type === 'title') {
+    return `<p class="celebration-kicker">新しい称号</p><div class="title-seal">${escapeHtml(event.title.word.slice(0, 1))}</div><h2>${escapeHtml(event.title.word)}</h2><p class="celebration-reading">${escapeHtml(event.title.reading)}</p><p>${escapeHtml(event.title.meaning)}</p><blockquote>${escapeHtml(event.title.example)}</blockquote><small>この四字熟語は復習キューにも入りました。</small>`;
+  }
+  if (event.type === 'stamp') {
+    return `<p class="celebration-kicker">今日のミッション達成</p><div class="big-stamp stamp-${event.stamp.tier?.id || event.stamp.tier || 'bronze'} stamp-pop">${event.stamp.recovery ? '復帰' : '達成'}</div><h2>${event.stamp.recovery ? 'おかえりなさい！' : '今日も積み重ねました'}</h2><p>${event.stamp.count > 1 ? '復帰ボーナスでスタンプ2個です。' : 'カレンダーにスタンプを押しました。'}</p>`;
+  }
+  if (event.type === 'badge') {
+    const field = FIELD_DEFINITIONS.find((item) => item.id === event.data.field);
+    return `<p class="celebration-kicker">分野別バッジ</p><div class="big-stamp stamp-${event.data.badge.id}">${event.data.badge.label}</div><h2>${escapeHtml(field?.label || event.data.field)}が昇格</h2><p>得意分野がまたひとつ育ちました。</p>`;
+  }
+  if (event.type === 'weekly') return '<p class="celebration-kicker">週間達成</p><div class="big-stamp stamp-gold">七日</div><h2>7日分の積み重ね</h2><p>大きな週間スタンプを獲得しました。</p>';
+  return '<p class="celebration-kicker">月間皆勤</p><div class="big-stamp stamp-rainbow">皆勤</div><h2>ひと月、よく続けました</h2><p>特別な月間スタンプを獲得しました。</p>';
+}
+
+function playStampSound(enabled) {
+  if (!enabled) return;
+  try {
+    const AudioContext = window.AudioContext || window.webkitAudioContext;
+    if (!AudioContext) return;
+    const audio = new AudioContext();
+    const gain = audio.createGain();
+    gain.gain.setValueAtTime(0.0001, audio.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.12, audio.currentTime + 0.015);
+    gain.gain.exponentialRampToValueAtTime(0.0001, audio.currentTime + 0.28);
+    gain.connect(audio.destination);
+    [523.25, 659.25].forEach((frequency, index) => {
+      const oscillator = audio.createOscillator();
+      oscillator.frequency.value = frequency;
+      oscillator.connect(gain);
+      oscillator.start(audio.currentTime + index * 0.08);
+      oscillator.stop(audio.currentTime + 0.3);
+    });
+    setTimeout(() => audio.close(), 400);
+  } catch (_error) { /* 音が許可されなくても押印は続ける */ }
+}
+
+function showCelebrations(events, soundEnabled) {
+  const root = document.querySelector('#modal-root');
+  if (!root || !events.length) return () => undefined;
+  let index = 0;
+  document.body.classList.add('modal-open');
+  function show() {
+    const event = events[index];
+    root.innerHTML = `<div class="modal-backdrop" role="presentation"><section class="celebration-modal" role="dialog" aria-modal="true" aria-label="獲得のお知らせ">${celebrationContent(event)}<button type="button" class="primary-button" data-close-celebration>${index < events.length - 1 ? '次のお知らせ' : '閉じる'}</button></section></div>`;
+    if (event.type === 'stamp') playStampSound(soundEnabled);
+    const button = root.querySelector('[data-close-celebration]');
+    button.focus();
+    button.addEventListener('click', () => {
+      index += 1;
+      if (index < events.length) show();
+      else close();
+    }, { once: true });
+  }
+  function close() {
+    root.innerHTML = '';
+    document.body.classList.remove('modal-open');
+  }
+  show();
+  return close;
+}
+
+export async function renderHome({ outlet }) {
+  await refreshGamification({ checkMission: true });
+  const [titles, config] = await Promise.all([loadTitles(), loadConfig()]);
   const state = loadState();
-  const remaining = daysUntil(state.examDate);
-  const mastered = Math.min(313, Math.max(0, Number(state.stats.masteredKanji) || 0));
-  const percentage = Math.round((mastered / 313) * 100);
-  const mock = latestMock(state.mockScores);
-  const dueReviews = Object.values(state.srs).filter((item) => {
-    if (!item || !item.due) return false;
-    return parseLocalDate(item.due) <= localMidnight();
-  }).length;
+  const examDate = state.examDate || config.examDate;
+  const summary = getGamifySummary(state);
+  const gamify = summary.gamify;
+  const remaining = daysUntil(examDate);
+  const dueRetries = getDueRetries(Date.now(), state);
+  const retryIds = new Set((state.retryQueue || []).map((item) => item.itemId));
+  const dueRegular = getDueItems(new Date(), state).filter((item) => !retryIds.has(item.itemId));
+  const dueCount = dueRetries.length + dueRegular.length;
+  const today = dateKey();
+  const stepDone = state.learning?.today?.date === today && state.learning.today.newStepDone === true;
+  const stamped = Boolean(gamify.stamps[today]);
+  const currentTitle = titles.find((title) => Number(title.rank) === Number(gamify.titles.currentRank)) || titles[0];
+  const nextTitle = titles.find((title) => Number(title.rank) > Number(gamify.titles.currentRank));
+  const titleProgress = titleConditionProgress(nextTitle, state, summary);
+  const dailyWord = titles[Math.floor(Date.now() / 86400000) % titles.length];
+  const yesterday = new Date();
+  yesterday.setDate(yesterday.getDate() - 1);
+  const yesterdayKey = dateKey(yesterday);
+  const canUseTicket = gamify.restTickets.available > 0 && !gamify.stamps[yesterdayKey] && !gamify.restTickets.usedDates.includes(yesterdayKey);
+  const latestMock = state.mockScores.length ? state.mockScores[state.mockScores.length - 1] : null;
 
   outlet.innerHTML = `
-    <section aria-labelledby="home-title">
-      <div class="page-heading">
-        <div>
-          <p class="page-eyebrow">きょうの学び</p>
-          <h1 id="home-title">一歩ずつ、合格へ。</h1>
+    <section class="home-page" aria-labelledby="home-title">
+      <div class="page-heading"><div><p class="page-eyebrow">きょうの学び</p><h1 id="home-title">一歩ずつ、合格へ。</h1></div><p class="date-label">${DATE_FORMAT.format(new Date())}</p></div>
+
+      <article class="card countdown-card final-countdown" aria-label="受検日まであと${remaining}日">
+        <div><p class="countdown-kicker">受検日まで</p><p class="countdown-number">${remaining}<small>日</small></p><p class="countdown-date">${examDate.split('-').join('.')}</p></div>
+        <div class="daily-word"><span>今日のひとこと</span><strong>${escapeHtml(dailyWord.word)}</strong><small>${escapeHtml(dailyWord.reading)}</small><p>${escapeHtml(dailyWord.meaning)}</p></div>
+      </article>
+
+      ${dueRetries.length ? `<a class="retry-card" href="#/review"><span class="retry-badge">${dueRetries.length}</span><span><strong>昨日までにまちがえた ${dueRetries.length}問</strong><small>24時間たったので、先に学び直せます</small></span><b aria-hidden="true">›</b></a>` : ''}
+
+      <article class="card home-section mission-card-final">
+        <div class="section-heading"><div><p class="page-eyebrow">今日のミッション</p><h2>${stamped ? '今日のスタンプを獲得済み' : 'あと少しでスタンプ'}</h2></div><span class="streak-pill">連続 ${summary.streak}日</span></div>
+        <div class="mission-list horizontal-missions">
+          <div class="mission-item ${stepDone ? 'is-done' : ''}"><span class="mission-check">✓</span><span><strong>新出ステップ1本</strong><small>${stepDone ? '完了しました' : `新出漢字 ${state.dailyNewCount}字`}</small></span></div>
+          <div class="mission-item ${dueCount === 0 ? 'is-done' : ''}"><span class="mission-check">✓</span><span><strong>復習キューを空に</strong><small>${dueCount === 0 ? '完了しました' : `あと${dueCount}問`}</small></span></div>
         </div>
-        <p class="date-label">${DATE_FORMAT.format(new Date())}</p>
+        <div class="button-row"><a class="primary-button" href="${dueRetries.length ? '#/review' : stepDone ? '#/review' : '#/step'}">${dueRetries.length ? '学び直しを先にする' : stepDone ? '復習へ進む' : '今日の学習を始める'}</a></div>
+      </article>
+
+      <div class="home-two-column">
+        <article class="card home-section stamp-calendar-card">
+          <div class="section-heading"><div><p class="page-eyebrow">スタンプカレンダー</p><h2>${new Date().getMonth() + 1}月</h2></div><span class="ticket-count">お休み券 ${gamify.restTickets.available}枚</span></div>
+          ${calendarHtml(gamify)}
+          ${canUseTicket ? '<button type="button" class="quiet-ticket-button" data-use-ticket>昨日にお休み券を使う</button>' : ''}
+        </article>
+
+        <article class="card home-section title-card">
+          <p class="page-eyebrow">現在の称号</p><div class="current-title"><span>${currentTitle.rank}</span><div><h2>${escapeHtml(currentTitle.word)}</h2><p>${escapeHtml(currentTitle.reading)}</p></div></div>
+          <p class="title-meaning">${escapeHtml(currentTitle.meaning)}</p>
+          ${nextTitle ? `<div class="next-title"><div><span>次の称号</span><strong>${escapeHtml(nextTitle.word)}</strong></div><small>${titleProgress.text}</small><div class="title-progress"><span style="width:${titleProgress.ratio * 100}%"></span></div></div>` : '<p class="title-complete">十四段すべてを獲得しました。</p>'}
+        </article>
       </div>
 
-      <div class="home-grid">
-        <div class="stack">
-          <article class="card countdown-card" aria-label="受検日まであと${remaining}日">
-            <div>
-              <p class="countdown-kicker">受検日まで</p>
-              <p class="countdown-number">${remaining}<small>日</small></p>
-              <p class="countdown-date">${state.examDate.split('-').join('.')}</p>
-            </div>
-            <p class="countdown-message">焦らなくて大丈夫。今日の8字が、合格への確かな一歩になります。</p>
-          </article>
+      <article class="card home-section mastery-card">
+        <div class="section-heading"><div><p class="page-eyebrow">313字の習得メーター</p><h2>${summary.masteredKanji}<small> / 313字</small></h2></div><strong>${Math.round(summary.masteredKanji / 313 * 100)}%</strong></div>
+        <div class="mastery-grid" role="img" aria-label="313字中${summary.masteredKanji}字を習得">${masteryGrid(summary.masteredKanji)}</div>
+      </article>
 
-          <article class="card">
-            <div class="card-body">
-              <h2 class="card-title">今日のミッション</h2>
-              <p class="card-note">ひとつずつ終わらせれば、今日の学習は完了です。</p>
-              <div class="mission-list">
-                <div class="mission-item">
-                  <span class="mission-check" aria-hidden="true">✓</span>
-                  <span><strong>新出漢字</strong><small>今日の1ステップ</small></span>
-                  <span class="mission-count">${state.dailyNewCount}字</span>
-                </div>
-                <div class="mission-item ${dueReviews === 0 ? 'is-done' : ''}">
-                  <span class="mission-check" aria-hidden="true">✓</span>
-                  <span><strong>復習</strong><small>${dueReviews === 0 ? 'きょうの分は完了' : '覚え直す問題'}</small></span>
-                  <span class="mission-count">${dueReviews}問</span>
-                </div>
-              </div>
-              <div class="button-row">
-                <a class="primary-button" href="#/step">今日の学習をはじめる</a>
-                <a class="secondary-button" href="#/review">復習を見る</a>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <aside class="stack" aria-label="学習状況">
-          <article class="card">
-            <div class="card-body progress-card">
-              <div class="progress-ring" style="--progress: ${percentage}%" role="img" aria-label="習得率${percentage}パーセント">
-                <span class="progress-value">${percentage}%<small>習得率</small></span>
-              </div>
-              <div class="progress-copy">
-                <h2 class="card-title">313字の到達度</h2>
-                <strong>${mastered}<small> / 313字</small></strong>
-                <span>覚えた字がここに積み上がります</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="card-body">
-              <h2 class="card-title">直近の模擬検定</h2>
-              ${mock ? `
-                <p class="score-value">${Number(mock.total) || 0}<small> / 200点</small></p>
-                <p class="card-note">${mock.date || ''} ・ ${Number(mock.total) >= 140 ? '合格圏です' : 'あと少しずつ伸ばそう'}</p>
-              ` : `
-                <p class="score-empty">まだ受けていません。学習が進んだら、今の力を確かめてみましょう。</p>
-              `}
-              <div class="button-row"><a class="secondary-button" href="#/mock">模擬検定を見る</a></div>
-            </div>
-          </article>
-        </aside>
-      </div>
+      <article class="card home-section badge-card">
+        <div class="section-heading"><div><p class="page-eyebrow">分野別バッジ</p><h2>金バッジ ${summary.goldBadges}<small> / 10</small></h2></div>${latestMock ? `<span class="last-mock">直近の模試 ${latestMock.total}点</span>` : ''}</div>
+        <div class="badge-grid">${badgeHtml(gamify)}</div>
+        <div class="button-row"><a class="secondary-button" href="#/drill">弱点分野を練習</a><a class="secondary-button" href="#/stats">記録を見る</a></div>
+      </article>
     </section>`;
+
+  const ticketButton = outlet.querySelector('[data-use-ticket]');
+  if (ticketButton) ticketButton.addEventListener('click', () => {
+    useYesterdayRestTicket();
+    renderHome({ outlet });
+  });
+  const celebrations = takePendingCelebrations();
+  return showCelebrations(celebrations, state.settings?.soundEnabled !== false);
 }

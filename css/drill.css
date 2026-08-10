@@ -68,6 +68,11 @@
 .feedback strong { font-size: 1.08rem; }
 .feedback p { margin: 7px 0 0; line-height: 1.55; }
 .question-bottom { display: flex; justify-content: end; margin-top: 18px; }
+.copy-twice { width: 100%; padding: 18px; border: 1px solid var(--line); border-radius: 16px; background: rgb(195 152 62 / 9%); text-align: center; }
+.copy-twice > strong { display: block; }
+.copy-twice > p { margin: 6px 0 12px; color: var(--muted); font-size: .82rem; }
+.copy-canvas { width: min(100%, 240px); margin: 0 auto 12px; }
+.copy-twice > .primary-button { border: 0; }
 
 .drill-result { max-width: 620px; margin: 6vh auto; padding: clamp(30px, 6vw, 58px); text-align: center; }
 .drill-result h1 { margin: 12px 0; color: var(--indigo-900); font-size: clamp(4rem, 10vw, 7rem); line-height: 1; }
@@ -100,4 +105,3 @@
   .choice-list button.is-wrong, .feedback.is-wrong { color: #f4dcd8; background: #4b2e2d; }
   .result-meter { background: #344246; }
 }
-

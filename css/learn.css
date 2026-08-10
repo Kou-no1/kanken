@@ -103,6 +103,10 @@
 .completion-card p { color: var(--muted); line-height: 1.75; }
 .completion-card .button-row { justify-content: center; }
 .completion-mark { display: grid; width: 84px; height: 84px; margin: 0 auto 18px; place-items: center; border: 3px double var(--vermillion); border-radius: 50%; color: var(--vermillion) !important; font-family: "Yu Mincho", serif; font-size: 2rem; font-weight: 800; transform: rotate(-5deg); }
+.attention-before-step { max-width: 720px; margin: 6vh auto; padding: clamp(28px, 6vw, 52px); }
+.attention-before-step h1 { margin: 8px 0 14px; font-family: "Yu Mincho", serif; line-height: 1.5; }
+.attention-before-step > p:not(.page-eyebrow) { color: var(--muted); line-height: 1.75; }
+.step-copy-twice { margin-top: 14px; }
 
 @media (max-width: 900px) {
   .learn-layout { grid-template-columns: 1fr 1fr; }
@@ -129,4 +133,3 @@
   .kanji-glyph { color: #f2eee2; }
   .score-buttons button { color: #172126; }
 }
-

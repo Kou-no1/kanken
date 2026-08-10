@@ -6,6 +6,10 @@ import { renderDrill } from './views/drill.js';
 import { renderMock } from './views/mock.js';
 import { renderStats } from './views/stats.js';
 import { renderSettings } from './views/settings.js';
+import { renderReview } from './views/review.js';
+import { initializeGamification } from './gamify-runtime.js';
+import { startNotificationWatcher } from './notifications.js';
+import { initializeConfiguration } from './config-runtime.js';
 
 const outlet = document.querySelector('#app-main');
 
@@ -35,7 +39,7 @@ const router = createRouter({
     home: renderHome,
     step: renderStep,
     drill: renderDrill,
-    review: renderPreparing,
+    review: renderReview,
     mock: renderMock,
     stats: renderStats,
     settings: renderSettings
@@ -43,7 +47,18 @@ const router = createRouter({
   fallback: renderHome
 });
 
-router.start();
+async function startApp() {
+  try {
+    await initializeConfiguration();
+    await initializeGamification();
+  } catch (_error) {
+    // 継続機能の初期化に失敗しても、学習画面は開く。
+  }
+  router.start();
+  startNotificationWatcher();
+}
+
+startApp();
 
 if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
   window.addEventListener('load', () => {

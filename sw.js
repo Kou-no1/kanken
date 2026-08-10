@@ -1,5 +1,5 @@
 // 漢検4級アプリ — オフライン利用のためのService Worker
-const CACHE_NAME = 'kanken4-shell-v3';
+const CACHE_NAME = 'kanken4-shell-v4';
 const APP_SHELL = [
   './',
   './index.html',
@@ -9,11 +9,18 @@ const APP_SHELL = [
   './css/drill.css',
   './css/mock-review.css',
   './css/stats-settings.css',
+  './css/gamify.css',
   './js/charts.js',
+  './js/config-runtime.js',
+  './js/gamify.js',
+  './js/gamify-runtime.js',
   './js/main.js',
   './js/data.js',
   './js/handwrite.js',
   './js/kanapad.js',
+  './js/item-resolver.js',
+  './js/notifications.js',
+  './js/retry24.js',
   './js/router.js',
   './js/scoring.js',
   './js/srs.js',
@@ -22,12 +29,15 @@ const APP_SHELL = [
   './js/views/step.js',
   './js/views/drill.js',
   './js/views/mock.js',
+  './js/views/review.js',
   './js/views/stats.js',
   './js/views/settings.js',
   './data/kanji4.json',
   './data/steps.json',
   './data/exam_config.json',
   './data/exceptions.json',
+  './data/config.json',
+  './data/titles.json',
   './data/questions/q_yomi.json',
   './data/questions/q_doon.json',
   './data/questions/q_shikibetsu.json',
@@ -62,5 +72,18 @@ self.addEventListener('fetch', (event) => {
       caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
       return response;
     }).catch(() => caches.match('./index.html')))
+  );
+});
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  const route = event.notification.data?.route || '#/review';
+  const targetUrl = new URL(`./${route}`, self.registration.scope).href;
+  event.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((clients) => {
+      const existing = clients[0];
+      if (existing) return existing.navigate(targetUrl).then(() => existing.focus());
+      return self.clients.openWindow(targetUrl);
+    })
   );
 });

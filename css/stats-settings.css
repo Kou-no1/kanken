@@ -41,6 +41,15 @@
 .reset-confirm { padding: 18px; border-radius: 14px; background: rgb(184 74 61 / 8%); }
 .reset-confirm p { margin: 0; line-height: 1.65; }
 .danger-button { display: inline-flex; min-height: 52px; align-items: center; justify-content: center; padding: 12px 20px; border: 1px solid #983c32; border-radius: 14px; color: #fff; background: #983c32; cursor: pointer; font-weight: 800; }
+.switch-label { display: inline-flex; min-height: 48px; align-items: center; gap: 9px; cursor: pointer; }
+.switch-label input { position: absolute; opacity: 0; pointer-events: none; }
+.switch-label span { position: relative; width: 54px; height: 30px; border-radius: 99px; background: var(--line); transition: background .2s ease; }
+.switch-label span::after { position: absolute; top: 4px; left: 4px; width: 22px; height: 22px; border-radius: 50%; background: #fff; box-shadow: 0 2px 5px rgb(0 0 0 / 18%); content: ""; transition: transform .2s ease; }
+.switch-label input:checked + span { background: var(--green); }
+.switch-label input:checked + span::after { transform: translateX(24px); }
+.switch-label input:focus-visible + span { outline: 3px solid #3b8ab7; outline-offset: 3px; }
+.switch-label b { min-width: 30px; font-size: .76rem; }
+.settings-action-row button:disabled { opacity: .55; }
 
 @media (max-width: 800px) {
   .summary-grid { grid-template-columns: repeat(2, 1fr); }
@@ -57,4 +66,3 @@
   .settings-message { color: #d9f3e5; background: #234637; }
   .settings-message[data-type="error"] { color: #f4dcd8; background: #4b2e2d; }
 }
-

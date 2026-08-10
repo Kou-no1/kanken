@@ -5,6 +5,8 @@ import { createHandwriteCanvas } from '../handwrite.js';
 import { FIELD_DEFINITIONS, fieldDefinition, isAnswerCorrect, scoreField } from '../scoring.js';
 import { updateState } from '../store.js';
 import { recordSrsResult } from '../srs.js';
+import { registerRetry } from '../retry24.js';
+import { recordDrillAchievement } from '../gamify-runtime.js';
 
 const KOUSEI_RULES = [
   ['同義', '似た意味を重ねる', '道路・永久'],
@@ -69,7 +71,7 @@ export function renderDrill({ outlet }) {
     cleanup();
     outlet.innerHTML = '<section class="loading-card" role="status">問題を選んでいます</section>';
     const pool = await loadQuestions(fieldId);
-    const questions = shuffled(pool).slice(0, 10);
+    const questions = shuffled(pool).slice(0, 10).map((question) => ({ ...question, immediateAttempt: 0 }));
     if (!questions.length) {
       outlet.innerHTML = '<section class="empty-state"><div><h1>この分野の問題は準備中です</h1><button class="secondary-button" data-back>分野選択へ</button></div></section>';
       outlet.querySelector('[data-back]').addEventListener('click', renderFieldPicker);
@@ -78,6 +80,7 @@ export function renderDrill({ outlet }) {
     const session = {
       fieldId,
       questions,
+      baseCount: questions.length,
       index: 0,
       results: [],
       startedAt: Date.now(),
@@ -215,8 +218,16 @@ export function renderDrill({ outlet }) {
   function finishAnswer(session, question, result) {
     if (session.answered) return;
     session.answered = true;
-    session.results.push({ itemId: question.id, ...result });
-    recordSrsResult(`question:${question.id}`, result.rating);
+    const isImmediateRetry = Number(question.immediateAttempt) > 0;
+    const hardWrong = result.rating === 'wrong';
+    session.results.push({ itemId: question.id, isImmediateRetry, ...result });
+    if (!isImmediateRetry) {
+      recordSrsResult(`question:${question.id}`, result.rating);
+      if (hardWrong) {
+        registerRetry(`question:${question.id}`, session.fieldId);
+        session.questions.push({ ...question, immediateAttempt: 1 });
+      }
+    }
     const feedback = outlet.querySelector('.feedback');
     feedback.hidden = false;
     feedback.className = `feedback ${result.correct ? 'is-correct' : 'is-wrong'}`;
@@ -224,6 +235,14 @@ export function renderDrill({ outlet }) {
       <strong>${result.correct ? '正解です' : result.rating === 'again' ? 'あと少しです' : 'ここで覚えよう'}</strong>
       <p>答え：${escapeHtml(answerText(question))}</p>
       <p>${escapeHtml(question.explanation || '')}</p>`;
+    if (isImmediateRetry && hardWrong) {
+      renderCopyTwice(session, question);
+      return;
+    }
+    renderNextButton(session);
+  }
+
+  function renderNextButton(session) {
     const bottom = outlet.querySelector('.question-bottom');
     bottom.innerHTML = `<button type="button" class="primary-button" data-next>${session.index === session.questions.length - 1 ? '結果を見る' : '次の問題へ'}</button>`;
     bottom.querySelector('[data-next]').addEventListener('click', () => {
@@ -236,10 +255,45 @@ export function renderDrill({ outlet }) {
     }, { once: true });
   }
 
+  function renderCopyTwice(session, question) {
+    const bottom = outlet.querySelector('.question-bottom');
+    const target = question.targetChar || question.answerChar || answerText(question);
+    let copies = 0;
+    bottom.innerHTML = `
+      <div class="copy-twice" aria-label="答えを2回書いて覚える">
+        <strong>解説を読んで、答えを2回書こう</strong>
+        <p>1回ずつ、形を確かめながら書きます。</p>
+        <canvas class="handwrite-canvas copy-canvas" width="240" height="240" aria-label="${escapeHtml(target)}の書き直し欄"></canvas>
+        <button type="button" class="primary-button" data-copy-next>1回目を書いた</button>
+      </div>`;
+    const copyCanvas = createHandwriteCanvas(bottom.querySelector('canvas'));
+    copyCanvas.showAnswer(target);
+    const previousCleanup = cleanupCurrent;
+    cleanupCurrent = () => {
+      if (typeof previousCleanup === 'function') previousCleanup();
+      copyCanvas.destroy();
+    };
+    const button = bottom.querySelector('[data-copy-next]');
+    button.addEventListener('click', () => {
+      if (!copyCanvas.hasInk()) return;
+      copies += 1;
+      if (copies === 1) {
+        copyCanvas.clear();
+        copyCanvas.showAnswer(target);
+        button.textContent = '2回目を書いた';
+        return;
+      }
+      copyCanvas.destroy();
+      cleanupCurrent = previousCleanup;
+      renderNextButton(session);
+    });
+  }
+
   function renderResult(session) {
     cleanup();
     const field = fieldDefinition(session.fieldId);
-    const summary = scoreField(session.fieldId, session.results);
+    const firstAttempts = session.results.filter((result) => !result.isImmediateRetry).slice(0, session.baseCount);
+    const summary = scoreField(session.fieldId, firstAttempts);
     const endedAt = Date.now();
     updateState((state) => {
       state.stats.sessions = Array.isArray(state.stats.sessions) ? state.stats.sessions : [];
@@ -251,6 +305,13 @@ export function renderDrill({ outlet }) {
       state.stats.totalStudySeconds = (Number(state.stats.totalStudySeconds) || 0) + Math.round((endedAt - session.startedAt) / 1000);
       return state;
     });
+    recordDrillAchievement(session.fieldId, summary).catch(() => undefined);
+    const completedSession = {
+      at: new Date(endedAt).toISOString(), type: 'drill', field: session.fieldId,
+      count: summary.count, correct: summary.correct, wrong: summary.wrong,
+      seconds: Math.max(1, Math.round((endedAt - session.startedAt) / 1000))
+    };
+    window.dispatchEvent(new CustomEvent('k4:session-complete', { detail: completedSession }));
     outlet.innerHTML = `
       <section class="card drill-result">
         <p class="page-eyebrow">${field.label}・10問ドリル</p>
@@ -266,4 +327,3 @@ export function renderDrill({ outlet }) {
   renderFieldPicker();
   return cleanup;
 }
-

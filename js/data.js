@@ -30,6 +30,15 @@ export async function loadExamConfig() {
   return loadJson('./data/exam_config.json');
 }
 
+export async function loadConfig() {
+  return loadJson('./data/config.json');
+}
+
+export async function loadTitles() {
+  const data = await loadJson('./data/titles.json');
+  return Array.isArray(data) ? data : (data.titles || data.items || []);
+}
+
 export async function loadQuestions(field) {
   const files = {
     yomi: 'q_yomi.json',
@@ -51,4 +60,3 @@ export async function loadQuestions(field) {
 export function clearDataCache() {
   cache.clear();
 }
-

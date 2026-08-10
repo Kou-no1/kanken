@@ -2,12 +2,37 @@
 const STORAGE_KEY = 'kanken4_progress_v2';
 
 const DEFAULT_STATE = Object.freeze({
-  version: 2,
-  examDate: '2026-10-18',
+  version: 3,
+  examDate: '',
   dailyNewCount: 8,
   srs: {},
+  retryQueue: [],
+  requireRelearn: [],
   mockScores: [],
   streak: { last: '', days: 0 },
+  learning: {
+    completedSteps: 0,
+    completedStepIds: [],
+    today: {}
+  },
+  gamify: {
+    stamps: {},
+    unlockedTitles: [],
+    currentTitle: '',
+    restTickets: 0,
+    badges: {},
+    drillHistory: {}
+  },
+  settings: {
+    soundEnabled: true,
+    notificationsEnabled: false
+  },
+  sync: {
+    gasUrl: '',
+    syncToken: '',
+    lastSyncAt: '',
+    lastDailyFinalized: ''
+  },
   stats: {
     masteredKanji: 0,
     totalStudySeconds: 0,
@@ -37,13 +62,19 @@ function mergeDefaults(defaults, saved) {
 }
 
 function normalizeState(candidate) {
+  const savedVersion = Number(candidate?.version) || 0;
   const state = mergeDefaults(DEFAULT_STATE, isPlainObject(candidate) ? candidate : {});
   state.version = DEFAULT_STATE.version;
+  if (savedVersion > 0 && savedVersion < 3 && state.examDate === '2026-10-18') {
+    state.examDate = DEFAULT_STATE.examDate;
+  }
   state.dailyNewCount = [4, 8, 12].includes(Number(state.dailyNewCount))
     ? Number(state.dailyNewCount)
     : DEFAULT_STATE.dailyNewCount;
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(state.examDate)) state.examDate = DEFAULT_STATE.examDate;
+  if (state.examDate && !/^\d{4}-\d{2}-\d{2}$/.test(state.examDate)) state.examDate = DEFAULT_STATE.examDate;
   if (!Array.isArray(state.mockScores)) state.mockScores = [];
+  if (!Array.isArray(state.retryQueue)) state.retryQueue = [];
+  if (!Array.isArray(state.requireRelearn)) state.requireRelearn = [];
   if (!isPlainObject(state.srs)) state.srs = {};
   return state;
 }
@@ -97,4 +128,3 @@ export function getDefaultState() {
 export function getStorageKey() {
   return STORAGE_KEY;
 }
-

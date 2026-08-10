@@ -1,5 +1,6 @@
 // 漢検4級アプリ — 日程・目標・バックアップの設定画面
 import { getDefaultState, loadState, resetState, saveState, updateState } from '../store.js';
+import { notificationSupport, requestNotificationPermission } from '../notifications.js';
 
 function showMessage(outlet, message, type = 'success') {
   const region = outlet.querySelector('[data-settings-message]');
@@ -22,6 +23,7 @@ function downloadState(state) {
 
 export function renderSettings({ outlet }) {
   const state = loadState();
+  const notification = notificationSupport();
   outlet.innerHTML = `
     <section class="settings-page" aria-labelledby="settings-title">
       <div class="page-heading"><div><p class="page-eyebrow">自分に合わせる</p><h1 id="settings-title">設定</h1></div></div>
@@ -35,8 +37,20 @@ export function renderSettings({ outlet }) {
         <button type="submit" class="primary-button">変更を保存</button>
       </form>
 
+      <section class="card settings-card" aria-labelledby="comfort-title">
+        <div class="settings-heading"><span class="settings-index">二</span><div><h2 id="comfort-title">音と通知</h2><p>必要なものだけ、自分で有効にできます。</p></div></div>
+        <div class="settings-action-row">
+          <div><strong>スタンプの効果音</strong><p>押印時に短い音を鳴らします。</p></div>
+          <label class="switch-label"><input type="checkbox" data-sound ${state.settings?.soundEnabled !== false ? 'checked' : ''}><span aria-hidden="true"></span><b>${state.settings?.soundEnabled !== false ? 'オン' : 'オフ'}</b></label>
+        </div>
+        <div class="settings-action-row">
+          <div><strong>24時間後の学び直し通知</strong><p>${notification.supported ? notification.permission === 'granted' ? '通知は許可されています。' : 'ボタンを押したときだけ許可を求めます。' : 'このブラウザは通知に対応していません。'} iPadOSではホーム画面に追加したPWAでのみ利用できます。</p></div>
+          <button type="button" class="secondary-button" data-notification ${!notification.supported || notification.permission === 'denied' ? 'disabled' : ''}>${notification.permission === 'granted' ? '許可済み' : notification.permission === 'denied' ? 'ブラウザ設定で拒否中' : '通知を許可'}</button>
+        </div>
+      </section>
+
       <section class="card settings-card" aria-labelledby="backup-title">
-        <div class="settings-heading"><span class="settings-index">二</span><div><h2 id="backup-title">バックアップ</h2><p>端末の移行や、もしものときに備えます。</p></div></div>
+        <div class="settings-heading"><span class="settings-index">三</span><div><h2 id="backup-title">バックアップ</h2><p>端末の移行や、もしものときに備えます。</p></div></div>
         <div class="settings-action-row">
           <div><strong>進捗を書き出す</strong><p>学習記録をJSONファイルに保存します。</p></div>
           <button type="button" class="secondary-button" data-export>書き出す</button>
@@ -48,7 +62,7 @@ export function renderSettings({ outlet }) {
       </section>
 
       <section class="card settings-card danger-zone" aria-labelledby="reset-title">
-        <div class="settings-heading"><span class="settings-index">三</span><div><h2 id="reset-title">はじめからやり直す</h2><p>端末内の学習記録をすべて消去します。</p></div></div>
+        <div class="settings-heading"><span class="settings-index">四</span><div><h2 id="reset-title">はじめからやり直す</h2><p>端末内の学習記録をすべて消去します。</p></div></div>
         <button type="button" class="secondary-button" data-reset-first>リセットを確認</button>
         <div class="reset-confirm" data-reset-confirm hidden>
           <p><strong>本当にすべて消しますか？</strong><br>先にバックアップを書き出すことをおすすめします。</p>
@@ -67,13 +81,38 @@ export function renderSettings({ outlet }) {
       showMessage(outlet, '受検日を確認してください。', 'error');
       return;
     }
-    updateState((current) => ({ ...current, examDate, dailyNewCount }));
+    updateState((current) => {
+      current.examDate = examDate;
+      current.dailyNewCount = dailyNewCount;
+      current.settings = current.settings || {};
+      current.settings.examDateCustomized = true;
+      current.settings.dailyNewCountCustomized = true;
+      return current;
+    });
     showMessage(outlet, '学習プランを保存しました。');
   });
 
   outlet.querySelector('[data-export]').addEventListener('click', () => {
     downloadState(loadState());
     showMessage(outlet, 'バックアップを書き出しました。');
+  });
+
+  const soundToggle = outlet.querySelector('[data-sound]');
+  soundToggle.addEventListener('change', () => {
+    updateState((current) => {
+      current.settings = current.settings || {};
+      current.settings.soundEnabled = soundToggle.checked;
+      return current;
+    });
+    soundToggle.closest('label').querySelector('b').textContent = soundToggle.checked ? 'オン' : 'オフ';
+  });
+
+  const notificationButton = outlet.querySelector('[data-notification]');
+  if (notificationButton && !notificationButton.disabled) notificationButton.addEventListener('click', async () => {
+    notificationButton.disabled = true;
+    const result = await requestNotificationPermission();
+    renderSettings({ outlet });
+    showMessage(outlet, result.granted ? '学び直し通知を有効にしました。' : '通知は有効になりませんでした。ブラウザの設定を確認できます。', result.granted ? 'success' : 'error');
   });
 
   outlet.querySelector('[data-import]').addEventListener('change', async (event) => {
@@ -107,4 +146,3 @@ export function renderSettings({ outlet }) {
     showMessage(outlet, '学習記録を消去しました。新しい一歩を始められます。');
   });
 }
-

@@ -1,0 +1,111 @@
+/* 漢検4級アプリ — スタンプ・称号・バッジの表示 */
+.home-page { display: grid; gap: 20px; }
+.home-page > .page-heading { margin-bottom: 0; }
+.final-countdown { min-height: 250px; }
+.daily-word { position: relative; z-index: 1; width: min(360px, 42vw); padding: 20px; border: 1px solid rgb(255 255 255 / 18%); border-radius: 18px; background: rgb(255 255 255 / 9%); }
+.daily-word > span, .daily-word > small { display: block; opacity: .72; }
+.daily-word > span { margin-bottom: 8px; font-size: .72rem; font-weight: 800; letter-spacing: .16em; }
+.daily-word > strong { display: block; font-family: "Yu Mincho", serif; font-size: clamp(1.45rem, 3vw, 2.15rem); }
+.daily-word > small { margin-top: 3px; }
+.daily-word p { margin: 12px 0 0; line-height: 1.6; }
+
+.retry-card { display: grid; min-height: 88px; grid-template-columns: 52px 1fr auto; align-items: center; gap: 15px; padding: 15px 20px; border: 1px solid rgb(184 74 61 / 25%); border-radius: 20px; color: #6f302a; background: #fae9e6; box-shadow: 0 8px 24px rgb(117 50 43 / 8%); text-decoration: none; }
+.retry-badge { display: grid; width: 48px; height: 48px; place-items: center; border-radius: 50%; color: #fff; background: var(--vermillion); font-size: 1.1rem; font-weight: 900; }
+.retry-card strong, .retry-card small { display: block; }
+.retry-card small { margin-top: 4px; color: #8a5d58; }
+.retry-card b { font-size: 1.8rem; }
+
+.home-section { padding: clamp(20px, 3.5vw, 32px); }
+.section-heading { display: flex; align-items: start; justify-content: space-between; gap: 16px; }
+.section-heading h2 { margin: 0; font-size: clamp(1.15rem, 2.5vw, 1.65rem); }
+.section-heading h2 small { font-size: .75rem; }
+.streak-pill, .ticket-count, .last-mock { display: inline-flex; min-height: 38px; align-items: center; padding: 7px 12px; border-radius: 999px; color: var(--indigo-800); background: var(--indigo-100); font-size: .76rem; font-weight: 850; white-space: nowrap; }
+.horizontal-missions { grid-template-columns: repeat(2, 1fr); }
+.horizontal-missions .mission-item { grid-template-columns: 42px 1fr; }
+.mission-card-final .button-row { justify-content: end; }
+
+.home-two-column { display: grid; grid-template-columns: 1.2fr .8fr; gap: 20px; }
+.calendar-weekdays, .calendar-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+.calendar-weekdays { margin: 18px 0 5px; color: var(--muted); text-align: center; font-size: .7rem; }
+.calendar-day { position: relative; display: grid; min-height: 58px; place-items: center; border-radius: 12px; background: rgb(23 63 95 / 4%); }
+.calendar-day small { position: absolute; top: 4px; left: 6px; color: var(--muted); font-size: .62rem; }
+.calendar-day.is-blank { visibility: hidden; }
+.calendar-day.is-quiet { opacity: .38; background: #e4e4df; }
+.calendar-day.is-today { box-shadow: inset 0 0 0 2px var(--indigo-800); }
+.calendar-stamp, .ticket-mark { display: grid; width: 33px; height: 33px; place-items: center; border: 2px solid currentColor; border-radius: 50%; font-family: "Yu Mincho", serif; font-size: .82rem; transform: rotate(-7deg); }
+.stamp-bronze .calendar-stamp { color: #b87333; }
+.stamp-silver .calendar-stamp { color: #858585; }
+.stamp-gold .calendar-stamp { color: #b28a24; }
+.stamp-rainbow .calendar-stamp { color: #8b5cf6; background: linear-gradient(135deg, rgb(239 71 111 / 15%), rgb(6 214 160 / 17%), rgb(139 92 246 / 15%)); }
+.ticket-mark { color: var(--muted); border-style: dashed; }
+.calendar-day i { position: absolute; right: 4px; bottom: 3px; color: var(--gold); font-size: .56rem; font-style: normal; font-weight: 900; }
+.quiet-ticket-button { min-height: 48px; margin-top: 14px; padding: 9px 13px; border: 1px dashed var(--muted); border-radius: 12px; color: var(--muted); background: transparent; cursor: pointer; }
+
+.current-title { display: flex; align-items: center; gap: 14px; margin-top: 16px; }
+.current-title > span { display: grid; width: 60px; height: 60px; place-items: center; border: 3px double var(--vermillion); border-radius: 50%; color: var(--vermillion); font-family: "Yu Mincho", serif; font-size: 1.5rem; font-weight: 900; }
+.current-title h2 { margin: 0; font-family: "Yu Mincho", serif; font-size: clamp(1.5rem, 3vw, 2.1rem); }
+.current-title p, .title-meaning { color: var(--muted); }
+.current-title p { margin: 3px 0 0; }
+.title-meaning { min-height: 48px; line-height: 1.65; }
+.next-title { padding: 14px; border-radius: 14px; background: rgb(23 63 95 / 6%); }
+.next-title > div:first-child { display: flex; justify-content: space-between; gap: 10px; }
+.next-title span, .next-title small { color: var(--muted); font-size: .72rem; }
+.next-title small { display: block; margin-top: 8px; text-align: right; }
+.title-progress { height: 8px; margin-top: 6px; overflow: hidden; border-radius: 99px; background: var(--line); }
+.title-progress span { display: block; height: 100%; border-radius: inherit; background: var(--green); }
+.title-complete { color: var(--green); font-weight: 800; }
+
+.mastery-card .section-heading > strong { color: var(--green); font-size: 1.5rem; }
+.mastery-grid { display: grid; grid-template-columns: repeat(32, minmax(5px, 1fr)); gap: 4px; margin-top: 18px; }
+.mastery-grid span { aspect-ratio: 1; border-radius: 2px; background: #e1e4df; }
+.mastery-grid span.is-mastered { background: var(--green); box-shadow: 0 1px 3px rgb(62 119 95 / 24%); }
+
+.badge-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 18px; }
+.mini-badge { display: grid; min-height: 90px; place-items: center; align-content: center; gap: 7px; padding: 8px; border: 1px solid var(--line); border-radius: 14px; text-align: center; }
+.mini-badge > span { display: grid; width: 38px; height: 38px; place-items: center; border: 2px solid currentColor; border-radius: 50%; font-family: "Yu Mincho", serif; font-size: .72rem; font-weight: 900; }
+.mini-badge small { color: var(--muted); font-size: .66rem; line-height: 1.25; }
+.badge-none { opacity: .45; }
+.badge-bronze { color: #b87333; background: rgb(184 115 51 / 7%); }
+.badge-silver { color: #858585; background: rgb(168 168 168 / 9%); }
+.badge-gold { color: #aa811e; background: rgb(212 175 55 / 10%); }
+
+.modal-open { overflow: hidden; }
+.modal-backdrop { position: fixed; z-index: 100; inset: 0; display: grid; padding: 20px; place-items: center; background: rgb(8 24 34 / 66%); backdrop-filter: blur(5px); }
+.celebration-modal { width: min(520px, 100%); max-height: calc(100vh - 40px); overflow-y: auto; padding: clamp(26px, 5vw, 44px); border-radius: 26px; color: var(--ink); background: var(--paper-raised); box-shadow: 0 28px 80px rgb(0 0 0 / 28%); text-align: center; }
+.celebration-kicker { margin: 0 0 12px; color: var(--green); font-size: .78rem; font-weight: 850; letter-spacing: .16em; }
+.celebration-modal h2 { margin: 12px 0 2px; font-family: "Yu Mincho", serif; font-size: clamp(1.8rem, 5vw, 2.7rem); }
+.celebration-modal > p:not(.celebration-kicker, .celebration-reading) { color: var(--muted); line-height: 1.7; }
+.celebration-reading { margin: 0; color: var(--vermillion); }
+.celebration-modal blockquote { margin: 18px 0; padding: 14px; border: 0; border-radius: 12px; background: rgb(23 63 95 / 6%); line-height: 1.65; }
+.celebration-modal > small { display: block; margin-bottom: 18px; color: var(--muted); }
+.celebration-modal > .primary-button { border: 0; }
+.title-seal { display: grid; width: 84px; height: 84px; margin: 0 auto; place-items: center; border: 4px double var(--vermillion); border-radius: 20px 5px 20px 5px; color: var(--vermillion); font-family: "Yu Mincho", serif; font-size: 2.4rem; font-weight: 900; transform: rotate(-4deg); }
+.big-stamp { display: grid; width: 112px; height: 112px; margin: 0 auto; place-items: center; border: 6px double currentColor; border-radius: 50%; font-family: "Yu Mincho", serif; font-size: 1.45rem; font-weight: 900; transform: rotate(-7deg); }
+.big-stamp.stamp-bronze { color: #b87333; }
+.big-stamp.stamp-silver { color: #858585; }
+.big-stamp.stamp-gold { color: #b28a24; }
+.big-stamp.stamp-rainbow { color: #8b5cf6; background: linear-gradient(135deg, rgb(239 71 111 / 18%), rgb(255 209 102 / 16%), rgb(6 214 160 / 18%), rgb(139 92 246 / 16%)); }
+.stamp-pop { animation: stamp-pop .4s cubic-bezier(.2, .9, .35, 1.35); }
+@keyframes stamp-pop { 0% { opacity: 0; transform: scale(1.8) rotate(14deg); } 70% { opacity: 1; transform: scale(.92) rotate(-10deg); } 100% { transform: scale(1) rotate(-7deg); } }
+
+@media (max-width: 780px) {
+  .home-two-column { grid-template-columns: 1fr; }
+  .horizontal-missions { grid-template-columns: 1fr; }
+  .badge-grid { grid-template-columns: repeat(5, minmax(90px, 1fr)); overflow-x: auto; }
+  .mastery-grid { grid-template-columns: repeat(24, minmax(5px, 1fr)); }
+}
+
+@media (max-width: 560px) {
+  .daily-word { width: 100%; }
+  .final-countdown { grid-template-columns: 1fr; }
+  .calendar-day { min-height: 48px; }
+  .mastery-grid { grid-template-columns: repeat(20, minmax(5px, 1fr)); }
+}
+
+@media (prefers-color-scheme: dark) {
+  .retry-card { color: #f3dedb; background: #4b2e2d; }
+  .retry-card small { color: #d7b8b3; }
+  .calendar-day.is-quiet { background: #293438; }
+  .mastery-grid span { background: #344246; }
+}
+
