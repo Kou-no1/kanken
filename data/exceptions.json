@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "title": "熟字訓・当て字の読み例外",
+    "version": 1,
+    "note": "通常の一字ごとの音訓照合では判定できない読みだけを明示する。"
+  },
+  "readings": [
+    { "word": "小豆", "reading": "あずき", "type": "熟字訓" },
+    { "word": "土産", "reading": "みやげ", "type": "熟字訓" },
+    { "word": "今日", "reading": "きょう", "type": "熟字訓" },
+    { "word": "大人", "reading": "おとな", "type": "熟字訓" },
+    { "word": "一日", "reading": "ついたち", "type": "熟字訓" },
+    { "word": "二十日", "reading": "はつか", "type": "熟字訓" },
+    { "word": "明日", "reading": "あす", "type": "熟字訓" },
+    { "word": "昨日", "reading": "きのう", "type": "熟字訓" },
+    { "word": "今年", "reading": "ことし", "type": "熟字訓" },
+    { "word": "素人", "reading": "しろうと", "type": "熟字訓" },
+    { "word": "田舎", "reading": "いなか", "type": "熟字訓" },
+    { "word": "梅雨", "reading": "つゆ", "type": "熟字訓" },
+    { "word": "紅葉", "reading": "もみじ", "type": "熟字訓" }
+  ]
+}
