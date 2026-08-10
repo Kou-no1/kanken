@@ -1,19 +1,37 @@
 // 漢検4級アプリ — オフライン利用のためのService Worker
-const CACHE_NAME = 'kanken4-shell-v1';
+const CACHE_NAME = 'kanken4-shell-v2';
 const APP_SHELL = [
   './',
   './index.html',
   './manifest.json',
   './css/style.css',
   './css/learn.css',
+  './css/drill.css',
   './js/main.js',
   './js/data.js',
   './js/handwrite.js',
+  './js/kanapad.js',
   './js/router.js',
+  './js/scoring.js',
   './js/srs.js',
   './js/store.js',
   './js/views/home.js',
-  './js/views/step.js'
+  './js/views/step.js',
+  './js/views/drill.js',
+  './data/kanji4.json',
+  './data/steps.json',
+  './data/exam_config.json',
+  './data/exceptions.json',
+  './data/questions/q_yomi.json',
+  './data/questions/q_doon.json',
+  './data/questions/q_shikibetsu.json',
+  './data/questions/q_kousei.json',
+  './data/questions/q_bushu.json',
+  './data/questions/q_taigi.json',
+  './data/questions/q_okurigana.json',
+  './data/questions/q_yoji.json',
+  './data/questions/q_goji.json',
+  './data/questions/q_kakitori.json'
 ];
 
 self.addEventListener('install', (event) => {

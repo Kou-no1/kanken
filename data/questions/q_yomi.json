@@ -1,0 +1,115 @@
+{
+  "_comment": "漢字の読み・動作確認用10問。例文は本アプリ用の自作文です。",
+  "questions": [
+    {
+      "id": "yomi-001",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "侵",
+      "word": "侵入",
+      "prompt": "人の家に勝手に【侵入】してはいけない。",
+      "answer": "しんにゅう",
+      "reading": "しんにゅう",
+      "explanation": "「侵入」は、他の場所や領域へ入りこむことです。「しんにゅう」と読みます。"
+    },
+    {
+      "id": "yomi-002",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "瞬",
+      "word": "瞬間",
+      "prompt": "合図の【瞬間】に走り出した。",
+      "answer": "しゅんかん",
+      "reading": "しゅんかん",
+      "explanation": "「瞬間」は、ごく短い時間のことです。「しゅんかん」と読みます。"
+    },
+    {
+      "id": "yomi-003",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "執",
+      "word": "執筆",
+      "prompt": "先生は新しい本を【執筆】している。",
+      "answer": "しっぴつ",
+      "reading": "しっぴつ",
+      "explanation": "「執筆」は、文章を書くことです。「しつ」が促音化して「しっぴつ」と読みます。"
+    },
+    {
+      "id": "yomi-004",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "慎",
+      "word": "慎重",
+      "prompt": "こわれやすい品を【慎重】に運ぶ。",
+      "answer": "しんちょう",
+      "reading": "しんちょう",
+      "explanation": "「慎重」は、注意深く行動する様子です。「しんちょう」と読みます。"
+    },
+    {
+      "id": "yomi-005",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "震",
+      "word": "震度",
+      "prompt": "この地震の【震度】を調べる。",
+      "answer": "しんど",
+      "reading": "しんど",
+      "explanation": "「震度」は、ある場所での地震の揺れの強さです。「しんど」と読みます。"
+    },
+    {
+      "id": "yomi-006",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "釈",
+      "word": "解釈",
+      "prompt": "この文をどう【解釈】するか話し合う。",
+      "answer": "かいしゃく",
+      "reading": "かいしゃく",
+      "explanation": "「解釈」は、意味や内容を理解して説明することです。「かいしゃく」と読みます。"
+    },
+    {
+      "id": "yomi-007",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "称",
+      "word": "名称",
+      "prompt": "この道具の正式な【名称】を調べる。",
+      "answer": "めいしょう",
+      "reading": "めいしょう",
+      "explanation": "「名称」は、物や組織などの名前です。「めいしょう」と読みます。"
+    },
+    {
+      "id": "yomi-008",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "雌",
+      "word": "雌",
+      "prompt": "【雌】の鳥が巣を守っている。",
+      "answer": "めす",
+      "reading": "めす",
+      "explanation": "生物の性別を表す「雌」は「めす」と読みます。対になる字は「雄」です。"
+    },
+    {
+      "id": "yomi-009",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "趣",
+      "word": "趣旨",
+      "prompt": "話の【趣旨】を短くまとめる。",
+      "answer": "しゅし",
+      "reading": "しゅし",
+      "explanation": "「趣旨」は、話や文章の中心となる考えです。「しゅし」と読みます。"
+    },
+    {
+      "id": "yomi-010",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "飾",
+      "word": "飾る",
+      "prompt": "教室にみんなの絵を【飾る】。",
+      "answer": "かざる",
+      "reading": "かざる",
+      "explanation": "「飾る」は、物を置いたり付けたりして美しく見せることです。「かざる」と読みます。"
+    }
+  ]
+}

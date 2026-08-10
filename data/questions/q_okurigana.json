@@ -1,0 +1,97 @@
+{
+  "_comment": "漢字と送りがな・動作確認用10問。常用漢字表の送り仮名に合わせています。",
+  "questions": [
+    {
+      "id": "okurigana-001",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "prompt": "旅行の間、荷物を（あずける）。かっこの語を漢字と送りがなで書きなさい。",
+      "answer": "預ける",
+      "reading": "あずける",
+      "explanation": "「あずける」は「預ける」と書きます。送りがなは「ける」です。"
+    },
+    {
+      "id": "okurigana-002",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "prompt": "電話で注文を（うけたまわる）。かっこの語を漢字と送りがなで書きなさい。",
+      "answer": "承る",
+      "reading": "うけたまわる",
+      "explanation": "「うけたまわる」は「承る」と書きます。送りがなは「る」です。"
+    },
+    {
+      "id": "okurigana-003",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "prompt": "地図で場所を（たしかめる）。かっこの語を漢字と送りがなで書きなさい。",
+      "answer": "確かめる",
+      "reading": "たしかめる",
+      "explanation": "「たしかめる」は「確かめる」と書きます。送りがなは「かめる」です。"
+    },
+    {
+      "id": "okurigana-004",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "prompt": "（あたたかい）春の日差しをあびる。かっこの語を漢字と送りがなで書きなさい。",
+      "answer": "暖かい",
+      "reading": "あたたかい",
+      "explanation": "気候や空気があたたかい場合は「暖かい」と書きます。送りがなは「かい」です。"
+    },
+    {
+      "id": "okurigana-005",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "prompt": "今年は来場者の増加が（いちじるしい）。かっこの語を漢字と送りがなで書きなさい。",
+      "answer": "著しい",
+      "reading": "いちじるしい",
+      "explanation": "「いちじるしい」は「著しい」と書きます。送りがなは「しい」です。"
+    },
+    {
+      "id": "okurigana-006",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "慎",
+      "prompt": "人をきずつける言葉を（つつしむ）。かっこの語を漢字と送りがなで書きなさい。",
+      "answer": "慎む",
+      "reading": "つつしむ",
+      "explanation": "「つつしむ」は「慎む」と書きます。送りがなは「む」です。"
+    },
+    {
+      "id": "okurigana-007",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "飾",
+      "prompt": "教室に作品を（かざる）。かっこの語を漢字と送りがなで書きなさい。",
+      "answer": "飾る",
+      "reading": "かざる",
+      "explanation": "「かざる」は「飾る」と書きます。送りがなは「る」です。"
+    },
+    {
+      "id": "okurigana-008",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "prompt": "道のはしに（しりぞく）。かっこの語を漢字と送りがなで書きなさい。",
+      "answer": "退く",
+      "reading": "しりぞく",
+      "explanation": "「しりぞく」は「退く」と書きます。送りがなは「く」です。"
+    },
+    {
+      "id": "okurigana-009",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "prompt": "足りない部分を（おぎなう）。かっこの語を漢字と送りがなで書きなさい。",
+      "answer": "補う",
+      "reading": "おぎなう",
+      "explanation": "「おぎなう」は「補う」と書きます。送りがなは「う」です。"
+    },
+    {
+      "id": "okurigana-010",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "prompt": "列の間を（ちぢめる）。かっこの語を漢字と送りがなで書きなさい。",
+      "answer": "縮める",
+      "reading": "ちぢめる",
+      "explanation": "「ちぢめる」は「縮める」と書きます。送りがなは「める」です。"
+    }
+  ]
+}

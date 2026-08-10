@@ -31,7 +31,10 @@ export function createHandwriteCanvas(canvas, options = {}) {
 
   function drawAnswer() {
     if (!answer) return;
-    const size = Math.floor(Math.min(cssWidth, cssHeight) * 0.72);
+    const characters = Array.from(answer);
+    const heightSize = Math.min(cssWidth, cssHeight) * 0.72;
+    const widthSize = cssWidth / Math.max(1, characters.length * 0.92);
+    const size = Math.floor(Math.min(heightSize, widthSize));
     context.save();
     context.fillStyle = 'rgba(80, 90, 92, 0.16)';
     context.font = `700 ${size}px "Yu Mincho", "Hiragino Mincho ProN", serif`;
@@ -148,4 +151,3 @@ export function createHandwriteCanvas(canvas, options = {}) {
     }
   };
 }
-

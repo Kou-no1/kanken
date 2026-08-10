@@ -1,0 +1,103 @@
+/* 漢検4級アプリ — 分野別ドリルと50音パッド */
+.field-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.field-card {
+  display: grid;
+  min-height: 92px;
+  grid-template-columns: 48px 1fr 24px;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  border: 1px solid rgb(23 63 95 / 11%);
+  border-radius: 18px;
+  color: var(--ink);
+  background: var(--paper-raised);
+  box-shadow: 0 7px 22px rgb(16 47 70 / 7%);
+  text-align: left;
+  cursor: pointer;
+}
+.field-card:hover { border-color: var(--indigo-800); transform: translateY(-1px); }
+.field-number { display: grid; width: 46px; height: 46px; place-items: center; border-radius: 14px 5px 14px 5px; color: #fff; background: var(--indigo-900); font-family: "Yu Mincho", serif; font-size: 1.2rem; }
+.field-card strong, .field-card small { display: block; }
+.field-card strong { margin-bottom: 5px; font-size: 1rem; }
+.field-card small { color: var(--muted); }
+.field-arrow { color: var(--muted); font-size: 1.8rem; }
+
+.drill-header { display: grid; grid-template-columns: 112px 1fr 90px; align-items: center; gap: 14px; }
+.drill-header > div:nth-child(2) { text-align: center; font-weight: 800; }
+.drill-header > div:nth-child(2) span { margin-right: 7px; color: var(--indigo-800); font-family: "Yu Mincho", serif; }
+.drill-layout { display: grid; max-width: 850px; margin: 0 auto; gap: 18px; }
+.drill-layout.has-rules { max-width: 1140px; grid-template-columns: minmax(220px, .44fr) minmax(0, 1fr); align-items: start; }
+
+.rule-panel { position: sticky; top: 94px; padding: 18px; border: 1px solid var(--line); border-radius: 18px; background: rgb(255 253 247 / 72%); }
+.rule-panel h2 { margin: 0 0 12px; font-size: .95rem; }
+.rule-panel p { display: grid; grid-template-columns: 68px 1fr; gap: 3px 8px; margin: 0; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: .76rem; }
+.rule-panel p:last-child { border-bottom: 0; }
+.rule-panel strong { grid-row: span 2; align-self: center; color: var(--indigo-800); }
+.rule-panel small { color: var(--muted); }
+
+.question-card { min-height: 530px; padding: clamp(22px, 4vw, 38px); }
+.question-instruction { margin: 0 0 14px; color: var(--green); font-size: .86rem; font-weight: 800; }
+.question-card > h1 { margin: 0; font-family: "Yu Mincho", serif; font-size: clamp(1.55rem, 3.4vw, 2.35rem); line-height: 1.55; }
+.question-context { margin: 16px 0; padding: 14px; border-radius: 12px; background: rgb(23 63 95 / 6%); font-size: 1.08rem; line-height: 1.7; }
+.answer-area { margin-top: 24px; }
+
+.choice-list { display: grid; gap: 10px; }
+.choice-list button { display: grid; min-height: 60px; grid-template-columns: 36px 1fr; align-items: center; gap: 12px; padding: 10px 16px; border: 2px solid var(--line); border-radius: 15px; color: var(--ink); background: var(--paper-raised); text-align: left; cursor: pointer; font-size: 1rem; font-weight: 750; }
+.choice-list button span { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 50%; color: var(--muted); background: rgb(23 63 95 / 7%); }
+.choice-list button.is-correct { border-color: var(--green); background: #e2f0e8; color: #1d4936; }
+.choice-list button.is-wrong { border-color: var(--vermillion); background: #f5e4e1; color: #722e27; }
+
+.kana-answer { display: block; }
+.kana-answer span { display: block; margin-bottom: 8px; color: var(--muted); font-size: .82rem; font-weight: 750; }
+.kana-answer input { width: 100%; min-height: 64px; padding: 10px 18px; border: 2px solid var(--indigo-800); border-radius: 14px; color: var(--ink); background: var(--paper-raised); font-size: 1.5rem; letter-spacing: .08em; }
+.kana-pad { margin: 14px 0; }
+.kana-grid { display: grid; grid-template-columns: repeat(10, 1fr); gap: 5px; }
+.kana-grid button, .kana-tools button { min-width: 48px; min-height: 48px; border: 1px solid var(--line); border-radius: 10px; color: var(--ink); background: var(--paper-raised); cursor: pointer; font-weight: 750; }
+.kana-grid button:active, .kana-tools button:active { color: #fff; background: var(--indigo-800); }
+.kana-tools { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-top: 8px; }
+.kana-tools span { display: block; color: var(--muted); font-size: .6rem; }
+.answer-submit { width: 100%; border: 0; }
+
+.writing-stage { display: grid; grid-template-columns: minmax(230px, 330px) auto; justify-content: center; align-items: start; gap: 10px; }
+.drill-canvas { width: min(100%, 330px); margin: 0; }
+.writing-stage .canvas-tools { display: grid; align-content: start; }
+.tap-hint { color: var(--muted); }
+
+.feedback { margin-top: 22px; padding: 16px 18px; border-left: 5px solid var(--green); border-radius: 12px; background: #e3f0e9; color: #1c4634; }
+.feedback.is-wrong { border-color: var(--vermillion); background: #f4e5e2; color: #6a2e28; }
+.feedback strong { font-size: 1.08rem; }
+.feedback p { margin: 7px 0 0; line-height: 1.55; }
+.question-bottom { display: flex; justify-content: end; margin-top: 18px; }
+
+.drill-result { max-width: 620px; margin: 6vh auto; padding: clamp(30px, 6vw, 58px); text-align: center; }
+.drill-result h1 { margin: 12px 0; color: var(--indigo-900); font-size: clamp(4rem, 10vw, 7rem); line-height: 1; }
+.drill-result h1 small { font-size: 1rem; }
+.drill-result .button-row { justify-content: center; }
+.result-meter { height: 14px; margin: 22px 0; overflow: hidden; border-radius: 999px; background: #dfe6e2; }
+.result-meter span { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--indigo-800), var(--green)); }
+
+@media (max-width: 800px) {
+  .drill-layout.has-rules { grid-template-columns: 1fr; }
+  .rule-panel { position: static; }
+  .rule-panel > div { display: grid; grid-template-columns: repeat(5, minmax(110px, 1fr)); overflow-x: auto; }
+  .rule-panel p { display: block; min-width: 120px; padding: 8px; border: 0; border-right: 1px solid var(--line); }
+  .rule-panel p span, .rule-panel p small { display: block; margin-top: 4px; }
+}
+
+@media (max-width: 620px) {
+  .field-grid { grid-template-columns: 1fr; }
+  .drill-header { grid-template-columns: 92px 1fr 74px; gap: 7px; }
+  .drill-header > div:nth-child(2) { font-size: .78rem; }
+  .kana-grid { grid-template-columns: repeat(5, 1fr); }
+  .kana-tools { grid-template-columns: repeat(3, 1fr); }
+  .writing-stage { grid-template-columns: 1fr; }
+  .writing-stage .canvas-tools { display: flex; }
+}
+
+@media (prefers-color-scheme: dark) {
+  .rule-panel { background: rgb(32 44 49 / 90%); }
+  .choice-list button.is-correct, .feedback { color: #d9f3e5; background: #234637; }
+  .choice-list button.is-wrong, .feedback.is-wrong { color: #f4dcd8; background: #4b2e2d; }
+  .result-meter { background: #344246; }
+}
+

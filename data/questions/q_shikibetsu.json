@@ -1,0 +1,105 @@
+{
+  "_comment": "漢字識別・動作確認用10問。同じ音を持つ別字から、共通する漢字を見分けます。",
+  "questions": [
+    {
+      "id": "shikibetsu-001",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "reading": "シ",
+      "prompt": "「町の様子をシサツする」の「シ」と同じ漢字を使う語を選びなさい。",
+      "choices": ["指示", "視力", "私服", "詩人", "市場"],
+      "answer": "視力",
+      "explanation": "「視察」と「視力」は、どちらも「視」を使います。"
+    },
+    {
+      "id": "shikibetsu-002",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "reading": "セイ",
+      "prompt": "「時間をセイゲンする」の「セイ」と同じ漢字を使う語を選びなさい。",
+      "choices": ["正解", "政治", "成長", "制服", "星座"],
+      "answer": "制服",
+      "explanation": "「制限」と「制服」は、どちらも「制」を使います。"
+    },
+    {
+      "id": "shikibetsu-003",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "reading": "ショウ",
+      "prompt": "「身分をショウメイする」の「ショウ」と同じ漢字を使う語を選びなさい。",
+      "choices": ["証人", "招待", "賞品", "商店", "消火"],
+      "answer": "証人",
+      "explanation": "「証明」と「証人」は、どちらも「証」を使います。"
+    },
+    {
+      "id": "shikibetsu-004",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "reading": "カン",
+      "prompt": "「二つの言葉のカンケイ」の「カン」と同じ漢字を使う語を選びなさい。",
+      "choices": ["感想", "完成", "観客", "管理", "関心"],
+      "answer": "関心",
+      "explanation": "「関係」と「関心」は、どちらも「関」を使います。"
+    },
+    {
+      "id": "shikibetsu-005",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "reading": "ケン",
+      "prompt": "「体をケンサする」の「ケン」と同じ漢字を使う語を選びなさい。",
+      "choices": ["健康", "建築", "点検", "意見", "権利"],
+      "answer": "点検",
+      "explanation": "「検査」と「点検」は、どちらも「検」を使います。"
+    },
+    {
+      "id": "shikibetsu-006",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "reading": "サイ",
+      "prompt": "「大雨のサイガイ」の「サイ」と同じ漢字を使う語を選びなさい。",
+      "choices": ["再会", "防災", "才能", "祭日", "野菜"],
+      "answer": "防災",
+      "explanation": "「災害」と「防災」は、どちらも「災」を使います。"
+    },
+    {
+      "id": "shikibetsu-007",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "reading": "ショク",
+      "prompt": "「将来のショクギョウ」の「ショク」と同じ漢字を使う語を選びなさい。",
+      "choices": ["食事", "植物", "織布", "就職", "食器"],
+      "answer": "就職",
+      "explanation": "「職業」と「就職」は、どちらも「職」を使います。"
+    },
+    {
+      "id": "shikibetsu-008",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "reading": "キ",
+      "prompt": "「大切なキチョウ品」の「キ」と同じ漢字を使う語を選びなさい。",
+      "choices": ["貴族", "記録", "季節", "機械", "規則"],
+      "answer": "貴族",
+      "explanation": "「貴重」と「貴族」は、どちらも「貴」を使います。"
+    },
+    {
+      "id": "shikibetsu-009",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "reading": "ショウ",
+      "prompt": "「申し出をショウニンする」の「ショウ」と同じ漢字を使う語を選びなさい。",
+      "choices": ["勝利", "商売", "消毒", "証明", "承知"],
+      "answer": "承知",
+      "explanation": "「承認」と「承知」は、どちらも「承」を使います。"
+    },
+    {
+      "id": "shikibetsu-010",
+      "field": "shikibetsu",
+      "mode": "choice",
+      "reading": "フク",
+      "prompt": "「形がフクザツだ」の「フク」と同じ漢字を使う語を選びなさい。",
+      "choices": ["幸福", "復習", "重複", "服装", "腹部"],
+      "answer": "重複",
+      "explanation": "「複雑」と「重複」は、どちらも「複」を使います。"
+    }
+  ]
+}

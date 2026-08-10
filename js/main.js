@@ -2,6 +2,7 @@
 import { createRouter } from './router.js';
 import { renderHome } from './views/home.js';
 import { renderStep } from './views/step.js';
+import { renderDrill } from './views/drill.js';
 
 const outlet = document.querySelector('#app-main');
 
@@ -30,7 +31,7 @@ const router = createRouter({
   routes: {
     home: renderHome,
     step: renderStep,
-    drill: renderPreparing,
+    drill: renderDrill,
     review: renderPreparing,
     mock: renderPreparing,
     stats: renderPreparing,

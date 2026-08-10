@@ -1,0 +1,105 @@
+{
+  "_comment": "書き取り・動作確認用10問。4級新出サンプル字を含む語を自作文の中で問います。",
+  "questions": [
+    {
+      "id": "kakitori-001",
+      "field": "kakitori",
+      "mode": "handwrite",
+      "targetChar": "侵",
+      "prompt": "知らない人が建物に（しんにゅう）した。かっこの語を漢字で書きなさい。",
+      "answer": "侵入",
+      "reading": "しんにゅう",
+      "explanation": "「しんにゅう」は「侵入」と書きます。「侵」には、他の領域へ入りこむ意味があります。"
+    },
+    {
+      "id": "kakitori-002",
+      "field": "kakitori",
+      "mode": "handwrite",
+      "targetChar": "瞬",
+      "prompt": "ゴールした（しゅんかん）、大きな声が上がった。かっこの語を漢字で書きなさい。",
+      "answer": "瞬間",
+      "reading": "しゅんかん",
+      "explanation": "「しゅんかん」は「瞬間」と書きます。「瞬」は十八画です。"
+    },
+    {
+      "id": "kakitori-003",
+      "field": "kakitori",
+      "mode": "handwrite",
+      "targetChar": "執",
+      "prompt": "先生が新しい本を（しっぴつ）する。かっこの語を漢字で書きなさい。",
+      "answer": "執筆",
+      "reading": "しっぴつ",
+      "explanation": "「しっぴつ」は「執筆」と書きます。文章を書くことを表します。"
+    },
+    {
+      "id": "kakitori-004",
+      "field": "kakitori",
+      "mode": "handwrite",
+      "targetChar": "慎",
+      "prompt": "大切な道具を（しんちょう）に運ぶ。かっこの語を漢字で書きなさい。",
+      "answer": "慎重",
+      "reading": "しんちょう",
+      "explanation": "「しんちょう」は「慎重」と書きます。注意深く行動する様子です。"
+    },
+    {
+      "id": "kakitori-005",
+      "field": "kakitori",
+      "mode": "handwrite",
+      "targetChar": "釈",
+      "prompt": "文の意味を（かいしゃく）する。かっこの語を漢字で書きなさい。",
+      "answer": "解釈",
+      "reading": "かいしゃく",
+      "explanation": "「かいしゃく」は「解釈」と書きます。意味や内容を理解して説明することです。"
+    },
+    {
+      "id": "kakitori-006",
+      "field": "kakitori",
+      "mode": "handwrite",
+      "targetChar": "詳",
+      "prompt": "計画の（しょうさい）を話し合う。かっこの語を漢字で書きなさい。",
+      "answer": "詳細",
+      "reading": "しょうさい",
+      "explanation": "「しょうさい」は「詳細」と書きます。細かいところまで詳しいことです。"
+    },
+    {
+      "id": "kakitori-007",
+      "field": "kakitori",
+      "mode": "handwrite",
+      "targetChar": "趣",
+      "prompt": "私の（しゅみ）は読書だ。かっこの語を漢字で書きなさい。",
+      "answer": "趣味",
+      "reading": "しゅみ",
+      "explanation": "「しゅみ」は「趣味」と書きます。楽しみとして続けていることを表します。"
+    },
+    {
+      "id": "kakitori-008",
+      "field": "kakitori",
+      "mode": "handwrite",
+      "targetChar": "飾",
+      "prompt": "会場を花で（そうしょく）する。かっこの語を漢字で書きなさい。",
+      "answer": "装飾",
+      "reading": "そうしょく",
+      "explanation": "「そうしょく」は「装飾」と書きます。物を飾って美しくすることです。"
+    },
+    {
+      "id": "kakitori-009",
+      "field": "kakitori",
+      "mode": "handwrite",
+      "targetChar": "刺",
+      "prompt": "強い光が目を（しげき）する。かっこの語を漢字で書きなさい。",
+      "answer": "刺激",
+      "reading": "しげき",
+      "explanation": "「しげき」は「刺激」と書きます。外から働きかけて反応を起こさせることです。"
+    },
+    {
+      "id": "kakitori-010",
+      "field": "kakitori",
+      "mode": "handwrite",
+      "targetChar": "触",
+      "prompt": "薬品との（せっしょく）をさける。かっこの語を漢字で書きなさい。",
+      "answer": "接触",
+      "reading": "せっしょく",
+      "explanation": "「せっしょく」は「接触」と書きます。二つの物がふれ合うことです。"
+    }
+  ]
+}
