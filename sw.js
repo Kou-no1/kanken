@@ -1,5 +1,5 @@
 // 漢検4級アプリ — オフライン利用のためのService Worker
-const CACHE_NAME = 'kanken4-shell-v2';
+const CACHE_NAME = 'kanken4-shell-v3';
 const APP_SHELL = [
   './',
   './index.html',
@@ -7,6 +7,9 @@ const APP_SHELL = [
   './css/style.css',
   './css/learn.css',
   './css/drill.css',
+  './css/mock-review.css',
+  './css/stats-settings.css',
+  './js/charts.js',
   './js/main.js',
   './js/data.js',
   './js/handwrite.js',
@@ -18,6 +21,9 @@ const APP_SHELL = [
   './js/views/home.js',
   './js/views/step.js',
   './js/views/drill.js',
+  './js/views/mock.js',
+  './js/views/stats.js',
+  './js/views/settings.js',
   './data/kanji4.json',
   './data/steps.json',
   './data/exam_config.json',

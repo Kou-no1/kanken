@@ -1,0 +1,60 @@
+/* 漢検4級アプリ — 記録グラフと設定画面 */
+.summary-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 20px; }
+.summary-card { min-height: 112px; padding: 18px; border: 1px solid rgb(23 63 95 / 10%); border-radius: 18px; background: var(--paper-raised); box-shadow: 0 8px 24px rgb(16 47 70 / 6%); }
+.summary-card span { display: block; margin-bottom: 12px; color: var(--muted); font-size: .78rem; font-weight: 750; }
+.summary-card strong { color: var(--indigo-900); font-size: clamp(1.35rem, 3vw, 2rem); }
+.summary-card small { margin-left: .2em; font-size: .75rem; }
+.stats-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 20px; }
+.chart-card { padding: clamp(18px, 3vw, 28px); }
+.chart-heading { display: flex; min-height: 54px; align-items: start; justify-content: space-between; gap: 14px; }
+.chart-heading h2 { margin: 0; font-size: 1rem; }
+.chart-heading p { margin: 5px 0 0; color: var(--muted); font-size: .78rem; }
+.chart-heading .secondary-button { min-height: 48px; padding: 8px 14px; }
+.stats-canvas { display: block; width: 100%; margin-top: 12px; }
+
+.settings-page { display: grid; gap: 18px; }
+.settings-page > .page-heading { margin-bottom: 0; }
+.settings-message { position: sticky; z-index: 12; top: 84px; margin: 0; padding: 14px 18px; border-radius: 13px; color: #17432f; background: #dceee4; box-shadow: var(--shadow); }
+.settings-message[data-type="error"] { color: #6c2c27; background: #f2dfdc; }
+.settings-card { display: grid; gap: 20px; padding: clamp(20px, 4vw, 34px); }
+.settings-heading { display: flex; align-items: start; gap: 14px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.settings-index { display: grid; flex: 0 0 42px; height: 42px; place-items: center; border-radius: 12px 4px 12px 4px; color: #fff; background: var(--indigo-900); font-family: "Yu Mincho", serif; }
+.settings-heading h2 { margin: 1px 0 4px; font-size: 1.05rem; }
+.settings-heading p, .settings-action-row p { margin: 0; color: var(--muted); font-size: .84rem; line-height: 1.55; }
+.form-field { display: grid; grid-template-columns: minmax(130px, .5fr) minmax(200px, 1fr); align-items: center; gap: 16px; font-weight: 750; }
+.form-field input { min-height: 52px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 12px; color: var(--ink); background: var(--paper-raised); }
+.choice-field { display: grid; grid-template-columns: minmax(130px, .5fr) minmax(200px, 1fr); align-items: center; gap: 16px; margin: 0; padding: 0; border: 0; }
+.choice-field legend { display: contents; font-weight: 750; }
+.choice-field > div { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.choice-field label { cursor: pointer; }
+.choice-field input { position: absolute; opacity: 0; pointer-events: none; }
+.choice-field label span { display: grid; min-height: 52px; place-items: center; border: 2px solid var(--line); border-radius: 12px; background: var(--paper-raised); font-weight: 750; }
+.choice-field input:checked + span { border-color: var(--indigo-900); color: #fff; background: var(--indigo-900); }
+.choice-field input:focus-visible + span { outline: 3px solid #3b8ab7; outline-offset: 3px; }
+.settings-card > .primary-button { justify-self: end; border: 0; }
+.settings-action-row { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 18px; min-height: 72px; }
+.settings-action-row strong { display: block; margin-bottom: 5px; }
+.file-button { position: relative; cursor: pointer; }
+.file-button input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.danger-zone { border-color: rgb(184 74 61 / 24%); }
+.danger-zone > .secondary-button { justify-self: start; }
+.reset-confirm { padding: 18px; border-radius: 14px; background: rgb(184 74 61 / 8%); }
+.reset-confirm p { margin: 0; line-height: 1.65; }
+.danger-button { display: inline-flex; min-height: 52px; align-items: center; justify-content: center; padding: 12px 20px; border: 1px solid #983c32; border-radius: 14px; color: #fff; background: #983c32; cursor: pointer; font-weight: 800; }
+
+@media (max-width: 800px) {
+  .summary-grid { grid-template-columns: repeat(2, 1fr); }
+  .stats-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 580px) {
+  .form-field, .choice-field { grid-template-columns: 1fr; gap: 8px; }
+  .settings-action-row { grid-template-columns: 1fr; }
+  .settings-action-row .secondary-button { justify-self: start; }
+}
+
+@media (prefers-color-scheme: dark) {
+  .settings-message { color: #d9f3e5; background: #234637; }
+  .settings-message[data-type="error"] { color: #f4dcd8; background: #4b2e2d; }
+}
+

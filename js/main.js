@@ -3,6 +3,9 @@ import { createRouter } from './router.js';
 import { renderHome } from './views/home.js';
 import { renderStep } from './views/step.js';
 import { renderDrill } from './views/drill.js';
+import { renderMock } from './views/mock.js';
+import { renderStats } from './views/stats.js';
+import { renderSettings } from './views/settings.js';
 
 const outlet = document.querySelector('#app-main');
 
@@ -33,9 +36,9 @@ const router = createRouter({
     step: renderStep,
     drill: renderDrill,
     review: renderPreparing,
-    mock: renderPreparing,
-    stats: renderPreparing,
-    settings: renderPreparing
+    mock: renderMock,
+    stats: renderStats,
+    settings: renderSettings
   },
   fallback: renderHome
 });
