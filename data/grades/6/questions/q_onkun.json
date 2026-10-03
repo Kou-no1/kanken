@@ -1,0 +1,4758 @@
+{
+  "metadata": {
+    "grade": 6,
+    "field": "onkun",
+    "count": 339,
+    "generatedFromPrimaryData": true,
+    "gradeReadingScopeVerified": false,
+    "note": "用例に対応する常用漢字表の音訓から、音読み・訓読みを判定します。"
+  },
+  "questions": [
+    {
+      "id": "g6-onkun-0001",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "久",
+      "word": "持久",
+      "prompt": "用例「持久」に対応する「久」の常用漢字表の音訓「きゅう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「キュウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0002",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "久",
+      "word": "久しい",
+      "prompt": "用例「久しい」に対応する「久」の常用漢字表の音訓「ひさしい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ひさしい」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0003",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "仮",
+      "word": "仮面",
+      "prompt": "用例「仮面」に対応する「仮」の常用漢字表の音訓「か」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「カ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0004",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "仮",
+      "word": "仮病",
+      "prompt": "用例「仮病」に対応する「仮」の常用漢字表の音訓「け」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ケ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0005",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "仮",
+      "word": "仮に",
+      "prompt": "用例「仮に」に対応する「仮」の常用漢字表の音訓「かり」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「かり」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0006",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "価",
+      "word": "価格",
+      "prompt": "用例「価格」に対応する「価」の常用漢字表の音訓「か」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「カ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0007",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "件",
+      "word": "件数",
+      "prompt": "用例「件数」に対応する「件」の常用漢字表の音訓「けん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ケン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0008",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "個",
+      "word": "個人",
+      "prompt": "用例「個人」に対応する「個」の常用漢字表の音訓「こ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「コ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0009",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "似",
+      "word": "類似",
+      "prompt": "用例「類似」に対応する「似」の常用漢字表の音訓「じ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ジ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0010",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "似",
+      "word": "似る",
+      "prompt": "用例「似る」に対応する「似」の常用漢字表の音訓「にる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「にる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0011",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "舎",
+      "word": "校舎",
+      "prompt": "用例「校舎」に対応する「舎」の常用漢字表の音訓「しゃ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「シャ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0012",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "修",
+      "word": "修養",
+      "prompt": "用例「修養」に対応する「修」の常用漢字表の音訓「しゅう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「シュウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0013",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "修",
+      "word": "修める",
+      "prompt": "用例「修める」に対応する「修」の常用漢字表の音訓「おさめる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「おさめる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0014",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "修",
+      "word": "修まる",
+      "prompt": "用例「修まる」に対応する「修」の常用漢字表の音訓「おさまる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「おさまる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0015",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "像",
+      "word": "現像",
+      "prompt": "用例「現像」に対応する「像」の常用漢字表の音訓「ぞう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ゾウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0016",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "停",
+      "word": "停車",
+      "prompt": "用例「停車」に対応する「停」の常用漢字表の音訓「てい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「テイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0017",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "任",
+      "word": "任意",
+      "prompt": "用例「任意」に対応する「任」の常用漢字表の音訓「にん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ニン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0018",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "任",
+      "word": "任せる",
+      "prompt": "用例「任せる」に対応する「任」の常用漢字表の音訓「まかせる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「まかせる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0019",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "任",
+      "word": "任す",
+      "prompt": "用例「任す」に対応する「任」の常用漢字表の音訓「まかす」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「まかす」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0020",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "備",
+      "word": "備考",
+      "prompt": "用例「備考」に対応する「備」の常用漢字表の音訓「び」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ビ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0021",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "備",
+      "word": "備える",
+      "prompt": "用例「備える」に対応する「備」の常用漢字表の音訓「そなえる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「そなえる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0022",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "備",
+      "word": "備わる",
+      "prompt": "用例「備わる」に対応する「備」の常用漢字表の音訓「そなわる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「そなわる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0023",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "仏",
+      "word": "仏事",
+      "prompt": "用例「仏事」に対応する「仏」の常用漢字表の音訓「ぶつ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ブツ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0024",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "仏",
+      "word": "仏様",
+      "prompt": "用例「仏様」に対応する「仏」の常用漢字表の音訓「ほとけ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ほとけ」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0025",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "保",
+      "word": "保護",
+      "prompt": "用例「保護」に対応する「保」の常用漢字表の音訓「ほ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ホ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0026",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "余",
+      "word": "余地",
+      "prompt": "用例「余地」に対応する「余」の常用漢字表の音訓「よ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ヨ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0027",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "余",
+      "word": "余る",
+      "prompt": "用例「余る」に対応する「余」の常用漢字表の音訓「あまる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「あまる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0028",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "余",
+      "word": "余す",
+      "prompt": "用例「余す」に対応する「余」の常用漢字表の音訓「あます」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「あます」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0029",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "再",
+      "word": "再度",
+      "prompt": "用例「再度」に対応する「再」の常用漢字表の音訓「さい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「サイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0030",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "再",
+      "word": "再来年",
+      "prompt": "用例「再来年」に対応する「再」の常用漢字表の音訓「さ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「サ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0031",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "再",
+      "word": "再び",
+      "prompt": "用例「再び」に対応する「再」の常用漢字表の音訓「ふたたび」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ふたたび」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0032",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "刊",
+      "word": "刊行",
+      "prompt": "用例「刊行」に対応する「刊」の常用漢字表の音訓「かん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「カン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0033",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "制",
+      "word": "制度",
+      "prompt": "用例「制度」に対応する「制」の常用漢字表の音訓「せい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「セイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0034",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "則",
+      "word": "法則",
+      "prompt": "用例「法則」に対応する「則」の常用漢字表の音訓「そく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ソク」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0035",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "判",
+      "word": "判定",
+      "prompt": "用例「判定」に対応する「判」の常用漢字表の音訓「はん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ハン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0036",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "判",
+      "word": "大判",
+      "prompt": "用例「大判」に対応する「判」の常用漢字表の音訓「ばん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「バン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0037",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "効",
+      "word": "効果",
+      "prompt": "用例「効果」に対応する「効」の常用漢字表の音訓「こう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「コウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0038",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "効",
+      "word": "効く",
+      "prompt": "用例「効く」に対応する「効」の常用漢字表の音訓「きく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「きく」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0039",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "勢",
+      "word": "勢力",
+      "prompt": "用例「勢力」に対応する「勢」の常用漢字表の音訓「せい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「セイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0040",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "務",
+      "word": "事務",
+      "prompt": "用例「事務」に対応する「務」の常用漢字表の音訓「む」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ム」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0041",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "務",
+      "word": "務める",
+      "prompt": "用例「務める」に対応する「務」の常用漢字表の音訓「つとめる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「つとめる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0042",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "務",
+      "word": "務まる",
+      "prompt": "用例「務まる」に対応する「務」の常用漢字表の音訓「つとまる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「つとまる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0043",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "厚",
+      "word": "厚情",
+      "prompt": "用例「厚情」に対応する「厚」の常用漢字表の音訓「こう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「コウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0044",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "厚",
+      "word": "厚い",
+      "prompt": "用例「厚い」に対応する「厚」の常用漢字表の音訓「あつい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「あつい」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0045",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "営",
+      "word": "営業",
+      "prompt": "用例「営業」に対応する「営」の常用漢字表の音訓「えい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「エイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0046",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "営",
+      "word": "営む",
+      "prompt": "用例「営む」に対応する「営」の常用漢字表の音訓「いとなむ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「いとなむ」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0047",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "可",
+      "word": "可能",
+      "prompt": "用例「可能」に対応する「可」の常用漢字表の音訓「か」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「カ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0048",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "喜",
+      "word": "悲喜",
+      "prompt": "用例「悲喜」に対応する「喜」の常用漢字表の音訓「き」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「キ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0049",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "喜",
+      "word": "喜ぶ",
+      "prompt": "用例「喜ぶ」に対応する「喜」の常用漢字表の音訓「よろこぶ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「よろこぶ」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0050",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "句",
+      "word": "句集",
+      "prompt": "用例「句集」に対応する「句」の常用漢字表の音訓「く」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ク」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0051",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "告",
+      "word": "告示",
+      "prompt": "用例「告示」に対応する「告」の常用漢字表の音訓「こく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「コク」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0052",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "告",
+      "word": "告げる",
+      "prompt": "用例「告げる」に対応する「告」の常用漢字表の音訓「つげる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「つげる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0053",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "史",
+      "word": "史学",
+      "prompt": "用例「史学」に対応する「史」の常用漢字表の音訓「し」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「シ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0054",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "囲",
+      "word": "包囲",
+      "prompt": "用例「包囲」に対応する「囲」の常用漢字表の音訓「い」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「イ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0055",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "囲",
+      "word": "囲み",
+      "prompt": "用例「囲み」に対応する「囲」の常用漢字表の音訓「かこむ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「かこむ」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0056",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "囲",
+      "word": "囲う",
+      "prompt": "用例「囲う」に対応する「囲」の常用漢字表の音訓「かこう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「かこう」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0057",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "因",
+      "word": "因果",
+      "prompt": "用例「因果」に対応する「因」の常用漢字表の音訓「いん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「イン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0058",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "因",
+      "word": "因る",
+      "prompt": "用例「因る」に対応する「因」の常用漢字表の音訓「よる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「よる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0059",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "団",
+      "word": "団結",
+      "prompt": "用例「団結」に対応する「団」の常用漢字表の音訓「だん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ダン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0060",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "団",
+      "word": "布団",
+      "prompt": "用例「布団」に対応する「団」の常用漢字表の音訓「とん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「トン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0061",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "圧",
+      "word": "圧力",
+      "prompt": "用例「圧力」に対応する「圧」の常用漢字表の音訓「あつ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「アツ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0062",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "基",
+      "word": "基準",
+      "prompt": "用例「基準」に対応する「基」の常用漢字表の音訓「き」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「キ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0063",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "基",
+      "word": "基づく",
+      "prompt": "用例「基づく」に対応する「基」の常用漢字表の音訓「もと」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「もと」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0064",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "境",
+      "word": "境地",
+      "prompt": "用例「境地」に対応する「境」の常用漢字表の音訓「きょう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「キョウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0065",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "境",
+      "word": "境内",
+      "prompt": "用例「境内」に対応する「境」の常用漢字表の音訓「けい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ケイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0066",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "境",
+      "word": "境目",
+      "prompt": "用例「境目」に対応する「境」の常用漢字表の音訓「さかい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「さかい」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0067",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "均",
+      "word": "均等",
+      "prompt": "用例「均等」に対応する「均」の常用漢字表の音訓「きん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「キン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0068",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "型",
+      "word": "原型",
+      "prompt": "用例「原型」に対応する「型」の常用漢字表の音訓「けい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ケイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0069",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "型",
+      "word": "型紙",
+      "prompt": "用例「型紙」に対応する「型」の常用漢字表の音訓「かた」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「かた」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0070",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "在",
+      "word": "在留",
+      "prompt": "用例「在留」に対応する「在」の常用漢字表の音訓「ざい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ザイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0071",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "在",
+      "word": "在る",
+      "prompt": "用例「在る」に対応する「在」の常用漢字表の音訓「ある」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ある」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0072",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "増",
+      "word": "増減",
+      "prompt": "用例「増減」に対応する「増」の常用漢字表の音訓「ぞう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ゾウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0073",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "増",
+      "word": "増す",
+      "prompt": "用例「増す」に対応する「増」の常用漢字表の音訓「ます」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ます」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0074",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "増",
+      "word": "増える",
+      "prompt": "用例「増える」に対応する「増」の常用漢字表の音訓「ふえる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ふえる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0075",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "増",
+      "word": "増やす",
+      "prompt": "用例「増やす」に対応する「増」の常用漢字表の音訓「ふやす」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ふやす」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0076",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "堂",
+      "word": "母堂",
+      "prompt": "用例「母堂」に対応する「堂」の常用漢字表の音訓「どう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ドウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0077",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "墓",
+      "word": "墓",
+      "prompt": "用例「墓」に対応する「墓」の常用漢字表の音訓「はか」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「はか」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0078",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "報",
+      "word": "報告",
+      "prompt": "用例「報告」に対応する「報」の常用漢字表の音訓「ほう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ホウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0079",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "報",
+      "word": "報いる",
+      "prompt": "用例「報いる」に対応する「報」の常用漢字表の音訓「むくいる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「むくいる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0080",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "士",
+      "word": "士官",
+      "prompt": "用例「士官」に対応する「士」の常用漢字表の音訓「し」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「シ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0081",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "夢",
+      "word": "夢中",
+      "prompt": "用例「夢中」に対応する「夢」の常用漢字表の音訓「む」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ム」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0082",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "夢",
+      "word": "夢",
+      "prompt": "用例「夢」に対応する「夢」の常用漢字表の音訓「ゆめ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ゆめ」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0083",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "妻",
+      "word": "夫妻",
+      "prompt": "用例「夫妻」に対応する「妻」の常用漢字表の音訓「さい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「サイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0084",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "妻",
+      "word": "人妻",
+      "prompt": "用例「人妻」に対応する「妻」の常用漢字表の音訓「つま」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「つま」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0085",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "婦",
+      "word": "婦人",
+      "prompt": "用例「婦人」に対応する「婦」の常用漢字表の音訓「ふ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「フ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0086",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "寄",
+      "word": "寄宿",
+      "prompt": "用例「寄宿」に対応する「寄」の常用漢字表の音訓「き」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「キ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0087",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "寄",
+      "word": "寄る",
+      "prompt": "用例「寄る」に対応する「寄」の常用漢字表の音訓「よる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「よる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0088",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "寄",
+      "word": "寄せる",
+      "prompt": "用例「寄せる」に対応する「寄」の常用漢字表の音訓「よせる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「よせる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0089",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "容",
+      "word": "容易",
+      "prompt": "用例「容易」に対応する「容」の常用漢字表の音訓「よう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ヨウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0090",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "導",
+      "word": "導入",
+      "prompt": "用例「導入」に対応する「導」の常用漢字表の音訓「どう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ドウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0091",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "導",
+      "word": "導く",
+      "prompt": "用例「導く」に対応する「導」の常用漢字表の音訓「みちびく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「みちびく」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0092",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "居",
+      "word": "居住",
+      "prompt": "用例「居住」に対応する「居」の常用漢字表の音訓「きょ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「キョ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0093",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "属",
+      "word": "属性",
+      "prompt": "用例「属性」に対応する「属」の常用漢字表の音訓「ぞく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ゾク」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0094",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "師",
+      "word": "教師",
+      "prompt": "用例「教師」に対応する「師」の常用漢字表の音訓「し」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「シ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0095",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "常",
+      "word": "常備",
+      "prompt": "用例「常備」に対応する「常」の常用漢字表の音訓「じょう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ジョウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0096",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "常",
+      "word": "常に",
+      "prompt": "用例「常に」に対応する「常」の常用漢字表の音訓「つね」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「つね」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0097",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "常",
+      "word": "常夏",
+      "prompt": "用例「常夏」に対応する「常」の常用漢字表の音訓「とこ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「とこ」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0098",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "布",
+      "word": "綿布",
+      "prompt": "用例「綿布」に対応する「布」の常用漢字表の音訓「ふ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「フ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0099",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "布",
+      "word": "布目",
+      "prompt": "用例「布目」に対応する「布」の常用漢字表の音訓「ぬの」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ぬの」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0100",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "幹",
+      "word": "幹線",
+      "prompt": "用例「幹線」に対応する「幹」の常用漢字表の音訓「かん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「カン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0101",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "序",
+      "word": "順序",
+      "prompt": "用例「順序」に対応する「序」の常用漢字表の音訓「じょ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ジョ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0102",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "張",
+      "word": "張力",
+      "prompt": "用例「張力」に対応する「張」の常用漢字表の音訓「ちょう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「チョウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0103",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "張",
+      "word": "引っ張る",
+      "prompt": "用例「引っ張る」に対応する「張」の常用漢字表の音訓「はる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「はる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0104",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "往",
+      "word": "往復",
+      "prompt": "用例「往復」に対応する「往」の常用漢字表の音訓「おう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「オウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0105",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "得",
+      "word": "得意",
+      "prompt": "用例「得意」に対応する「得」の常用漢字表の音訓「とく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「トク」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0106",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "復",
+      "word": "往復",
+      "prompt": "用例「往復」に対応する「復」の常用漢字表の音訓「ふく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「フク」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0107",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "応",
+      "word": "応答",
+      "prompt": "用例「応答」に対応する「応」の常用漢字表の音訓「おう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「オウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0108",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "応",
+      "word": "応える",
+      "prompt": "用例「応える」に対応する「応」の常用漢字表の音訓「こたえる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「こたえる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0109",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "快",
+      "word": "快活",
+      "prompt": "用例「快活」に対応する「快」の常用漢字表の音訓「かい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「カイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0110",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "快",
+      "word": "快い",
+      "prompt": "用例「快い」に対応する「快」の常用漢字表の音訓「こころよい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「こころよい」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0111",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "慣",
+      "word": "慣例",
+      "prompt": "用例「慣例」に対応する「慣」の常用漢字表の音訓「かん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「カン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0112",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "慣",
+      "word": "慣れる",
+      "prompt": "用例「慣れる」に対応する「慣」の常用漢字表の音訓「なれる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「なれる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0113",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "慣",
+      "word": "慣らす",
+      "prompt": "用例「慣らす」に対応する「慣」の常用漢字表の音訓「ならす」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ならす」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0114",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "志",
+      "word": "志望",
+      "prompt": "用例「志望」に対応する「志」の常用漢字表の音訓「し」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「シ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0115",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "志",
+      "word": "志す",
+      "prompt": "用例「志す」に対応する「志」の常用漢字表の音訓「こころざす」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「こころざす」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0116",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "情",
+      "word": "情報",
+      "prompt": "用例「情報」に対応する「情」の常用漢字表の音訓「じょう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ジョウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0117",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "情",
+      "word": "情け",
+      "prompt": "用例「情け」に対応する「情」の常用漢字表の音訓「なさけ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「なさけ」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0118",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "性",
+      "word": "性質",
+      "prompt": "用例「性質」に対応する「性」の常用漢字表の音訓「せい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「セイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0119",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "性",
+      "word": "性分",
+      "prompt": "用例「性分」に対応する「性」の常用漢字表の音訓「しょう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ショウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0120",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "態",
+      "word": "態勢",
+      "prompt": "用例「態勢」に対応する「態」の常用漢字表の音訓「たい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「タイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0121",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "技",
+      "word": "技術",
+      "prompt": "用例「技術」に対応する「技」の常用漢字表の音訓「ぎ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ギ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0122",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "採",
+      "word": "採集",
+      "prompt": "用例「採集」に対応する「採」の常用漢字表の音訓「さい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「サイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0123",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "採",
+      "word": "採る",
+      "prompt": "用例「採る」に対応する「採」の常用漢字表の音訓「とる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「とる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0124",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "授",
+      "word": "伝授",
+      "prompt": "用例「伝授」に対応する「授」の常用漢字表の音訓「じゅ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ジュ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0125",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "授",
+      "word": "授ける",
+      "prompt": "用例「授ける」に対応する「授」の常用漢字表の音訓「さずける」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「さずける」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0126",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "授",
+      "word": "授かる",
+      "prompt": "用例「授かる」に対応する「授」の常用漢字表の音訓「さずかる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「さずかる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0127",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "招",
+      "word": "招く",
+      "prompt": "用例「招く」に対応する「招」の常用漢字表の音訓「まねく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「まねく」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0128",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "接",
+      "word": "接待",
+      "prompt": "用例「接待」に対応する「接」の常用漢字表の音訓「せつ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「セツ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0129",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "接",
+      "word": "接ぎ木",
+      "prompt": "用例「接ぎ木」に対応する「接」の常用漢字表の音訓「つぐ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「つぐ」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0130",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "損",
+      "word": "損失",
+      "prompt": "用例「損失」に対応する「損」の常用漢字表の音訓「そん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ソン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0131",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "損",
+      "word": "損なう",
+      "prompt": "用例「損なう」に対応する「損」の常用漢字表の音訓「そこなう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「そこなう」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0132",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "損",
+      "word": "損ねる",
+      "prompt": "用例「損ねる」に対応する「損」の常用漢字表の音訓「そこねる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「そこねる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0133",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "提",
+      "word": "提案",
+      "prompt": "用例「提案」に対応する「提」の常用漢字表の音訓「てい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「テイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0134",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "提",
+      "word": "手提げ",
+      "prompt": "用例「手提げ」に対応する「提」の常用漢字表の音訓「さげる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「さげる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0135",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "支",
+      "word": "支持",
+      "prompt": "用例「支持」に対応する「支」の常用漢字表の音訓「し」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「シ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0136",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "救",
+      "word": "救助",
+      "prompt": "用例「救助」に対応する「救」の常用漢字表の音訓「きゅう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「キュウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0137",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "救",
+      "word": "救う",
+      "prompt": "用例「救う」に対応する「救」の常用漢字表の音訓「すくう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「すくう」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0138",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "故",
+      "word": "故意",
+      "prompt": "用例「故意」に対応する「故」の常用漢字表の音訓「こ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「コ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0139",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "故",
+      "word": "故に",
+      "prompt": "用例「故に」に対応する「故」の常用漢字表の音訓「ゆえ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ゆえ」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0140",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "政",
+      "word": "政治",
+      "prompt": "用例「政治」に対応する「政」の常用漢字表の音訓「せい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「セイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0141",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "断",
+      "word": "断絶",
+      "prompt": "用例「断絶」に対応する「断」の常用漢字表の音訓「だん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ダン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0142",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "断",
+      "word": "断つ",
+      "prompt": "用例「断つ」に対応する「断」の常用漢字表の音訓「たつ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「たつ」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0143",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "断",
+      "word": "断る",
+      "prompt": "用例「断る」に対応する「断」の常用漢字表の音訓「ことわる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ことわる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0144",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "易",
+      "word": "易者",
+      "prompt": "用例「易者」に対応する「易」の常用漢字表の音訓「えき」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「エキ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0145",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "易",
+      "word": "容易",
+      "prompt": "用例「容易」に対応する「易」の常用漢字表の音訓「い」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「イ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0146",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "易",
+      "word": "易しい",
+      "prompt": "用例「易しい」に対応する「易」の常用漢字表の音訓「やさしい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「やさしい」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0147",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "旧",
+      "word": "旧道",
+      "prompt": "用例「旧道」に対応する「旧」の常用漢字表の音訓「きゅう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「キュウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0148",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "暴",
+      "word": "暴言",
+      "prompt": "用例「暴言」に対応する「暴」の常用漢字表の音訓「ぼう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ボウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0149",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "暴",
+      "word": "暴く",
+      "prompt": "用例「暴く」に対応する「暴」の常用漢字表の音訓「あばく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「あばく」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0150",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "暴",
+      "word": "暴れる",
+      "prompt": "用例「暴れる」に対応する「暴」の常用漢字表の音訓「あばれる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「あばれる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0151",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "格",
+      "word": "規格",
+      "prompt": "用例「規格」に対応する「格」の常用漢字表の音訓「かく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「カク」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0152",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "格",
+      "word": "格子",
+      "prompt": "用例「格子」に対応する「格」の常用漢字表の音訓「こう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「コウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0153",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "検",
+      "word": "検査",
+      "prompt": "用例「検査」に対応する「検」の常用漢字表の音訓「けん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ケン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0154",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "構",
+      "word": "構造",
+      "prompt": "用例「構造」に対応する「構」の常用漢字表の音訓「こう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「コウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0155",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "構",
+      "word": "構える",
+      "prompt": "用例「構える」に対応する「構」の常用漢字表の音訓「かまえる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「かまえる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0156",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "構",
+      "word": "構う",
+      "prompt": "用例「構う」に対応する「構」の常用漢字表の音訓「かまう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「かまう」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0157",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "査",
+      "word": "査察",
+      "prompt": "用例「査察」に対応する「査」の常用漢字表の音訓「さ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「サ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0158",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "桜",
+      "word": "観桜",
+      "prompt": "用例「観桜」に対応する「桜」の常用漢字表の音訓「おう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「オウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0159",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "桜",
+      "word": "桜",
+      "prompt": "用例「桜」に対応する「桜」の常用漢字表の音訓「さくら」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「さくら」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0160",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "条",
+      "word": "条理",
+      "prompt": "用例「条理」に対応する「条」の常用漢字表の音訓「じょう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ジョウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0161",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "武",
+      "word": "武力",
+      "prompt": "用例「武力」に対応する「武」の常用漢字表の音訓「ぶ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ブ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0162",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "武",
+      "word": "武者人形",
+      "prompt": "用例「武者人形」に対応する「武」の常用漢字表の音訓「む」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ム」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0163",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "歴",
+      "word": "歴史",
+      "prompt": "用例「歴史」に対応する「歴」の常用漢字表の音訓「れき」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「レキ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0164",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "殺",
+      "word": "殺人",
+      "prompt": "用例「殺人」に対応する「殺」の常用漢字表の音訓「さつ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「サツ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0165",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "殺",
+      "word": "殺生",
+      "prompt": "用例「殺生」に対応する「殺」の常用漢字表の音訓「せつ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「セツ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0166",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "殺",
+      "word": "殺す",
+      "prompt": "用例「殺す」に対応する「殺」の常用漢字表の音訓「ころす」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ころす」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0167",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "毒",
+      "word": "毒薬",
+      "prompt": "用例「毒薬」に対応する「毒」の常用漢字表の音訓「どく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ドク」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0168",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "比",
+      "word": "比例",
+      "prompt": "用例「比例」に対応する「比」の常用漢字表の音訓「ひ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ヒ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0169",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "比",
+      "word": "比べる",
+      "prompt": "用例「比べる」に対応する「比」の常用漢字表の音訓「くらべる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「くらべる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0170",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "永",
+      "word": "永続",
+      "prompt": "用例「永続」に対応する「永」の常用漢字表の音訓「えい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「エイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0171",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "永",
+      "word": "日永",
+      "prompt": "用例「日永」に対応する「永」の常用漢字表の音訓「ながい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ながい」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0172",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "液",
+      "word": "液体",
+      "prompt": "用例「液体」に対応する「液」の常用漢字表の音訓「えき」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「エキ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0173",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "演",
+      "word": "演技",
+      "prompt": "用例「演技」に対応する「演」の常用漢字表の音訓「えん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「エン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0174",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "河",
+      "word": "河川",
+      "prompt": "用例「河川」に対応する「河」の常用漢字表の音訓「か」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「カ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0175",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "潔",
+      "word": "潔白",
+      "prompt": "用例「潔白」に対応する「潔」の常用漢字表の音訓「けつ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ケツ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0176",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "潔",
+      "word": "潔い",
+      "prompt": "用例「潔い」に対応する「潔」の常用漢字表の音訓「いさぎよい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「いさぎよい」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0177",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "減",
+      "word": "減少",
+      "prompt": "用例「減少」に対応する「減」の常用漢字表の音訓「げん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ゲン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0178",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "減",
+      "word": "減る",
+      "prompt": "用例「減る」に対応する「減」の常用漢字表の音訓「へる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「へる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0179",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "減",
+      "word": "減らす",
+      "prompt": "用例「減らす」に対応する「減」の常用漢字表の音訓「へらす」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「へらす」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0180",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "混",
+      "word": "混合",
+      "prompt": "用例「混合」に対応する「混」の常用漢字表の音訓「こん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「コン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0181",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "混",
+      "word": "混じり物",
+      "prompt": "用例「混じり物」に対応する「混」の常用漢字表の音訓「まじる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「まじる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0182",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "混",
+      "word": "混ざる",
+      "prompt": "用例「混ざる」に対応する「混」の常用漢字表の音訓「まざる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「まざる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0183",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "混",
+      "word": "混ぜる",
+      "prompt": "用例「混ぜる」に対応する「混」の常用漢字表の音訓「まぜる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「まぜる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0184",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "混",
+      "word": "混む",
+      "prompt": "用例「混む」に対応する「混」の常用漢字表の音訓「こむ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「こむ」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0185",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "準",
+      "word": "準備",
+      "prompt": "用例「準備」に対応する「準」の常用漢字表の音訓「じゅん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ジュン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0186",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "測",
+      "word": "測量",
+      "prompt": "用例「測量」に対応する「測」の常用漢字表の音訓「そく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ソク」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0187",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "測",
+      "word": "測る",
+      "prompt": "用例「測る」に対応する「測」の常用漢字表の音訓「はかる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「はかる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0188",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "災",
+      "word": "災害",
+      "prompt": "用例「災害」に対応する「災」の常用漢字表の音訓「さい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「サイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0189",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "災",
+      "word": "災い",
+      "prompt": "用例「災い」に対応する「災」の常用漢字表の音訓「わざわい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「わざわい」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0190",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "燃",
+      "word": "燃焼",
+      "prompt": "用例「燃焼」に対応する「燃」の常用漢字表の音訓「ねん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ネン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0191",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "燃",
+      "word": "燃える",
+      "prompt": "用例「燃える」に対応する「燃」の常用漢字表の音訓「もえる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「もえる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0192",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "燃",
+      "word": "燃やす",
+      "prompt": "用例「燃やす」に対応する「燃」の常用漢字表の音訓「もやす」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「もやす」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0193",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "版",
+      "word": "版画",
+      "prompt": "用例「版画」に対応する「版」の常用漢字表の音訓「はん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ハン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0194",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "状",
+      "word": "状態",
+      "prompt": "用例「状態」に対応する「状」の常用漢字表の音訓「じょう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ジョウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0195",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "独",
+      "word": "独立",
+      "prompt": "用例「独立」に対応する「独」の常用漢字表の音訓「どく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ドク」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0196",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "独",
+      "word": "独り",
+      "prompt": "用例「独り」に対応する「独」の常用漢字表の音訓「ひとり」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ひとり」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0197",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "犯",
+      "word": "犯罪",
+      "prompt": "用例「犯罪」に対応する「犯」の常用漢字表の音訓「はん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ハン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0198",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "犯",
+      "word": "犯す",
+      "prompt": "用例「犯す」に対応する「犯」の常用漢字表の音訓「おかす」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「おかす」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0199",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "率",
+      "word": "率先",
+      "prompt": "用例「率先」に対応する「率」の常用漢字表の音訓「そつ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ソツ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0200",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "率",
+      "word": "比率",
+      "prompt": "用例「比率」に対応する「率」の常用漢字表の音訓「りつ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「リツ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0201",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "率",
+      "word": "率いる",
+      "prompt": "用例「率いる」に対応する「率」の常用漢字表の音訓「ひきいる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ひきいる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0202",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "現",
+      "word": "現象",
+      "prompt": "用例「現象」に対応する「現」の常用漢字表の音訓「げん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ゲン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0203",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "現",
+      "word": "現れる",
+      "prompt": "用例「現れる」に対応する「現」の常用漢字表の音訓「あらわれる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「あらわれる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0204",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "現",
+      "word": "現す",
+      "prompt": "用例「現す」に対応する「現」の常用漢字表の音訓「あらわす」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「あらわす」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0205",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "略",
+      "word": "計略",
+      "prompt": "用例「計略」に対応する「略」の常用漢字表の音訓「りゃく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「リャク」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0206",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "留",
+      "word": "留意",
+      "prompt": "用例「留意」に対応する「留」の常用漢字表の音訓「りゅう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「リュウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0207",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "留",
+      "word": "留守",
+      "prompt": "用例「留守」に対応する「留」の常用漢字表の音訓「る」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ル」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0208",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "留",
+      "word": "帯留め",
+      "prompt": "用例「帯留め」に対応する「留」の常用漢字表の音訓「とめる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「とめる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0209",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "留",
+      "word": "歩留まり",
+      "prompt": "用例「歩留まり」に対応する「留」の常用漢字表の音訓「とまる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「とまる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0210",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "益",
+      "word": "有益",
+      "prompt": "用例「有益」に対応する「益」の常用漢字表の音訓「えき」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「エキ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0211",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "眼",
+      "word": "眼球",
+      "prompt": "用例「眼球」に対応する「眼」の常用漢字表の音訓「がん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ガン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0212",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "眼",
+      "word": "どんぐり眼",
+      "prompt": "用例「どんぐり眼」に対応する「眼」の常用漢字表の音訓「まなこ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「まなこ」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0213",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "確",
+      "word": "確定",
+      "prompt": "用例「確定」に対応する「確」の常用漢字表の音訓「かく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「カク」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0214",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "確",
+      "word": "確かめる",
+      "prompt": "用例「確かめる」に対応する「確」の常用漢字表の音訓「たしかめる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「たしかめる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0215",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "破",
+      "word": "破産",
+      "prompt": "用例「破産」に対応する「破」の常用漢字表の音訓「は」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ハ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0216",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "破",
+      "word": "型破り",
+      "prompt": "用例「型破り」に対応する「破」の常用漢字表の音訓「やぶる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「やぶる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0217",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "禁",
+      "word": "禁止",
+      "prompt": "用例「禁止」に対応する「禁」の常用漢字表の音訓「きん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「キン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0218",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "示",
+      "word": "示談",
+      "prompt": "用例「示談」に対応する「示」の常用漢字表の音訓「じ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ジ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0219",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "示",
+      "word": "示す",
+      "prompt": "用例「示す」に対応する「示」の常用漢字表の音訓「しめす」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「しめす」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0220",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "祖",
+      "word": "祖述",
+      "prompt": "用例「祖述」に対応する「祖」の常用漢字表の音訓「そ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ソ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0221",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "移",
+      "word": "移転",
+      "prompt": "用例「移転」に対応する「移」の常用漢字表の音訓「い」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「イ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0222",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "移",
+      "word": "移る",
+      "prompt": "用例「移る」に対応する「移」の常用漢字表の音訓「うつる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「うつる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0223",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "移",
+      "word": "移す",
+      "prompt": "用例「移す」に対応する「移」の常用漢字表の音訓「うつす」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「うつす」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0224",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "税",
+      "word": "税金",
+      "prompt": "用例「税金」に対応する「税」の常用漢字表の音訓「ぜい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ゼイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0225",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "程",
+      "word": "程度",
+      "prompt": "用例「程度」に対応する「程」の常用漢字表の音訓「てい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「テイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0226",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "程",
+      "word": "程",
+      "prompt": "用例「程」に対応する「程」の常用漢字表の音訓「ほど」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ほど」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0227",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "築",
+      "word": "建築",
+      "prompt": "用例「建築」に対応する「築」の常用漢字表の音訓「ちく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「チク」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0228",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "築",
+      "word": "築く",
+      "prompt": "用例「築く」に対応する「築」の常用漢字表の音訓「きずく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「きずく」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0229",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "精",
+      "word": "精米",
+      "prompt": "用例「精米」に対応する「精」の常用漢字表の音訓「せい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「セイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0230",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "精",
+      "word": "不精",
+      "prompt": "用例「不精」に対応する「精」の常用漢字表の音訓「しょう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ショウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0231",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "粉",
+      "word": "粉末",
+      "prompt": "用例「粉末」に対応する「粉」の常用漢字表の音訓「ふん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「フン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0232",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "粉",
+      "word": "小麦粉",
+      "prompt": "用例「小麦粉」に対応する「粉」の常用漢字表の音訓「こ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「こ」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0233",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "紀",
+      "word": "紀行",
+      "prompt": "用例「紀行」に対応する「紀」の常用漢字表の音訓「き」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「キ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0234",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "経",
+      "word": "経費",
+      "prompt": "用例「経費」に対応する「経」の常用漢字表の音訓「けい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ケイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0235",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "経",
+      "word": "経文",
+      "prompt": "用例「経文」に対応する「経」の常用漢字表の音訓「きょう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「キョウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0236",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "経",
+      "word": "経る",
+      "prompt": "用例「経る」に対応する「経」の常用漢字表の音訓「へる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「へる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0237",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "織",
+      "word": "織る",
+      "prompt": "用例「織る」に対応する「織」の常用漢字表の音訓「おる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「おる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0238",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "績",
+      "word": "成績",
+      "prompt": "用例「成績」に対応する「績」の常用漢字表の音訓「せき」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「セキ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0239",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "絶",
+      "word": "絶食",
+      "prompt": "用例「絶食」に対応する「絶」の常用漢字表の音訓「ぜつ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ゼツ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0240",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "絶",
+      "word": "絶える",
+      "prompt": "用例「絶える」に対応する「絶」の常用漢字表の音訓「たえる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「たえる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0241",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "絶",
+      "word": "絶やす",
+      "prompt": "用例「絶やす」に対応する「絶」の常用漢字表の音訓「たやす」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「たやす」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0242",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "絶",
+      "word": "絶つ",
+      "prompt": "用例「絶つ」に対応する「絶」の常用漢字表の音訓「たつ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「たつ」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0243",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "素",
+      "word": "素材",
+      "prompt": "用例「素材」に対応する「素」の常用漢字表の音訓「そ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ソ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0244",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "素",
+      "word": "素顔",
+      "prompt": "用例「素顔」に対応する「素」の常用漢字表の音訓「す」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ス」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0245",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "総",
+      "word": "総合",
+      "prompt": "用例「総合」に対応する「総」の常用漢字表の音訓「そう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ソウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0246",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "統",
+      "word": "統一",
+      "prompt": "用例「統一」に対応する「統」の常用漢字表の音訓「とう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「トウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0247",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "統",
+      "word": "統べる",
+      "prompt": "用例「統べる」に対応する「統」の常用漢字表の音訓「すべる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「すべる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0248",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "編",
+      "word": "編集",
+      "prompt": "用例「編集」に対応する「編」の常用漢字表の音訓「へん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ヘン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0249",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "編",
+      "word": "編む",
+      "prompt": "用例「編む」に対応する「編」の常用漢字表の音訓「あむ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「あむ」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0250",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "綿",
+      "word": "綿布",
+      "prompt": "用例「綿布」に対応する「綿」の常用漢字表の音訓「めん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「メン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0251",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "綿",
+      "word": "真綿",
+      "prompt": "用例「真綿」に対応する「綿」の常用漢字表の音訓「わた」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「わた」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0252",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "罪",
+      "word": "罪状",
+      "prompt": "用例「罪状」に対応する「罪」の常用漢字表の音訓「ざい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ザイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0253",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "義",
+      "word": "義理",
+      "prompt": "用例「義理」に対応する「義」の常用漢字表の音訓「ぎ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ギ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0254",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "耕",
+      "word": "耕作",
+      "prompt": "用例「耕作」に対応する「耕」の常用漢字表の音訓「こう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「コウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0255",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "耕",
+      "word": "耕す",
+      "prompt": "用例「耕す」に対応する「耕」の常用漢字表の音訓「たがやす」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「たがやす」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0256",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "職",
+      "word": "職業",
+      "prompt": "用例「職業」に対応する「職」の常用漢字表の音訓「しょく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ショク」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0257",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "能",
+      "word": "芸能",
+      "prompt": "用例「芸能」に対応する「能」の常用漢字表の音訓「のう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ノウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0258",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "肥",
+      "word": "肥大",
+      "prompt": "用例「肥大」に対応する「肥」の常用漢字表の音訓「ひ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ヒ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0259",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "肥",
+      "word": "肥える",
+      "prompt": "用例「肥える」に対応する「肥」の常用漢字表の音訓「こえる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「こえる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0260",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "肥",
+      "word": "肥",
+      "prompt": "用例「肥」に対応する「肥」の常用漢字表の音訓「こえ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「こえ」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0261",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "肥",
+      "word": "肥やす",
+      "prompt": "用例「肥やす」に対応する「肥」の常用漢字表の音訓「こやす」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「こやす」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0262",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "肥",
+      "word": "肥やし",
+      "prompt": "用例「肥やし」に対応する「肥」の常用漢字表の音訓「こやし」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「こやし」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0263",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "脈",
+      "word": "動脈",
+      "prompt": "用例「動脈」に対応する「脈」の常用漢字表の音訓「みゃく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ミャク」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0264",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "興",
+      "word": "興行",
+      "prompt": "用例「興行」に対応する「興」の常用漢字表の音訓「こう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「コウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0265",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "興",
+      "word": "興味",
+      "prompt": "用例「興味」に対応する「興」の常用漢字表の音訓「きょう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「キョウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0266",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "興",
+      "word": "興る",
+      "prompt": "用例「興る」に対応する「興」の常用漢字表の音訓「おこる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「おこる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0267",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "興",
+      "word": "興す",
+      "prompt": "用例「興す」に対応する「興」の常用漢字表の音訓「おこす」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「おこす」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0268",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "航",
+      "word": "航海",
+      "prompt": "用例「航海」に対応する「航」の常用漢字表の音訓「こう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「コウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0269",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "衛",
+      "word": "衛生",
+      "prompt": "用例「衛生」に対応する「衛」の常用漢字表の音訓「えい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「エイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0270",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "術",
+      "word": "技術",
+      "prompt": "用例「技術」に対応する「術」の常用漢字表の音訓「じゅつ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ジュツ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0271",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "製",
+      "word": "製造",
+      "prompt": "用例「製造」に対応する「製」の常用漢字表の音訓「せい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「セイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0272",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "複",
+      "word": "複数",
+      "prompt": "用例「複数」に対応する「複」の常用漢字表の音訓「ふく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「フク」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0273",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "規",
+      "word": "規則",
+      "prompt": "用例「規則」に対応する「規」の常用漢字表の音訓「き」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「キ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0274",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "解",
+      "word": "解決",
+      "prompt": "用例「解決」に対応する「解」の常用漢字表の音訓「かい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「カイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0275",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "解",
+      "word": "解かす",
+      "prompt": "用例「解かす」に対応する「解」の常用漢字表の音訓「とかす」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「とかす」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0276",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "許",
+      "word": "許可",
+      "prompt": "用例「許可」に対応する「許」の常用漢字表の音訓「きょ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「キョ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0277",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "許",
+      "word": "許す",
+      "prompt": "用例「許す」に対応する「許」の常用漢字表の音訓「ゆるす」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ゆるす」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0278",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "護",
+      "word": "護衛",
+      "prompt": "用例「護衛」に対応する「護」の常用漢字表の音訓「ご」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ゴ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0279",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "講",
+      "word": "講義",
+      "prompt": "用例「講義」に対応する「講」の常用漢字表の音訓「こう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「コウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0280",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "識",
+      "word": "識別",
+      "prompt": "用例「識別」に対応する「識」の常用漢字表の音訓「しき」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「シキ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0281",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "謝",
+      "word": "謝絶",
+      "prompt": "用例「謝絶」に対応する「謝」の常用漢字表の音訓「しゃ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「シャ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0282",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "謝",
+      "word": "謝る",
+      "prompt": "用例「謝る」に対応する「謝」の常用漢字表の音訓「あやまる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「あやまる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0283",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "証",
+      "word": "証明",
+      "prompt": "用例「証明」に対応する「証」の常用漢字表の音訓「しょう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ショウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0284",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "設",
+      "word": "設立",
+      "prompt": "用例「設立」に対応する「設」の常用漢字表の音訓「せつ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「セツ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0285",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "設",
+      "word": "設ける",
+      "prompt": "用例「設ける」に対応する「設」の常用漢字表の音訓「もうける」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「もうける」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0286",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "評",
+      "word": "評価",
+      "prompt": "用例「評価」に対応する「評」の常用漢字表の音訓「ひょう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ヒョウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0287",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "豊",
+      "word": "豊作",
+      "prompt": "用例「豊作」に対応する「豊」の常用漢字表の音訓「ほう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ホウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0288",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "象",
+      "word": "対象",
+      "prompt": "用例「対象」に対応する「象」の常用漢字表の音訓「しょう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ショウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0289",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "象",
+      "word": "象眼",
+      "prompt": "用例「象眼」に対応する「象」の常用漢字表の音訓「ぞう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ゾウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0290",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "財",
+      "word": "財産",
+      "prompt": "用例「財産」に対応する「財」の常用漢字表の音訓「ざい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ザイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0291",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "財",
+      "word": "財布",
+      "prompt": "用例「財布」に対応する「財」の常用漢字表の音訓「さい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「サイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0292",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "賛",
+      "word": "賛成",
+      "prompt": "用例「賛成」に対応する「賛」の常用漢字表の音訓「さん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「サン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0293",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "資",
+      "word": "資本",
+      "prompt": "用例「資本」に対応する「資」の常用漢字表の音訓「し」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「シ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0294",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "質",
+      "word": "質問",
+      "prompt": "用例「質問」に対応する「質」の常用漢字表の音訓「しつ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「シツ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0295",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "質",
+      "word": "質屋",
+      "prompt": "用例「質屋」に対応する「質」の常用漢字表の音訓「しち」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「シチ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0296",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "責",
+      "word": "責務",
+      "prompt": "用例「責務」に対応する「責」の常用漢字表の音訓「せき」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「セキ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0297",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "責",
+      "word": "責める",
+      "prompt": "用例「責める」に対応する「責」の常用漢字表の音訓「せめる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「せめる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0298",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "貸",
+      "word": "貸借",
+      "prompt": "用例「貸借」に対応する「貸」の常用漢字表の音訓「たい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「タイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0299",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "貸",
+      "word": "貸す",
+      "prompt": "用例「貸す」に対応する「貸」の常用漢字表の音訓「かす」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「かす」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0300",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "貯",
+      "word": "貯金",
+      "prompt": "用例「貯金」に対応する「貯」の常用漢字表の音訓「ちょ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「チョ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0301",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "費",
+      "word": "費用",
+      "prompt": "用例「費用」に対応する「費」の常用漢字表の音訓「ひ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ヒ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0302",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "費",
+      "word": "費やす",
+      "prompt": "用例「費やす」に対応する「費」の常用漢字表の音訓「ついやす」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ついやす」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0303",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "費",
+      "word": "費える",
+      "prompt": "用例「費える」に対応する「費」の常用漢字表の音訓「ついえる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ついえる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0304",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "貧",
+      "word": "貧富",
+      "prompt": "用例「貧富」に対応する「貧」の常用漢字表の音訓「ひん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ヒン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0305",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "貧",
+      "word": "貧しい",
+      "prompt": "用例「貧しい」に対応する「貧」の常用漢字表の音訓「まずしい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「まずしい」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0306",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "貿",
+      "word": "貿易",
+      "prompt": "用例「貿易」に対応する「貿」の常用漢字表の音訓「ぼう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ボウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0307",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "輸",
+      "word": "輸送",
+      "prompt": "用例「輸送」に対応する「輸」の常用漢字表の音訓「ゆ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ユ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0308",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "過",
+      "word": "過度",
+      "prompt": "用例「過度」に対応する「過」の常用漢字表の音訓「か」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「カ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0309",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "過",
+      "word": "昼過ぎ",
+      "prompt": "用例「昼過ぎ」に対応する「過」の常用漢字表の音訓「すぎる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「すぎる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0310",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "過",
+      "word": "過ごす",
+      "prompt": "用例「過ごす」に対応する「過」の常用漢字表の音訓「すごす」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「すごす」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0311",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "過",
+      "word": "過つ",
+      "prompt": "用例「過つ」に対応する「過」の常用漢字表の音訓「あやまつ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「あやまつ」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0312",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "過",
+      "word": "過ち",
+      "prompt": "用例「過ち」に対応する「過」の常用漢字表の音訓「あやまち」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「あやまち」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0313",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "逆",
+      "word": "逆上",
+      "prompt": "用例「逆上」に対応する「逆」の常用漢字表の音訓「ぎゃく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ギャク」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0314",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "逆",
+      "word": "逆立つ",
+      "prompt": "用例「逆立つ」に対応する「逆」の常用漢字表の音訓「さか」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「さか」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0315",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "逆",
+      "word": "逆らう",
+      "prompt": "用例「逆らう」に対応する「逆」の常用漢字表の音訓「さからう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「さからう」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0316",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "述",
+      "word": "述べる",
+      "prompt": "用例「述べる」に対応する「述」の常用漢字表の音訓「のべる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「のべる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0317",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "造",
+      "word": "造船",
+      "prompt": "用例「造船」に対応する「造」の常用漢字表の音訓「ぞう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ゾウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0318",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "造",
+      "word": "造る",
+      "prompt": "用例「造る」に対応する「造」の常用漢字表の音訓「つくる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「つくる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0319",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "適",
+      "word": "適切",
+      "prompt": "用例「適切」に対応する「適」の常用漢字表の音訓「てき」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「テキ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0320",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "迷",
+      "word": "迷路",
+      "prompt": "用例「迷路」に対応する「迷」の常用漢字表の音訓「めい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「メイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0321",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "迷",
+      "word": "迷う",
+      "prompt": "用例「迷う」に対応する「迷」の常用漢字表の音訓「まよう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「まよう」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0322",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "酸",
+      "word": "酸素",
+      "prompt": "用例「酸素」に対応する「酸」の常用漢字表の音訓「さん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「サン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0323",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "酸",
+      "word": "酸い",
+      "prompt": "用例「酸い」に対応する「酸」の常用漢字表の音訓「すい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「すい」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0324",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "鉱",
+      "word": "鉱物",
+      "prompt": "用例「鉱物」に対応する「鉱」の常用漢字表の音訓「こう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「コウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0325",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "銅",
+      "word": "銅器",
+      "prompt": "用例「銅器」に対応する「銅」の常用漢字表の音訓「どう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ドウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0326",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "険",
+      "word": "険悪",
+      "prompt": "用例「険悪」に対応する「険」の常用漢字表の音訓「けん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ケン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0327",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "険",
+      "word": "険しい",
+      "prompt": "用例「険しい」に対応する「険」の常用漢字表の音訓「けわしい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「けわしい」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0328",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "限",
+      "word": "限度",
+      "prompt": "用例「限度」に対応する「限」の常用漢字表の音訓「げん」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ゲン」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0329",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "限",
+      "word": "限る",
+      "prompt": "用例「限る」に対応する「限」の常用漢字表の音訓「かぎる」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「かぎる」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0330",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "際",
+      "word": "際限",
+      "prompt": "用例「際限」に対応する「際」の常用漢字表の音訓「さい」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「サイ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0331",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "際",
+      "word": "際立つ",
+      "prompt": "用例「際立つ」に対応する「際」の常用漢字表の音訓「きわ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「きわ」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0332",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "防",
+      "word": "防備",
+      "prompt": "用例「防備」に対応する「防」の常用漢字表の音訓「ぼう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ボウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0333",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "防",
+      "word": "防ぐ",
+      "prompt": "用例「防ぐ」に対応する「防」の常用漢字表の音訓「ふせぐ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「ふせぐ」は訓読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0334",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "雑",
+      "word": "雑談",
+      "prompt": "用例「雑談」に対応する「雑」の常用漢字表の音訓「ざつ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ザツ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0335",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "非",
+      "word": "非常",
+      "prompt": "用例「非常」に対応する「非」の常用漢字表の音訓「ひ」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ヒ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0336",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "額",
+      "word": "金額",
+      "prompt": "用例「金額」に対応する「額」の常用漢字表の音訓「がく」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「ガク」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0337",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "領",
+      "word": "領土",
+      "prompt": "用例「領土」に対応する「領」の常用漢字表の音訓「りょう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「リョウ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0338",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "飼",
+      "word": "飼育",
+      "prompt": "用例「飼育」に対応する「飼」の常用漢字表の音訓「し」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "音読み",
+      "explanation": "常用漢字表の音訓「シ」は音読みです。語中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g6-onkun-0339",
+      "field": "onkun",
+      "mode": "choice",
+      "targetChar": "飼",
+      "word": "飼う",
+      "prompt": "用例「飼う」に対応する「飼」の常用漢字表の音訓「かう」は、どちらですか。",
+      "choices": [
+        "音読み",
+        "訓読み"
+      ],
+      "answer": "訓読み",
+      "explanation": "常用漢字表の音訓「かう」は訓読みです。語中の表層音とは異なる場合があります。"
+    }
+  ]
+}

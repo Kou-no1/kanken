@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "grade": 6,
+    "field": "hitsujun",
+    "count": 0,
+    "status": "manual-entry-template",
+    "generatedFromPrimaryData": false,
+    "gradeReadingScopeVerified": false,
+    "exampleIsQuestion": false,
+    "note": "schemaとexampleは編集用見本です。exampleはquestionsに含まれず出題されません。人が確認した問題だけをquestionsへ追加します。"
+  },
+  "schema": {
+    "id": "string: g6-hitsujun-manual-0001形式の重複しないID",
+    "field": "string: hitsujun固定",
+    "mode": "string: handwrite固定",
+    "prompt": "string: 出典確認済みの内容から作る自作問題文",
+    "answer": "string|string[]: 確認済みの正解",
+    "explanation": "string: 出典と確認内容を含む解説",
+    "targetChar": "string: 筆順を確認済みの対象漢字",
+    "focus": "string: 問う画や位置の説明"
+  },
+  "example": {
+    "id": "g6-hitsujun-manual-0001",
+    "field": "hitsujun",
+    "mode": "handwrite",
+    "prompt": "〈自作問題文〉",
+    "answer": "〈確認済み正解〉",
+    "explanation": "〈出典と確認内容〉",
+    "targetChar": "〈確認済み対象漢字〉",
+    "focus": "〈確認済みの出題箇所〉"
+  },
+  "questions": []
+}

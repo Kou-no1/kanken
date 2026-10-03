@@ -1,0 +1,7367 @@
+{
+  "metadata": {
+    "grade": 6,
+    "field": "doon",
+    "count": 393,
+    "generatedFromPrimaryData": true,
+    "gradeReadingScopeVerified": false,
+    "note": "同じ全体読みの実在語になる候補を除外します。"
+  },
+  "questions": [
+    {
+      "id": "g6-doon-0001",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "久",
+      "word": "持久",
+      "prompt": "「持□」（じきゅう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "久",
+        "九",
+        "休",
+        "弓",
+        "究"
+      ],
+      "answer": "久",
+      "reading": "きゅう",
+      "wordReading": "じきゅう",
+      "explanation": "「持久」では「久」を使います。"
+    },
+    {
+      "id": "g6-doon-0002",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "仮",
+      "word": "仮面",
+      "prompt": "「□面」（かめん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "下",
+        "仮",
+        "火",
+        "花",
+        "何"
+      ],
+      "answer": "仮",
+      "reading": "か",
+      "wordReading": "かめん",
+      "explanation": "「仮面」では「仮」を使います。"
+    },
+    {
+      "id": "g6-doon-0003",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "仮",
+      "word": "仮定",
+      "prompt": "「□定」（かてい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "下",
+        "火",
+        "仮",
+        "花",
+        "何"
+      ],
+      "answer": "仮",
+      "reading": "か",
+      "wordReading": "かてい",
+      "explanation": "「仮定」では「仮」を使います。"
+    },
+    {
+      "id": "g6-doon-0004",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "仮",
+      "word": "仮病",
+      "prompt": "「□病」（けびょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "気",
+        "家",
+        "化",
+        "仮"
+      ],
+      "answer": "仮",
+      "reading": "け",
+      "wordReading": "けびょう",
+      "explanation": "「仮病」では「仮」を使います。"
+    },
+    {
+      "id": "g6-doon-0005",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "価",
+      "word": "価格",
+      "prompt": "「□格」（かかく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "下",
+        "火",
+        "花",
+        "何",
+        "価"
+      ],
+      "answer": "価",
+      "reading": "か",
+      "wordReading": "かかく",
+      "explanation": "「価格」では「価」を使います。"
+    },
+    {
+      "id": "g6-doon-0006",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "価",
+      "word": "評価",
+      "prompt": "「評□」（ひょうか）の□に入る漢字を選びなさい。",
+      "choices": [
+        "価",
+        "下",
+        "火",
+        "花",
+        "何"
+      ],
+      "answer": "価",
+      "reading": "か",
+      "wordReading": "ひょうか",
+      "explanation": "「評価」では「価」を使います。"
+    },
+    {
+      "id": "g6-doon-0007",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "件",
+      "word": "件数",
+      "prompt": "「□数」（けんすう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "犬",
+        "件",
+        "見",
+        "間",
+        "研"
+      ],
+      "answer": "件",
+      "reading": "けん",
+      "wordReading": "けんすう",
+      "explanation": "「件数」では「件」を使います。"
+    },
+    {
+      "id": "g6-doon-0008",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "件",
+      "word": "事件",
+      "prompt": "「事□」（じけん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "犬",
+        "見",
+        "件",
+        "間",
+        "研"
+      ],
+      "answer": "件",
+      "reading": "けん",
+      "wordReading": "じけん",
+      "explanation": "「事件」では「件」を使います。"
+    },
+    {
+      "id": "g6-doon-0009",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "件",
+      "word": "条件",
+      "prompt": "「条□」（じょうけん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "犬",
+        "見",
+        "間",
+        "件",
+        "研"
+      ],
+      "answer": "件",
+      "reading": "けん",
+      "wordReading": "じょうけん",
+      "explanation": "「条件」では「件」を使います。"
+    },
+    {
+      "id": "g6-doon-0010",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "個",
+      "word": "個人",
+      "prompt": "「□人」（こじん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "戸",
+        "古",
+        "去",
+        "庫",
+        "個"
+      ],
+      "answer": "個",
+      "reading": "こ",
+      "wordReading": "こじん",
+      "explanation": "「個人」では「個」を使います。"
+    },
+    {
+      "id": "g6-doon-0011",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "個",
+      "word": "個性",
+      "prompt": "「□性」（こせい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "個",
+        "戸",
+        "古",
+        "去",
+        "庫"
+      ],
+      "answer": "個",
+      "reading": "こ",
+      "wordReading": "こせい",
+      "explanation": "「個性」では「個」を使います。"
+    },
+    {
+      "id": "g6-doon-0012",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "個",
+      "word": "一個",
+      "prompt": "「一□」（いっこ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "戸",
+        "個",
+        "古",
+        "去",
+        "庫"
+      ],
+      "answer": "個",
+      "reading": "こ",
+      "wordReading": "いっこ",
+      "explanation": "「一個」では「個」を使います。"
+    },
+    {
+      "id": "g6-doon-0013",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "似",
+      "word": "類似",
+      "prompt": "「類□」（るいじ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "字",
+        "耳",
+        "似",
+        "寺",
+        "自"
+      ],
+      "answer": "似",
+      "reading": "じ",
+      "wordReading": "るいじ",
+      "explanation": "「類似」では「似」を使います。"
+    },
+    {
+      "id": "g6-doon-0014",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "舎",
+      "word": "校舎",
+      "prompt": "「校□」（こうしゃ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "車",
+        "社",
+        "写",
+        "舎",
+        "者"
+      ],
+      "answer": "舎",
+      "reading": "しゃ",
+      "wordReading": "こうしゃ",
+      "explanation": "「校舎」では「舎」を使います。"
+    },
+    {
+      "id": "g6-doon-0015",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "舎",
+      "word": "寄宿舎",
+      "prompt": "「寄宿□」（きしゅくしゃ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "車",
+        "社",
+        "写",
+        "者",
+        "舎"
+      ],
+      "answer": "舎",
+      "reading": "しゃ",
+      "wordReading": "きしゅくしゃ",
+      "explanation": "「寄宿舎」では「舎」を使います。"
+    },
+    {
+      "id": "g6-doon-0016",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "修",
+      "word": "修養",
+      "prompt": "「□養」（しゅうよう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "修",
+        "秋",
+        "週",
+        "州",
+        "拾"
+      ],
+      "answer": "修",
+      "reading": "しゅう",
+      "wordReading": "しゅうよう",
+      "explanation": "「修養」では「修」を使います。"
+    },
+    {
+      "id": "g6-doon-0017",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "修",
+      "word": "改修",
+      "prompt": "「改□」（かいしゅう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "秋",
+        "修",
+        "週",
+        "州",
+        "拾"
+      ],
+      "answer": "修",
+      "reading": "しゅう",
+      "wordReading": "かいしゅう",
+      "explanation": "「改修」では「修」を使います。"
+    },
+    {
+      "id": "g6-doon-0018",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "像",
+      "word": "現像",
+      "prompt": "「現□」（げんぞう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "雑",
+        "象",
+        "像",
+        "造",
+        "増"
+      ],
+      "answer": "像",
+      "reading": "ぞう",
+      "wordReading": "げんぞう",
+      "explanation": "「現像」では「像」を使います。"
+    },
+    {
+      "id": "g6-doon-0019",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "像",
+      "word": "想像",
+      "prompt": "「想□」（そうぞう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "雑",
+        "象",
+        "造",
+        "像",
+        "増"
+      ],
+      "answer": "像",
+      "reading": "ぞう",
+      "wordReading": "そうぞう",
+      "explanation": "「想像」では「像」を使います。"
+    },
+    {
+      "id": "g6-doon-0020",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "停",
+      "word": "停車",
+      "prompt": "「□車」（ていしゃ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "体",
+        "弟",
+        "丁",
+        "定",
+        "停"
+      ],
+      "answer": "停",
+      "reading": "てい",
+      "wordReading": "ていしゃ",
+      "explanation": "「停車」では「停」を使います。"
+    },
+    {
+      "id": "g6-doon-0021",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "停",
+      "word": "調停",
+      "prompt": "「調□」（ちょうてい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "停",
+        "体",
+        "弟",
+        "丁",
+        "定"
+      ],
+      "answer": "停",
+      "reading": "てい",
+      "wordReading": "ちょうてい",
+      "explanation": "「調停」では「停」を使います。"
+    },
+    {
+      "id": "g6-doon-0022",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "備",
+      "word": "備考",
+      "prompt": "「□考」（びこう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "備",
+        "美",
+        "鼻"
+      ],
+      "answer": "備",
+      "reading": "び",
+      "wordReading": "びこう",
+      "explanation": "「備考」では「備」を使います。"
+    },
+    {
+      "id": "g6-doon-0023",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "備",
+      "word": "守備",
+      "prompt": "「守□」（しゅび）の□に入る漢字を選びなさい。",
+      "choices": [
+        "美",
+        "備",
+        "鼻"
+      ],
+      "answer": "備",
+      "reading": "び",
+      "wordReading": "しゅび",
+      "explanation": "「守備」では「備」を使います。"
+    },
+    {
+      "id": "g6-doon-0024",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "備",
+      "word": "準備",
+      "prompt": "「準□」（じゅんび）の□に入る漢字を選びなさい。",
+      "choices": [
+        "美",
+        "鼻",
+        "備"
+      ],
+      "answer": "備",
+      "reading": "び",
+      "wordReading": "じゅんび",
+      "explanation": "「準備」では「備」を使います。"
+    },
+    {
+      "id": "g6-doon-0025",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "再",
+      "word": "再度",
+      "prompt": "「□度」（さいど）の□に入る漢字を選びなさい。",
+      "choices": [
+        "才",
+        "細",
+        "西",
+        "切",
+        "再"
+      ],
+      "answer": "再",
+      "reading": "さい",
+      "wordReading": "さいど",
+      "explanation": "「再度」では「再」を使います。"
+    },
+    {
+      "id": "g6-doon-0026",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "再",
+      "word": "再選",
+      "prompt": "「□選」（さいせん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "再",
+        "才",
+        "細",
+        "西",
+        "切"
+      ],
+      "answer": "再",
+      "reading": "さい",
+      "wordReading": "さいせん",
+      "explanation": "「再選」では「再」を使います。"
+    },
+    {
+      "id": "g6-doon-0027",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "再",
+      "word": "再出発",
+      "prompt": "「□出発」（さいしゅっぱつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "才",
+        "再",
+        "細",
+        "西",
+        "切"
+      ],
+      "answer": "再",
+      "reading": "さい",
+      "wordReading": "さいしゅっぱつ",
+      "explanation": "「再出発」では「再」を使います。"
+    },
+    {
+      "id": "g6-doon-0028",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "再",
+      "word": "再来年",
+      "prompt": "「□来年」（さらいねん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "左",
+        "作",
+        "再",
+        "茶",
+        "佐"
+      ],
+      "answer": "再",
+      "reading": "さ",
+      "wordReading": "さらいねん",
+      "explanation": "「再来年」では「再」を使います。"
+    },
+    {
+      "id": "g6-doon-0029",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "再",
+      "word": "再来月",
+      "prompt": "「□来月」（さらいげつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "左",
+        "作",
+        "茶",
+        "再",
+        "佐"
+      ],
+      "answer": "再",
+      "reading": "さ",
+      "wordReading": "さらいげつ",
+      "explanation": "「再来月」では「再」を使います。"
+    },
+    {
+      "id": "g6-doon-0030",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "再",
+      "word": "再来週",
+      "prompt": "「□来週」（さらいしゅう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "左",
+        "作",
+        "茶",
+        "佐",
+        "再"
+      ],
+      "answer": "再",
+      "reading": "さ",
+      "wordReading": "さらいしゅう",
+      "explanation": "「再来週」では「再」を使います。"
+    },
+    {
+      "id": "g6-doon-0031",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "刊",
+      "word": "刊行",
+      "prompt": "「□行」（かんこう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "刊",
+        "間",
+        "寒",
+        "感",
+        "漢"
+      ],
+      "answer": "刊",
+      "reading": "かん",
+      "wordReading": "かんこう",
+      "explanation": "「刊行」では「刊」を使います。"
+    },
+    {
+      "id": "g6-doon-0032",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "刊",
+      "word": "発刊",
+      "prompt": "「発□」（はっかん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "間",
+        "刊",
+        "寒",
+        "感",
+        "漢"
+      ],
+      "answer": "刊",
+      "reading": "かん",
+      "wordReading": "はっかん",
+      "explanation": "「発刊」では「刊」を使います。"
+    },
+    {
+      "id": "g6-doon-0033",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "刊",
+      "word": "週刊",
+      "prompt": "「週□」（しゅうかん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "間",
+        "寒",
+        "刊",
+        "感",
+        "漢"
+      ],
+      "answer": "刊",
+      "reading": "かん",
+      "wordReading": "しゅうかん",
+      "explanation": "「週刊」では「刊」を使います。"
+    },
+    {
+      "id": "g6-doon-0034",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "制",
+      "word": "制度",
+      "prompt": "「□度」（せいど）の□に入る漢字を選びなさい。",
+      "choices": [
+        "正",
+        "生",
+        "青",
+        "制",
+        "西"
+      ],
+      "answer": "制",
+      "reading": "せい",
+      "wordReading": "せいど",
+      "explanation": "「制度」では「制」を使います。"
+    },
+    {
+      "id": "g6-doon-0035",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "制",
+      "word": "制限",
+      "prompt": "「□限」（せいげん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "正",
+        "生",
+        "青",
+        "西",
+        "制"
+      ],
+      "answer": "制",
+      "reading": "せい",
+      "wordReading": "せいげん",
+      "explanation": "「制限」では「制」を使います。"
+    },
+    {
+      "id": "g6-doon-0036",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "制",
+      "word": "統制",
+      "prompt": "「統□」（とうせい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "制",
+        "正",
+        "生",
+        "青",
+        "西"
+      ],
+      "answer": "制",
+      "reading": "せい",
+      "wordReading": "とうせい",
+      "explanation": "「統制」では「制」を使います。"
+    },
+    {
+      "id": "g6-doon-0037",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "則",
+      "word": "法則",
+      "prompt": "「法□」（ほうそく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "足",
+        "則",
+        "息",
+        "速",
+        "束"
+      ],
+      "answer": "則",
+      "reading": "そく",
+      "wordReading": "ほうそく",
+      "explanation": "「法則」では「則」を使います。"
+    },
+    {
+      "id": "g6-doon-0038",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "則",
+      "word": "鉄則",
+      "prompt": "「鉄□」（てっそく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "足",
+        "息",
+        "則",
+        "速",
+        "束"
+      ],
+      "answer": "則",
+      "reading": "そく",
+      "wordReading": "てっそく",
+      "explanation": "「鉄則」では「則」を使います。"
+    },
+    {
+      "id": "g6-doon-0039",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "則",
+      "word": "変則",
+      "prompt": "「変□」（へんそく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "足",
+        "息",
+        "速",
+        "則",
+        "束"
+      ],
+      "answer": "則",
+      "reading": "そく",
+      "wordReading": "へんそく",
+      "explanation": "「変則」では「則」を使います。"
+    },
+    {
+      "id": "g6-doon-0040",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "判",
+      "word": "判定",
+      "prompt": "「□定」（はんてい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "半",
+        "反",
+        "坂",
+        "板",
+        "判"
+      ],
+      "answer": "判",
+      "reading": "はん",
+      "wordReading": "はんてい",
+      "explanation": "「判定」では「判」を使います。"
+    },
+    {
+      "id": "g6-doon-0041",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "判",
+      "word": "判明",
+      "prompt": "「□明」（はんめい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "判",
+        "半",
+        "反",
+        "坂",
+        "板"
+      ],
+      "answer": "判",
+      "reading": "はん",
+      "wordReading": "はんめい",
+      "explanation": "「判明」では「判」を使います。"
+    },
+    {
+      "id": "g6-doon-0042",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "判",
+      "word": "大判",
+      "prompt": "「大□」（おおばん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "番",
+        "判",
+        "万",
+        "板"
+      ],
+      "answer": "判",
+      "reading": "ばん",
+      "wordReading": "おおばん",
+      "explanation": "「大判」では「判」を使います。"
+    },
+    {
+      "id": "g6-doon-0043",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "効",
+      "word": "効果",
+      "prompt": "「□果」（こうか）の□に入る漢字を選びなさい。",
+      "choices": [
+        "口",
+        "校",
+        "効",
+        "後",
+        "工"
+      ],
+      "answer": "効",
+      "reading": "こう",
+      "wordReading": "こうか",
+      "explanation": "「効果」では「効」を使います。"
+    },
+    {
+      "id": "g6-doon-0044",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "効",
+      "word": "効力",
+      "prompt": "「□力」（こうりょく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "口",
+        "校",
+        "後",
+        "効",
+        "工"
+      ],
+      "answer": "効",
+      "reading": "こう",
+      "wordReading": "こうりょく",
+      "explanation": "「効力」では「効」を使います。"
+    },
+    {
+      "id": "g6-doon-0045",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "効",
+      "word": "時効",
+      "prompt": "「時□」（じこう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "口",
+        "校",
+        "後",
+        "工",
+        "効"
+      ],
+      "answer": "効",
+      "reading": "こう",
+      "wordReading": "じこう",
+      "explanation": "「時効」では「効」を使います。"
+    },
+    {
+      "id": "g6-doon-0046",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "勢",
+      "word": "勢力",
+      "prompt": "「□力」（せいりょく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "勢",
+        "正",
+        "生",
+        "青",
+        "西"
+      ],
+      "answer": "勢",
+      "reading": "せい",
+      "wordReading": "せいりょく",
+      "explanation": "「勢力」では「勢」を使います。"
+    },
+    {
+      "id": "g6-doon-0047",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "勢",
+      "word": "情勢",
+      "prompt": "「情□」（じょうせい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "正",
+        "勢",
+        "生",
+        "青",
+        "西"
+      ],
+      "answer": "勢",
+      "reading": "せい",
+      "wordReading": "じょうせい",
+      "explanation": "「情勢」では「勢」を使います。"
+    },
+    {
+      "id": "g6-doon-0048",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "務",
+      "word": "事務",
+      "prompt": "「事□」（じむ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "無",
+        "武",
+        "夢",
+        "務"
+      ],
+      "answer": "務",
+      "reading": "む",
+      "wordReading": "じむ",
+      "explanation": "「事務」では「務」を使います。"
+    },
+    {
+      "id": "g6-doon-0049",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "務",
+      "word": "職務",
+      "prompt": "「職□」（しょくむ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "務",
+        "無",
+        "武",
+        "夢"
+      ],
+      "answer": "務",
+      "reading": "む",
+      "wordReading": "しょくむ",
+      "explanation": "「職務」では「務」を使います。"
+    },
+    {
+      "id": "g6-doon-0050",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "務",
+      "word": "義務",
+      "prompt": "「義□」（ぎむ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "無",
+        "務",
+        "武",
+        "夢"
+      ],
+      "answer": "務",
+      "reading": "む",
+      "wordReading": "ぎむ",
+      "explanation": "「義務」では「務」を使います。"
+    },
+    {
+      "id": "g6-doon-0051",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "厚",
+      "word": "厚情",
+      "prompt": "「□情」（こうじょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "厚",
+        "口",
+        "校",
+        "後",
+        "工"
+      ],
+      "answer": "厚",
+      "reading": "こう",
+      "wordReading": "こうじょう",
+      "explanation": "「厚情」では「厚」を使います。"
+    },
+    {
+      "id": "g6-doon-0052",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "厚",
+      "word": "厚生",
+      "prompt": "「□生」（こうせい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "口",
+        "厚",
+        "校",
+        "後",
+        "工"
+      ],
+      "answer": "厚",
+      "reading": "こう",
+      "wordReading": "こうせい",
+      "explanation": "「厚生」では「厚」を使います。"
+    },
+    {
+      "id": "g6-doon-0053",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "営",
+      "word": "営業",
+      "prompt": "「□業」（えいぎょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "泳",
+        "英",
+        "営",
+        "栄",
+        "永"
+      ],
+      "answer": "営",
+      "reading": "えい",
+      "wordReading": "えいぎょう",
+      "explanation": "「営業」では「営」を使います。"
+    },
+    {
+      "id": "g6-doon-0054",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "営",
+      "word": "経営",
+      "prompt": "「経□」（けいえい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "泳",
+        "英",
+        "栄",
+        "営",
+        "永"
+      ],
+      "answer": "営",
+      "reading": "えい",
+      "wordReading": "けいえい",
+      "explanation": "「経営」では「営」を使います。"
+    },
+    {
+      "id": "g6-doon-0055",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "可",
+      "word": "可能",
+      "prompt": "「□能」（かのう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "下",
+        "火",
+        "花",
+        "何",
+        "可"
+      ],
+      "answer": "可",
+      "reading": "か",
+      "wordReading": "かのう",
+      "explanation": "「可能」では「可」を使います。"
+    },
+    {
+      "id": "g6-doon-0056",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "可",
+      "word": "許可",
+      "prompt": "「許□」（きょか）の□に入る漢字を選びなさい。",
+      "choices": [
+        "可",
+        "下",
+        "火",
+        "花",
+        "何"
+      ],
+      "answer": "可",
+      "reading": "か",
+      "wordReading": "きょか",
+      "explanation": "「許可」では「可」を使います。"
+    },
+    {
+      "id": "g6-doon-0057",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "喜",
+      "word": "悲喜",
+      "prompt": "「悲□」（ひき）の□に入る漢字を選びなさい。",
+      "choices": [
+        "気",
+        "喜",
+        "汽",
+        "記",
+        "帰"
+      ],
+      "answer": "喜",
+      "reading": "き",
+      "wordReading": "ひき",
+      "explanation": "「悲喜」では「喜」を使います。"
+    },
+    {
+      "id": "g6-doon-0058",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "句",
+      "word": "句集",
+      "prompt": "「□集」（くしゅう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "九",
+        "口",
+        "句",
+        "工",
+        "宮"
+      ],
+      "answer": "句",
+      "reading": "く",
+      "wordReading": "くしゅう",
+      "explanation": "「句集」では「句」を使います。"
+    },
+    {
+      "id": "g6-doon-0059",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "句",
+      "word": "字句",
+      "prompt": "「字□」（じく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "九",
+        "口",
+        "工",
+        "句",
+        "宮"
+      ],
+      "answer": "句",
+      "reading": "く",
+      "wordReading": "じく",
+      "explanation": "「字句」では「句」を使います。"
+    },
+    {
+      "id": "g6-doon-0060",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "句",
+      "word": "節句",
+      "prompt": "「節□」（せっく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "九",
+        "口",
+        "工",
+        "宮",
+        "句"
+      ],
+      "answer": "句",
+      "reading": "く",
+      "wordReading": "せっく",
+      "explanation": "「節句」では「句」を使います。"
+    },
+    {
+      "id": "g6-doon-0061",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "告",
+      "word": "告示",
+      "prompt": "「□示」（こくじ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "告",
+        "石",
+        "谷",
+        "国",
+        "黒"
+      ],
+      "answer": "告",
+      "reading": "こく",
+      "wordReading": "こくじ",
+      "explanation": "「告示」では「告」を使います。"
+    },
+    {
+      "id": "g6-doon-0062",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "告",
+      "word": "告白",
+      "prompt": "「□白」（こくはく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "石",
+        "告",
+        "谷",
+        "国"
+      ],
+      "answer": "告",
+      "reading": "こく",
+      "wordReading": "こくはく",
+      "explanation": "「告白」では「告」を使います。"
+    },
+    {
+      "id": "g6-doon-0063",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "告",
+      "word": "報告",
+      "prompt": "「報□」（ほうこく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "石",
+        "谷",
+        "告",
+        "国",
+        "黒"
+      ],
+      "answer": "告",
+      "reading": "こく",
+      "wordReading": "ほうこく",
+      "explanation": "「報告」では「告」を使います。"
+    },
+    {
+      "id": "g6-doon-0064",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "史",
+      "word": "史学",
+      "prompt": "「□学」（しがく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "子",
+        "四",
+        "糸",
+        "史",
+        "止"
+      ],
+      "answer": "史",
+      "reading": "し",
+      "wordReading": "しがく",
+      "explanation": "「史学」では「史」を使います。"
+    },
+    {
+      "id": "g6-doon-0065",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "史",
+      "word": "歴史",
+      "prompt": "「歴□」（れきし）の□に入る漢字を選びなさい。",
+      "choices": [
+        "子",
+        "四",
+        "糸",
+        "止",
+        "史"
+      ],
+      "answer": "史",
+      "reading": "し",
+      "wordReading": "れきし",
+      "explanation": "「歴史」では「史」を使います。"
+    },
+    {
+      "id": "g6-doon-0066",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "史",
+      "word": "国史",
+      "prompt": "「国□」（こくし）の□に入る漢字を選びなさい。",
+      "choices": [
+        "史",
+        "子",
+        "四",
+        "糸",
+        "止"
+      ],
+      "answer": "史",
+      "reading": "し",
+      "wordReading": "こくし",
+      "explanation": "「国史」では「史」を使います。"
+    },
+    {
+      "id": "g6-doon-0067",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "囲",
+      "word": "包囲",
+      "prompt": "「包□」（ほうい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "医",
+        "囲",
+        "委",
+        "意",
+        "以"
+      ],
+      "answer": "囲",
+      "reading": "い",
+      "wordReading": "ほうい",
+      "explanation": "「包囲」では「囲」を使います。"
+    },
+    {
+      "id": "g6-doon-0068",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "因",
+      "word": "因果",
+      "prompt": "「□果」（いんが）の□に入る漢字を選びなさい。",
+      "choices": [
+        "音",
+        "引",
+        "因",
+        "員",
+        "院"
+      ],
+      "answer": "因",
+      "reading": "いん",
+      "wordReading": "いんが",
+      "explanation": "「因果」では「因」を使います。"
+    },
+    {
+      "id": "g6-doon-0069",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "因",
+      "word": "要因",
+      "prompt": "「要□」（よういん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "音",
+        "引",
+        "員",
+        "因",
+        "院"
+      ],
+      "answer": "因",
+      "reading": "いん",
+      "wordReading": "よういん",
+      "explanation": "「要因」では「因」を使います。"
+    },
+    {
+      "id": "g6-doon-0070",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "団",
+      "word": "団結",
+      "prompt": "「□結」（だんけつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "男",
+        "団",
+        "談",
+        "断"
+      ],
+      "answer": "団",
+      "reading": "だん",
+      "wordReading": "だんけつ",
+      "explanation": "「団結」では「団」を使います。"
+    },
+    {
+      "id": "g6-doon-0071",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "団",
+      "word": "団地",
+      "prompt": "「□地」（だんち）の□に入る漢字を選びなさい。",
+      "choices": [
+        "男",
+        "談",
+        "団",
+        "断"
+      ],
+      "answer": "団",
+      "reading": "だん",
+      "wordReading": "だんち",
+      "explanation": "「団地」では「団」を使います。"
+    },
+    {
+      "id": "g6-doon-0072",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "団",
+      "word": "集団",
+      "prompt": "「集□」（しゅうだん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "男",
+        "談",
+        "断",
+        "団"
+      ],
+      "answer": "団",
+      "reading": "だん",
+      "wordReading": "しゅうだん",
+      "explanation": "「集団」では「団」を使います。"
+    },
+    {
+      "id": "g6-doon-0073",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "基",
+      "word": "基準",
+      "prompt": "「□準」（きじゅん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "気",
+        "汽",
+        "基",
+        "記",
+        "帰"
+      ],
+      "answer": "基",
+      "reading": "き",
+      "wordReading": "きじゅん",
+      "explanation": "「基準」では「基」を使います。"
+    },
+    {
+      "id": "g6-doon-0074",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "基",
+      "word": "基地",
+      "prompt": "「□地」（きち）の□に入る漢字を選びなさい。",
+      "choices": [
+        "気",
+        "汽",
+        "記",
+        "基",
+        "帰"
+      ],
+      "answer": "基",
+      "reading": "き",
+      "wordReading": "きち",
+      "explanation": "「基地」では「基」を使います。"
+    },
+    {
+      "id": "g6-doon-0075",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "境",
+      "word": "境地",
+      "prompt": "「□地」（きょうち）の□に入る漢字を選びなさい。",
+      "choices": [
+        "京",
+        "強",
+        "教",
+        "兄",
+        "境"
+      ],
+      "answer": "境",
+      "reading": "きょう",
+      "wordReading": "きょうち",
+      "explanation": "「境地」では「境」を使います。"
+    },
+    {
+      "id": "g6-doon-0076",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "境",
+      "word": "逆境",
+      "prompt": "「逆□」（ぎゃっきょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "境",
+        "京",
+        "強",
+        "教",
+        "兄"
+      ],
+      "answer": "境",
+      "reading": "きょう",
+      "wordReading": "ぎゃっきょう",
+      "explanation": "「逆境」では「境」を使います。"
+    },
+    {
+      "id": "g6-doon-0077",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "境",
+      "word": "境内",
+      "prompt": "「□内」（けいだい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "京",
+        "境",
+        "兄",
+        "形",
+        "計"
+      ],
+      "answer": "境",
+      "reading": "けい",
+      "wordReading": "けいだい",
+      "explanation": "「境内」では「境」を使います。"
+    },
+    {
+      "id": "g6-doon-0078",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "均",
+      "word": "均等",
+      "prompt": "「□等」（きんとう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "金",
+        "近",
+        "均",
+        "今",
+        "禁"
+      ],
+      "answer": "均",
+      "reading": "きん",
+      "wordReading": "きんとう",
+      "explanation": "「均等」では「均」を使います。"
+    },
+    {
+      "id": "g6-doon-0079",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "型",
+      "word": "原型",
+      "prompt": "「原□」（げんけい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "京",
+        "兄",
+        "形",
+        "型",
+        "計"
+      ],
+      "answer": "型",
+      "reading": "けい",
+      "wordReading": "げんけい",
+      "explanation": "「原型」では「型」を使います。"
+    },
+    {
+      "id": "g6-doon-0080",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "型",
+      "word": "典型",
+      "prompt": "「典□」（てんけい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "京",
+        "兄",
+        "形",
+        "計",
+        "型"
+      ],
+      "answer": "型",
+      "reading": "けい",
+      "wordReading": "てんけい",
+      "explanation": "「典型」では「型」を使います。"
+    },
+    {
+      "id": "g6-doon-0081",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "在",
+      "word": "在留",
+      "prompt": "「□留」（ざいりゅう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "在",
+        "材",
+        "財",
+        "罪"
+      ],
+      "answer": "在",
+      "reading": "ざい",
+      "wordReading": "ざいりゅう",
+      "explanation": "「在留」では「在」を使います。"
+    },
+    {
+      "id": "g6-doon-0082",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "増",
+      "word": "増減",
+      "prompt": "「□減」（ぞうげん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "雑",
+        "増",
+        "象",
+        "造",
+        "像"
+      ],
+      "answer": "増",
+      "reading": "ぞう",
+      "wordReading": "ぞうげん",
+      "explanation": "「増減」では「増」を使います。"
+    },
+    {
+      "id": "g6-doon-0083",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "増",
+      "word": "増加",
+      "prompt": "「□加」（ぞうか）の□に入る漢字を選びなさい。",
+      "choices": [
+        "雑",
+        "象",
+        "増",
+        "造",
+        "像"
+      ],
+      "answer": "増",
+      "reading": "ぞう",
+      "wordReading": "ぞうか",
+      "explanation": "「増加」では「増」を使います。"
+    },
+    {
+      "id": "g6-doon-0084",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "堂",
+      "word": "母堂",
+      "prompt": "「母□」（ぼどう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "同",
+        "道",
+        "動",
+        "堂",
+        "童"
+      ],
+      "answer": "堂",
+      "reading": "どう",
+      "wordReading": "ぼどう",
+      "explanation": "「母堂」では「堂」を使います。"
+    },
+    {
+      "id": "g6-doon-0085",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "報",
+      "word": "報告",
+      "prompt": "「□告」（ほうこく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "方",
+        "放",
+        "包",
+        "法",
+        "報"
+      ],
+      "answer": "報",
+      "reading": "ほう",
+      "wordReading": "ほうこく",
+      "explanation": "「報告」では「報」を使います。"
+    },
+    {
+      "id": "g6-doon-0086",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "報",
+      "word": "情報",
+      "prompt": "「情□」（じょうほう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "報",
+        "方",
+        "放",
+        "包",
+        "法"
+      ],
+      "answer": "報",
+      "reading": "ほう",
+      "wordReading": "じょうほう",
+      "explanation": "「情報」では「報」を使います。"
+    },
+    {
+      "id": "g6-doon-0087",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "士",
+      "word": "士官",
+      "prompt": "「□官」（しかん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "子",
+        "士",
+        "四",
+        "糸",
+        "止"
+      ],
+      "answer": "士",
+      "reading": "し",
+      "wordReading": "しかん",
+      "explanation": "「士官」では「士」を使います。"
+    },
+    {
+      "id": "g6-doon-0088",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "夢",
+      "word": "夢中",
+      "prompt": "「□中」（むちゅう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "無",
+        "武",
+        "務",
+        "夢"
+      ],
+      "answer": "夢",
+      "reading": "む",
+      "wordReading": "むちゅう",
+      "explanation": "「夢中」では「夢」を使います。"
+    },
+    {
+      "id": "g6-doon-0089",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "夢",
+      "word": "悪夢",
+      "prompt": "「悪□」（あくむ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "夢",
+        "無",
+        "武",
+        "務"
+      ],
+      "answer": "夢",
+      "reading": "む",
+      "wordReading": "あくむ",
+      "explanation": "「悪夢」では「夢」を使います。"
+    },
+    {
+      "id": "g6-doon-0090",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "妻",
+      "word": "夫妻",
+      "prompt": "「夫□」（ふさい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "才",
+        "細",
+        "西",
+        "切",
+        "妻"
+      ],
+      "answer": "妻",
+      "reading": "さい",
+      "wordReading": "ふさい",
+      "explanation": "「夫妻」では「妻」を使います。"
+    },
+    {
+      "id": "g6-doon-0091",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "妻",
+      "word": "良妻",
+      "prompt": "「良□」（りょうさい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "妻",
+        "才",
+        "細",
+        "西",
+        "切"
+      ],
+      "answer": "妻",
+      "reading": "さい",
+      "wordReading": "りょうさい",
+      "explanation": "「良妻」では「妻」を使います。"
+    },
+    {
+      "id": "g6-doon-0092",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "婦",
+      "word": "婦人",
+      "prompt": "「□人」（ふじん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "父",
+        "婦",
+        "風",
+        "歩",
+        "負"
+      ],
+      "answer": "婦",
+      "reading": "ふ",
+      "wordReading": "ふじん",
+      "explanation": "「婦人」では「婦」を使います。"
+    },
+    {
+      "id": "g6-doon-0093",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "婦",
+      "word": "主婦",
+      "prompt": "「主□」（しゅふ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "父",
+        "風",
+        "婦",
+        "歩",
+        "負"
+      ],
+      "answer": "婦",
+      "reading": "ふ",
+      "wordReading": "しゅふ",
+      "explanation": "「主婦」では「婦」を使います。"
+    },
+    {
+      "id": "g6-doon-0094",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "寄",
+      "word": "寄宿",
+      "prompt": "「□宿」（きしゅく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "気",
+        "汽",
+        "記",
+        "寄",
+        "帰"
+      ],
+      "answer": "寄",
+      "reading": "き",
+      "wordReading": "きしゅく",
+      "explanation": "「寄宿」では「寄」を使います。"
+    },
+    {
+      "id": "g6-doon-0095",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "寄",
+      "word": "寄港",
+      "prompt": "「□港」（きこう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "気",
+        "汽",
+        "記",
+        "帰",
+        "寄"
+      ],
+      "answer": "寄",
+      "reading": "き",
+      "wordReading": "きこう",
+      "explanation": "「寄港」では「寄」を使います。"
+    },
+    {
+      "id": "g6-doon-0096",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "容",
+      "word": "容易",
+      "prompt": "「□易」（ようい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "容",
+        "用",
+        "曜",
+        "羊",
+        "洋"
+      ],
+      "answer": "容",
+      "reading": "よう",
+      "wordReading": "ようい",
+      "explanation": "「容易」では「容」を使います。"
+    },
+    {
+      "id": "g6-doon-0097",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "容",
+      "word": "容器",
+      "prompt": "「□器」（ようき）の□に入る漢字を選びなさい。",
+      "choices": [
+        "用",
+        "容",
+        "曜",
+        "羊",
+        "洋"
+      ],
+      "answer": "容",
+      "reading": "よう",
+      "wordReading": "ようき",
+      "explanation": "「容器」では「容」を使います。"
+    },
+    {
+      "id": "g6-doon-0098",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "容",
+      "word": "形容",
+      "prompt": "「形□」（けいよう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "用",
+        "曜",
+        "容",
+        "羊",
+        "洋"
+      ],
+      "answer": "容",
+      "reading": "よう",
+      "wordReading": "けいよう",
+      "explanation": "「形容」では「容」を使います。"
+    },
+    {
+      "id": "g6-doon-0099",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "導",
+      "word": "導入",
+      "prompt": "「□入」（どうにゅう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "同",
+        "道",
+        "動",
+        "導",
+        "童"
+      ],
+      "answer": "導",
+      "reading": "どう",
+      "wordReading": "どうにゅう",
+      "explanation": "「導入」では「導」を使います。"
+    },
+    {
+      "id": "g6-doon-0100",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "導",
+      "word": "指導",
+      "prompt": "「指□」（しどう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "同",
+        "道",
+        "動",
+        "童",
+        "導"
+      ],
+      "answer": "導",
+      "reading": "どう",
+      "wordReading": "しどう",
+      "explanation": "「指導」では「導」を使います。"
+    },
+    {
+      "id": "g6-doon-0101",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "導",
+      "word": "半導体",
+      "prompt": "「半□体」（はんどうたい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "導",
+        "同",
+        "道",
+        "動",
+        "童"
+      ],
+      "answer": "導",
+      "reading": "どう",
+      "wordReading": "はんどうたい",
+      "explanation": "「半導体」では「導」を使います。"
+    },
+    {
+      "id": "g6-doon-0102",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "居",
+      "word": "居住",
+      "prompt": "「□住」（きょじゅう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "去",
+        "居",
+        "挙",
+        "許"
+      ],
+      "answer": "居",
+      "reading": "きょ",
+      "wordReading": "きょじゅう",
+      "explanation": "「居住」では「居」を使います。"
+    },
+    {
+      "id": "g6-doon-0103",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "居",
+      "word": "居室",
+      "prompt": "「□室」（きょしつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "去",
+        "挙",
+        "居",
+        "許"
+      ],
+      "answer": "居",
+      "reading": "きょ",
+      "wordReading": "きょしつ",
+      "explanation": "「居室」では「居」を使います。"
+    },
+    {
+      "id": "g6-doon-0104",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "属",
+      "word": "属性",
+      "prompt": "「□性」（ぞくせい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "族",
+        "属",
+        "続"
+      ],
+      "answer": "属",
+      "reading": "ぞく",
+      "wordReading": "ぞくせい",
+      "explanation": "「属性」では「属」を使います。"
+    },
+    {
+      "id": "g6-doon-0105",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "属",
+      "word": "金属",
+      "prompt": "「金□」（きんぞく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "族",
+        "続",
+        "属"
+      ],
+      "answer": "属",
+      "reading": "ぞく",
+      "wordReading": "きんぞく",
+      "explanation": "「金属」では「属」を使います。"
+    },
+    {
+      "id": "g6-doon-0106",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "師",
+      "word": "教師",
+      "prompt": "「教□」（きょうし）の□に入る漢字を選びなさい。",
+      "choices": [
+        "師",
+        "子",
+        "四",
+        "糸",
+        "止"
+      ],
+      "answer": "師",
+      "reading": "し",
+      "wordReading": "きょうし",
+      "explanation": "「教師」では「師」を使います。"
+    },
+    {
+      "id": "g6-doon-0107",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "常",
+      "word": "常備",
+      "prompt": "「□備」（じょうび）の□に入る漢字を選びなさい。",
+      "choices": [
+        "上",
+        "常",
+        "場",
+        "乗",
+        "定"
+      ],
+      "answer": "常",
+      "reading": "じょう",
+      "wordReading": "じょうび",
+      "explanation": "「常備」では「常」を使います。"
+    },
+    {
+      "id": "g6-doon-0108",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "常",
+      "word": "日常",
+      "prompt": "「日□」（にちじょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "上",
+        "場",
+        "常",
+        "乗",
+        "定"
+      ],
+      "answer": "常",
+      "reading": "じょう",
+      "wordReading": "にちじょう",
+      "explanation": "「日常」では「常」を使います。"
+    },
+    {
+      "id": "g6-doon-0109",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "常",
+      "word": "非常",
+      "prompt": "「非□」（ひじょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "上",
+        "場",
+        "乗",
+        "常",
+        "定"
+      ],
+      "answer": "常",
+      "reading": "じょう",
+      "wordReading": "ひじょう",
+      "explanation": "「非常」では「常」を使います。"
+    },
+    {
+      "id": "g6-doon-0110",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "布",
+      "word": "綿布",
+      "prompt": "「綿□」（めんぷ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "父",
+        "風",
+        "歩",
+        "負",
+        "布"
+      ],
+      "answer": "布",
+      "reading": "ふ",
+      "wordReading": "めんぷ",
+      "explanation": "「綿布」では「布」を使います。"
+    },
+    {
+      "id": "g6-doon-0111",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "布",
+      "word": "分布",
+      "prompt": "「分□」（ぶんぷ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "布",
+        "父",
+        "風",
+        "歩",
+        "負"
+      ],
+      "answer": "布",
+      "reading": "ふ",
+      "wordReading": "ぶんぷ",
+      "explanation": "「分布」では「布」を使います。"
+    },
+    {
+      "id": "g6-doon-0112",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "幹",
+      "word": "幹線",
+      "prompt": "「□線」（かんせん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "間",
+        "幹",
+        "寒",
+        "感",
+        "漢"
+      ],
+      "answer": "幹",
+      "reading": "かん",
+      "wordReading": "かんせん",
+      "explanation": "「幹線」では「幹」を使います。"
+    },
+    {
+      "id": "g6-doon-0113",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "幹",
+      "word": "幹事",
+      "prompt": "「□事」（かんじ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "間",
+        "寒",
+        "幹",
+        "感",
+        "漢"
+      ],
+      "answer": "幹",
+      "reading": "かん",
+      "wordReading": "かんじ",
+      "explanation": "「幹事」では「幹」を使います。"
+    },
+    {
+      "id": "g6-doon-0114",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "幹",
+      "word": "根幹",
+      "prompt": "「根□」（こんかん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "間",
+        "寒",
+        "感",
+        "幹",
+        "漢"
+      ],
+      "answer": "幹",
+      "reading": "かん",
+      "wordReading": "こんかん",
+      "explanation": "「根幹」では「幹」を使います。"
+    },
+    {
+      "id": "g6-doon-0115",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "序",
+      "word": "順序",
+      "prompt": "「順□」（じゅんじょ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "序",
+        "女",
+        "助"
+      ],
+      "answer": "序",
+      "reading": "じょ",
+      "wordReading": "じゅんじょ",
+      "explanation": "「順序」では「序」を使います。"
+    },
+    {
+      "id": "g6-doon-0116",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "張",
+      "word": "張力",
+      "prompt": "「□力」（ちょうりょく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "張",
+        "町",
+        "長",
+        "鳥",
+        "朝"
+      ],
+      "answer": "張",
+      "reading": "ちょう",
+      "wordReading": "ちょうりょく",
+      "explanation": "「張力」では「張」を使います。"
+    },
+    {
+      "id": "g6-doon-0117",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "張",
+      "word": "主張",
+      "prompt": "「主□」（しゅちょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "町",
+        "張",
+        "長",
+        "鳥",
+        "朝"
+      ],
+      "answer": "張",
+      "reading": "ちょう",
+      "wordReading": "しゅちょう",
+      "explanation": "「主張」では「張」を使います。"
+    },
+    {
+      "id": "g6-doon-0118",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "往",
+      "word": "往復",
+      "prompt": "「□復」（おうふく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "王",
+        "黄",
+        "往",
+        "央",
+        "横"
+      ],
+      "answer": "往",
+      "reading": "おう",
+      "wordReading": "おうふく",
+      "explanation": "「往復」では「往」を使います。"
+    },
+    {
+      "id": "g6-doon-0119",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "往",
+      "word": "往来",
+      "prompt": "「□来」（おうらい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "王",
+        "黄",
+        "央",
+        "往",
+        "横"
+      ],
+      "answer": "往",
+      "reading": "おう",
+      "wordReading": "おうらい",
+      "explanation": "「往来」では「往」を使います。"
+    },
+    {
+      "id": "g6-doon-0120",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "得",
+      "word": "得意",
+      "prompt": "「□意」（とくい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "読",
+        "特",
+        "徳",
+        "得"
+      ],
+      "answer": "得",
+      "reading": "とく",
+      "wordReading": "とくい",
+      "explanation": "「得意」では「得」を使います。"
+    },
+    {
+      "id": "g6-doon-0121",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "得",
+      "word": "会得",
+      "prompt": "「会□」（えとく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "得",
+        "読",
+        "特",
+        "徳"
+      ],
+      "answer": "得",
+      "reading": "とく",
+      "wordReading": "えとく",
+      "explanation": "「会得」では「得」を使います。"
+    },
+    {
+      "id": "g6-doon-0122",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "得",
+      "word": "損得",
+      "prompt": "「損□」（そんとく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "読",
+        "得",
+        "特",
+        "徳"
+      ],
+      "answer": "得",
+      "reading": "とく",
+      "wordReading": "そんとく",
+      "explanation": "「損得」では「得」を使います。"
+    },
+    {
+      "id": "g6-doon-0123",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "復",
+      "word": "往復",
+      "prompt": "「往□」（おうふく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "服",
+        "福",
+        "復",
+        "副",
+        "複"
+      ],
+      "answer": "復",
+      "reading": "ふく",
+      "wordReading": "おうふく",
+      "explanation": "「往復」では「復」を使います。"
+    },
+    {
+      "id": "g6-doon-0124",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "復",
+      "word": "報復",
+      "prompt": "「報□」（ほうふく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "服",
+        "福",
+        "副",
+        "復",
+        "複"
+      ],
+      "answer": "復",
+      "reading": "ふく",
+      "wordReading": "ほうふく",
+      "explanation": "「報復」では「復」を使います。"
+    },
+    {
+      "id": "g6-doon-0125",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "応",
+      "word": "応答",
+      "prompt": "「□答」（おうとう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "王",
+        "黄",
+        "央",
+        "横",
+        "応"
+      ],
+      "answer": "応",
+      "reading": "おう",
+      "wordReading": "おうとう",
+      "explanation": "「応答」では「応」を使います。"
+    },
+    {
+      "id": "g6-doon-0126",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "応",
+      "word": "応用",
+      "prompt": "「□用」（おうよう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "応",
+        "王",
+        "黄",
+        "央",
+        "横"
+      ],
+      "answer": "応",
+      "reading": "おう",
+      "wordReading": "おうよう",
+      "explanation": "「応用」では「応」を使います。"
+    },
+    {
+      "id": "g6-doon-0127",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "快",
+      "word": "快活",
+      "prompt": "「□活」（かいかつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "回",
+        "快",
+        "会",
+        "海",
+        "絵"
+      ],
+      "answer": "快",
+      "reading": "かい",
+      "wordReading": "かいかつ",
+      "explanation": "「快活」では「快」を使います。"
+    },
+    {
+      "id": "g6-doon-0128",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "快",
+      "word": "快晴",
+      "prompt": "「□晴」（かいせい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "回",
+        "会",
+        "快",
+        "海",
+        "絵"
+      ],
+      "answer": "快",
+      "reading": "かい",
+      "wordReading": "かいせい",
+      "explanation": "「快晴」では「快」を使います。"
+    },
+    {
+      "id": "g6-doon-0129",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "快",
+      "word": "明快",
+      "prompt": "「明□」（めいかい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "回",
+        "会",
+        "海",
+        "快",
+        "絵"
+      ],
+      "answer": "快",
+      "reading": "かい",
+      "wordReading": "めいかい",
+      "explanation": "「明快」では「快」を使います。"
+    },
+    {
+      "id": "g6-doon-0130",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "慣",
+      "word": "慣例",
+      "prompt": "「□例」（かんれい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "間",
+        "寒",
+        "感",
+        "漢",
+        "慣"
+      ],
+      "answer": "慣",
+      "reading": "かん",
+      "wordReading": "かんれい",
+      "explanation": "「慣例」では「慣」を使います。"
+    },
+    {
+      "id": "g6-doon-0131",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "慣",
+      "word": "慣性",
+      "prompt": "「□性」（かんせい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "慣",
+        "間",
+        "寒",
+        "感",
+        "漢"
+      ],
+      "answer": "慣",
+      "reading": "かん",
+      "wordReading": "かんせい",
+      "explanation": "「慣性」では「慣」を使います。"
+    },
+    {
+      "id": "g6-doon-0132",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "慣",
+      "word": "習慣",
+      "prompt": "「習□」（しゅうかん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "間",
+        "慣",
+        "寒",
+        "感",
+        "漢"
+      ],
+      "answer": "慣",
+      "reading": "かん",
+      "wordReading": "しゅうかん",
+      "explanation": "「習慣」では「慣」を使います。"
+    },
+    {
+      "id": "g6-doon-0133",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "志",
+      "word": "志望",
+      "prompt": "「□望」（しぼう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "子",
+        "四",
+        "志",
+        "糸",
+        "止"
+      ],
+      "answer": "志",
+      "reading": "し",
+      "wordReading": "しぼう",
+      "explanation": "「志望」では「志」を使います。"
+    },
+    {
+      "id": "g6-doon-0134",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "志",
+      "word": "有志",
+      "prompt": "「有□」（ゆうし）の□に入る漢字を選びなさい。",
+      "choices": [
+        "子",
+        "四",
+        "糸",
+        "志",
+        "止"
+      ],
+      "answer": "志",
+      "reading": "し",
+      "wordReading": "ゆうし",
+      "explanation": "「有志」では「志」を使います。"
+    },
+    {
+      "id": "g6-doon-0135",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "情",
+      "word": "情報",
+      "prompt": "「□報」（じょうほう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "上",
+        "場",
+        "乗",
+        "定",
+        "情"
+      ],
+      "answer": "情",
+      "reading": "じょう",
+      "wordReading": "じょうほう",
+      "explanation": "「情報」では「情」を使います。"
+    },
+    {
+      "id": "g6-doon-0136",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "情",
+      "word": "情熱",
+      "prompt": "「□熱」（じょうねつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "情",
+        "上",
+        "場",
+        "乗",
+        "定"
+      ],
+      "answer": "情",
+      "reading": "じょう",
+      "wordReading": "じょうねつ",
+      "explanation": "「情熱」では「情」を使います。"
+    },
+    {
+      "id": "g6-doon-0137",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "情",
+      "word": "人情",
+      "prompt": "「人□」（にんじょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "上",
+        "情",
+        "場",
+        "乗",
+        "定"
+      ],
+      "answer": "情",
+      "reading": "じょう",
+      "wordReading": "にんじょう",
+      "explanation": "「人情」では「情」を使います。"
+    },
+    {
+      "id": "g6-doon-0138",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "性",
+      "word": "性質",
+      "prompt": "「□質」（せいしつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "正",
+        "生",
+        "性",
+        "青",
+        "西"
+      ],
+      "answer": "性",
+      "reading": "せい",
+      "wordReading": "せいしつ",
+      "explanation": "「性質」では「性」を使います。"
+    },
+    {
+      "id": "g6-doon-0139",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "性",
+      "word": "理性",
+      "prompt": "「理□」（りせい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "正",
+        "生",
+        "青",
+        "性",
+        "西"
+      ],
+      "answer": "性",
+      "reading": "せい",
+      "wordReading": "りせい",
+      "explanation": "「理性」では「性」を使います。"
+    },
+    {
+      "id": "g6-doon-0140",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "性",
+      "word": "男性",
+      "prompt": "「男□」（だんせい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "正",
+        "生",
+        "青",
+        "西",
+        "性"
+      ],
+      "answer": "性",
+      "reading": "せい",
+      "wordReading": "だんせい",
+      "explanation": "「男性」では「性」を使います。"
+    },
+    {
+      "id": "g6-doon-0141",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "性",
+      "word": "性分",
+      "prompt": "「□分」（しょうぶん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "性",
+        "小",
+        "上",
+        "正",
+        "生"
+      ],
+      "answer": "性",
+      "reading": "しょう",
+      "wordReading": "しょうぶん",
+      "explanation": "「性分」では「性」を使います。"
+    },
+    {
+      "id": "g6-doon-0142",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "性",
+      "word": "根性",
+      "prompt": "「根□」（こんじょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "小",
+        "性",
+        "上",
+        "正",
+        "生"
+      ],
+      "answer": "性",
+      "reading": "しょう",
+      "wordReading": "こんじょう",
+      "explanation": "「根性」では「性」を使います。"
+    },
+    {
+      "id": "g6-doon-0143",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "態",
+      "word": "態勢",
+      "prompt": "「□勢」（たいせい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "大",
+        "太",
+        "態",
+        "体",
+        "台"
+      ],
+      "answer": "態",
+      "reading": "たい",
+      "wordReading": "たいせい",
+      "explanation": "「態勢」では「態」を使います。"
+    },
+    {
+      "id": "g6-doon-0144",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "態",
+      "word": "形態",
+      "prompt": "「形□」（けいたい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "大",
+        "太",
+        "体",
+        "態",
+        "台"
+      ],
+      "answer": "態",
+      "reading": "たい",
+      "wordReading": "けいたい",
+      "explanation": "「形態」では「態」を使います。"
+    },
+    {
+      "id": "g6-doon-0145",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "技",
+      "word": "技術",
+      "prompt": "「□術」（ぎじゅつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "技",
+        "議",
+        "義"
+      ],
+      "answer": "技",
+      "reading": "ぎ",
+      "wordReading": "ぎじゅつ",
+      "explanation": "「技術」では「技」を使います。"
+    },
+    {
+      "id": "g6-doon-0146",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "技",
+      "word": "技師",
+      "prompt": "「□師」（ぎし）の□に入る漢字を選びなさい。",
+      "choices": [
+        "議",
+        "技",
+        "義"
+      ],
+      "answer": "技",
+      "reading": "ぎ",
+      "wordReading": "ぎし",
+      "explanation": "「技師」では「技」を使います。"
+    },
+    {
+      "id": "g6-doon-0147",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "技",
+      "word": "特技",
+      "prompt": "「特□」（とくぎ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "議",
+        "義",
+        "技"
+      ],
+      "answer": "技",
+      "reading": "ぎ",
+      "wordReading": "とくぎ",
+      "explanation": "「特技」では「技」を使います。"
+    },
+    {
+      "id": "g6-doon-0148",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "採",
+      "word": "採集",
+      "prompt": "「□集」（さいしゅう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "才",
+        "細",
+        "採",
+        "西",
+        "切"
+      ],
+      "answer": "採",
+      "reading": "さい",
+      "wordReading": "さいしゅう",
+      "explanation": "「採集」では「採」を使います。"
+    },
+    {
+      "id": "g6-doon-0149",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "採",
+      "word": "採用",
+      "prompt": "「□用」（さいよう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "才",
+        "細",
+        "西",
+        "採",
+        "切"
+      ],
+      "answer": "採",
+      "reading": "さい",
+      "wordReading": "さいよう",
+      "explanation": "「採用」では「採」を使います。"
+    },
+    {
+      "id": "g6-doon-0150",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "採",
+      "word": "採光",
+      "prompt": "「□光」（さいこう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "才",
+        "細",
+        "西",
+        "切",
+        "採"
+      ],
+      "answer": "採",
+      "reading": "さい",
+      "wordReading": "さいこう",
+      "explanation": "「採光」では「採」を使います。"
+    },
+    {
+      "id": "g6-doon-0151",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "接",
+      "word": "接待",
+      "prompt": "「□待」（せったい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "接",
+        "切",
+        "雪",
+        "折",
+        "節"
+      ],
+      "answer": "接",
+      "reading": "せつ",
+      "wordReading": "せったい",
+      "explanation": "「接待」では「接」を使います。"
+    },
+    {
+      "id": "g6-doon-0152",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "接",
+      "word": "直接",
+      "prompt": "「直□」（ちょくせつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "切",
+        "接",
+        "雪",
+        "折",
+        "節"
+      ],
+      "answer": "接",
+      "reading": "せつ",
+      "wordReading": "ちょくせつ",
+      "explanation": "「直接」では「接」を使います。"
+    },
+    {
+      "id": "g6-doon-0153",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "損",
+      "word": "損失",
+      "prompt": "「□失」（そんしつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "村",
+        "孫",
+        "損"
+      ],
+      "answer": "損",
+      "reading": "そん",
+      "wordReading": "そんしつ",
+      "explanation": "「損失」では「損」を使います。"
+    },
+    {
+      "id": "g6-doon-0154",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "損",
+      "word": "欠損",
+      "prompt": "「欠□」（けっそん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "損",
+        "村",
+        "孫"
+      ],
+      "answer": "損",
+      "reading": "そん",
+      "wordReading": "けっそん",
+      "explanation": "「欠損」では「損」を使います。"
+    },
+    {
+      "id": "g6-doon-0155",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "損",
+      "word": "破損",
+      "prompt": "「破□」（はそん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "村",
+        "損",
+        "孫"
+      ],
+      "answer": "損",
+      "reading": "そん",
+      "wordReading": "はそん",
+      "explanation": "「破損」では「損」を使います。"
+    },
+    {
+      "id": "g6-doon-0156",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "提",
+      "word": "提案",
+      "prompt": "「□案」（ていあん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "提",
+        "体",
+        "弟",
+        "丁",
+        "定"
+      ],
+      "answer": "提",
+      "reading": "てい",
+      "wordReading": "ていあん",
+      "explanation": "「提案」では「提」を使います。"
+    },
+    {
+      "id": "g6-doon-0157",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "提",
+      "word": "前提",
+      "prompt": "「前□」（ぜんてい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "体",
+        "提",
+        "弟",
+        "丁",
+        "定"
+      ],
+      "answer": "提",
+      "reading": "てい",
+      "wordReading": "ぜんてい",
+      "explanation": "「前提」では「提」を使います。"
+    },
+    {
+      "id": "g6-doon-0158",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "支",
+      "word": "支持",
+      "prompt": "「□持」（しじ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "子",
+        "四",
+        "支",
+        "糸",
+        "止"
+      ],
+      "answer": "支",
+      "reading": "し",
+      "wordReading": "しじ",
+      "explanation": "「支持」では「支」を使います。"
+    },
+    {
+      "id": "g6-doon-0159",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "支",
+      "word": "支店",
+      "prompt": "「□店」（してん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "子",
+        "四",
+        "糸",
+        "支",
+        "止"
+      ],
+      "answer": "支",
+      "reading": "し",
+      "wordReading": "してん",
+      "explanation": "「支店」では「支」を使います。"
+    },
+    {
+      "id": "g6-doon-0160",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "救",
+      "word": "救助",
+      "prompt": "「□助」（きゅうじょ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "九",
+        "休",
+        "弓",
+        "究",
+        "救"
+      ],
+      "answer": "救",
+      "reading": "きゅう",
+      "wordReading": "きゅうじょ",
+      "explanation": "「救助」では「救」を使います。"
+    },
+    {
+      "id": "g6-doon-0161",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "救",
+      "word": "救急",
+      "prompt": "「□急」（きゅうきゅう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "救",
+        "九",
+        "休",
+        "弓",
+        "究"
+      ],
+      "answer": "救",
+      "reading": "きゅう",
+      "wordReading": "きゅうきゅう",
+      "explanation": "「救急」では「救」を使います。"
+    },
+    {
+      "id": "g6-doon-0162",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "故",
+      "word": "故意",
+      "prompt": "「□意」（こい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "戸",
+        "故",
+        "古",
+        "去",
+        "庫"
+      ],
+      "answer": "故",
+      "reading": "こ",
+      "wordReading": "こい",
+      "explanation": "「故意」では「故」を使います。"
+    },
+    {
+      "id": "g6-doon-0163",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "政",
+      "word": "政治",
+      "prompt": "「□治」（せいじ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "正",
+        "生",
+        "政",
+        "青",
+        "西"
+      ],
+      "answer": "政",
+      "reading": "せい",
+      "wordReading": "せいじ",
+      "explanation": "「政治」では「政」を使います。"
+    },
+    {
+      "id": "g6-doon-0164",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "政",
+      "word": "行政",
+      "prompt": "「行□」（ぎょうせい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "正",
+        "生",
+        "青",
+        "政",
+        "西"
+      ],
+      "answer": "政",
+      "reading": "せい",
+      "wordReading": "ぎょうせい",
+      "explanation": "「行政」では「政」を使います。"
+    },
+    {
+      "id": "g6-doon-0165",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "政",
+      "word": "家政",
+      "prompt": "「家□」（かせい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "正",
+        "生",
+        "青",
+        "西",
+        "政"
+      ],
+      "answer": "政",
+      "reading": "せい",
+      "wordReading": "かせい",
+      "explanation": "「家政」では「政」を使います。"
+    },
+    {
+      "id": "g6-doon-0166",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "断",
+      "word": "断絶",
+      "prompt": "「□絶」（だんぜつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "男",
+        "断",
+        "談",
+        "団"
+      ],
+      "answer": "断",
+      "reading": "だん",
+      "wordReading": "だんぜつ",
+      "explanation": "「断絶」では「断」を使います。"
+    },
+    {
+      "id": "g6-doon-0167",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "断",
+      "word": "断定",
+      "prompt": "「□定」（だんてい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "男",
+        "談",
+        "断",
+        "団"
+      ],
+      "answer": "断",
+      "reading": "だん",
+      "wordReading": "だんてい",
+      "explanation": "「断定」では「断」を使います。"
+    },
+    {
+      "id": "g6-doon-0168",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "断",
+      "word": "判断",
+      "prompt": "「判□」（はんだん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "男",
+        "談",
+        "団",
+        "断"
+      ],
+      "answer": "断",
+      "reading": "だん",
+      "wordReading": "はんだん",
+      "explanation": "「判断」では「断」を使います。"
+    },
+    {
+      "id": "g6-doon-0169",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "易",
+      "word": "易者",
+      "prompt": "「□者」（えきしゃ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "駅",
+        "役",
+        "益",
+        "易",
+        "液"
+      ],
+      "answer": "易",
+      "reading": "えき",
+      "wordReading": "えきしゃ",
+      "explanation": "「易者」では「易」を使います。"
+    },
+    {
+      "id": "g6-doon-0170",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "易",
+      "word": "貿易",
+      "prompt": "「貿□」（ぼうえき）の□に入る漢字を選びなさい。",
+      "choices": [
+        "駅",
+        "役",
+        "益",
+        "液",
+        "易"
+      ],
+      "answer": "易",
+      "reading": "えき",
+      "wordReading": "ぼうえき",
+      "explanation": "「貿易」では「易」を使います。"
+    },
+    {
+      "id": "g6-doon-0171",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "易",
+      "word": "不易",
+      "prompt": "「不□」（ふえき）の□に入る漢字を選びなさい。",
+      "choices": [
+        "易",
+        "駅",
+        "役",
+        "益",
+        "液"
+      ],
+      "answer": "易",
+      "reading": "えき",
+      "wordReading": "ふえき",
+      "explanation": "「不易」では「易」を使います。"
+    },
+    {
+      "id": "g6-doon-0172",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "易",
+      "word": "容易",
+      "prompt": "「容□」（ようい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "医",
+        "易",
+        "委",
+        "意",
+        "以"
+      ],
+      "answer": "易",
+      "reading": "い",
+      "wordReading": "ようい",
+      "explanation": "「容易」では「易」を使います。"
+    },
+    {
+      "id": "g6-doon-0173",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "易",
+      "word": "安易",
+      "prompt": "「安□」（あんい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "医",
+        "委",
+        "易",
+        "意",
+        "以"
+      ],
+      "answer": "易",
+      "reading": "い",
+      "wordReading": "あんい",
+      "explanation": "「安易」では「易」を使います。"
+    },
+    {
+      "id": "g6-doon-0174",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "旧",
+      "word": "旧道",
+      "prompt": "「□道」（きゅうどう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "九",
+        "休",
+        "究",
+        "旧",
+        "急"
+      ],
+      "answer": "旧",
+      "reading": "きゅう",
+      "wordReading": "きゅうどう",
+      "explanation": "「旧道」では「旧」を使います。"
+    },
+    {
+      "id": "g6-doon-0175",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "旧",
+      "word": "新旧",
+      "prompt": "「新□」（しんきゅう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "九",
+        "休",
+        "弓",
+        "究",
+        "旧"
+      ],
+      "answer": "旧",
+      "reading": "きゅう",
+      "wordReading": "しんきゅう",
+      "explanation": "「新旧」では「旧」を使います。"
+    },
+    {
+      "id": "g6-doon-0176",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "旧",
+      "word": "復旧",
+      "prompt": "「復□」（ふっきゅう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "旧",
+        "九",
+        "休",
+        "弓",
+        "究"
+      ],
+      "answer": "旧",
+      "reading": "きゅう",
+      "wordReading": "ふっきゅう",
+      "explanation": "「復旧」では「旧」を使います。"
+    },
+    {
+      "id": "g6-doon-0177",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "暴",
+      "word": "暴言",
+      "prompt": "「□言」（ぼうげん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "暴",
+        "望",
+        "防",
+        "貿"
+      ],
+      "answer": "暴",
+      "reading": "ぼう",
+      "wordReading": "ぼうげん",
+      "explanation": "「暴言」では「暴」を使います。"
+    },
+    {
+      "id": "g6-doon-0178",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "暴",
+      "word": "横暴",
+      "prompt": "「横□」（おうぼう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "望",
+        "暴",
+        "防",
+        "貿"
+      ],
+      "answer": "暴",
+      "reading": "ぼう",
+      "wordReading": "おうぼう",
+      "explanation": "「横暴」では「暴」を使います。"
+    },
+    {
+      "id": "g6-doon-0179",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "格",
+      "word": "規格",
+      "prompt": "「規□」（きかく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "画",
+        "角",
+        "客",
+        "格",
+        "各"
+      ],
+      "answer": "格",
+      "reading": "かく",
+      "wordReading": "きかく",
+      "explanation": "「規格」では「格」を使います。"
+    },
+    {
+      "id": "g6-doon-0180",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "格",
+      "word": "性格",
+      "prompt": "「性□」（せいかく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "画",
+        "角",
+        "客",
+        "各",
+        "格"
+      ],
+      "answer": "格",
+      "reading": "かく",
+      "wordReading": "せいかく",
+      "explanation": "「性格」では「格」を使います。"
+    },
+    {
+      "id": "g6-doon-0181",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "格",
+      "word": "格子",
+      "prompt": "「□子」（こうし）の□に入る漢字を選びなさい。",
+      "choices": [
+        "格",
+        "口",
+        "校",
+        "後",
+        "工"
+      ],
+      "answer": "格",
+      "reading": "こう",
+      "wordReading": "こうし",
+      "explanation": "「格子」では「格」を使います。"
+    },
+    {
+      "id": "g6-doon-0182",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "検",
+      "word": "検査",
+      "prompt": "「□査」（けんさ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "犬",
+        "検",
+        "見",
+        "間",
+        "研"
+      ],
+      "answer": "検",
+      "reading": "けん",
+      "wordReading": "けんさ",
+      "explanation": "「検査」では「検」を使います。"
+    },
+    {
+      "id": "g6-doon-0183",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "検",
+      "word": "点検",
+      "prompt": "「点□」（てんけん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "犬",
+        "見",
+        "検",
+        "間",
+        "研"
+      ],
+      "answer": "検",
+      "reading": "けん",
+      "wordReading": "てんけん",
+      "explanation": "「点検」では「検」を使います。"
+    },
+    {
+      "id": "g6-doon-0184",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "構",
+      "word": "構造",
+      "prompt": "「□造」（こうぞう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "口",
+        "校",
+        "後",
+        "構",
+        "工"
+      ],
+      "answer": "構",
+      "reading": "こう",
+      "wordReading": "こうぞう",
+      "explanation": "「構造」では「構」を使います。"
+    },
+    {
+      "id": "g6-doon-0185",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "構",
+      "word": "構内",
+      "prompt": "「□内」（こうない）の□に入る漢字を選びなさい。",
+      "choices": [
+        "口",
+        "校",
+        "後",
+        "工",
+        "構"
+      ],
+      "answer": "構",
+      "reading": "こう",
+      "wordReading": "こうない",
+      "explanation": "「構内」では「構」を使います。"
+    },
+    {
+      "id": "g6-doon-0186",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "構",
+      "word": "結構",
+      "prompt": "「結□」（けっこう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "構",
+        "口",
+        "校",
+        "後",
+        "工"
+      ],
+      "answer": "構",
+      "reading": "こう",
+      "wordReading": "けっこう",
+      "explanation": "「結構」では「構」を使います。"
+    },
+    {
+      "id": "g6-doon-0187",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "査",
+      "word": "査察",
+      "prompt": "「□察」（ささつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "左",
+        "査",
+        "作",
+        "茶",
+        "佐"
+      ],
+      "answer": "査",
+      "reading": "さ",
+      "wordReading": "ささつ",
+      "explanation": "「査察」では「査」を使います。"
+    },
+    {
+      "id": "g6-doon-0188",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "査",
+      "word": "調査",
+      "prompt": "「調□」（ちょうさ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "左",
+        "作",
+        "査",
+        "茶",
+        "佐"
+      ],
+      "answer": "査",
+      "reading": "さ",
+      "wordReading": "ちょうさ",
+      "explanation": "「調査」では「査」を使います。"
+    },
+    {
+      "id": "g6-doon-0189",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "桜",
+      "word": "観桜",
+      "prompt": "「観□」（かんおう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "王",
+        "黄",
+        "央",
+        "桜",
+        "横"
+      ],
+      "answer": "桜",
+      "reading": "おう",
+      "wordReading": "かんおう",
+      "explanation": "「観桜」では「桜」を使います。"
+    },
+    {
+      "id": "g6-doon-0190",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "条",
+      "word": "条理",
+      "prompt": "「□理」（じょうり）の□に入る漢字を選びなさい。",
+      "choices": [
+        "上",
+        "場",
+        "乗",
+        "定",
+        "条"
+      ],
+      "answer": "条",
+      "reading": "じょう",
+      "wordReading": "じょうり",
+      "explanation": "「条理」では「条」を使います。"
+    },
+    {
+      "id": "g6-doon-0191",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "条",
+      "word": "条約",
+      "prompt": "「□約」（じょうやく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "条",
+        "上",
+        "場",
+        "乗",
+        "定"
+      ],
+      "answer": "条",
+      "reading": "じょう",
+      "wordReading": "じょうやく",
+      "explanation": "「条約」では「条」を使います。"
+    },
+    {
+      "id": "g6-doon-0192",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "武",
+      "word": "武力",
+      "prompt": "「□力」（ぶりょく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "分",
+        "武",
+        "歩",
+        "部",
+        "不"
+      ],
+      "answer": "武",
+      "reading": "ぶ",
+      "wordReading": "ぶりょく",
+      "explanation": "「武力」では「武」を使います。"
+    },
+    {
+      "id": "g6-doon-0193",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "武",
+      "word": "文武",
+      "prompt": "「文□」（ぶんぶ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "分",
+        "歩",
+        "武",
+        "部",
+        "不"
+      ],
+      "answer": "武",
+      "reading": "ぶ",
+      "wordReading": "ぶんぶ",
+      "explanation": "「文武」では「武」を使います。"
+    },
+    {
+      "id": "g6-doon-0194",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "武",
+      "word": "武者人形",
+      "prompt": "「□者人形」（むしゃにんぎょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "無",
+        "武",
+        "務",
+        "夢"
+      ],
+      "answer": "武",
+      "reading": "む",
+      "wordReading": "むしゃにんぎょう",
+      "explanation": "「武者人形」では「武」を使います。"
+    },
+    {
+      "id": "g6-doon-0195",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "殺",
+      "word": "殺人",
+      "prompt": "「□人」（さつじん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "札",
+        "刷",
+        "殺",
+        "察"
+      ],
+      "answer": "殺",
+      "reading": "さつ",
+      "wordReading": "さつじん",
+      "explanation": "「殺人」では「殺」を使います。"
+    },
+    {
+      "id": "g6-doon-0196",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "殺",
+      "word": "殺生",
+      "prompt": "「□生」（せっしょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "殺",
+        "切",
+        "雪",
+        "折",
+        "節"
+      ],
+      "answer": "殺",
+      "reading": "せつ",
+      "wordReading": "せっしょう",
+      "explanation": "「殺生」では「殺」を使います。"
+    },
+    {
+      "id": "g6-doon-0197",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "毒",
+      "word": "毒薬",
+      "prompt": "「□薬」（どくやく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "読",
+        "毒",
+        "独"
+      ],
+      "answer": "毒",
+      "reading": "どく",
+      "wordReading": "どくやく",
+      "explanation": "「毒薬」では「毒」を使います。"
+    },
+    {
+      "id": "g6-doon-0198",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "毒",
+      "word": "中毒",
+      "prompt": "「中□」（ちゅうどく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "読",
+        "独",
+        "毒"
+      ],
+      "answer": "毒",
+      "reading": "どく",
+      "wordReading": "ちゅうどく",
+      "explanation": "「中毒」では「毒」を使います。"
+    },
+    {
+      "id": "g6-doon-0199",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "比",
+      "word": "比例",
+      "prompt": "「□例」（ひれい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "皮",
+        "悲",
+        "飛",
+        "比",
+        "肥"
+      ],
+      "answer": "比",
+      "reading": "ひ",
+      "wordReading": "ひれい",
+      "explanation": "「比例」では「比」を使います。"
+    },
+    {
+      "id": "g6-doon-0200",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "比",
+      "word": "無比",
+      "prompt": "「無□」（むひ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "皮",
+        "悲",
+        "飛",
+        "肥",
+        "比"
+      ],
+      "answer": "比",
+      "reading": "ひ",
+      "wordReading": "むひ",
+      "explanation": "「無比」では「比」を使います。"
+    },
+    {
+      "id": "g6-doon-0201",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "永",
+      "word": "永続",
+      "prompt": "「□続」（えいぞく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "永",
+        "泳",
+        "英",
+        "栄",
+        "営"
+      ],
+      "answer": "永",
+      "reading": "えい",
+      "wordReading": "えいぞく",
+      "explanation": "「永続」では「永」を使います。"
+    },
+    {
+      "id": "g6-doon-0202",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "液",
+      "word": "液体",
+      "prompt": "「□体」（えきたい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "駅",
+        "液",
+        "役",
+        "易",
+        "益"
+      ],
+      "answer": "液",
+      "reading": "えき",
+      "wordReading": "えきたい",
+      "explanation": "「液体」では「液」を使います。"
+    },
+    {
+      "id": "g6-doon-0203",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "液",
+      "word": "液状",
+      "prompt": "「□状」（えきじょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "駅",
+        "役",
+        "液",
+        "易",
+        "益"
+      ],
+      "answer": "液",
+      "reading": "えき",
+      "wordReading": "えきじょう",
+      "explanation": "「液状」では「液」を使います。"
+    },
+    {
+      "id": "g6-doon-0204",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "液",
+      "word": "血液",
+      "prompt": "「血□」（けつえき）の□に入る漢字を選びなさい。",
+      "choices": [
+        "駅",
+        "役",
+        "易",
+        "液",
+        "益"
+      ],
+      "answer": "液",
+      "reading": "えき",
+      "wordReading": "けつえき",
+      "explanation": "「血液」では「液」を使います。"
+    },
+    {
+      "id": "g6-doon-0205",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "演",
+      "word": "演技",
+      "prompt": "「□技」（えんぎ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "円",
+        "園",
+        "遠",
+        "媛",
+        "演"
+      ],
+      "answer": "演",
+      "reading": "えん",
+      "wordReading": "えんぎ",
+      "explanation": "「演技」では「演」を使います。"
+    },
+    {
+      "id": "g6-doon-0206",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "演",
+      "word": "講演",
+      "prompt": "「講□」（こうえん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "演",
+        "円",
+        "園",
+        "遠",
+        "媛"
+      ],
+      "answer": "演",
+      "reading": "えん",
+      "wordReading": "こうえん",
+      "explanation": "「講演」では「演」を使います。"
+    },
+    {
+      "id": "g6-doon-0207",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "河",
+      "word": "河川",
+      "prompt": "「□川」（かせん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "下",
+        "河",
+        "火",
+        "花",
+        "何"
+      ],
+      "answer": "河",
+      "reading": "か",
+      "wordReading": "かせん",
+      "explanation": "「河川」では「河」を使います。"
+    },
+    {
+      "id": "g6-doon-0208",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "河",
+      "word": "運河",
+      "prompt": "「運□」（うんが）の□に入る漢字を選びなさい。",
+      "choices": [
+        "下",
+        "火",
+        "河",
+        "花",
+        "何"
+      ],
+      "answer": "河",
+      "reading": "か",
+      "wordReading": "うんが",
+      "explanation": "「運河」では「河」を使います。"
+    },
+    {
+      "id": "g6-doon-0209",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "潔",
+      "word": "潔白",
+      "prompt": "「□白」（けっぱく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "血",
+        "決",
+        "欠",
+        "潔",
+        "結"
+      ],
+      "answer": "潔",
+      "reading": "けつ",
+      "wordReading": "けっぱく",
+      "explanation": "「潔白」では「潔」を使います。"
+    },
+    {
+      "id": "g6-doon-0210",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "潔",
+      "word": "清潔",
+      "prompt": "「清□」（せいけつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "血",
+        "決",
+        "欠",
+        "結",
+        "潔"
+      ],
+      "answer": "潔",
+      "reading": "けつ",
+      "wordReading": "せいけつ",
+      "explanation": "「清潔」では「潔」を使います。"
+    },
+    {
+      "id": "g6-doon-0211",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "減",
+      "word": "減少",
+      "prompt": "「□少」（げんしょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "減",
+        "元",
+        "言",
+        "原",
+        "験"
+      ],
+      "answer": "減",
+      "reading": "げん",
+      "wordReading": "げんしょう",
+      "explanation": "「減少」では「減」を使います。"
+    },
+    {
+      "id": "g6-doon-0212",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "減",
+      "word": "増減",
+      "prompt": "「増□」（ぞうげん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "元",
+        "減",
+        "言",
+        "原",
+        "験"
+      ],
+      "answer": "減",
+      "reading": "げん",
+      "wordReading": "ぞうげん",
+      "explanation": "「増減」では「減」を使います。"
+    },
+    {
+      "id": "g6-doon-0213",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "減",
+      "word": "加減",
+      "prompt": "「加□」（かげん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "元",
+        "言",
+        "減",
+        "原",
+        "験"
+      ],
+      "answer": "減",
+      "reading": "げん",
+      "wordReading": "かげん",
+      "explanation": "「加減」では「減」を使います。"
+    },
+    {
+      "id": "g6-doon-0214",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "混",
+      "word": "混合",
+      "prompt": "「□合」（こんごう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "金",
+        "今",
+        "根",
+        "混",
+        "建"
+      ],
+      "answer": "混",
+      "reading": "こん",
+      "wordReading": "こんごう",
+      "explanation": "「混合」では「混」を使います。"
+    },
+    {
+      "id": "g6-doon-0215",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "混",
+      "word": "混雑",
+      "prompt": "「□雑」（こんざつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "金",
+        "今",
+        "根",
+        "建",
+        "混"
+      ],
+      "answer": "混",
+      "reading": "こん",
+      "wordReading": "こんざつ",
+      "explanation": "「混雑」では「混」を使います。"
+    },
+    {
+      "id": "g6-doon-0216",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "混",
+      "word": "混迷",
+      "prompt": "「□迷」（こんめい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "混",
+        "金",
+        "今",
+        "根",
+        "建"
+      ],
+      "answer": "混",
+      "reading": "こん",
+      "wordReading": "こんめい",
+      "explanation": "「混迷」では「混」を使います。"
+    },
+    {
+      "id": "g6-doon-0217",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "測",
+      "word": "測量",
+      "prompt": "「□量」（そくりょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "足",
+        "測",
+        "息",
+        "速",
+        "束"
+      ],
+      "answer": "測",
+      "reading": "そく",
+      "wordReading": "そくりょう",
+      "explanation": "「測量」では「測」を使います。"
+    },
+    {
+      "id": "g6-doon-0218",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "測",
+      "word": "目測",
+      "prompt": "「目□」（もくそく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "足",
+        "息",
+        "測",
+        "速",
+        "束"
+      ],
+      "answer": "測",
+      "reading": "そく",
+      "wordReading": "もくそく",
+      "explanation": "「目測」では「測」を使います。"
+    },
+    {
+      "id": "g6-doon-0219",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "災",
+      "word": "災害",
+      "prompt": "「□害」（さいがい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "才",
+        "細",
+        "西",
+        "災",
+        "切"
+      ],
+      "answer": "災",
+      "reading": "さい",
+      "wordReading": "さいがい",
+      "explanation": "「災害」では「災」を使います。"
+    },
+    {
+      "id": "g6-doon-0220",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "災",
+      "word": "火災",
+      "prompt": "「火□」（かさい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "才",
+        "細",
+        "西",
+        "切",
+        "災"
+      ],
+      "answer": "災",
+      "reading": "さい",
+      "wordReading": "かさい",
+      "explanation": "「火災」では「災」を使います。"
+    },
+    {
+      "id": "g6-doon-0221",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "燃",
+      "word": "燃焼",
+      "prompt": "「□焼」（ねんしょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "燃",
+        "年",
+        "然",
+        "念"
+      ],
+      "answer": "燃",
+      "reading": "ねん",
+      "wordReading": "ねんしょう",
+      "explanation": "「燃焼」では「燃」を使います。"
+    },
+    {
+      "id": "g6-doon-0222",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "燃",
+      "word": "燃料",
+      "prompt": "「□料」（ねんりょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "年",
+        "燃",
+        "然",
+        "念"
+      ],
+      "answer": "燃",
+      "reading": "ねん",
+      "wordReading": "ねんりょう",
+      "explanation": "「燃料」では「燃」を使います。"
+    },
+    {
+      "id": "g6-doon-0223",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "燃",
+      "word": "可燃性",
+      "prompt": "「可□性」（かねんせい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "年",
+        "然",
+        "燃",
+        "念"
+      ],
+      "answer": "燃",
+      "reading": "ねん",
+      "wordReading": "かねんせい",
+      "explanation": "「可燃性」では「燃」を使います。"
+    },
+    {
+      "id": "g6-doon-0224",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "版",
+      "word": "版画",
+      "prompt": "「□画」（はんが）の□に入る漢字を選びなさい。",
+      "choices": [
+        "半",
+        "反",
+        "坂",
+        "版",
+        "板"
+      ],
+      "answer": "版",
+      "reading": "はん",
+      "wordReading": "はんが",
+      "explanation": "「版画」では「版」を使います。"
+    },
+    {
+      "id": "g6-doon-0225",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "版",
+      "word": "写真版",
+      "prompt": "「写真□」（しゃしんばん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "半",
+        "反",
+        "坂",
+        "板",
+        "版"
+      ],
+      "answer": "版",
+      "reading": "はん",
+      "wordReading": "しゃしんばん",
+      "explanation": "「写真版」では「版」を使います。"
+    },
+    {
+      "id": "g6-doon-0226",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "版",
+      "word": "出版",
+      "prompt": "「出□」（しゅっぱん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "版",
+        "半",
+        "反",
+        "坂",
+        "板"
+      ],
+      "answer": "版",
+      "reading": "はん",
+      "wordReading": "しゅっぱん",
+      "explanation": "「出版」では「版」を使います。"
+    },
+    {
+      "id": "g6-doon-0227",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "状",
+      "word": "状態",
+      "prompt": "「□態」（じょうたい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "上",
+        "状",
+        "場",
+        "乗",
+        "定"
+      ],
+      "answer": "状",
+      "reading": "じょう",
+      "wordReading": "じょうたい",
+      "explanation": "「状態」では「状」を使います。"
+    },
+    {
+      "id": "g6-doon-0228",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "状",
+      "word": "白状",
+      "prompt": "「白□」（はくじょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "上",
+        "場",
+        "状",
+        "乗",
+        "定"
+      ],
+      "answer": "状",
+      "reading": "じょう",
+      "wordReading": "はくじょう",
+      "explanation": "「白状」では「状」を使います。"
+    },
+    {
+      "id": "g6-doon-0229",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "独",
+      "word": "独立",
+      "prompt": "「□立」（どくりつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "独",
+        "読",
+        "毒"
+      ],
+      "answer": "独",
+      "reading": "どく",
+      "wordReading": "どくりつ",
+      "explanation": "「独立」では「独」を使います。"
+    },
+    {
+      "id": "g6-doon-0230",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "独",
+      "word": "独断",
+      "prompt": "「□断」（どくだん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "読",
+        "独",
+        "毒"
+      ],
+      "answer": "独",
+      "reading": "どく",
+      "wordReading": "どくだん",
+      "explanation": "「独断」では「独」を使います。"
+    },
+    {
+      "id": "g6-doon-0231",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "独",
+      "word": "単独",
+      "prompt": "「単□」（たんどく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "読",
+        "毒",
+        "独"
+      ],
+      "answer": "独",
+      "reading": "どく",
+      "wordReading": "たんどく",
+      "explanation": "「単独」では「独」を使います。"
+    },
+    {
+      "id": "g6-doon-0232",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "犯",
+      "word": "犯罪",
+      "prompt": "「□罪」（はんざい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "半",
+        "犯",
+        "反",
+        "坂",
+        "板"
+      ],
+      "answer": "犯",
+      "reading": "はん",
+      "wordReading": "はんざい",
+      "explanation": "「犯罪」では「犯」を使います。"
+    },
+    {
+      "id": "g6-doon-0233",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "犯",
+      "word": "共犯",
+      "prompt": "「共□」（きょうはん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "半",
+        "反",
+        "犯",
+        "坂",
+        "板"
+      ],
+      "answer": "犯",
+      "reading": "はん",
+      "wordReading": "きょうはん",
+      "explanation": "「共犯」では「犯」を使います。"
+    },
+    {
+      "id": "g6-doon-0234",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "現",
+      "word": "現象",
+      "prompt": "「□象」（げんしょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "元",
+        "言",
+        "原",
+        "現",
+        "験"
+      ],
+      "answer": "現",
+      "reading": "げん",
+      "wordReading": "げんしょう",
+      "explanation": "「現象」では「現」を使います。"
+    },
+    {
+      "id": "g6-doon-0235",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "現",
+      "word": "現在",
+      "prompt": "「□在」（げんざい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "元",
+        "言",
+        "原",
+        "験",
+        "現"
+      ],
+      "answer": "現",
+      "reading": "げん",
+      "wordReading": "げんざい",
+      "explanation": "「現在」では「現」を使います。"
+    },
+    {
+      "id": "g6-doon-0236",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "現",
+      "word": "表現",
+      "prompt": "「表□」（ひょうげん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "現",
+        "元",
+        "言",
+        "原",
+        "験"
+      ],
+      "answer": "現",
+      "reading": "げん",
+      "wordReading": "ひょうげん",
+      "explanation": "「表現」では「現」を使います。"
+    },
+    {
+      "id": "g6-doon-0237",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "留",
+      "word": "留意",
+      "prompt": "「□意」（りゅうい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "立",
+        "流",
+        "留"
+      ],
+      "answer": "留",
+      "reading": "りゅう",
+      "wordReading": "りゅうい",
+      "explanation": "「留意」では「留」を使います。"
+    },
+    {
+      "id": "g6-doon-0238",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "留",
+      "word": "留学",
+      "prompt": "「□学」（りゅうがく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "留",
+        "立",
+        "流"
+      ],
+      "answer": "留",
+      "reading": "りゅう",
+      "wordReading": "りゅうがく",
+      "explanation": "「留学」では「留」を使います。"
+    },
+    {
+      "id": "g6-doon-0239",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "留",
+      "word": "保留",
+      "prompt": "「保□」（ほりゅう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "立",
+        "留",
+        "流"
+      ],
+      "answer": "留",
+      "reading": "りゅう",
+      "wordReading": "ほりゅう",
+      "explanation": "「保留」では「留」を使います。"
+    },
+    {
+      "id": "g6-doon-0240",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "益",
+      "word": "有益",
+      "prompt": "「有□」（ゆうえき）の□に入る漢字を選びなさい。",
+      "choices": [
+        "駅",
+        "役",
+        "易",
+        "液",
+        "益"
+      ],
+      "answer": "益",
+      "reading": "えき",
+      "wordReading": "ゆうえき",
+      "explanation": "「有益」では「益」を使います。"
+    },
+    {
+      "id": "g6-doon-0241",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "益",
+      "word": "益する",
+      "prompt": "「□する」（えきする）の□に入る漢字を選びなさい。",
+      "choices": [
+        "益",
+        "駅",
+        "役",
+        "易",
+        "液"
+      ],
+      "answer": "益",
+      "reading": "えき",
+      "wordReading": "えきする",
+      "explanation": "「益する」では「益」を使います。"
+    },
+    {
+      "id": "g6-doon-0242",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "眼",
+      "word": "眼球",
+      "prompt": "「□球」（がんきゅう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "丸",
+        "眼",
+        "岩",
+        "顔",
+        "元"
+      ],
+      "answer": "眼",
+      "reading": "がん",
+      "wordReading": "がんきゅう",
+      "explanation": "「眼球」では「眼」を使います。"
+    },
+    {
+      "id": "g6-doon-0243",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "眼",
+      "word": "主眼",
+      "prompt": "「主□」（しゅがん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "丸",
+        "岩",
+        "眼",
+        "顔",
+        "元"
+      ],
+      "answer": "眼",
+      "reading": "がん",
+      "wordReading": "しゅがん",
+      "explanation": "「主眼」では「眼」を使います。"
+    },
+    {
+      "id": "g6-doon-0244",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "確",
+      "word": "確定",
+      "prompt": "「□定」（かくてい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "画",
+        "角",
+        "客",
+        "確",
+        "各"
+      ],
+      "answer": "確",
+      "reading": "かく",
+      "wordReading": "かくてい",
+      "explanation": "「確定」では「確」を使います。"
+    },
+    {
+      "id": "g6-doon-0245",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "確",
+      "word": "正確",
+      "prompt": "「正□」（せいかく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "画",
+        "角",
+        "客",
+        "各",
+        "確"
+      ],
+      "answer": "確",
+      "reading": "かく",
+      "wordReading": "せいかく",
+      "explanation": "「正確」では「確」を使います。"
+    },
+    {
+      "id": "g6-doon-0246",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "禁",
+      "word": "禁止",
+      "prompt": "「□止」（きんし）の□に入る漢字を選びなさい。",
+      "choices": [
+        "禁",
+        "金",
+        "近",
+        "今",
+        "均"
+      ],
+      "answer": "禁",
+      "reading": "きん",
+      "wordReading": "きんし",
+      "explanation": "「禁止」では「禁」を使います。"
+    },
+    {
+      "id": "g6-doon-0247",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "示",
+      "word": "示談",
+      "prompt": "「□談」（じだん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "字",
+        "示",
+        "耳",
+        "寺",
+        "自"
+      ],
+      "answer": "示",
+      "reading": "じ",
+      "wordReading": "じだん",
+      "explanation": "「示談」では「示」を使います。"
+    },
+    {
+      "id": "g6-doon-0248",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "祖",
+      "word": "祖述",
+      "prompt": "「□述」（そじゅつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "組",
+        "想",
+        "素",
+        "祖"
+      ],
+      "answer": "祖",
+      "reading": "そ",
+      "wordReading": "そじゅつ",
+      "explanation": "「祖述」では「祖」を使います。"
+    },
+    {
+      "id": "g6-doon-0249",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "祖",
+      "word": "元祖",
+      "prompt": "「元□」（がんそ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "祖",
+        "組",
+        "想",
+        "素"
+      ],
+      "answer": "祖",
+      "reading": "そ",
+      "wordReading": "がんそ",
+      "explanation": "「元祖」では「祖」を使います。"
+    },
+    {
+      "id": "g6-doon-0250",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "移",
+      "word": "移転",
+      "prompt": "「□転」（いてん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "医",
+        "委",
+        "意",
+        "以",
+        "移"
+      ],
+      "answer": "移",
+      "reading": "い",
+      "wordReading": "いてん",
+      "explanation": "「移転」では「移」を使います。"
+    },
+    {
+      "id": "g6-doon-0251",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "移",
+      "word": "移民",
+      "prompt": "「□民」（いみん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "移",
+        "医",
+        "委",
+        "意",
+        "以"
+      ],
+      "answer": "移",
+      "reading": "い",
+      "wordReading": "いみん",
+      "explanation": "「移民」では「移」を使います。"
+    },
+    {
+      "id": "g6-doon-0252",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "程",
+      "word": "程度",
+      "prompt": "「□度」（ていど）の□に入る漢字を選びなさい。",
+      "choices": [
+        "体",
+        "程",
+        "弟",
+        "丁",
+        "定"
+      ],
+      "answer": "程",
+      "reading": "てい",
+      "wordReading": "ていど",
+      "explanation": "「程度」では「程」を使います。"
+    },
+    {
+      "id": "g6-doon-0253",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "程",
+      "word": "日程",
+      "prompt": "「日□」（にってい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "体",
+        "弟",
+        "程",
+        "丁",
+        "定"
+      ],
+      "answer": "程",
+      "reading": "てい",
+      "wordReading": "にってい",
+      "explanation": "「日程」では「程」を使います。"
+    },
+    {
+      "id": "g6-doon-0254",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "程",
+      "word": "過程",
+      "prompt": "「過□」（かてい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "体",
+        "弟",
+        "丁",
+        "程",
+        "定"
+      ],
+      "answer": "程",
+      "reading": "てい",
+      "wordReading": "かてい",
+      "explanation": "「過程」では「程」を使います。"
+    },
+    {
+      "id": "g6-doon-0255",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "精",
+      "word": "精米",
+      "prompt": "「□米」（せいまい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "正",
+        "生",
+        "青",
+        "西",
+        "精"
+      ],
+      "answer": "精",
+      "reading": "せい",
+      "wordReading": "せいまい",
+      "explanation": "「精米」では「精」を使います。"
+    },
+    {
+      "id": "g6-doon-0256",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "精",
+      "word": "精力",
+      "prompt": "「□力」（せいりょく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "精",
+        "正",
+        "生",
+        "青",
+        "西"
+      ],
+      "answer": "精",
+      "reading": "せい",
+      "wordReading": "せいりょく",
+      "explanation": "「精力」では「精」を使います。"
+    },
+    {
+      "id": "g6-doon-0257",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "精",
+      "word": "不精",
+      "prompt": "「不□」（ぶしょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "小",
+        "精",
+        "上",
+        "正",
+        "生"
+      ],
+      "answer": "精",
+      "reading": "しょう",
+      "wordReading": "ぶしょう",
+      "explanation": "「不精」では「精」を使います。"
+    },
+    {
+      "id": "g6-doon-0258",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "紀",
+      "word": "紀行",
+      "prompt": "「□行」（きこう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "気",
+        "汽",
+        "紀",
+        "記",
+        "帰"
+      ],
+      "answer": "紀",
+      "reading": "き",
+      "wordReading": "きこう",
+      "explanation": "「紀行」では「紀」を使います。"
+    },
+    {
+      "id": "g6-doon-0259",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "紀",
+      "word": "紀元",
+      "prompt": "「□元」（きげん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "気",
+        "汽",
+        "記",
+        "紀",
+        "帰"
+      ],
+      "answer": "紀",
+      "reading": "き",
+      "wordReading": "きげん",
+      "explanation": "「紀元」では「紀」を使います。"
+    },
+    {
+      "id": "g6-doon-0260",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "紀",
+      "word": "風紀",
+      "prompt": "「風□」（ふうき）の□に入る漢字を選びなさい。",
+      "choices": [
+        "気",
+        "汽",
+        "記",
+        "帰",
+        "紀"
+      ],
+      "answer": "紀",
+      "reading": "き",
+      "wordReading": "ふうき",
+      "explanation": "「風紀」では「紀」を使います。"
+    },
+    {
+      "id": "g6-doon-0261",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "経",
+      "word": "経費",
+      "prompt": "「□費」（けいひ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "経",
+        "京",
+        "兄",
+        "形",
+        "計"
+      ],
+      "answer": "経",
+      "reading": "けい",
+      "wordReading": "けいひ",
+      "explanation": "「経費」では「経」を使います。"
+    },
+    {
+      "id": "g6-doon-0262",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "経",
+      "word": "経験",
+      "prompt": "「□験」（けいけん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "京",
+        "経",
+        "兄",
+        "形",
+        "計"
+      ],
+      "answer": "経",
+      "reading": "けい",
+      "wordReading": "けいけん",
+      "explanation": "「経験」では「経」を使います。"
+    },
+    {
+      "id": "g6-doon-0263",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "経",
+      "word": "経文",
+      "prompt": "「□文」（きょうもん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "京",
+        "強",
+        "経",
+        "教",
+        "兄"
+      ],
+      "answer": "経",
+      "reading": "きょう",
+      "wordReading": "きょうもん",
+      "explanation": "「経文」では「経」を使います。"
+    },
+    {
+      "id": "g6-doon-0264",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "経",
+      "word": "お経",
+      "prompt": "「お□」（おきょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "京",
+        "強",
+        "教",
+        "経",
+        "兄"
+      ],
+      "answer": "経",
+      "reading": "きょう",
+      "wordReading": "おきょう",
+      "explanation": "「お経」では「経」を使います。"
+    },
+    {
+      "id": "g6-doon-0265",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "経",
+      "word": "写経",
+      "prompt": "「写□」（しゃきょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "京",
+        "強",
+        "教",
+        "兄",
+        "経"
+      ],
+      "answer": "経",
+      "reading": "きょう",
+      "wordReading": "しゃきょう",
+      "explanation": "「写経」では「経」を使います。"
+    },
+    {
+      "id": "g6-doon-0266",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "績",
+      "word": "成績",
+      "prompt": "「成□」（せいせき）の□に入る漢字を選びなさい。",
+      "choices": [
+        "績",
+        "夕",
+        "石",
+        "赤",
+        "昔"
+      ],
+      "answer": "績",
+      "reading": "せき",
+      "wordReading": "せいせき",
+      "explanation": "「成績」では「績」を使います。"
+    },
+    {
+      "id": "g6-doon-0267",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "績",
+      "word": "業績",
+      "prompt": "「業□」（ぎょうせき）の□に入る漢字を選びなさい。",
+      "choices": [
+        "夕",
+        "績",
+        "石",
+        "赤",
+        "昔"
+      ],
+      "answer": "績",
+      "reading": "せき",
+      "wordReading": "ぎょうせき",
+      "explanation": "「業績」では「績」を使います。"
+    },
+    {
+      "id": "g6-doon-0268",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "素",
+      "word": "素材",
+      "prompt": "「□材」（そざい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "組",
+        "想",
+        "祖",
+        "素"
+      ],
+      "answer": "素",
+      "reading": "そ",
+      "wordReading": "そざい",
+      "explanation": "「素材」では「素」を使います。"
+    },
+    {
+      "id": "g6-doon-0269",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "素",
+      "word": "元素",
+      "prompt": "「元□」（げんそ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "素",
+        "組",
+        "想",
+        "祖"
+      ],
+      "answer": "素",
+      "reading": "そ",
+      "wordReading": "げんそ",
+      "explanation": "「元素」では「素」を使います。"
+    },
+    {
+      "id": "g6-doon-0270",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "素",
+      "word": "平素",
+      "prompt": "「平□」（へいそ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "組",
+        "素",
+        "想",
+        "祖"
+      ],
+      "answer": "素",
+      "reading": "そ",
+      "wordReading": "へいそ",
+      "explanation": "「平素」では「素」を使います。"
+    },
+    {
+      "id": "g6-doon-0271",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "素",
+      "word": "素顔",
+      "prompt": "「□顔」（すがお）の□に入る漢字を選びなさい。",
+      "choices": [
+        "素",
+        "子",
+        "数",
+        "主",
+        "守"
+      ],
+      "answer": "素",
+      "reading": "す",
+      "wordReading": "すがお",
+      "explanation": "「素顔」では「素」を使います。"
+    },
+    {
+      "id": "g6-doon-0272",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "素",
+      "word": "素手",
+      "prompt": "「□手」（すで）の□に入る漢字を選びなさい。",
+      "choices": [
+        "子",
+        "素",
+        "数",
+        "主",
+        "守"
+      ],
+      "answer": "素",
+      "reading": "す",
+      "wordReading": "すで",
+      "explanation": "「素手」では「素」を使います。"
+    },
+    {
+      "id": "g6-doon-0273",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "総",
+      "word": "総合",
+      "prompt": "「□合」（そうごう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "早",
+        "草",
+        "総",
+        "走",
+        "相"
+      ],
+      "answer": "総",
+      "reading": "そう",
+      "wordReading": "そうごう",
+      "explanation": "「総合」では「総」を使います。"
+    },
+    {
+      "id": "g6-doon-0274",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "総",
+      "word": "総意",
+      "prompt": "「□意」（そうい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "早",
+        "草",
+        "走",
+        "総",
+        "相"
+      ],
+      "answer": "総",
+      "reading": "そう",
+      "wordReading": "そうい",
+      "explanation": "「総意」では「総」を使います。"
+    },
+    {
+      "id": "g6-doon-0275",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "統",
+      "word": "統一",
+      "prompt": "「□一」（とういつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "刀",
+        "冬",
+        "当",
+        "東",
+        "統"
+      ],
+      "answer": "統",
+      "reading": "とう",
+      "wordReading": "とういつ",
+      "explanation": "「統一」では「統」を使います。"
+    },
+    {
+      "id": "g6-doon-0276",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "統",
+      "word": "統計",
+      "prompt": "「□計」（とうけい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "統",
+        "刀",
+        "冬",
+        "当",
+        "東"
+      ],
+      "answer": "統",
+      "reading": "とう",
+      "wordReading": "とうけい",
+      "explanation": "「統計」では「統」を使います。"
+    },
+    {
+      "id": "g6-doon-0277",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "統",
+      "word": "伝統",
+      "prompt": "「伝□」（でんとう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "刀",
+        "統",
+        "冬",
+        "当",
+        "東"
+      ],
+      "answer": "統",
+      "reading": "とう",
+      "wordReading": "でんとう",
+      "explanation": "「伝統」では「統」を使います。"
+    },
+    {
+      "id": "g6-doon-0278",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "編",
+      "word": "編集",
+      "prompt": "「□集」（へんしゅう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "返",
+        "編",
+        "辺",
+        "変"
+      ],
+      "answer": "編",
+      "reading": "へん",
+      "wordReading": "へんしゅう",
+      "explanation": "「編集」では「編」を使います。"
+    },
+    {
+      "id": "g6-doon-0279",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "編",
+      "word": "編成",
+      "prompt": "「□成」（へんせい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "返",
+        "辺",
+        "編",
+        "変"
+      ],
+      "answer": "編",
+      "reading": "へん",
+      "wordReading": "へんせい",
+      "explanation": "「編成」では「編」を使います。"
+    },
+    {
+      "id": "g6-doon-0280",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "編",
+      "word": "長編",
+      "prompt": "「長□」（ちょうへん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "返",
+        "辺",
+        "変",
+        "編"
+      ],
+      "answer": "編",
+      "reading": "へん",
+      "wordReading": "ちょうへん",
+      "explanation": "「長編」では「編」を使います。"
+    },
+    {
+      "id": "g6-doon-0281",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "罪",
+      "word": "罪状",
+      "prompt": "「□状」（ざいじょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "罪",
+        "材",
+        "在",
+        "財"
+      ],
+      "answer": "罪",
+      "reading": "ざい",
+      "wordReading": "ざいじょう",
+      "explanation": "「罪状」では「罪」を使います。"
+    },
+    {
+      "id": "g6-doon-0282",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "罪",
+      "word": "犯罪",
+      "prompt": "「犯□」（はんざい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "材",
+        "罪",
+        "在",
+        "財"
+      ],
+      "answer": "罪",
+      "reading": "ざい",
+      "wordReading": "はんざい",
+      "explanation": "「犯罪」では「罪」を使います。"
+    },
+    {
+      "id": "g6-doon-0283",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "罪",
+      "word": "謝罪",
+      "prompt": "「謝□」（しゃざい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "材",
+        "在",
+        "罪",
+        "財"
+      ],
+      "answer": "罪",
+      "reading": "ざい",
+      "wordReading": "しゃざい",
+      "explanation": "「謝罪」では「罪」を使います。"
+    },
+    {
+      "id": "g6-doon-0284",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "義",
+      "word": "義理",
+      "prompt": "「□理」（ぎり）の□に入る漢字を選びなさい。",
+      "choices": [
+        "議",
+        "義",
+        "技"
+      ],
+      "answer": "義",
+      "reading": "ぎ",
+      "wordReading": "ぎり",
+      "explanation": "「義理」では「義」を使います。"
+    },
+    {
+      "id": "g6-doon-0285",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "義",
+      "word": "意義",
+      "prompt": "「意□」（いぎ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "議",
+        "技",
+        "義"
+      ],
+      "answer": "義",
+      "reading": "ぎ",
+      "wordReading": "いぎ",
+      "explanation": "「意義」では「義」を使います。"
+    },
+    {
+      "id": "g6-doon-0286",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "義",
+      "word": "正義",
+      "prompt": "「正□」（せいぎ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "義",
+        "議",
+        "技"
+      ],
+      "answer": "義",
+      "reading": "ぎ",
+      "wordReading": "せいぎ",
+      "explanation": "「正義」では「義」を使います。"
+    },
+    {
+      "id": "g6-doon-0287",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "耕",
+      "word": "耕作",
+      "prompt": "「□作」（こうさく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "口",
+        "耕",
+        "校",
+        "後",
+        "工"
+      ],
+      "answer": "耕",
+      "reading": "こう",
+      "wordReading": "こうさく",
+      "explanation": "「耕作」では「耕」を使います。"
+    },
+    {
+      "id": "g6-doon-0288",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "耕",
+      "word": "耕地",
+      "prompt": "「□地」（こうち）の□に入る漢字を選びなさい。",
+      "choices": [
+        "口",
+        "校",
+        "耕",
+        "後",
+        "工"
+      ],
+      "answer": "耕",
+      "reading": "こう",
+      "wordReading": "こうち",
+      "explanation": "「耕地」では「耕」を使います。"
+    },
+    {
+      "id": "g6-doon-0289",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "耕",
+      "word": "農耕",
+      "prompt": "「農□」（のうこう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "口",
+        "校",
+        "後",
+        "耕",
+        "工"
+      ],
+      "answer": "耕",
+      "reading": "こう",
+      "wordReading": "のうこう",
+      "explanation": "「農耕」では「耕」を使います。"
+    },
+    {
+      "id": "g6-doon-0290",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "職",
+      "word": "職業",
+      "prompt": "「□業」（しょくぎょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "色",
+        "食",
+        "植",
+        "織",
+        "職"
+      ],
+      "answer": "職",
+      "reading": "しょく",
+      "wordReading": "しょくぎょう",
+      "explanation": "「職業」では「職」を使います。"
+    },
+    {
+      "id": "g6-doon-0291",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "職",
+      "word": "職務",
+      "prompt": "「□務」（しょくむ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "職",
+        "色",
+        "食",
+        "植",
+        "織"
+      ],
+      "answer": "職",
+      "reading": "しょく",
+      "wordReading": "しょくむ",
+      "explanation": "「職務」では「職」を使います。"
+    },
+    {
+      "id": "g6-doon-0292",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "肥",
+      "word": "肥大",
+      "prompt": "「□大」（ひだい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "皮",
+        "肥",
+        "悲",
+        "飛",
+        "比"
+      ],
+      "answer": "肥",
+      "reading": "ひ",
+      "wordReading": "ひだい",
+      "explanation": "「肥大」では「肥」を使います。"
+    },
+    {
+      "id": "g6-doon-0293",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "肥",
+      "word": "肥料",
+      "prompt": "「□料」（ひりょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "皮",
+        "悲",
+        "肥",
+        "飛",
+        "比"
+      ],
+      "answer": "肥",
+      "reading": "ひ",
+      "wordReading": "ひりょう",
+      "explanation": "「肥料」では「肥」を使います。"
+    },
+    {
+      "id": "g6-doon-0294",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "興",
+      "word": "興行",
+      "prompt": "「□行」（こうぎょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "口",
+        "校",
+        "後",
+        "興",
+        "工"
+      ],
+      "answer": "興",
+      "reading": "こう",
+      "wordReading": "こうぎょう",
+      "explanation": "「興行」では「興」を使います。"
+    },
+    {
+      "id": "g6-doon-0295",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "興",
+      "word": "復興",
+      "prompt": "「復□」（ふっこう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "口",
+        "校",
+        "後",
+        "工",
+        "興"
+      ],
+      "answer": "興",
+      "reading": "こう",
+      "wordReading": "ふっこう",
+      "explanation": "「復興」では「興」を使います。"
+    },
+    {
+      "id": "g6-doon-0296",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "興",
+      "word": "興味",
+      "prompt": "「□味」（きょうみ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "興",
+        "京",
+        "強",
+        "教",
+        "兄"
+      ],
+      "answer": "興",
+      "reading": "きょう",
+      "wordReading": "きょうみ",
+      "explanation": "「興味」では「興」を使います。"
+    },
+    {
+      "id": "g6-doon-0297",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "興",
+      "word": "余興",
+      "prompt": "「余□」（よきょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "京",
+        "興",
+        "強",
+        "教",
+        "兄"
+      ],
+      "answer": "興",
+      "reading": "きょう",
+      "wordReading": "よきょう",
+      "explanation": "「余興」では「興」を使います。"
+    },
+    {
+      "id": "g6-doon-0298",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "航",
+      "word": "航海",
+      "prompt": "「□海」（こうかい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "口",
+        "校",
+        "航",
+        "後",
+        "工"
+      ],
+      "answer": "航",
+      "reading": "こう",
+      "wordReading": "こうかい",
+      "explanation": "「航海」では「航」を使います。"
+    },
+    {
+      "id": "g6-doon-0299",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "航",
+      "word": "航空",
+      "prompt": "「□空」（こうくう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "口",
+        "校",
+        "後",
+        "航",
+        "工"
+      ],
+      "answer": "航",
+      "reading": "こう",
+      "wordReading": "こうくう",
+      "explanation": "「航空」では「航」を使います。"
+    },
+    {
+      "id": "g6-doon-0300",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "衛",
+      "word": "衛生",
+      "prompt": "「□生」（えいせい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "泳",
+        "英",
+        "栄",
+        "永",
+        "衛"
+      ],
+      "answer": "衛",
+      "reading": "えい",
+      "wordReading": "えいせい",
+      "explanation": "「衛生」では「衛」を使います。"
+    },
+    {
+      "id": "g6-doon-0301",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "衛",
+      "word": "護衛",
+      "prompt": "「護□」（ごえい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "衛",
+        "泳",
+        "英",
+        "栄",
+        "永"
+      ],
+      "answer": "衛",
+      "reading": "えい",
+      "wordReading": "ごえい",
+      "explanation": "「護衛」では「衛」を使います。"
+    },
+    {
+      "id": "g6-doon-0302",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "衛",
+      "word": "守衛",
+      "prompt": "「守□」（しゅえい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "泳",
+        "衛",
+        "英",
+        "栄",
+        "永"
+      ],
+      "answer": "衛",
+      "reading": "えい",
+      "wordReading": "しゅえい",
+      "explanation": "「守衛」では「衛」を使います。"
+    },
+    {
+      "id": "g6-doon-0303",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "製",
+      "word": "製造",
+      "prompt": "「□造」（せいぞう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "正",
+        "生",
+        "製",
+        "青",
+        "西"
+      ],
+      "answer": "製",
+      "reading": "せい",
+      "wordReading": "せいぞう",
+      "explanation": "「製造」では「製」を使います。"
+    },
+    {
+      "id": "g6-doon-0304",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "製",
+      "word": "製鉄",
+      "prompt": "「□鉄」（せいてつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "正",
+        "生",
+        "青",
+        "製",
+        "西"
+      ],
+      "answer": "製",
+      "reading": "せい",
+      "wordReading": "せいてつ",
+      "explanation": "「製鉄」では「製」を使います。"
+    },
+    {
+      "id": "g6-doon-0305",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "複",
+      "word": "複数",
+      "prompt": "「□数」（ふくすう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "服",
+        "福",
+        "副",
+        "復",
+        "複"
+      ],
+      "answer": "複",
+      "reading": "ふく",
+      "wordReading": "ふくすう",
+      "explanation": "「複数」では「複」を使います。"
+    },
+    {
+      "id": "g6-doon-0306",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "複",
+      "word": "複雑",
+      "prompt": "「□雑」（ふくざつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "複",
+        "服",
+        "福",
+        "副",
+        "復"
+      ],
+      "answer": "複",
+      "reading": "ふく",
+      "wordReading": "ふくざつ",
+      "explanation": "「複雑」では「複」を使います。"
+    },
+    {
+      "id": "g6-doon-0307",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "規",
+      "word": "規則",
+      "prompt": "「□則」（きそく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "気",
+        "規",
+        "汽",
+        "記",
+        "帰"
+      ],
+      "answer": "規",
+      "reading": "き",
+      "wordReading": "きそく",
+      "explanation": "「規則」では「規」を使います。"
+    },
+    {
+      "id": "g6-doon-0308",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "規",
+      "word": "定規",
+      "prompt": "「定□」（じょうぎ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "気",
+        "汽",
+        "規",
+        "記",
+        "帰"
+      ],
+      "answer": "規",
+      "reading": "き",
+      "wordReading": "じょうぎ",
+      "explanation": "「定規」では「規」を使います。"
+    },
+    {
+      "id": "g6-doon-0309",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "解",
+      "word": "解決",
+      "prompt": "「□決」（かいけつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "回",
+        "会",
+        "海",
+        "解",
+        "絵"
+      ],
+      "answer": "解",
+      "reading": "かい",
+      "wordReading": "かいけつ",
+      "explanation": "「解決」では「解」を使います。"
+    },
+    {
+      "id": "g6-doon-0310",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "解",
+      "word": "解禁",
+      "prompt": "「□禁」（かいきん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "回",
+        "会",
+        "海",
+        "絵",
+        "解"
+      ],
+      "answer": "解",
+      "reading": "かい",
+      "wordReading": "かいきん",
+      "explanation": "「解禁」では「解」を使います。"
+    },
+    {
+      "id": "g6-doon-0311",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "解",
+      "word": "理解",
+      "prompt": "「理□」（りかい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "解",
+        "回",
+        "会",
+        "海",
+        "絵"
+      ],
+      "answer": "解",
+      "reading": "かい",
+      "wordReading": "りかい",
+      "explanation": "「理解」では「解」を使います。"
+    },
+    {
+      "id": "g6-doon-0312",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "許",
+      "word": "許可",
+      "prompt": "「□可」（きょか）の□に入る漢字を選びなさい。",
+      "choices": [
+        "去",
+        "挙",
+        "居",
+        "許"
+      ],
+      "answer": "許",
+      "reading": "きょ",
+      "wordReading": "きょか",
+      "explanation": "「許可」では「許」を使います。"
+    },
+    {
+      "id": "g6-doon-0313",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "許",
+      "word": "特許",
+      "prompt": "「特□」（とっきょ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "許",
+        "去",
+        "挙",
+        "居"
+      ],
+      "answer": "許",
+      "reading": "きょ",
+      "wordReading": "とっきょ",
+      "explanation": "「特許」では「許」を使います。"
+    },
+    {
+      "id": "g6-doon-0314",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "護",
+      "word": "護衛",
+      "prompt": "「□衛」（ごえい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "五",
+        "午",
+        "後",
+        "護",
+        "語"
+      ],
+      "answer": "護",
+      "reading": "ご",
+      "wordReading": "ごえい",
+      "explanation": "「護衛」では「護」を使います。"
+    },
+    {
+      "id": "g6-doon-0315",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "護",
+      "word": "救護",
+      "prompt": "「救□」（きゅうご）の□に入る漢字を選びなさい。",
+      "choices": [
+        "五",
+        "午",
+        "後",
+        "語",
+        "護"
+      ],
+      "answer": "護",
+      "reading": "ご",
+      "wordReading": "きゅうご",
+      "explanation": "「救護」では「護」を使います。"
+    },
+    {
+      "id": "g6-doon-0316",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "護",
+      "word": "保護",
+      "prompt": "「保□」（ほご）の□に入る漢字を選びなさい。",
+      "choices": [
+        "護",
+        "五",
+        "午",
+        "後",
+        "語"
+      ],
+      "answer": "護",
+      "reading": "ご",
+      "wordReading": "ほご",
+      "explanation": "「保護」では「護」を使います。"
+    },
+    {
+      "id": "g6-doon-0317",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "講",
+      "word": "講義",
+      "prompt": "「□義」（こうぎ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "口",
+        "講",
+        "校",
+        "後",
+        "工"
+      ],
+      "answer": "講",
+      "reading": "こう",
+      "wordReading": "こうぎ",
+      "explanation": "「講義」では「講」を使います。"
+    },
+    {
+      "id": "g6-doon-0318",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "講",
+      "word": "講演",
+      "prompt": "「□演」（こうえん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "口",
+        "校",
+        "講",
+        "後",
+        "工"
+      ],
+      "answer": "講",
+      "reading": "こう",
+      "wordReading": "こうえん",
+      "explanation": "「講演」では「講」を使います。"
+    },
+    {
+      "id": "g6-doon-0319",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "識",
+      "word": "識別",
+      "prompt": "「□別」（しきべつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "色",
+        "式",
+        "識",
+        "織"
+      ],
+      "answer": "識",
+      "reading": "しき",
+      "wordReading": "しきべつ",
+      "explanation": "「識別」では「識」を使います。"
+    },
+    {
+      "id": "g6-doon-0320",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "識",
+      "word": "意識",
+      "prompt": "「意□」（いしき）の□に入る漢字を選びなさい。",
+      "choices": [
+        "色",
+        "式",
+        "織",
+        "識"
+      ],
+      "answer": "識",
+      "reading": "しき",
+      "wordReading": "いしき",
+      "explanation": "「意識」では「識」を使います。"
+    },
+    {
+      "id": "g6-doon-0321",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "識",
+      "word": "知識",
+      "prompt": "「知□」（ちしき）の□に入る漢字を選びなさい。",
+      "choices": [
+        "識",
+        "色",
+        "式",
+        "織"
+      ],
+      "answer": "識",
+      "reading": "しき",
+      "wordReading": "ちしき",
+      "explanation": "「知識」では「識」を使います。"
+    },
+    {
+      "id": "g6-doon-0322",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "謝",
+      "word": "謝絶",
+      "prompt": "「□絶」（しゃぜつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "車",
+        "謝",
+        "社",
+        "写",
+        "者"
+      ],
+      "answer": "謝",
+      "reading": "しゃ",
+      "wordReading": "しゃぜつ",
+      "explanation": "「謝絶」では「謝」を使います。"
+    },
+    {
+      "id": "g6-doon-0323",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "謝",
+      "word": "感謝",
+      "prompt": "「感□」（かんしゃ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "車",
+        "社",
+        "謝",
+        "写",
+        "者"
+      ],
+      "answer": "謝",
+      "reading": "しゃ",
+      "wordReading": "かんしゃ",
+      "explanation": "「感謝」では「謝」を使います。"
+    },
+    {
+      "id": "g6-doon-0324",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "証",
+      "word": "証明",
+      "prompt": "「□明」（しょうめい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "小",
+        "上",
+        "正",
+        "証",
+        "生"
+      ],
+      "answer": "証",
+      "reading": "しょう",
+      "wordReading": "しょうめい",
+      "explanation": "「証明」では「証」を使います。"
+    },
+    {
+      "id": "g6-doon-0325",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "設",
+      "word": "設立",
+      "prompt": "「□立」（せつりつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "切",
+        "雪",
+        "折",
+        "節",
+        "設"
+      ],
+      "answer": "設",
+      "reading": "せつ",
+      "wordReading": "せつりつ",
+      "explanation": "「設立」では「設」を使います。"
+    },
+    {
+      "id": "g6-doon-0326",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "設",
+      "word": "設備",
+      "prompt": "「□備」（せつび）の□に入る漢字を選びなさい。",
+      "choices": [
+        "設",
+        "切",
+        "雪",
+        "折",
+        "節"
+      ],
+      "answer": "設",
+      "reading": "せつ",
+      "wordReading": "せつび",
+      "explanation": "「設備」では「設」を使います。"
+    },
+    {
+      "id": "g6-doon-0327",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "設",
+      "word": "建設",
+      "prompt": "「建□」（けんせつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "切",
+        "設",
+        "雪",
+        "折",
+        "節"
+      ],
+      "answer": "設",
+      "reading": "せつ",
+      "wordReading": "けんせつ",
+      "explanation": "「建設」では「設」を使います。"
+    },
+    {
+      "id": "g6-doon-0328",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "評",
+      "word": "評価",
+      "prompt": "「□価」（ひょうか）の□に入る漢字を選びなさい。",
+      "choices": [
+        "氷",
+        "表",
+        "評",
+        "票",
+        "標"
+      ],
+      "answer": "評",
+      "reading": "ひょう",
+      "wordReading": "ひょうか",
+      "explanation": "「評価」では「評」を使います。"
+    },
+    {
+      "id": "g6-doon-0329",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "評",
+      "word": "評判",
+      "prompt": "「□判」（ひょうばん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "氷",
+        "表",
+        "票",
+        "評",
+        "標"
+      ],
+      "answer": "評",
+      "reading": "ひょう",
+      "wordReading": "ひょうばん",
+      "explanation": "「評判」では「評」を使います。"
+    },
+    {
+      "id": "g6-doon-0330",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "評",
+      "word": "定評",
+      "prompt": "「定□」（ていひょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "氷",
+        "表",
+        "票",
+        "標",
+        "評"
+      ],
+      "answer": "評",
+      "reading": "ひょう",
+      "wordReading": "ていひょう",
+      "explanation": "「定評」では「評」を使います。"
+    },
+    {
+      "id": "g6-doon-0331",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "豊",
+      "word": "豊作",
+      "prompt": "「□作」（ほうさく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "豊",
+        "方",
+        "放",
+        "包",
+        "法"
+      ],
+      "answer": "豊",
+      "reading": "ほう",
+      "wordReading": "ほうさく",
+      "explanation": "「豊作」では「豊」を使います。"
+    },
+    {
+      "id": "g6-doon-0332",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "豊",
+      "word": "豊満",
+      "prompt": "「□満」（ほうまん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "方",
+        "豊",
+        "放",
+        "包",
+        "法"
+      ],
+      "answer": "豊",
+      "reading": "ほう",
+      "wordReading": "ほうまん",
+      "explanation": "「豊満」では「豊」を使います。"
+    },
+    {
+      "id": "g6-doon-0333",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "豊",
+      "word": "豊富",
+      "prompt": "「□富」（ほうふ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "方",
+        "放",
+        "豊",
+        "包",
+        "法"
+      ],
+      "answer": "豊",
+      "reading": "ほう",
+      "wordReading": "ほうふ",
+      "explanation": "「豊富」では「豊」を使います。"
+    },
+    {
+      "id": "g6-doon-0334",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "象",
+      "word": "対象",
+      "prompt": "「対□」（たいしょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "小",
+        "上",
+        "正",
+        "象",
+        "生"
+      ],
+      "answer": "象",
+      "reading": "しょう",
+      "wordReading": "たいしょう",
+      "explanation": "「対象」では「象」を使います。"
+    },
+    {
+      "id": "g6-doon-0335",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "象",
+      "word": "現象",
+      "prompt": "「現□」（げんしょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "小",
+        "上",
+        "正",
+        "生",
+        "象"
+      ],
+      "answer": "象",
+      "reading": "しょう",
+      "wordReading": "げんしょう",
+      "explanation": "「現象」では「象」を使います。"
+    },
+    {
+      "id": "g6-doon-0336",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "象",
+      "word": "象眼",
+      "prompt": "「□眼」（ぞうがん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "象",
+        "雑",
+        "造",
+        "像",
+        "増"
+      ],
+      "answer": "象",
+      "reading": "ぞう",
+      "wordReading": "ぞうがん",
+      "explanation": "「象眼」では「象」を使います。"
+    },
+    {
+      "id": "g6-doon-0337",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "財",
+      "word": "財産",
+      "prompt": "「□産」（ざいさん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "財",
+        "材",
+        "在",
+        "罪"
+      ],
+      "answer": "財",
+      "reading": "ざい",
+      "wordReading": "ざいさん",
+      "explanation": "「財産」では「財」を使います。"
+    },
+    {
+      "id": "g6-doon-0338",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "財",
+      "word": "文化財",
+      "prompt": "「文化□」（ぶんかざい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "材",
+        "財",
+        "在",
+        "罪"
+      ],
+      "answer": "財",
+      "reading": "ざい",
+      "wordReading": "ぶんかざい",
+      "explanation": "「文化財」では「財」を使います。"
+    },
+    {
+      "id": "g6-doon-0339",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "財",
+      "word": "財布",
+      "prompt": "「□布」（さいふ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "才",
+        "細",
+        "西",
+        "財",
+        "切"
+      ],
+      "answer": "財",
+      "reading": "さい",
+      "wordReading": "さいふ",
+      "explanation": "「財布」では「財」を使います。"
+    },
+    {
+      "id": "g6-doon-0340",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "賛",
+      "word": "賛成",
+      "prompt": "「□成」（さんせい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "三",
+        "山",
+        "算",
+        "参",
+        "賛"
+      ],
+      "answer": "賛",
+      "reading": "さん",
+      "wordReading": "さんせい",
+      "explanation": "「賛成」では「賛」を使います。"
+    },
+    {
+      "id": "g6-doon-0341",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "賛",
+      "word": "賛同",
+      "prompt": "「□同」（さんどう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "賛",
+        "三",
+        "山",
+        "算",
+        "参"
+      ],
+      "answer": "賛",
+      "reading": "さん",
+      "wordReading": "さんどう",
+      "explanation": "「賛同」では「賛」を使います。"
+    },
+    {
+      "id": "g6-doon-0342",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "資",
+      "word": "資本",
+      "prompt": "「□本」（しほん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "子",
+        "資",
+        "四",
+        "糸",
+        "止"
+      ],
+      "answer": "資",
+      "reading": "し",
+      "wordReading": "しほん",
+      "explanation": "「資本」では「資」を使います。"
+    },
+    {
+      "id": "g6-doon-0343",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "資",
+      "word": "資格",
+      "prompt": "「□格」（しかく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "子",
+        "四",
+        "資",
+        "糸",
+        "止"
+      ],
+      "answer": "資",
+      "reading": "し",
+      "wordReading": "しかく",
+      "explanation": "「資格」では「資」を使います。"
+    },
+    {
+      "id": "g6-doon-0344",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "資",
+      "word": "物資",
+      "prompt": "「物□」（ぶっし）の□に入る漢字を選びなさい。",
+      "choices": [
+        "子",
+        "四",
+        "糸",
+        "資",
+        "止"
+      ],
+      "answer": "資",
+      "reading": "し",
+      "wordReading": "ぶっし",
+      "explanation": "「物資」では「資」を使います。"
+    },
+    {
+      "id": "g6-doon-0345",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "質",
+      "word": "質問",
+      "prompt": "「□問」（しつもん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "室",
+        "失",
+        "質"
+      ],
+      "answer": "質",
+      "reading": "しつ",
+      "wordReading": "しつもん",
+      "explanation": "「質問」では「質」を使います。"
+    },
+    {
+      "id": "g6-doon-0346",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "質",
+      "word": "質実",
+      "prompt": "「□実」（しつじつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "質",
+        "室",
+        "失"
+      ],
+      "answer": "質",
+      "reading": "しつ",
+      "wordReading": "しつじつ",
+      "explanation": "「質実」では「質」を使います。"
+    },
+    {
+      "id": "g6-doon-0347",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "質",
+      "word": "本質",
+      "prompt": "「本□」（ほんしつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "室",
+        "質",
+        "失"
+      ],
+      "answer": "質",
+      "reading": "しつ",
+      "wordReading": "ほんしつ",
+      "explanation": "「本質」では「質」を使います。"
+    },
+    {
+      "id": "g6-doon-0348",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "責",
+      "word": "責務",
+      "prompt": "「□務」（せきむ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "夕",
+        "石",
+        "責",
+        "赤",
+        "昔"
+      ],
+      "answer": "責",
+      "reading": "せき",
+      "wordReading": "せきむ",
+      "explanation": "「責務」では「責」を使います。"
+    },
+    {
+      "id": "g6-doon-0349",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "責",
+      "word": "責任",
+      "prompt": "「□任」（せきにん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "夕",
+        "石",
+        "赤",
+        "責",
+        "昔"
+      ],
+      "answer": "責",
+      "reading": "せき",
+      "wordReading": "せきにん",
+      "explanation": "「責任」では「責」を使います。"
+    },
+    {
+      "id": "g6-doon-0350",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "責",
+      "word": "職責",
+      "prompt": "「職□」（しょくせき）の□に入る漢字を選びなさい。",
+      "choices": [
+        "夕",
+        "石",
+        "赤",
+        "昔",
+        "責"
+      ],
+      "answer": "責",
+      "reading": "せき",
+      "wordReading": "しょくせき",
+      "explanation": "「職責」では「責」を使います。"
+    },
+    {
+      "id": "g6-doon-0351",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "貸",
+      "word": "貸借",
+      "prompt": "「□借」（たいしゃく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "貸",
+        "大",
+        "太",
+        "体",
+        "台"
+      ],
+      "answer": "貸",
+      "reading": "たい",
+      "wordReading": "たいしゃく",
+      "explanation": "「貸借」では「貸」を使います。"
+    },
+    {
+      "id": "g6-doon-0352",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "費",
+      "word": "費用",
+      "prompt": "「□用」（ひよう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "皮",
+        "費",
+        "悲",
+        "飛",
+        "比"
+      ],
+      "answer": "費",
+      "reading": "ひ",
+      "wordReading": "ひよう",
+      "explanation": "「費用」では「費」を使います。"
+    },
+    {
+      "id": "g6-doon-0353",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "費",
+      "word": "消費",
+      "prompt": "「消□」（しょうひ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "皮",
+        "悲",
+        "費",
+        "飛",
+        "比"
+      ],
+      "answer": "費",
+      "reading": "ひ",
+      "wordReading": "しょうひ",
+      "explanation": "「消費」では「費」を使います。"
+    },
+    {
+      "id": "g6-doon-0354",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "費",
+      "word": "旅費",
+      "prompt": "「旅□」（りょひ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "皮",
+        "悲",
+        "飛",
+        "費",
+        "比"
+      ],
+      "answer": "費",
+      "reading": "ひ",
+      "wordReading": "りょひ",
+      "explanation": "「旅費」では「費」を使います。"
+    },
+    {
+      "id": "g6-doon-0355",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "貿",
+      "word": "貿易",
+      "prompt": "「□易」（ぼうえき）の□に入る漢字を選びなさい。",
+      "choices": [
+        "望",
+        "防",
+        "貿",
+        "暴"
+      ],
+      "answer": "貿",
+      "reading": "ぼう",
+      "wordReading": "ぼうえき",
+      "explanation": "「貿易」では「貿」を使います。"
+    },
+    {
+      "id": "g6-doon-0356",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "輸",
+      "word": "輸送",
+      "prompt": "「□送」（ゆそう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "由",
+        "油",
+        "遊",
+        "輸"
+      ],
+      "answer": "輸",
+      "reading": "ゆ",
+      "wordReading": "ゆそう",
+      "explanation": "「輸送」では「輸」を使います。"
+    },
+    {
+      "id": "g6-doon-0357",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "輸",
+      "word": "運輸",
+      "prompt": "「運□」（うんゆ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "輸",
+        "由",
+        "油",
+        "遊"
+      ],
+      "answer": "輸",
+      "reading": "ゆ",
+      "wordReading": "うんゆ",
+      "explanation": "「運輸」では「輸」を使います。"
+    },
+    {
+      "id": "g6-doon-0358",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "過",
+      "word": "過度",
+      "prompt": "「□度」（かど）の□に入る漢字を選びなさい。",
+      "choices": [
+        "下",
+        "火",
+        "過",
+        "花",
+        "何"
+      ],
+      "answer": "過",
+      "reading": "か",
+      "wordReading": "かど",
+      "explanation": "「過度」では「過」を使います。"
+    },
+    {
+      "id": "g6-doon-0359",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "過",
+      "word": "過失",
+      "prompt": "「□失」（かしつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "下",
+        "火",
+        "花",
+        "過",
+        "何"
+      ],
+      "answer": "過",
+      "reading": "か",
+      "wordReading": "かしつ",
+      "explanation": "「過失」では「過」を使います。"
+    },
+    {
+      "id": "g6-doon-0360",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "過",
+      "word": "通過",
+      "prompt": "「通□」（つうか）の□に入る漢字を選びなさい。",
+      "choices": [
+        "下",
+        "火",
+        "花",
+        "何",
+        "過"
+      ],
+      "answer": "過",
+      "reading": "か",
+      "wordReading": "つうか",
+      "explanation": "「通過」では「過」を使います。"
+    },
+    {
+      "id": "g6-doon-0361",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "造",
+      "word": "造船",
+      "prompt": "「□船」（ぞうせん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "造",
+        "雑",
+        "象",
+        "像",
+        "増"
+      ],
+      "answer": "造",
+      "reading": "ぞう",
+      "wordReading": "ぞうせん",
+      "explanation": "「造船」では「造」を使います。"
+    },
+    {
+      "id": "g6-doon-0362",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "造",
+      "word": "造花",
+      "prompt": "「□花」（ぞうか）の□に入る漢字を選びなさい。",
+      "choices": [
+        "雑",
+        "造",
+        "象",
+        "像",
+        "増"
+      ],
+      "answer": "造",
+      "reading": "ぞう",
+      "wordReading": "ぞうか",
+      "explanation": "「造花」では「造」を使います。"
+    },
+    {
+      "id": "g6-doon-0363",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "造",
+      "word": "構造",
+      "prompt": "「構□」（こうぞう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "雑",
+        "象",
+        "造",
+        "像",
+        "増"
+      ],
+      "answer": "造",
+      "reading": "ぞう",
+      "wordReading": "こうぞう",
+      "explanation": "「構造」では「造」を使います。"
+    },
+    {
+      "id": "g6-doon-0364",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "適",
+      "word": "適切",
+      "prompt": "「□切」（てきせつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "適",
+        "笛",
+        "的"
+      ],
+      "answer": "適",
+      "reading": "てき",
+      "wordReading": "てきせつ",
+      "explanation": "「適切」では「適」を使います。"
+    },
+    {
+      "id": "g6-doon-0365",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "適",
+      "word": "適度",
+      "prompt": "「□度」（てきど）の□に入る漢字を選びなさい。",
+      "choices": [
+        "笛",
+        "適",
+        "的"
+      ],
+      "answer": "適",
+      "reading": "てき",
+      "wordReading": "てきど",
+      "explanation": "「適度」では「適」を使います。"
+    },
+    {
+      "id": "g6-doon-0366",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "適",
+      "word": "快適",
+      "prompt": "「快□」（かいてき）の□に入る漢字を選びなさい。",
+      "choices": [
+        "笛",
+        "的",
+        "適"
+      ],
+      "answer": "適",
+      "reading": "てき",
+      "wordReading": "かいてき",
+      "explanation": "「快適」では「適」を使います。"
+    },
+    {
+      "id": "g6-doon-0367",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "迷",
+      "word": "迷路",
+      "prompt": "「□路」（めいろ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "名",
+        "迷",
+        "明",
+        "鳴",
+        "命"
+      ],
+      "answer": "迷",
+      "reading": "めい",
+      "wordReading": "めいろ",
+      "explanation": "「迷路」では「迷」を使います。"
+    },
+    {
+      "id": "g6-doon-0368",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "迷",
+      "word": "低迷",
+      "prompt": "「低□」（ていめい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "名",
+        "明",
+        "迷",
+        "鳴",
+        "命"
+      ],
+      "answer": "迷",
+      "reading": "めい",
+      "wordReading": "ていめい",
+      "explanation": "「低迷」では「迷」を使います。"
+    },
+    {
+      "id": "g6-doon-0369",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "酸",
+      "word": "酸素",
+      "prompt": "「□素」（さんそ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "三",
+        "山",
+        "算",
+        "酸",
+        "参"
+      ],
+      "answer": "酸",
+      "reading": "さん",
+      "wordReading": "さんそ",
+      "explanation": "「酸素」では「酸」を使います。"
+    },
+    {
+      "id": "g6-doon-0370",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "鉱",
+      "word": "鉱物",
+      "prompt": "「□物」（こうぶつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "口",
+        "校",
+        "後",
+        "工",
+        "鉱"
+      ],
+      "answer": "鉱",
+      "reading": "こう",
+      "wordReading": "こうぶつ",
+      "explanation": "「鉱物」では「鉱」を使います。"
+    },
+    {
+      "id": "g6-doon-0371",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "鉱",
+      "word": "鉱山",
+      "prompt": "「□山」（こうざん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "鉱",
+        "口",
+        "校",
+        "後",
+        "工"
+      ],
+      "answer": "鉱",
+      "reading": "こう",
+      "wordReading": "こうざん",
+      "explanation": "「鉱山」では「鉱」を使います。"
+    },
+    {
+      "id": "g6-doon-0372",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "鉱",
+      "word": "鉄鉱",
+      "prompt": "「鉄□」（てっこう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "口",
+        "鉱",
+        "校",
+        "後",
+        "工"
+      ],
+      "answer": "鉱",
+      "reading": "こう",
+      "wordReading": "てっこう",
+      "explanation": "「鉄鉱」では「鉱」を使います。"
+    },
+    {
+      "id": "g6-doon-0373",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "銅",
+      "word": "銅器",
+      "prompt": "「□器」（どうき）の□に入る漢字を選びなさい。",
+      "choices": [
+        "同",
+        "道",
+        "銅",
+        "動",
+        "童"
+      ],
+      "answer": "銅",
+      "reading": "どう",
+      "wordReading": "どうき",
+      "explanation": "「銅器」では「銅」を使います。"
+    },
+    {
+      "id": "g6-doon-0374",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "銅",
+      "word": "銅像",
+      "prompt": "「□像」（どうぞう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "同",
+        "道",
+        "動",
+        "銅",
+        "童"
+      ],
+      "answer": "銅",
+      "reading": "どう",
+      "wordReading": "どうぞう",
+      "explanation": "「銅像」では「銅」を使います。"
+    },
+    {
+      "id": "g6-doon-0375",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "銅",
+      "word": "青銅",
+      "prompt": "「青□」（せいどう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "同",
+        "道",
+        "動",
+        "童",
+        "銅"
+      ],
+      "answer": "銅",
+      "reading": "どう",
+      "wordReading": "せいどう",
+      "explanation": "「青銅」では「銅」を使います。"
+    },
+    {
+      "id": "g6-doon-0376",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "険",
+      "word": "険悪",
+      "prompt": "「□悪」（けんあく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "険",
+        "犬",
+        "見",
+        "間",
+        "研"
+      ],
+      "answer": "険",
+      "reading": "けん",
+      "wordReading": "けんあく",
+      "explanation": "「険悪」では「険」を使います。"
+    },
+    {
+      "id": "g6-doon-0377",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "険",
+      "word": "保険",
+      "prompt": "「保□」（ほけん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "犬",
+        "険",
+        "見",
+        "間",
+        "研"
+      ],
+      "answer": "険",
+      "reading": "けん",
+      "wordReading": "ほけん",
+      "explanation": "「保険」では「険」を使います。"
+    },
+    {
+      "id": "g6-doon-0378",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "限",
+      "word": "限度",
+      "prompt": "「□度」（げんど）の□に入る漢字を選びなさい。",
+      "choices": [
+        "元",
+        "言",
+        "限",
+        "原",
+        "験"
+      ],
+      "answer": "限",
+      "reading": "げん",
+      "wordReading": "げんど",
+      "explanation": "「限度」では「限」を使います。"
+    },
+    {
+      "id": "g6-doon-0379",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "限",
+      "word": "制限",
+      "prompt": "「制□」（せいげん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "元",
+        "言",
+        "原",
+        "限",
+        "験"
+      ],
+      "answer": "限",
+      "reading": "げん",
+      "wordReading": "せいげん",
+      "explanation": "「制限」では「限」を使います。"
+    },
+    {
+      "id": "g6-doon-0380",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "限",
+      "word": "期限",
+      "prompt": "「期□」（きげん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "元",
+        "言",
+        "原",
+        "験",
+        "限"
+      ],
+      "answer": "限",
+      "reading": "げん",
+      "wordReading": "きげん",
+      "explanation": "「期限」では「限」を使います。"
+    },
+    {
+      "id": "g6-doon-0381",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "際",
+      "word": "際限",
+      "prompt": "「□限」（さいげん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "際",
+        "才",
+        "細",
+        "西",
+        "切"
+      ],
+      "answer": "際",
+      "reading": "さい",
+      "wordReading": "さいげん",
+      "explanation": "「際限」では「際」を使います。"
+    },
+    {
+      "id": "g6-doon-0382",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "際",
+      "word": "交際",
+      "prompt": "「交□」（こうさい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "才",
+        "際",
+        "細",
+        "西",
+        "切"
+      ],
+      "answer": "際",
+      "reading": "さい",
+      "wordReading": "こうさい",
+      "explanation": "「交際」では「際」を使います。"
+    },
+    {
+      "id": "g6-doon-0383",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "際",
+      "word": "この際",
+      "prompt": "「この□」（このさい）の□に入る漢字を選びなさい。",
+      "choices": [
+        "才",
+        "細",
+        "際",
+        "西",
+        "切"
+      ],
+      "answer": "際",
+      "reading": "さい",
+      "wordReading": "このさい",
+      "explanation": "「この際」では「際」を使います。"
+    },
+    {
+      "id": "g6-doon-0384",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "防",
+      "word": "防備",
+      "prompt": "「□備」（ぼうび）の□に入る漢字を選びなさい。",
+      "choices": [
+        "望",
+        "貿",
+        "暴",
+        "防"
+      ],
+      "answer": "防",
+      "reading": "ぼう",
+      "wordReading": "ぼうび",
+      "explanation": "「防備」では「防」を使います。"
+    },
+    {
+      "id": "g6-doon-0385",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "防",
+      "word": "予防",
+      "prompt": "「予□」（よぼう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "防",
+        "望",
+        "貿",
+        "暴"
+      ],
+      "answer": "防",
+      "reading": "ぼう",
+      "wordReading": "よぼう",
+      "explanation": "「予防」では「防」を使います。"
+    },
+    {
+      "id": "g6-doon-0386",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "非",
+      "word": "非常",
+      "prompt": "「□常」（ひじょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "非",
+        "皮",
+        "悲",
+        "飛",
+        "比"
+      ],
+      "answer": "非",
+      "reading": "ひ",
+      "wordReading": "ひじょう",
+      "explanation": "「非常」では「非」を使います。"
+    },
+    {
+      "id": "g6-doon-0387",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "額",
+      "word": "金額",
+      "prompt": "「金□」（きんがく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "学",
+        "楽",
+        "額"
+      ],
+      "answer": "額",
+      "reading": "がく",
+      "wordReading": "きんがく",
+      "explanation": "「金額」では「額」を使います。"
+    },
+    {
+      "id": "g6-doon-0388",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "額",
+      "word": "前額部",
+      "prompt": "「前□部」（ぜんがくぶ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "額",
+        "学",
+        "楽"
+      ],
+      "answer": "額",
+      "reading": "がく",
+      "wordReading": "ぜんがくぶ",
+      "explanation": "「前額部」では「額」を使います。"
+    },
+    {
+      "id": "g6-doon-0389",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "領",
+      "word": "領土",
+      "prompt": "「□土」（りょうど）の□に入る漢字を選びなさい。",
+      "choices": [
+        "両",
+        "漁",
+        "良",
+        "領",
+        "料"
+      ],
+      "answer": "領",
+      "reading": "りょう",
+      "wordReading": "りょうど",
+      "explanation": "「領土」では「領」を使います。"
+    },
+    {
+      "id": "g6-doon-0390",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "領",
+      "word": "要領",
+      "prompt": "「要□」（ようりょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "両",
+        "漁",
+        "良",
+        "料",
+        "領"
+      ],
+      "answer": "領",
+      "reading": "りょう",
+      "wordReading": "ようりょう",
+      "explanation": "「要領」では「領」を使います。"
+    },
+    {
+      "id": "g6-doon-0391",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "領",
+      "word": "大統領",
+      "prompt": "「大統□」（だいとうりょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "領",
+        "両",
+        "漁",
+        "良",
+        "料"
+      ],
+      "answer": "領",
+      "reading": "りょう",
+      "wordReading": "だいとうりょう",
+      "explanation": "「大統領」では「領」を使います。"
+    },
+    {
+      "id": "g6-doon-0392",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "飼",
+      "word": "飼育",
+      "prompt": "「□育」（しいく）の□に入る漢字を選びなさい。",
+      "choices": [
+        "子",
+        "飼",
+        "四",
+        "糸",
+        "止"
+      ],
+      "answer": "飼",
+      "reading": "し",
+      "wordReading": "しいく",
+      "explanation": "「飼育」では「飼」を使います。"
+    },
+    {
+      "id": "g6-doon-0393",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "飼",
+      "word": "飼料",
+      "prompt": "「□料」（しりょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "子",
+        "四",
+        "飼",
+        "糸",
+        "止"
+      ],
+      "answer": "飼",
+      "reading": "し",
+      "wordReading": "しりょう",
+      "explanation": "「飼料」では「飼」を使います。"
+    }
+  ]
+}

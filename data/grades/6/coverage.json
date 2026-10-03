@@ -1,0 +1,116 @@
+{
+  "metadata": {
+    "grade": 6,
+    "schoolYear": 5,
+    "generatedAt": "2026-10-03T03:08:10.921Z",
+    "gradeReadingScopeVerified": false,
+    "readingGrade": null
+  },
+  "characterCoverage": {
+    "expectedNew": 193,
+    "generatedNew": 193,
+    "base": 642,
+    "cumulative": 835,
+    "educationAndKankenSetsEqual": true
+  },
+  "readingCoverage": {
+    "total": 383,
+    "on": 226,
+    "kun": 157,
+    "gradeScopedReadings": null,
+    "omittedEmptyReadings": [],
+    "omittedEmptyReadingCount": 0,
+    "source": "文化庁「常用漢字表」由来データ"
+  },
+  "exampleCoverage": {
+    "total": 893,
+    "high": 771,
+    "check": 110,
+    "none": 12,
+    "exclude": 0,
+    "usableForQuestions": 641
+  },
+  "radicalCoverage": {
+    "high": 153,
+    "check": 40,
+    "needsReviewCharacters": [
+      "再",
+      "刊",
+      "則",
+      "務",
+      "可",
+      "喜",
+      "句",
+      "史",
+      "圧",
+      "堂",
+      "墓",
+      "夢",
+      "師",
+      "常",
+      "幹",
+      "弁",
+      "応",
+      "志",
+      "旧",
+      "条",
+      "武",
+      "歴",
+      "永",
+      "準",
+      "災",
+      "状",
+      "率",
+      "益",
+      "能",
+      "興",
+      "衛",
+      "術",
+      "賞",
+      "貧",
+      "過",
+      "逆",
+      "述",
+      "造",
+      "適",
+      "迷"
+    ]
+  },
+  "strokeCoverage": {
+    "populated": 193,
+    "missing": []
+  },
+  "questionCounts": {
+    "q_yomi": 616,
+    "q_kakitori": 616,
+    "q_bushu": 193,
+    "q_strokes": 193,
+    "q_okurigana": 124,
+    "q_doon": 393,
+    "q_sameReading": 641,
+    "q_onkun": 339,
+    "q_sameBushu": 183,
+    "q_readChoice": 616,
+    "q_yomi_base": 1654,
+    "q_kousei": 0,
+    "q_taigi": 0,
+    "q_yoji": 0,
+    "q_goji": 0,
+    "q_sanji": 0,
+    "q_hitsujun": 0,
+    "q_addYomi": 0,
+    "q_meaning": 0,
+    "q_shikibetsu": 0
+  },
+  "sourceManifest": "data/source/school_manifest.json",
+  "warnings": [
+    "漢字の配当級は確認済みですが、個々の音訓が当該級の出題範囲かは一次データで確認できません。",
+    "gradeReadingScopeVerified=false の間は、読み問題を公式級別読み範囲として表示しないでください。",
+    "confidence=check/none/exclude の用例は自動問題から除外しています。",
+    "部首分類が辞書内で割れる字はneedsReview=trueです。"
+  ],
+  "integrity": {
+    "everyReadingClassified": true,
+    "everyCharacterInStep": true
+  }
+}
