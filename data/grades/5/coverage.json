@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "grade": 5,
+    "schoolYear": 6,
+    "generatedAt": "2026-10-03T03:08:10.921Z",
+    "gradeReadingScopeVerified": false,
+    "readingGrade": null
+  },
+  "characterCoverage": {
+    "expectedNew": 191,
+    "generatedNew": 191,
+    "base": 835,
+    "cumulative": 1026,
+    "educationAndKankenSetsEqual": true
+  },
+  "readingCoverage": {
+    "total": 414,
+    "on": 219,
+    "kun": 195,
+    "gradeScopedReadings": null,
+    "omittedEmptyReadings": [],
+    "omittedEmptyReadingCount": 0,
+    "source": "文化庁「常用漢字表」由来データ"
+  },
+  "exampleCoverage": {
+    "total": 914,
+    "high": 771,
+    "check": 127,
+    "none": 13,
+    "exclude": 3,
+    "usableForQuestions": 686
+  },
+  "radicalCoverage": {
+    "high": 147,
+    "check": 44,
+    "needsReviewCharacters": [
+      "並",
+      "乱",
+      "党",
+      "冊",
+      "処",
+      "劇",
+      "危",
+      "卵",
+      "厳",
+      "収",
+      "后",
+      "善",
+      "否",
+      "垂",
+      "孝",
+      "射",
+      "将",
+      "尊",
+      "就",
+      "幕",
+      "延",
+      "憲",
+      "忘",
+      "我",
+      "承",
+      "暮",
+      "朗",
+      "欲",
+      "泉",
+      "灰",
+      "疑",
+      "看",
+      "穀",
+      "系",
+      "聖",
+      "胃",
+      "蚕",
+      "裁",
+      "裏",
+      "視",
+      "遺",
+      "退",
+      "郷",
+      "郵"
+    ]
+  },
+  "strokeCoverage": {
+    "populated": 191,
+    "missing": []
+  },
+  "questionCounts": {
+    "q_yomi": 674,
+    "q_kakitori": 674,
+    "q_bushu": 191,
+    "q_strokes": 191,
+    "q_okurigana": 137,
+    "q_doon": 412,
+    "q_sameReading": 686,
+    "q_onkun": 361,
+    "q_sameBushu": 183,
+    "q_readChoice": 674,
+    "q_yomi_base": 2037,
+    "q_kousei": 0,
+    "q_taigi": 0,
+    "q_yoji": 0,
+    "q_goji": 0,
+    "q_sanji": 0,
+    "q_hitsujun": 0,
+    "q_addYomi": 0,
+    "q_meaning": 0,
+    "q_shikibetsu": 0
+  },
+  "sourceManifest": "data/source/school_manifest.json",
+  "warnings": [
+    "漢字の配当級は確認済みですが、個々の音訓が当該級の出題範囲かは一次データで確認できません。",
+    "gradeReadingScopeVerified=false の間は、読み問題を公式級別読み範囲として表示しないでください。",
+    "confidence=check/none/exclude の用例は自動問題から除外しています。",
+    "部首分類が辞書内で割れる字はneedsReview=trueです。"
+  ],
+  "integrity": {
+    "everyReadingClassified": true,
+    "everyCharacterInStep": true
+  }
+}
