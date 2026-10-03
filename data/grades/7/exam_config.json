@@ -1,0 +1,135 @@
+{
+  "metadata": {
+    "title": "漢検7級 練習検定の基準構成",
+    "source": "https://www.kanken.or.jp/kanken/grades/sample/data/outline_degree_example_7m_3.pdf",
+    "note": "2026年度第1回過去問の実測。筆順・画数は別分野に分割。自作教材は本番の問題文を複製しない。"
+  },
+  "grade": 7,
+  "gradeReadingScopeVerified": false,
+  "durationMinutes": 60,
+  "totalQuestions": 120,
+  "totalPoints": 200,
+  "passScore": 140,
+  "fields": [
+    {
+      "id": "yomi",
+      "number": 1,
+      "name": "漢字の読み",
+      "questionCount": 20,
+      "pointsPerQuestion": 1,
+      "maxPoints": 20,
+      "format": "writtenKana",
+      "answerUi": "kanapad"
+    },
+    {
+      "id": "sameReading",
+      "number": 2,
+      "name": "同じ漢字の読み",
+      "questionCount": 10,
+      "pointsPerQuestion": 1,
+      "maxPoints": 10,
+      "format": "writtenKana",
+      "answerUi": "kanapad"
+    },
+    {
+      "id": "shikibetsu",
+      "number": 3,
+      "name": "漢字選び",
+      "questionCount": 10,
+      "pointsPerQuestion": 2,
+      "maxPoints": 20,
+      "format": "choice",
+      "answerUi": "choice"
+    },
+    {
+      "id": "hitsujun",
+      "number": 4,
+      "name": "筆順",
+      "questionCount": 5,
+      "pointsPerQuestion": 1,
+      "maxPoints": 5,
+      "format": "written",
+      "answerUi": "handwrite"
+    },
+    {
+      "id": "strokes",
+      "number": 5,
+      "name": "総画数",
+      "questionCount": 5,
+      "pointsPerQuestion": 1,
+      "maxPoints": 5,
+      "format": "choice",
+      "answerUi": "choice"
+    },
+    {
+      "id": "onkun",
+      "number": 6,
+      "name": "音読み・訓読み",
+      "questionCount": 10,
+      "pointsPerQuestion": 2,
+      "maxPoints": 20,
+      "format": "choice",
+      "answerUi": "choice"
+    },
+    {
+      "id": "taigi",
+      "number": 7,
+      "name": "対義語",
+      "questionCount": 5,
+      "pointsPerQuestion": 2,
+      "maxPoints": 10,
+      "format": "written",
+      "answerUi": "handwrite"
+    },
+    {
+      "id": "okurigana",
+      "number": 8,
+      "name": "漢字と送り仮名",
+      "questionCount": 7,
+      "pointsPerQuestion": 2,
+      "maxPoints": 14,
+      "format": "written",
+      "answerUi": "handwrite"
+    },
+    {
+      "id": "sameBushu",
+      "number": 9,
+      "name": "同じ部首の漢字",
+      "questionCount": 10,
+      "pointsPerQuestion": 2,
+      "maxPoints": 20,
+      "format": "choice",
+      "answerUi": "choice"
+    },
+    {
+      "id": "doon",
+      "number": 10,
+      "name": "同音異字",
+      "questionCount": 8,
+      "pointsPerQuestion": 2,
+      "maxPoints": 16,
+      "format": "choice",
+      "answerUi": "choice"
+    },
+    {
+      "id": "meaning",
+      "number": 11,
+      "name": "熟語作り",
+      "questionCount": 10,
+      "pointsPerQuestion": 2,
+      "maxPoints": 20,
+      "format": "written",
+      "answerUi": "handwrite"
+    },
+    {
+      "id": "kakitori",
+      "number": 12,
+      "name": "書き取り",
+      "questionCount": 20,
+      "pointsPerQuestion": 2,
+      "maxPoints": 40,
+      "format": "written",
+      "answerUi": "handwrite"
+    }
+  ]
+}

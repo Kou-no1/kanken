@@ -1,0 +1,9 @@
+{
+  "_comment": "漢検7級の端末設定がない場合の既定値。GASは級別に設定する。",
+  "examDate": "2026-10-24",
+  "gasUrl": "",
+  "syncToken": "",
+  "dailyNewCount": 8,
+  "reviewLimit": 60,
+  "totalKanji": 202
+}

@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "grade": 7,
+    "schoolYear": 4,
+    "generatedAt": "2026-10-03T03:08:10.921Z",
+    "gradeReadingScopeVerified": false,
+    "readingGrade": null
+  },
+  "characterCoverage": {
+    "expectedNew": 202,
+    "generatedNew": 202,
+    "base": 440,
+    "cumulative": 642,
+    "educationAndKankenSetsEqual": true
+  },
+  "readingCoverage": {
+    "total": 435,
+    "on": 224,
+    "kun": 211,
+    "gradeScopedReadings": null,
+    "omittedEmptyReadings": [
+      {
+        "char": "極",
+        "examples": [
+          "極み"
+        ]
+      }
+    ],
+    "omittedEmptyReadingCount": 1,
+    "source": "文化庁「常用漢字表」由来データ"
+  },
+  "exampleCoverage": {
+    "total": 966,
+    "high": 813,
+    "check": 128,
+    "none": 15,
+    "exclude": 10,
+    "usableForQuestions": 628
+  },
+  "radicalCoverage": {
+    "high": 149,
+    "check": 53,
+    "needsReviewCharacters": [
+      "争",
+      "井",
+      "兆",
+      "兵",
+      "刷",
+      "初",
+      "利",
+      "功",
+      "包",
+      "卒",
+      "単",
+      "印",
+      "各",
+      "周",
+      "変",
+      "失",
+      "夫",
+      "季",
+      "岡",
+      "巣",
+      "差",
+      "席",
+      "愛",
+      "念",
+      "必",
+      "改",
+      "敗",
+      "料",
+      "最",
+      "望",
+      "案",
+      "果",
+      "極",
+      "束",
+      "末",
+      "未",
+      "民",
+      "求",
+      "産",
+      "省",
+      "票",
+      "街",
+      "軍",
+      "辞",
+      "選",
+      "達",
+      "辺",
+      "連",
+      "郡",
+      "量",
+      "願",
+      "順",
+      "養"
+    ]
+  },
+  "strokeCoverage": {
+    "populated": 202,
+    "missing": []
+  },
+  "questionCounts": {
+    "q_yomi": 604,
+    "q_kakitori": 604,
+    "q_bushu": 202,
+    "q_strokes": 202,
+    "q_okurigana": 143,
+    "q_doon": 286,
+    "q_sameReading": 628,
+    "q_onkun": 369,
+    "q_sameBushu": 191,
+    "q_readChoice": 604,
+    "q_yomi_base": 1219,
+    "q_kousei": 0,
+    "q_taigi": 0,
+    "q_yoji": 0,
+    "q_goji": 0,
+    "q_sanji": 0,
+    "q_hitsujun": 0,
+    "q_addYomi": 0,
+    "q_meaning": 0,
+    "q_shikibetsu": 0
+  },
+  "sourceManifest": "data/source/school_manifest.json",
+  "warnings": [
+    "漢字の配当級は確認済みですが、個々の音訓が当該級の出題範囲かは一次データで確認できません。",
+    "gradeReadingScopeVerified=false の間は、読み問題を公式級別読み範囲として表示しないでください。",
+    "confidence=check/none/exclude の用例は自動問題から除外しています。",
+    "部首分類が辞書内で割れる字はneedsReview=trueです。"
+  ],
+  "integrity": {
+    "everyReadingClassified": true,
+    "everyCharacterInStep": true
+  }
+}

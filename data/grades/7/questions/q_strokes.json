@@ -1,0 +1,3244 @@
+{
+  "metadata": {
+    "grade": 7,
+    "field": "strokes",
+    "count": 202,
+    "generatedFromPrimaryData": true,
+    "gradeReadingScopeVerified": false,
+    "note": "KANJIDIC2の第1画数を使用します。"
+  },
+  "questions": [
+    {
+      "id": "g7-strokes-0001",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "不",
+      "prompt": "漢字「不」の画数を選びなさい。",
+      "choices": [
+        "4",
+        "2",
+        "3",
+        "5",
+        "6"
+      ],
+      "answer": "4",
+      "explanation": "「不」は4画です。"
+    },
+    {
+      "id": "g7-strokes-0002",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "争",
+      "prompt": "漢字「争」の画数を選びなさい。",
+      "choices": [
+        "4",
+        "6",
+        "5",
+        "7",
+        "8"
+      ],
+      "answer": "6",
+      "explanation": "「争」は6画です。"
+    },
+    {
+      "id": "g7-strokes-0003",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "井",
+      "prompt": "漢字「井」の画数を選びなさい。",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": "4",
+      "explanation": "「井」は4画です。"
+    },
+    {
+      "id": "g7-strokes-0004",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "以",
+      "prompt": "漢字「以」の画数を選びなさい。",
+      "choices": [
+        "3",
+        "4",
+        "6",
+        "5",
+        "7"
+      ],
+      "answer": "5",
+      "explanation": "「以」は5画です。"
+    },
+    {
+      "id": "g7-strokes-0005",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "位",
+      "prompt": "漢字「位」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "6",
+        "8",
+        "9",
+        "7"
+      ],
+      "answer": "7",
+      "explanation": "「位」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0006",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "億",
+      "prompt": "漢字「億」の画数を選びなさい。",
+      "choices": [
+        "15",
+        "13",
+        "14",
+        "16",
+        "17"
+      ],
+      "answer": "15",
+      "explanation": "「億」は15画です。"
+    },
+    {
+      "id": "g7-strokes-0007",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "健",
+      "prompt": "漢字「健」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "11",
+        "10",
+        "12",
+        "13"
+      ],
+      "answer": "11",
+      "explanation": "「健」は11画です。"
+    },
+    {
+      "id": "g7-strokes-0008",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "候",
+      "prompt": "漢字「候」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "answer": "10",
+      "explanation": "「候」は10画です。"
+    },
+    {
+      "id": "g7-strokes-0009",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "佐",
+      "prompt": "漢字「佐」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "6",
+        "8",
+        "7",
+        "9"
+      ],
+      "answer": "7",
+      "explanation": "「佐」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0010",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "借",
+      "prompt": "漢字「借」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "9",
+        "11",
+        "12",
+        "10"
+      ],
+      "answer": "10",
+      "explanation": "「借」は10画です。"
+    },
+    {
+      "id": "g7-strokes-0011",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "信",
+      "prompt": "漢字「信」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "7",
+        "8",
+        "10",
+        "11"
+      ],
+      "answer": "9",
+      "explanation": "「信」は9画です。"
+    },
+    {
+      "id": "g7-strokes-0012",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "倉",
+      "prompt": "漢字「倉」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "10",
+        "9",
+        "11",
+        "12"
+      ],
+      "answer": "10",
+      "explanation": "「倉」は10画です。"
+    },
+    {
+      "id": "g7-strokes-0013",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "側",
+      "prompt": "漢字「側」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "answer": "11",
+      "explanation": "「側」は11画です。"
+    },
+    {
+      "id": "g7-strokes-0014",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "仲",
+      "prompt": "漢字「仲」の画数を選びなさい。",
+      "choices": [
+        "4",
+        "5",
+        "7",
+        "6",
+        "8"
+      ],
+      "answer": "6",
+      "explanation": "「仲」は6画です。"
+    },
+    {
+      "id": "g7-strokes-0015",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "低",
+      "prompt": "漢字「低」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "6",
+        "8",
+        "9",
+        "7"
+      ],
+      "answer": "7",
+      "explanation": "「低」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0016",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "伝",
+      "prompt": "漢字「伝」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "4",
+        "5",
+        "7",
+        "8"
+      ],
+      "answer": "6",
+      "explanation": "「伝」は6画です。"
+    },
+    {
+      "id": "g7-strokes-0017",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "働",
+      "prompt": "漢字「働」の画数を選びなさい。",
+      "choices": [
+        "11",
+        "13",
+        "12",
+        "14",
+        "15"
+      ],
+      "answer": "13",
+      "explanation": "「働」は13画です。"
+    },
+    {
+      "id": "g7-strokes-0018",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "付",
+      "prompt": "漢字「付」の画数を選びなさい。",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": "5",
+      "explanation": "「付」は5画です。"
+    },
+    {
+      "id": "g7-strokes-0019",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "便",
+      "prompt": "漢字「便」の画数を選びなさい。",
+      "choices": [
+        "7",
+        "8",
+        "10",
+        "9",
+        "11"
+      ],
+      "answer": "9",
+      "explanation": "「便」は9画です。"
+    },
+    {
+      "id": "g7-strokes-0020",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "令",
+      "prompt": "漢字「令」の画数を選びなさい。",
+      "choices": [
+        "3",
+        "4",
+        "6",
+        "7",
+        "5"
+      ],
+      "answer": "5",
+      "explanation": "「令」は5画です。"
+    },
+    {
+      "id": "g7-strokes-0021",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "例",
+      "prompt": "漢字「例」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "6",
+        "7",
+        "9",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "「例」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0022",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "児",
+      "prompt": "漢字「児」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "7",
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": "7",
+      "explanation": "「児」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0023",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "兆",
+      "prompt": "漢字「兆」の画数を選びなさい。",
+      "choices": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": "6",
+      "explanation": "「兆」は6画です。"
+    },
+    {
+      "id": "g7-strokes-0024",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "共",
+      "prompt": "漢字「共」の画数を選びなさい。",
+      "choices": [
+        "4",
+        "5",
+        "7",
+        "6",
+        "8"
+      ],
+      "answer": "6",
+      "explanation": "「共」は6画です。"
+    },
+    {
+      "id": "g7-strokes-0025",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "典",
+      "prompt": "漢字「典」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "7",
+        "9",
+        "10",
+        "8"
+      ],
+      "answer": "8",
+      "explanation": "「典」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0026",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "兵",
+      "prompt": "漢字「兵」の画数を選びなさい。",
+      "choices": [
+        "7",
+        "5",
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": "7",
+      "explanation": "「兵」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0027",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "冷",
+      "prompt": "漢字「冷」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "7",
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": "7",
+      "explanation": "「冷」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0028",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "刷",
+      "prompt": "漢字「刷」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "「刷」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0029",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "初",
+      "prompt": "漢字「初」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "6",
+        "8",
+        "7",
+        "9"
+      ],
+      "answer": "7",
+      "explanation": "「初」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0030",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "副",
+      "prompt": "漢字「副」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "10",
+        "12",
+        "13",
+        "11"
+      ],
+      "answer": "11",
+      "explanation": "「副」は11画です。"
+    },
+    {
+      "id": "g7-strokes-0031",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "別",
+      "prompt": "漢字「別」の画数を選びなさい。",
+      "choices": [
+        "7",
+        "5",
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": "7",
+      "explanation": "「別」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0032",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "利",
+      "prompt": "漢字「利」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "7",
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": "7",
+      "explanation": "「利」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0033",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "加",
+      "prompt": "漢字「加」の画数を選びなさい。",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": "5",
+      "explanation": "「加」は5画です。"
+    },
+    {
+      "id": "g7-strokes-0034",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "功",
+      "prompt": "漢字「功」の画数を選びなさい。",
+      "choices": [
+        "3",
+        "4",
+        "6",
+        "5",
+        "7"
+      ],
+      "answer": "5",
+      "explanation": "「功」は5画です。"
+    },
+    {
+      "id": "g7-strokes-0035",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "努",
+      "prompt": "漢字「努」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "6",
+        "8",
+        "9",
+        "7"
+      ],
+      "answer": "7",
+      "explanation": "「努」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0036",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "勇",
+      "prompt": "漢字「勇」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "7",
+        "8",
+        "10",
+        "11"
+      ],
+      "answer": "9",
+      "explanation": "「勇」は9画です。"
+    },
+    {
+      "id": "g7-strokes-0037",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "労",
+      "prompt": "漢字「労」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "7",
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": "7",
+      "explanation": "「労」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0038",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "包",
+      "prompt": "漢字「包」の画数を選びなさい。",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": "5",
+      "explanation": "「包」は5画です。"
+    },
+    {
+      "id": "g7-strokes-0039",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "協",
+      "prompt": "漢字「協」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "7",
+        "9",
+        "8",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "「協」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0040",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "卒",
+      "prompt": "漢字「卒」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "7",
+        "9",
+        "10",
+        "8"
+      ],
+      "answer": "8",
+      "explanation": "「卒」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0041",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "単",
+      "prompt": "漢字「単」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "7",
+        "8",
+        "10",
+        "11"
+      ],
+      "answer": "9",
+      "explanation": "「単」は9画です。"
+    },
+    {
+      "id": "g7-strokes-0042",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "博",
+      "prompt": "漢字「博」の画数を選びなさい。",
+      "choices": [
+        "10",
+        "12",
+        "11",
+        "13",
+        "14"
+      ],
+      "answer": "12",
+      "explanation": "「博」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0043",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "印",
+      "prompt": "漢字「印」の画数を選びなさい。",
+      "choices": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": "6",
+      "explanation": "「印」は6画です。"
+    },
+    {
+      "id": "g7-strokes-0044",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "参",
+      "prompt": "漢字「参」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "7",
+        "9",
+        "8",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "「参」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0045",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "各",
+      "prompt": "漢字「各」の画数を選びなさい。",
+      "choices": [
+        "4",
+        "5",
+        "7",
+        "8",
+        "6"
+      ],
+      "answer": "6",
+      "explanation": "「各」は6画です。"
+    },
+    {
+      "id": "g7-strokes-0046",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "器",
+      "prompt": "漢字「器」の画数を選びなさい。",
+      "choices": [
+        "15",
+        "13",
+        "14",
+        "16",
+        "17"
+      ],
+      "answer": "15",
+      "explanation": "「器」は15画です。"
+    },
+    {
+      "id": "g7-strokes-0047",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "司",
+      "prompt": "漢字「司」の画数を選びなさい。",
+      "choices": [
+        "3",
+        "5",
+        "4",
+        "6",
+        "7"
+      ],
+      "answer": "5",
+      "explanation": "「司」は5画です。"
+    },
+    {
+      "id": "g7-strokes-0048",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "周",
+      "prompt": "漢字「周」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "「周」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0049",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "唱",
+      "prompt": "漢字「唱」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "10",
+        "12",
+        "11",
+        "13"
+      ],
+      "answer": "11",
+      "explanation": "「唱」は11画です。"
+    },
+    {
+      "id": "g7-strokes-0050",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "固",
+      "prompt": "漢字「固」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "7",
+        "9",
+        "10",
+        "8"
+      ],
+      "answer": "8",
+      "explanation": "「固」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0051",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "塩",
+      "prompt": "漢字「塩」の画数を選びなさい。",
+      "choices": [
+        "13",
+        "11",
+        "12",
+        "14",
+        "15"
+      ],
+      "answer": "13",
+      "explanation": "「塩」は13画です。"
+    },
+    {
+      "id": "g7-strokes-0052",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "埼",
+      "prompt": "漢字「埼」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "11",
+        "10",
+        "12",
+        "13"
+      ],
+      "answer": "11",
+      "explanation": "「埼」は11画です。"
+    },
+    {
+      "id": "g7-strokes-0053",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "城",
+      "prompt": "漢字「城」の画数を選びなさい。",
+      "choices": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "answer": "9",
+      "explanation": "「城」は9画です。"
+    },
+    {
+      "id": "g7-strokes-0054",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "変",
+      "prompt": "漢字「変」の画数を選びなさい。",
+      "choices": [
+        "7",
+        "8",
+        "10",
+        "9",
+        "11"
+      ],
+      "answer": "9",
+      "explanation": "「変」は9画です。"
+    },
+    {
+      "id": "g7-strokes-0055",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "失",
+      "prompt": "漢字「失」の画数を選びなさい。",
+      "choices": [
+        "3",
+        "4",
+        "6",
+        "7",
+        "5"
+      ],
+      "answer": "5",
+      "explanation": "「失」は5画です。"
+    },
+    {
+      "id": "g7-strokes-0056",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "奈",
+      "prompt": "漢字「奈」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "6",
+        "7",
+        "9",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "「奈」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0057",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "夫",
+      "prompt": "漢字「夫」の画数を選びなさい。",
+      "choices": [
+        "2",
+        "4",
+        "3",
+        "5",
+        "6"
+      ],
+      "answer": "4",
+      "explanation": "「夫」は4画です。"
+    },
+    {
+      "id": "g7-strokes-0058",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "好",
+      "prompt": "漢字「好」の画数を選びなさい。",
+      "choices": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": "6",
+      "explanation": "「好」は6画です。"
+    },
+    {
+      "id": "g7-strokes-0059",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "媛",
+      "prompt": "漢字「媛」の画数を選びなさい。",
+      "choices": [
+        "10",
+        "11",
+        "13",
+        "12",
+        "14"
+      ],
+      "answer": "12",
+      "explanation": "「媛」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0060",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "季",
+      "prompt": "漢字「季」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "7",
+        "9",
+        "10",
+        "8"
+      ],
+      "answer": "8",
+      "explanation": "「季」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0061",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "孫",
+      "prompt": "漢字「孫」の画数を選びなさい。",
+      "choices": [
+        "10",
+        "8",
+        "9",
+        "11",
+        "12"
+      ],
+      "answer": "10",
+      "explanation": "「孫」は10画です。"
+    },
+    {
+      "id": "g7-strokes-0062",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "害",
+      "prompt": "漢字「害」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "10",
+        "9",
+        "11",
+        "12"
+      ],
+      "answer": "10",
+      "explanation": "「害」は10画です。"
+    },
+    {
+      "id": "g7-strokes-0063",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "完",
+      "prompt": "漢字「完」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": "7",
+      "explanation": "「完」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0064",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "官",
+      "prompt": "漢字「官」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "7",
+        "9",
+        "8",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "「官」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0065",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "察",
+      "prompt": "漢字「察」の画数を選びなさい。",
+      "choices": [
+        "12",
+        "13",
+        "15",
+        "16",
+        "14"
+      ],
+      "answer": "14",
+      "explanation": "「察」は14画です。"
+    },
+    {
+      "id": "g7-strokes-0066",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "富",
+      "prompt": "漢字「富」の画数を選びなさい。",
+      "choices": [
+        "12",
+        "10",
+        "11",
+        "13",
+        "14"
+      ],
+      "answer": "12",
+      "explanation": "「富」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0067",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "岡",
+      "prompt": "漢字「岡」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "8",
+        "7",
+        "9",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "「岡」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0068",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "岐",
+      "prompt": "漢字「岐」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": "7",
+      "explanation": "「岐」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0069",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "崎",
+      "prompt": "漢字「崎」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "10",
+        "12",
+        "11",
+        "13"
+      ],
+      "answer": "11",
+      "explanation": "「崎」は11画です。"
+    },
+    {
+      "id": "g7-strokes-0070",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "巣",
+      "prompt": "漢字「巣」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "10",
+        "12",
+        "13",
+        "11"
+      ],
+      "answer": "11",
+      "explanation": "「巣」は11画です。"
+    },
+    {
+      "id": "g7-strokes-0071",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "差",
+      "prompt": "漢字「差」の画数を選びなさい。",
+      "choices": [
+        "10",
+        "8",
+        "9",
+        "11",
+        "12"
+      ],
+      "answer": "10",
+      "explanation": "「差」は10画です。"
+    },
+    {
+      "id": "g7-strokes-0072",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "希",
+      "prompt": "漢字「希」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "7",
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": "7",
+      "explanation": "「希」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0073",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "席",
+      "prompt": "漢字「席」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "answer": "10",
+      "explanation": "「席」は10画です。"
+    },
+    {
+      "id": "g7-strokes-0074",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "帯",
+      "prompt": "漢字「帯」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "9",
+        "11",
+        "10",
+        "12"
+      ],
+      "answer": "10",
+      "explanation": "「帯」は10画です。"
+    },
+    {
+      "id": "g7-strokes-0075",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "康",
+      "prompt": "漢字「康」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "10",
+        "12",
+        "13",
+        "11"
+      ],
+      "answer": "11",
+      "explanation": "「康」は11画です。"
+    },
+    {
+      "id": "g7-strokes-0076",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "底",
+      "prompt": "漢字「底」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "6",
+        "7",
+        "9",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "「底」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0077",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "府",
+      "prompt": "漢字「府」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "8",
+        "7",
+        "9",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "「府」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0078",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "建",
+      "prompt": "漢字「建」の画数を選びなさい。",
+      "choices": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "answer": "9",
+      "explanation": "「建」は9画です。"
+    },
+    {
+      "id": "g7-strokes-0079",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "径",
+      "prompt": "漢字「径」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "7",
+        "9",
+        "8",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "「径」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0080",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "徒",
+      "prompt": "漢字「徒」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "9",
+        "11",
+        "12",
+        "10"
+      ],
+      "answer": "10",
+      "explanation": "「徒」は10画です。"
+    },
+    {
+      "id": "g7-strokes-0081",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "徳",
+      "prompt": "漢字「徳」の画数を選びなさい。",
+      "choices": [
+        "14",
+        "12",
+        "13",
+        "15",
+        "16"
+      ],
+      "answer": "14",
+      "explanation": "「徳」は14画です。"
+    },
+    {
+      "id": "g7-strokes-0082",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "愛",
+      "prompt": "漢字「愛」の画数を選びなさい。",
+      "choices": [
+        "11",
+        "13",
+        "12",
+        "14",
+        "15"
+      ],
+      "answer": "13",
+      "explanation": "「愛」は13画です。"
+    },
+    {
+      "id": "g7-strokes-0083",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "念",
+      "prompt": "漢字「念」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "「念」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0084",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "必",
+      "prompt": "漢字「必」の画数を選びなさい。",
+      "choices": [
+        "3",
+        "4",
+        "6",
+        "5",
+        "7"
+      ],
+      "answer": "5",
+      "explanation": "「必」は5画です。"
+    },
+    {
+      "id": "g7-strokes-0085",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "成",
+      "prompt": "漢字「成」の画数を選びなさい。",
+      "choices": [
+        "4",
+        "5",
+        "7",
+        "8",
+        "6"
+      ],
+      "answer": "6",
+      "explanation": "「成」は6画です。"
+    },
+    {
+      "id": "g7-strokes-0086",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "戦",
+      "prompt": "漢字「戦」の画数を選びなさい。",
+      "choices": [
+        "13",
+        "11",
+        "12",
+        "14",
+        "15"
+      ],
+      "answer": "13",
+      "explanation": "「戦」は13画です。"
+    },
+    {
+      "id": "g7-strokes-0087",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "挙",
+      "prompt": "漢字「挙」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "10",
+        "9",
+        "11",
+        "12"
+      ],
+      "answer": "10",
+      "explanation": "「挙」は10画です。"
+    },
+    {
+      "id": "g7-strokes-0088",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "折",
+      "prompt": "漢字「折」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": "7",
+      "explanation": "「折」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0089",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "改",
+      "prompt": "漢字「改」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "6",
+        "8",
+        "7",
+        "9"
+      ],
+      "answer": "7",
+      "explanation": "「改」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0090",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "散",
+      "prompt": "漢字「散」の画数を選びなさい。",
+      "choices": [
+        "10",
+        "11",
+        "13",
+        "14",
+        "12"
+      ],
+      "answer": "12",
+      "explanation": "「散」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0091",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "敗",
+      "prompt": "漢字「敗」の画数を選びなさい。",
+      "choices": [
+        "11",
+        "9",
+        "10",
+        "12",
+        "13"
+      ],
+      "answer": "11",
+      "explanation": "「敗」は11画です。"
+    },
+    {
+      "id": "g7-strokes-0092",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "料",
+      "prompt": "漢字「料」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "10",
+        "9",
+        "11",
+        "12"
+      ],
+      "answer": "10",
+      "explanation": "「料」は10画です。"
+    },
+    {
+      "id": "g7-strokes-0093",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "旗",
+      "prompt": "漢字「旗」の画数を選びなさい。",
+      "choices": [
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "answer": "14",
+      "explanation": "「旗」は14画です。"
+    },
+    {
+      "id": "g7-strokes-0094",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "景",
+      "prompt": "漢字「景」の画数を選びなさい。",
+      "choices": [
+        "10",
+        "11",
+        "13",
+        "12",
+        "14"
+      ],
+      "answer": "12",
+      "explanation": "「景」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0095",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "昨",
+      "prompt": "漢字「昨」の画数を選びなさい。",
+      "choices": [
+        "7",
+        "8",
+        "10",
+        "11",
+        "9"
+      ],
+      "answer": "9",
+      "explanation": "「昨」は9画です。"
+    },
+    {
+      "id": "g7-strokes-0096",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "最",
+      "prompt": "漢字「最」の画数を選びなさい。",
+      "choices": [
+        "12",
+        "10",
+        "11",
+        "13",
+        "14"
+      ],
+      "answer": "12",
+      "explanation": "「最」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0097",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "望",
+      "prompt": "漢字「望」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "11",
+        "10",
+        "12",
+        "13"
+      ],
+      "answer": "11",
+      "explanation": "「望」は11画です。"
+    },
+    {
+      "id": "g7-strokes-0098",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "案",
+      "prompt": "漢字「案」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "answer": "10",
+      "explanation": "「案」は10画です。"
+    },
+    {
+      "id": "g7-strokes-0099",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "栄",
+      "prompt": "漢字「栄」の画数を選びなさい。",
+      "choices": [
+        "7",
+        "8",
+        "10",
+        "9",
+        "11"
+      ],
+      "answer": "9",
+      "explanation": "「栄」は9画です。"
+    },
+    {
+      "id": "g7-strokes-0100",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "果",
+      "prompt": "漢字「果」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "7",
+        "9",
+        "10",
+        "8"
+      ],
+      "answer": "8",
+      "explanation": "「果」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0101",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "械",
+      "prompt": "漢字「械」の画数を選びなさい。",
+      "choices": [
+        "11",
+        "9",
+        "10",
+        "12",
+        "13"
+      ],
+      "answer": "11",
+      "explanation": "「械」は11画です。"
+    },
+    {
+      "id": "g7-strokes-0102",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "機",
+      "prompt": "漢字「機」の画数を選びなさい。",
+      "choices": [
+        "14",
+        "16",
+        "15",
+        "17",
+        "18"
+      ],
+      "answer": "16",
+      "explanation": "「機」は16画です。"
+    },
+    {
+      "id": "g7-strokes-0103",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "極",
+      "prompt": "漢字「極」の画数を選びなさい。",
+      "choices": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "answer": "12",
+      "explanation": "「極」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0104",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "材",
+      "prompt": "漢字「材」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "6",
+        "8",
+        "7",
+        "9"
+      ],
+      "answer": "7",
+      "explanation": "「材」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0105",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "札",
+      "prompt": "漢字「札」の画数を選びなさい。",
+      "choices": [
+        "3",
+        "4",
+        "6",
+        "7",
+        "5"
+      ],
+      "answer": "5",
+      "explanation": "「札」は5画です。"
+    },
+    {
+      "id": "g7-strokes-0106",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "松",
+      "prompt": "漢字「松」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "6",
+        "7",
+        "9",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "「松」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0107",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "束",
+      "prompt": "漢字「束」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "7",
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": "7",
+      "explanation": "「束」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0108",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "栃",
+      "prompt": "漢字「栃」の画数を選びなさい。",
+      "choices": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "answer": "9",
+      "explanation": "「栃」は9画です。"
+    },
+    {
+      "id": "g7-strokes-0109",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "梅",
+      "prompt": "漢字「梅」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "9",
+        "11",
+        "10",
+        "12"
+      ],
+      "answer": "10",
+      "explanation": "「梅」は10画です。"
+    },
+    {
+      "id": "g7-strokes-0110",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "標",
+      "prompt": "漢字「標」の画数を選びなさい。",
+      "choices": [
+        "13",
+        "14",
+        "16",
+        "17",
+        "15"
+      ],
+      "answer": "15",
+      "explanation": "「標」は15画です。"
+    },
+    {
+      "id": "g7-strokes-0111",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "末",
+      "prompt": "漢字「末」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "3",
+        "4",
+        "6",
+        "7"
+      ],
+      "answer": "5",
+      "explanation": "「末」は5画です。"
+    },
+    {
+      "id": "g7-strokes-0112",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "未",
+      "prompt": "漢字「未」の画数を選びなさい。",
+      "choices": [
+        "3",
+        "5",
+        "4",
+        "6",
+        "7"
+      ],
+      "answer": "5",
+      "explanation": "「未」は5画です。"
+    },
+    {
+      "id": "g7-strokes-0113",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "梨",
+      "prompt": "漢字「梨」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "answer": "11",
+      "explanation": "「梨」は11画です。"
+    },
+    {
+      "id": "g7-strokes-0114",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "欠",
+      "prompt": "漢字「欠」の画数を選びなさい。",
+      "choices": [
+        "2",
+        "3",
+        "5",
+        "4",
+        "6"
+      ],
+      "answer": "4",
+      "explanation": "「欠」は4画です。"
+    },
+    {
+      "id": "g7-strokes-0115",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "残",
+      "prompt": "漢字「残」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "9",
+        "11",
+        "12",
+        "10"
+      ],
+      "answer": "10",
+      "explanation": "「残」は10画です。"
+    },
+    {
+      "id": "g7-strokes-0116",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "氏",
+      "prompt": "漢字「氏」の画数を選びなさい。",
+      "choices": [
+        "4",
+        "2",
+        "3",
+        "5",
+        "6"
+      ],
+      "answer": "4",
+      "explanation": "「氏」は4画です。"
+    },
+    {
+      "id": "g7-strokes-0117",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "民",
+      "prompt": "漢字「民」の画数を選びなさい。",
+      "choices": [
+        "3",
+        "5",
+        "4",
+        "6",
+        "7"
+      ],
+      "answer": "5",
+      "explanation": "「民」は5画です。"
+    },
+    {
+      "id": "g7-strokes-0118",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "沖",
+      "prompt": "漢字「沖」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": "7",
+      "explanation": "「沖」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0119",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "潟",
+      "prompt": "漢字「潟」の画数を選びなさい。",
+      "choices": [
+        "13",
+        "14",
+        "16",
+        "15",
+        "17"
+      ],
+      "answer": "15",
+      "explanation": "「潟」は15画です。"
+    },
+    {
+      "id": "g7-strokes-0120",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "求",
+      "prompt": "漢字「求」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "6",
+        "8",
+        "9",
+        "7"
+      ],
+      "answer": "7",
+      "explanation": "「求」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0121",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "泣",
+      "prompt": "漢字「泣」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "6",
+        "7",
+        "9",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "「泣」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0122",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "漁",
+      "prompt": "漢字「漁」の画数を選びなさい。",
+      "choices": [
+        "12",
+        "14",
+        "13",
+        "15",
+        "16"
+      ],
+      "answer": "14",
+      "explanation": "「漁」は14画です。"
+    },
+    {
+      "id": "g7-strokes-0123",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "滋",
+      "prompt": "漢字「滋」の画数を選びなさい。",
+      "choices": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "answer": "12",
+      "explanation": "「滋」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0124",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "治",
+      "prompt": "漢字「治」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "7",
+        "9",
+        "8",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "「治」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0125",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "清",
+      "prompt": "漢字「清」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "10",
+        "12",
+        "13",
+        "11"
+      ],
+      "answer": "11",
+      "explanation": "「清」は11画です。"
+    },
+    {
+      "id": "g7-strokes-0126",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "浅",
+      "prompt": "漢字「浅」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "7",
+        "8",
+        "10",
+        "11"
+      ],
+      "answer": "9",
+      "explanation": "「浅」は9画です。"
+    },
+    {
+      "id": "g7-strokes-0127",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "法",
+      "prompt": "漢字「法」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "8",
+        "7",
+        "9",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "「法」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0128",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "満",
+      "prompt": "漢字「満」の画数を選びなさい。",
+      "choices": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "answer": "12",
+      "explanation": "「満」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0129",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "浴",
+      "prompt": "漢字「浴」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "9",
+        "11",
+        "10",
+        "12"
+      ],
+      "answer": "10",
+      "explanation": "「浴」は10画です。"
+    },
+    {
+      "id": "g7-strokes-0130",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "熊",
+      "prompt": "漢字「熊」の画数を選びなさい。",
+      "choices": [
+        "12",
+        "13",
+        "15",
+        "16",
+        "14"
+      ],
+      "answer": "14",
+      "explanation": "「熊」は14画です。"
+    },
+    {
+      "id": "g7-strokes-0131",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "焼",
+      "prompt": "漢字「焼」の画数を選びなさい。",
+      "choices": [
+        "12",
+        "10",
+        "11",
+        "13",
+        "14"
+      ],
+      "answer": "12",
+      "explanation": "「焼」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0132",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "照",
+      "prompt": "漢字「照」の画数を選びなさい。",
+      "choices": [
+        "11",
+        "13",
+        "12",
+        "14",
+        "15"
+      ],
+      "answer": "13",
+      "explanation": "「照」は13画です。"
+    },
+    {
+      "id": "g7-strokes-0133",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "然",
+      "prompt": "漢字「然」の画数を選びなさい。",
+      "choices": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "answer": "12",
+      "explanation": "「然」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0134",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "灯",
+      "prompt": "漢字「灯」の画数を選びなさい。",
+      "choices": [
+        "4",
+        "5",
+        "7",
+        "6",
+        "8"
+      ],
+      "answer": "6",
+      "explanation": "「灯」は6画です。"
+    },
+    {
+      "id": "g7-strokes-0135",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "熱",
+      "prompt": "漢字「熱」の画数を選びなさい。",
+      "choices": [
+        "13",
+        "14",
+        "16",
+        "17",
+        "15"
+      ],
+      "answer": "15",
+      "explanation": "「熱」は15画です。"
+    },
+    {
+      "id": "g7-strokes-0136",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "無",
+      "prompt": "漢字「無」の画数を選びなさい。",
+      "choices": [
+        "12",
+        "10",
+        "11",
+        "13",
+        "14"
+      ],
+      "answer": "12",
+      "explanation": "「無」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0137",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "特",
+      "prompt": "漢字「特」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "10",
+        "9",
+        "11",
+        "12"
+      ],
+      "answer": "10",
+      "explanation": "「特」は10画です。"
+    },
+    {
+      "id": "g7-strokes-0138",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "牧",
+      "prompt": "漢字「牧」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "「牧」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0139",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "産",
+      "prompt": "漢字「産」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "10",
+        "12",
+        "11",
+        "13"
+      ],
+      "answer": "11",
+      "explanation": "「産」は11画です。"
+    },
+    {
+      "id": "g7-strokes-0140",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "的",
+      "prompt": "漢字「的」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "7",
+        "9",
+        "10",
+        "8"
+      ],
+      "answer": "8",
+      "explanation": "「的」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0141",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "省",
+      "prompt": "漢字「省」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "7",
+        "8",
+        "10",
+        "11"
+      ],
+      "answer": "9",
+      "explanation": "「省」は9画です。"
+    },
+    {
+      "id": "g7-strokes-0142",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "祝",
+      "prompt": "漢字「祝」の画数を選びなさい。",
+      "choices": [
+        "7",
+        "9",
+        "8",
+        "10",
+        "11"
+      ],
+      "answer": "9",
+      "explanation": "「祝」は9画です。"
+    },
+    {
+      "id": "g7-strokes-0143",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "票",
+      "prompt": "漢字「票」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "answer": "11",
+      "explanation": "「票」は11画です。"
+    },
+    {
+      "id": "g7-strokes-0144",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "種",
+      "prompt": "漢字「種」の画数を選びなさい。",
+      "choices": [
+        "12",
+        "13",
+        "15",
+        "14",
+        "16"
+      ],
+      "answer": "14",
+      "explanation": "「種」は14画です。"
+    },
+    {
+      "id": "g7-strokes-0145",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "積",
+      "prompt": "漢字「積」の画数を選びなさい。",
+      "choices": [
+        "14",
+        "15",
+        "17",
+        "18",
+        "16"
+      ],
+      "answer": "16",
+      "explanation": "「積」は16画です。"
+    },
+    {
+      "id": "g7-strokes-0146",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "競",
+      "prompt": "漢字「競」の画数を選びなさい。",
+      "choices": [
+        "20",
+        "18",
+        "19",
+        "21",
+        "22"
+      ],
+      "answer": "20",
+      "explanation": "「競」は20画です。"
+    },
+    {
+      "id": "g7-strokes-0147",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "管",
+      "prompt": "漢字「管」の画数を選びなさい。",
+      "choices": [
+        "12",
+        "14",
+        "13",
+        "15",
+        "16"
+      ],
+      "answer": "14",
+      "explanation": "「管」は14画です。"
+    },
+    {
+      "id": "g7-strokes-0148",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "笑",
+      "prompt": "漢字「笑」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "answer": "10",
+      "explanation": "「笑」は10画です。"
+    },
+    {
+      "id": "g7-strokes-0149",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "節",
+      "prompt": "漢字「節」の画数を選びなさい。",
+      "choices": [
+        "11",
+        "12",
+        "14",
+        "13",
+        "15"
+      ],
+      "answer": "13",
+      "explanation": "「節」は13画です。"
+    },
+    {
+      "id": "g7-strokes-0150",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "給",
+      "prompt": "漢字「給」の画数を選びなさい。",
+      "choices": [
+        "10",
+        "11",
+        "13",
+        "14",
+        "12"
+      ],
+      "answer": "12",
+      "explanation": "「給」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0151",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "結",
+      "prompt": "漢字「結」の画数を選びなさい。",
+      "choices": [
+        "12",
+        "10",
+        "11",
+        "13",
+        "14"
+      ],
+      "answer": "12",
+      "explanation": "「結」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0152",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "続",
+      "prompt": "漢字「続」の画数を選びなさい。",
+      "choices": [
+        "11",
+        "13",
+        "12",
+        "14",
+        "15"
+      ],
+      "answer": "13",
+      "explanation": "「続」は13画です。"
+    },
+    {
+      "id": "g7-strokes-0153",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "縄",
+      "prompt": "漢字「縄」の画数を選びなさい。",
+      "choices": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "answer": "15",
+      "explanation": "「縄」は15画です。"
+    },
+    {
+      "id": "g7-strokes-0154",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "約",
+      "prompt": "漢字「約」の画数を選びなさい。",
+      "choices": [
+        "7",
+        "8",
+        "10",
+        "9",
+        "11"
+      ],
+      "answer": "9",
+      "explanation": "「約」は9画です。"
+    },
+    {
+      "id": "g7-strokes-0155",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "置",
+      "prompt": "漢字「置」の画数を選びなさい。",
+      "choices": [
+        "11",
+        "12",
+        "14",
+        "15",
+        "13"
+      ],
+      "answer": "13",
+      "explanation": "「置」は13画です。"
+    },
+    {
+      "id": "g7-strokes-0156",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "群",
+      "prompt": "漢字「群」の画数を選びなさい。",
+      "choices": [
+        "13",
+        "11",
+        "12",
+        "14",
+        "15"
+      ],
+      "answer": "13",
+      "explanation": "「群」は13画です。"
+    },
+    {
+      "id": "g7-strokes-0157",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "老",
+      "prompt": "漢字「老」の画数を選びなさい。",
+      "choices": [
+        "4",
+        "6",
+        "5",
+        "7",
+        "8"
+      ],
+      "answer": "6",
+      "explanation": "「老」は6画です。"
+    },
+    {
+      "id": "g7-strokes-0158",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "臣",
+      "prompt": "漢字「臣」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": "7",
+      "explanation": "「臣」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0159",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "良",
+      "prompt": "漢字「良」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "6",
+        "8",
+        "7",
+        "9"
+      ],
+      "answer": "7",
+      "explanation": "「良」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0160",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "茨",
+      "prompt": "漢字「茨」の画数を選びなさい。",
+      "choices": [
+        "7",
+        "8",
+        "10",
+        "11",
+        "9"
+      ],
+      "answer": "9",
+      "explanation": "「茨」は9画です。"
+    },
+    {
+      "id": "g7-strokes-0161",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "英",
+      "prompt": "漢字「英」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "6",
+        "7",
+        "9",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "「英」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0162",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "芽",
+      "prompt": "漢字「芽」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "8",
+        "7",
+        "9",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "「芽」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0163",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "芸",
+      "prompt": "漢字「芸」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": "7",
+      "explanation": "「芸」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0164",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "菜",
+      "prompt": "漢字「菜」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "10",
+        "12",
+        "11",
+        "13"
+      ],
+      "answer": "11",
+      "explanation": "「菜」は11画です。"
+    },
+    {
+      "id": "g7-strokes-0165",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "街",
+      "prompt": "漢字「街」の画数を選びなさい。",
+      "choices": [
+        "10",
+        "11",
+        "13",
+        "14",
+        "12"
+      ],
+      "answer": "12",
+      "explanation": "「街」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0166",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "衣",
+      "prompt": "漢字「衣」の画数を選びなさい。",
+      "choices": [
+        "6",
+        "4",
+        "5",
+        "7",
+        "8"
+      ],
+      "answer": "6",
+      "explanation": "「衣」は6画です。"
+    },
+    {
+      "id": "g7-strokes-0167",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "要",
+      "prompt": "漢字「要」の画数を選びなさい。",
+      "choices": [
+        "7",
+        "9",
+        "8",
+        "10",
+        "11"
+      ],
+      "answer": "9",
+      "explanation": "「要」は9画です。"
+    },
+    {
+      "id": "g7-strokes-0168",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "覚",
+      "prompt": "漢字「覚」の画数を選びなさい。",
+      "choices": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "answer": "12",
+      "explanation": "「覚」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0169",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "観",
+      "prompt": "漢字「観」の画数を選びなさい。",
+      "choices": [
+        "16",
+        "17",
+        "19",
+        "18",
+        "20"
+      ],
+      "answer": "18",
+      "explanation": "「観」は18画です。"
+    },
+    {
+      "id": "g7-strokes-0170",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "課",
+      "prompt": "漢字「課」の画数を選びなさい。",
+      "choices": [
+        "13",
+        "14",
+        "16",
+        "17",
+        "15"
+      ],
+      "answer": "15",
+      "explanation": "「課」は15画です。"
+    },
+    {
+      "id": "g7-strokes-0171",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "議",
+      "prompt": "漢字「議」の画数を選びなさい。",
+      "choices": [
+        "20",
+        "18",
+        "19",
+        "21",
+        "22"
+      ],
+      "answer": "20",
+      "explanation": "「議」は20画です。"
+    },
+    {
+      "id": "g7-strokes-0172",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "訓",
+      "prompt": "漢字「訓」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "10",
+        "9",
+        "11",
+        "12"
+      ],
+      "answer": "10",
+      "explanation": "「訓」は10画です。"
+    },
+    {
+      "id": "g7-strokes-0173",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "試",
+      "prompt": "漢字「試」の画数を選びなさい。",
+      "choices": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "answer": "13",
+      "explanation": "「試」は13画です。"
+    },
+    {
+      "id": "g7-strokes-0174",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "説",
+      "prompt": "漢字「説」の画数を選びなさい。",
+      "choices": [
+        "12",
+        "13",
+        "15",
+        "14",
+        "16"
+      ],
+      "answer": "14",
+      "explanation": "「説」は14画です。"
+    },
+    {
+      "id": "g7-strokes-0175",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "貨",
+      "prompt": "漢字「貨」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "10",
+        "12",
+        "13",
+        "11"
+      ],
+      "answer": "11",
+      "explanation": "「貨」は11画です。"
+    },
+    {
+      "id": "g7-strokes-0176",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "賀",
+      "prompt": "漢字「賀」の画数を選びなさい。",
+      "choices": [
+        "12",
+        "10",
+        "11",
+        "13",
+        "14"
+      ],
+      "answer": "12",
+      "explanation": "「賀」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0177",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "軍",
+      "prompt": "漢字「軍」の画数を選びなさい。",
+      "choices": [
+        "7",
+        "9",
+        "8",
+        "10",
+        "11"
+      ],
+      "answer": "9",
+      "explanation": "「軍」は9画です。"
+    },
+    {
+      "id": "g7-strokes-0178",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "輪",
+      "prompt": "漢字「輪」の画数を選びなさい。",
+      "choices": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "answer": "15",
+      "explanation": "「輪」は15画です。"
+    },
+    {
+      "id": "g7-strokes-0179",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "辞",
+      "prompt": "漢字「辞」の画数を選びなさい。",
+      "choices": [
+        "11",
+        "12",
+        "14",
+        "13",
+        "15"
+      ],
+      "answer": "13",
+      "explanation": "「辞」は13画です。"
+    },
+    {
+      "id": "g7-strokes-0180",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "選",
+      "prompt": "漢字「選」の画数を選びなさい。",
+      "choices": [
+        "13",
+        "14",
+        "16",
+        "17",
+        "15"
+      ],
+      "answer": "15",
+      "explanation": "「選」は15画です。"
+    },
+    {
+      "id": "g7-strokes-0181",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "達",
+      "prompt": "漢字「達」の画数を選びなさい。",
+      "choices": [
+        "12",
+        "10",
+        "11",
+        "13",
+        "14"
+      ],
+      "answer": "12",
+      "explanation": "「達」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0182",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "辺",
+      "prompt": "漢字「辺」の画数を選びなさい。",
+      "choices": [
+        "3",
+        "5",
+        "4",
+        "6",
+        "7"
+      ],
+      "answer": "5",
+      "explanation": "「辺」は5画です。"
+    },
+    {
+      "id": "g7-strokes-0183",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "連",
+      "prompt": "漢字「連」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "answer": "10",
+      "explanation": "「連」は10画です。"
+    },
+    {
+      "id": "g7-strokes-0184",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "郡",
+      "prompt": "漢字「郡」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "9",
+        "11",
+        "10",
+        "12"
+      ],
+      "answer": "10",
+      "explanation": "「郡」は10画です。"
+    },
+    {
+      "id": "g7-strokes-0185",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "量",
+      "prompt": "漢字「量」の画数を選びなさい。",
+      "choices": [
+        "10",
+        "11",
+        "13",
+        "14",
+        "12"
+      ],
+      "answer": "12",
+      "explanation": "「量」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0186",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "鏡",
+      "prompt": "漢字「鏡」の画数を選びなさい。",
+      "choices": [
+        "19",
+        "17",
+        "18",
+        "20",
+        "21"
+      ],
+      "answer": "19",
+      "explanation": "「鏡」は19画です。"
+    },
+    {
+      "id": "g7-strokes-0187",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "録",
+      "prompt": "漢字「録」の画数を選びなさい。",
+      "choices": [
+        "14",
+        "16",
+        "15",
+        "17",
+        "18"
+      ],
+      "answer": "16",
+      "explanation": "「録」は16画です。"
+    },
+    {
+      "id": "g7-strokes-0188",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "関",
+      "prompt": "漢字「関」の画数を選びなさい。",
+      "choices": [
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "answer": "14",
+      "explanation": "「関」は14画です。"
+    },
+    {
+      "id": "g7-strokes-0189",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "阪",
+      "prompt": "漢字「阪」の画数を選びなさい。",
+      "choices": [
+        "5",
+        "6",
+        "8",
+        "7",
+        "9"
+      ],
+      "answer": "7",
+      "explanation": "「阪」は7画です。"
+    },
+    {
+      "id": "g7-strokes-0190",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "隊",
+      "prompt": "漢字「隊」の画数を選びなさい。",
+      "choices": [
+        "10",
+        "11",
+        "13",
+        "14",
+        "12"
+      ],
+      "answer": "12",
+      "explanation": "「隊」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0191",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "阜",
+      "prompt": "漢字「阜」の画数を選びなさい。",
+      "choices": [
+        "8",
+        "6",
+        "7",
+        "9",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "「阜」は8画です。"
+    },
+    {
+      "id": "g7-strokes-0192",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "陸",
+      "prompt": "漢字「陸」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "11",
+        "10",
+        "12",
+        "13"
+      ],
+      "answer": "11",
+      "explanation": "「陸」は11画です。"
+    },
+    {
+      "id": "g7-strokes-0193",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "静",
+      "prompt": "漢字「静」の画数を選びなさい。",
+      "choices": [
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "answer": "14",
+      "explanation": "「静」は14画です。"
+    },
+    {
+      "id": "g7-strokes-0194",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "願",
+      "prompt": "漢字「願」の画数を選びなさい。",
+      "choices": [
+        "17",
+        "18",
+        "20",
+        "19",
+        "21"
+      ],
+      "answer": "19",
+      "explanation": "「願」は19画です。"
+    },
+    {
+      "id": "g7-strokes-0195",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "順",
+      "prompt": "漢字「順」の画数を選びなさい。",
+      "choices": [
+        "10",
+        "11",
+        "13",
+        "14",
+        "12"
+      ],
+      "answer": "12",
+      "explanation": "「順」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0196",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "類",
+      "prompt": "漢字「類」の画数を選びなさい。",
+      "choices": [
+        "18",
+        "16",
+        "17",
+        "19",
+        "20"
+      ],
+      "answer": "18",
+      "explanation": "「類」は18画です。"
+    },
+    {
+      "id": "g7-strokes-0197",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "飛",
+      "prompt": "漢字「飛」の画数を選びなさい。",
+      "choices": [
+        "7",
+        "9",
+        "8",
+        "10",
+        "11"
+      ],
+      "answer": "9",
+      "explanation": "「飛」は9画です。"
+    },
+    {
+      "id": "g7-strokes-0198",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "飯",
+      "prompt": "漢字「飯」の画数を選びなさい。",
+      "choices": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "answer": "12",
+      "explanation": "「飯」は12画です。"
+    },
+    {
+      "id": "g7-strokes-0199",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "養",
+      "prompt": "漢字「養」の画数を選びなさい。",
+      "choices": [
+        "13",
+        "14",
+        "16",
+        "15",
+        "17"
+      ],
+      "answer": "15",
+      "explanation": "「養」は15画です。"
+    },
+    {
+      "id": "g7-strokes-0200",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "香",
+      "prompt": "漢字「香」の画数を選びなさい。",
+      "choices": [
+        "7",
+        "8",
+        "10",
+        "11",
+        "9"
+      ],
+      "answer": "9",
+      "explanation": "「香」は9画です。"
+    },
+    {
+      "id": "g7-strokes-0201",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "験",
+      "prompt": "漢字「験」の画数を選びなさい。",
+      "choices": [
+        "18",
+        "16",
+        "17",
+        "19",
+        "20"
+      ],
+      "answer": "18",
+      "explanation": "「験」は18画です。"
+    },
+    {
+      "id": "g7-strokes-0202",
+      "field": "strokes",
+      "mode": "choice",
+      "targetChar": "鹿",
+      "prompt": "漢字「鹿」の画数を選びなさい。",
+      "choices": [
+        "9",
+        "11",
+        "10",
+        "12",
+        "13"
+      ],
+      "answer": "11",
+      "explanation": "「鹿」は11画です。"
+    }
+  ]
+}

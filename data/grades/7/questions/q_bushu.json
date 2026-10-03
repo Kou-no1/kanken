@@ -1,0 +1,3648 @@
+{
+  "metadata": {
+    "grade": 7,
+    "field": "bushu",
+    "count": 202,
+    "generatedFromPrimaryData": true,
+    "gradeReadingScopeVerified": false,
+    "note": "部首分類が割れる字はneedsReviewです。"
+  },
+  "questions": [
+    {
+      "id": "g7-bushu-0001",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "不",
+      "prompt": "漢字「不」の部首と部首名を選びなさい。",
+      "choices": [
+        "一（いち）",
+        "乙（おつ）",
+        "丨（ぼう）",
+        "丶（てん）",
+        "亅（はねぼう）"
+      ],
+      "answer": "一（いち）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「不」の部首は「一」、部首名は「いち」です。"
+    },
+    {
+      "id": "g7-bushu-0002",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "争",
+      "prompt": "漢字「争」の部首と部首名を選びなさい。",
+      "choices": [
+        "一（いち）",
+        "亅（はねぼう）",
+        "乙（おつ）",
+        "丨（ぼう）",
+        "丶（てん）"
+      ],
+      "answer": "亅（はねぼう）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「争」の部首は「亅」、部首名は「はねぼう」です。"
+    },
+    {
+      "id": "g7-bushu-0003",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "井",
+      "prompt": "漢字「井」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "二（に）",
+        "十（じゅう）",
+        "凵（うけばこ）"
+      ],
+      "answer": "二（に）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「井」の部首は「二」、部首名は「に」です。"
+    },
+    {
+      "id": "g7-bushu-0004",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "以",
+      "prompt": "漢字「以」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "二（に）",
+        "十（じゅう）",
+        "人（ひと）",
+        "凵（うけばこ）"
+      ],
+      "answer": "人（ひと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「以」の部首は「人」、部首名は「ひと」です。"
+    },
+    {
+      "id": "g7-bushu-0005",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "位",
+      "prompt": "漢字「位」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "二（に）",
+        "十（じゅう）",
+        "凵（うけばこ）",
+        "人（ひと）"
+      ],
+      "answer": "人（ひと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「位」の部首は「人」、部首名は「ひと」です。"
+    },
+    {
+      "id": "g7-bushu-0006",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "億",
+      "prompt": "漢字「億」の部首と部首名を選びなさい。",
+      "choices": [
+        "人（ひと）",
+        "冂（どうがまえ）",
+        "二（に）",
+        "十（じゅう）",
+        "凵（うけばこ）"
+      ],
+      "answer": "人（ひと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「億」の部首は「人」、部首名は「ひと」です。"
+    },
+    {
+      "id": "g7-bushu-0007",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "健",
+      "prompt": "漢字「健」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "二（に）",
+        "十（じゅう）",
+        "凵（うけばこ）"
+      ],
+      "answer": "人（ひと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「健」の部首は「人」、部首名は「ひと」です。"
+    },
+    {
+      "id": "g7-bushu-0008",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "候",
+      "prompt": "漢字「候」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "二（に）",
+        "人（ひと）",
+        "十（じゅう）",
+        "凵（うけばこ）"
+      ],
+      "answer": "人（ひと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「候」の部首は「人」、部首名は「ひと」です。"
+    },
+    {
+      "id": "g7-bushu-0009",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "佐",
+      "prompt": "漢字「佐」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "二（に）",
+        "十（じゅう）",
+        "人（ひと）",
+        "凵（うけばこ）"
+      ],
+      "answer": "人（ひと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「佐」の部首は「人」、部首名は「ひと」です。"
+    },
+    {
+      "id": "g7-bushu-0010",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "借",
+      "prompt": "漢字「借」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "二（に）",
+        "十（じゅう）",
+        "凵（うけばこ）",
+        "人（ひと）"
+      ],
+      "answer": "人（ひと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「借」の部首は「人」、部首名は「ひと」です。"
+    },
+    {
+      "id": "g7-bushu-0011",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "信",
+      "prompt": "漢字「信」の部首と部首名を選びなさい。",
+      "choices": [
+        "人（ひと）",
+        "冂（どうがまえ）",
+        "二（に）",
+        "十（じゅう）",
+        "凵（うけばこ）"
+      ],
+      "answer": "人（ひと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「信」の部首は「人」、部首名は「ひと」です。"
+    },
+    {
+      "id": "g7-bushu-0012",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "倉",
+      "prompt": "漢字「倉」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "二（に）",
+        "十（じゅう）",
+        "凵（うけばこ）"
+      ],
+      "answer": "人（ひと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「倉」の部首は「人」、部首名は「ひと」です。"
+    },
+    {
+      "id": "g7-bushu-0013",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "側",
+      "prompt": "漢字「側」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "二（に）",
+        "人（ひと）",
+        "十（じゅう）",
+        "凵（うけばこ）"
+      ],
+      "answer": "人（ひと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「側」の部首は「人」、部首名は「ひと」です。"
+    },
+    {
+      "id": "g7-bushu-0014",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "仲",
+      "prompt": "漢字「仲」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "二（に）",
+        "十（じゅう）",
+        "人（ひと）",
+        "凵（うけばこ）"
+      ],
+      "answer": "人（ひと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「仲」の部首は「人」、部首名は「ひと」です。"
+    },
+    {
+      "id": "g7-bushu-0015",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "低",
+      "prompt": "漢字「低」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "二（に）",
+        "十（じゅう）",
+        "凵（うけばこ）",
+        "人（ひと）"
+      ],
+      "answer": "人（ひと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「低」の部首は「人」、部首名は「ひと」です。"
+    },
+    {
+      "id": "g7-bushu-0016",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "伝",
+      "prompt": "漢字「伝」の部首と部首名を選びなさい。",
+      "choices": [
+        "人（ひと）",
+        "冂（どうがまえ）",
+        "二（に）",
+        "十（じゅう）",
+        "凵（うけばこ）"
+      ],
+      "answer": "人（ひと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「伝」の部首は「人」、部首名は「ひと」です。"
+    },
+    {
+      "id": "g7-bushu-0017",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "働",
+      "prompt": "漢字「働」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "二（に）",
+        "十（じゅう）",
+        "凵（うけばこ）"
+      ],
+      "answer": "人（ひと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「働」の部首は「人」、部首名は「ひと」です。"
+    },
+    {
+      "id": "g7-bushu-0018",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "付",
+      "prompt": "漢字「付」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "二（に）",
+        "人（ひと）",
+        "十（じゅう）",
+        "凵（うけばこ）"
+      ],
+      "answer": "人（ひと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「付」の部首は「人」、部首名は「ひと」です。"
+    },
+    {
+      "id": "g7-bushu-0019",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "便",
+      "prompt": "漢字「便」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "二（に）",
+        "十（じゅう）",
+        "人（ひと）",
+        "凵（うけばこ）"
+      ],
+      "answer": "人（ひと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「便」の部首は「人」、部首名は「ひと」です。"
+    },
+    {
+      "id": "g7-bushu-0020",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "令",
+      "prompt": "漢字「令」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "二（に）",
+        "十（じゅう）",
+        "凵（うけばこ）",
+        "人（ひと）"
+      ],
+      "answer": "人（ひと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「令」の部首は「人」、部首名は「ひと」です。"
+    },
+    {
+      "id": "g7-bushu-0021",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "例",
+      "prompt": "漢字「例」の部首と部首名を選びなさい。",
+      "choices": [
+        "人（ひと）",
+        "冂（どうがまえ）",
+        "二（に）",
+        "十（じゅう）",
+        "凵（うけばこ）"
+      ],
+      "answer": "人（ひと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「例」の部首は「人」、部首名は「ひと」です。"
+    },
+    {
+      "id": "g7-bushu-0022",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "児",
+      "prompt": "漢字「児」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "儿（ひとあし）",
+        "人（ひと）",
+        "二（に）",
+        "十（じゅう）"
+      ],
+      "answer": "儿（ひとあし）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「児」の部首は「儿」、部首名は「ひとあし」です。"
+    },
+    {
+      "id": "g7-bushu-0023",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "兆",
+      "prompt": "漢字「兆」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "儿（ひとあし）",
+        "二（に）",
+        "十（じゅう）"
+      ],
+      "answer": "儿（ひとあし）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「兆」の部首は「儿」、部首名は「ひとあし」です。"
+    },
+    {
+      "id": "g7-bushu-0024",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "共",
+      "prompt": "漢字「共」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "二（に）",
+        "八（はち）",
+        "十（じゅう）"
+      ],
+      "answer": "八（はち）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「共」の部首は「八」、部首名は「はち」です。"
+    },
+    {
+      "id": "g7-bushu-0025",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "典",
+      "prompt": "漢字「典」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "二（に）",
+        "十（じゅう）",
+        "八（はち）"
+      ],
+      "answer": "八（はち）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「典」の部首は「八」、部首名は「はち」です。"
+    },
+    {
+      "id": "g7-bushu-0026",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "兵",
+      "prompt": "漢字「兵」の部首と部首名を選びなさい。",
+      "choices": [
+        "八（はち）",
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "二（に）",
+        "十（じゅう）"
+      ],
+      "answer": "八（はち）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「兵」の部首は「八」、部首名は「はち」です。"
+    },
+    {
+      "id": "g7-bushu-0027",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "冷",
+      "prompt": "漢字「冷」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "冫（にすい）",
+        "人（ひと）",
+        "二（に）",
+        "十（じゅう）"
+      ],
+      "answer": "冫（にすい）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「冷」の部首は「冫」、部首名は「にすい」です。"
+    },
+    {
+      "id": "g7-bushu-0028",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "刷",
+      "prompt": "漢字「刷」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "刀（かたな）",
+        "二（に）",
+        "十（じゅう）"
+      ],
+      "answer": "刀（かたな）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「刷」の部首は「刀」、部首名は「かたな」です。"
+    },
+    {
+      "id": "g7-bushu-0029",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "初",
+      "prompt": "漢字「初」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "二（に）",
+        "刀（かたな）",
+        "十（じゅう）"
+      ],
+      "answer": "刀（かたな）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「初」の部首は「刀」、部首名は「かたな」です。"
+    },
+    {
+      "id": "g7-bushu-0030",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "副",
+      "prompt": "漢字「副」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "二（に）",
+        "十（じゅう）",
+        "刀（かたな）"
+      ],
+      "answer": "刀（かたな）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「副」の部首は「刀」、部首名は「かたな」です。"
+    },
+    {
+      "id": "g7-bushu-0031",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "別",
+      "prompt": "漢字「別」の部首と部首名を選びなさい。",
+      "choices": [
+        "刀（かたな）",
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "二（に）",
+        "十（じゅう）"
+      ],
+      "answer": "刀（かたな）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「別」の部首は「刀」、部首名は「かたな」です。"
+    },
+    {
+      "id": "g7-bushu-0032",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "利",
+      "prompt": "漢字「利」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "刀（かたな）",
+        "人（ひと）",
+        "二（に）",
+        "十（じゅう）"
+      ],
+      "answer": "刀（かたな）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「利」の部首は「刀」、部首名は「かたな」です。"
+    },
+    {
+      "id": "g7-bushu-0033",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "加",
+      "prompt": "漢字「加」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "力（ちから）",
+        "二（に）",
+        "十（じゅう）"
+      ],
+      "answer": "力（ちから）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「加」の部首は「力」、部首名は「ちから」です。"
+    },
+    {
+      "id": "g7-bushu-0034",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "功",
+      "prompt": "漢字「功」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "二（に）",
+        "力（ちから）",
+        "十（じゅう）"
+      ],
+      "answer": "力（ちから）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「功」の部首は「力」、部首名は「ちから」です。"
+    },
+    {
+      "id": "g7-bushu-0035",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "努",
+      "prompt": "漢字「努」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "二（に）",
+        "十（じゅう）",
+        "力（ちから）"
+      ],
+      "answer": "力（ちから）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「努」の部首は「力」、部首名は「ちから」です。"
+    },
+    {
+      "id": "g7-bushu-0036",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "勇",
+      "prompt": "漢字「勇」の部首と部首名を選びなさい。",
+      "choices": [
+        "力（ちから）",
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "二（に）",
+        "十（じゅう）"
+      ],
+      "answer": "力（ちから）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「勇」の部首は「力」、部首名は「ちから」です。"
+    },
+    {
+      "id": "g7-bushu-0037",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "労",
+      "prompt": "漢字「労」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "力（ちから）",
+        "人（ひと）",
+        "二（に）",
+        "十（じゅう）"
+      ],
+      "answer": "力（ちから）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「労」の部首は「力」、部首名は「ちから」です。"
+    },
+    {
+      "id": "g7-bushu-0038",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "包",
+      "prompt": "漢字「包」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "勹（つつみがまえ）",
+        "二（に）",
+        "十（じゅう）"
+      ],
+      "answer": "勹（つつみがまえ）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「包」の部首は「勹」、部首名は「つつみがまえ」です。"
+    },
+    {
+      "id": "g7-bushu-0039",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "協",
+      "prompt": "漢字「協」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "二（に）",
+        "十（じゅう）",
+        "凵（うけばこ）"
+      ],
+      "answer": "十（じゅう）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「協」の部首は「十」、部首名は「じゅう」です。"
+    },
+    {
+      "id": "g7-bushu-0040",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "卒",
+      "prompt": "漢字「卒」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "二（に）",
+        "凵（うけばこ）",
+        "十（じゅう）"
+      ],
+      "answer": "十（じゅう）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「卒」の部首は「十」、部首名は「じゅう」です。"
+    },
+    {
+      "id": "g7-bushu-0041",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "単",
+      "prompt": "漢字「単」の部首と部首名を選びなさい。",
+      "choices": [
+        "十（じゅう）",
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "二（に）",
+        "凵（うけばこ）"
+      ],
+      "answer": "十（じゅう）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「単」の部首は「十」、部首名は「じゅう」です。"
+    },
+    {
+      "id": "g7-bushu-0042",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "博",
+      "prompt": "漢字「博」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "十（じゅう）",
+        "人（ひと）",
+        "二（に）",
+        "凵（うけばこ）"
+      ],
+      "answer": "十（じゅう）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「博」の部首は「十」、部首名は「じゅう」です。"
+    },
+    {
+      "id": "g7-bushu-0043",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "印",
+      "prompt": "漢字「印」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "卩（わりふ）",
+        "二（に）",
+        "十（じゅう）"
+      ],
+      "answer": "卩（わりふ）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「印」の部首は「卩」、部首名は「わりふ」です。"
+    },
+    {
+      "id": "g7-bushu-0044",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "参",
+      "prompt": "漢字「参」の部首と部首名を選びなさい。",
+      "choices": [
+        "冂（どうがまえ）",
+        "人（ひと）",
+        "二（に）",
+        "厶（む）",
+        "十（じゅう）"
+      ],
+      "answer": "厶（む）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「参」の部首は「厶」、部首名は「む」です。"
+    },
+    {
+      "id": "g7-bushu-0045",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "各",
+      "prompt": "漢字「各」の部首と部首名を選びなさい。",
+      "choices": [
+        "子（こ）",
+        "工（え）",
+        "山（やま）",
+        "囗（くにがまえ）",
+        "口（くち）"
+      ],
+      "answer": "口（くち）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「各」の部首は「口」、部首名は「くち」です。"
+    },
+    {
+      "id": "g7-bushu-0046",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "器",
+      "prompt": "漢字「器」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "子（こ）",
+        "工（え）",
+        "山（やま）",
+        "囗（くにがまえ）"
+      ],
+      "answer": "口（くち）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「器」の部首は「口」、部首名は「くち」です。"
+    },
+    {
+      "id": "g7-bushu-0047",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "司",
+      "prompt": "漢字「司」の部首と部首名を選びなさい。",
+      "choices": [
+        "子（こ）",
+        "口（くち）",
+        "工（え）",
+        "山（やま）",
+        "囗（くにがまえ）"
+      ],
+      "answer": "口（くち）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「司」の部首は「口」、部首名は「くち」です。"
+    },
+    {
+      "id": "g7-bushu-0048",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "周",
+      "prompt": "漢字「周」の部首と部首名を選びなさい。",
+      "choices": [
+        "子（こ）",
+        "工（え）",
+        "口（くち）",
+        "山（やま）",
+        "囗（くにがまえ）"
+      ],
+      "answer": "口（くち）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「周」の部首は「口」、部首名は「くち」です。"
+    },
+    {
+      "id": "g7-bushu-0049",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "唱",
+      "prompt": "漢字「唱」の部首と部首名を選びなさい。",
+      "choices": [
+        "子（こ）",
+        "工（え）",
+        "山（やま）",
+        "口（くち）",
+        "囗（くにがまえ）"
+      ],
+      "answer": "口（くち）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「唱」の部首は「口」、部首名は「くち」です。"
+    },
+    {
+      "id": "g7-bushu-0050",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "固",
+      "prompt": "漢字「固」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "子（こ）",
+        "工（え）",
+        "山（やま）",
+        "囗（くにがまえ）"
+      ],
+      "answer": "囗（くにがまえ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「固」の部首は「囗」、部首名は「くにがまえ」です。"
+    },
+    {
+      "id": "g7-bushu-0051",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "塩",
+      "prompt": "漢字「塩」の部首と部首名を選びなさい。",
+      "choices": [
+        "土（つち）",
+        "口（くち）",
+        "子（こ）",
+        "工（え）",
+        "山（やま）"
+      ],
+      "answer": "土（つち）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「塩」の部首は「土」、部首名は「つち」です。"
+    },
+    {
+      "id": "g7-bushu-0052",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "埼",
+      "prompt": "漢字「埼」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "土（つち）",
+        "子（こ）",
+        "工（え）",
+        "山（やま）"
+      ],
+      "answer": "土（つち）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「埼」の部首は「土」、部首名は「つち」です。"
+    },
+    {
+      "id": "g7-bushu-0053",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "城",
+      "prompt": "漢字「城」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "子（こ）",
+        "土（つち）",
+        "工（え）",
+        "山（やま）"
+      ],
+      "answer": "土（つち）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「城」の部首は「土」、部首名は「つち」です。"
+    },
+    {
+      "id": "g7-bushu-0054",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "変",
+      "prompt": "漢字「変」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "子（こ）",
+        "工（え）",
+        "夂（ふゆがしら）",
+        "山（やま）"
+      ],
+      "answer": "夂（ふゆがしら）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「変」の部首は「夂」、部首名は「ふゆがしら」です。"
+    },
+    {
+      "id": "g7-bushu-0055",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "失",
+      "prompt": "漢字「失」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "子（こ）",
+        "工（え）",
+        "山（やま）",
+        "大（だい）"
+      ],
+      "answer": "大（だい）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「失」の部首は「大」、部首名は「だい」です。"
+    },
+    {
+      "id": "g7-bushu-0056",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "奈",
+      "prompt": "漢字「奈」の部首と部首名を選びなさい。",
+      "choices": [
+        "大（だい）",
+        "口（くち）",
+        "子（こ）",
+        "工（え）",
+        "山（やま）"
+      ],
+      "answer": "大（だい）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「奈」の部首は「大」、部首名は「だい」です。"
+    },
+    {
+      "id": "g7-bushu-0057",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "夫",
+      "prompt": "漢字「夫」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "大（だい）",
+        "子（こ）",
+        "工（え）",
+        "山（やま）"
+      ],
+      "answer": "大（だい）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「夫」の部首は「大」、部首名は「だい」です。"
+    },
+    {
+      "id": "g7-bushu-0058",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "好",
+      "prompt": "漢字「好」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "子（こ）",
+        "女（おんな）",
+        "工（え）",
+        "山（やま）"
+      ],
+      "answer": "女（おんな）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「好」の部首は「女」、部首名は「おんな」です。"
+    },
+    {
+      "id": "g7-bushu-0059",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "媛",
+      "prompt": "漢字「媛」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "子（こ）",
+        "工（え）",
+        "女（おんな）",
+        "山（やま）"
+      ],
+      "answer": "女（おんな）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「媛」の部首は「女」、部首名は「おんな」です。"
+    },
+    {
+      "id": "g7-bushu-0060",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "季",
+      "prompt": "漢字「季」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "工（え）",
+        "山（やま）",
+        "囗（くにがまえ）",
+        "子（こ）"
+      ],
+      "answer": "子（こ）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「季」の部首は「子」、部首名は「こ」です。"
+    },
+    {
+      "id": "g7-bushu-0061",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "孫",
+      "prompt": "漢字「孫」の部首と部首名を選びなさい。",
+      "choices": [
+        "子（こ）",
+        "口（くち）",
+        "工（え）",
+        "山（やま）",
+        "囗（くにがまえ）"
+      ],
+      "answer": "子（こ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「孫」の部首は「子」、部首名は「こ」です。"
+    },
+    {
+      "id": "g7-bushu-0062",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "害",
+      "prompt": "漢字「害」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "宀（うかんむり）",
+        "子（こ）",
+        "工（え）",
+        "山（やま）"
+      ],
+      "answer": "宀（うかんむり）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「害」の部首は「宀」、部首名は「うかんむり」です。"
+    },
+    {
+      "id": "g7-bushu-0063",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "完",
+      "prompt": "漢字「完」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "子（こ）",
+        "宀（うかんむり）",
+        "工（え）",
+        "山（やま）"
+      ],
+      "answer": "宀（うかんむり）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「完」の部首は「宀」、部首名は「うかんむり」です。"
+    },
+    {
+      "id": "g7-bushu-0064",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "官",
+      "prompt": "漢字「官」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "子（こ）",
+        "工（え）",
+        "宀（うかんむり）",
+        "山（やま）"
+      ],
+      "answer": "宀（うかんむり）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「官」の部首は「宀」、部首名は「うかんむり」です。"
+    },
+    {
+      "id": "g7-bushu-0065",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "察",
+      "prompt": "漢字「察」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "子（こ）",
+        "工（え）",
+        "山（やま）",
+        "宀（うかんむり）"
+      ],
+      "answer": "宀（うかんむり）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「察」の部首は「宀」、部首名は「うかんむり」です。"
+    },
+    {
+      "id": "g7-bushu-0066",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "富",
+      "prompt": "漢字「富」の部首と部首名を選びなさい。",
+      "choices": [
+        "宀（うかんむり）",
+        "口（くち）",
+        "子（こ）",
+        "工（え）",
+        "山（やま）"
+      ],
+      "answer": "宀（うかんむり）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「富」の部首は「宀」、部首名は「うかんむり」です。"
+    },
+    {
+      "id": "g7-bushu-0067",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "岡",
+      "prompt": "漢字「岡」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "山（やま）",
+        "子（こ）",
+        "工（え）",
+        "囗（くにがまえ）"
+      ],
+      "answer": "山（やま）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「岡」の部首は「山」、部首名は「やま」です。"
+    },
+    {
+      "id": "g7-bushu-0068",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "岐",
+      "prompt": "漢字「岐」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "子（こ）",
+        "山（やま）",
+        "工（え）",
+        "囗（くにがまえ）"
+      ],
+      "answer": "山（やま）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「岐」の部首は「山」、部首名は「やま」です。"
+    },
+    {
+      "id": "g7-bushu-0069",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "崎",
+      "prompt": "漢字「崎」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "子（こ）",
+        "工（え）",
+        "山（やま）",
+        "囗（くにがまえ）"
+      ],
+      "answer": "山（やま）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「崎」の部首は「山」、部首名は「やま」です。"
+    },
+    {
+      "id": "g7-bushu-0070",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "巣",
+      "prompt": "漢字「巣」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "子（こ）",
+        "工（え）",
+        "山（やま）",
+        "巛（かわ）"
+      ],
+      "answer": "巛（かわ）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「巣」の部首は「巛」、部首名は「かわ」です。"
+    },
+    {
+      "id": "g7-bushu-0071",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "差",
+      "prompt": "漢字「差」の部首と部首名を選びなさい。",
+      "choices": [
+        "工（え）",
+        "口（くち）",
+        "子（こ）",
+        "山（やま）",
+        "囗（くにがまえ）"
+      ],
+      "answer": "工（え）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「差」の部首は「工」、部首名は「え」です。"
+    },
+    {
+      "id": "g7-bushu-0072",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "希",
+      "prompt": "漢字「希」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "巾（はば）",
+        "子（こ）",
+        "工（え）",
+        "山（やま）"
+      ],
+      "answer": "巾（はば）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「希」の部首は「巾」、部首名は「はば」です。"
+    },
+    {
+      "id": "g7-bushu-0073",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "席",
+      "prompt": "漢字「席」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "子（こ）",
+        "巾（はば）",
+        "工（え）",
+        "山（やま）"
+      ],
+      "answer": "巾（はば）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「席」の部首は「巾」、部首名は「はば」です。"
+    },
+    {
+      "id": "g7-bushu-0074",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "帯",
+      "prompt": "漢字「帯」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "子（こ）",
+        "工（え）",
+        "巾（はば）",
+        "山（やま）"
+      ],
+      "answer": "巾（はば）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「帯」の部首は「巾」、部首名は「はば」です。"
+    },
+    {
+      "id": "g7-bushu-0075",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "康",
+      "prompt": "漢字「康」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "子（こ）",
+        "工（え）",
+        "山（やま）",
+        "广（まだれ）"
+      ],
+      "answer": "广（まだれ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「康」の部首は「广」、部首名は「まだれ」です。"
+    },
+    {
+      "id": "g7-bushu-0076",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "底",
+      "prompt": "漢字「底」の部首と部首名を選びなさい。",
+      "choices": [
+        "广（まだれ）",
+        "口（くち）",
+        "子（こ）",
+        "工（え）",
+        "山（やま）"
+      ],
+      "answer": "广（まだれ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「底」の部首は「广」、部首名は「まだれ」です。"
+    },
+    {
+      "id": "g7-bushu-0077",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "府",
+      "prompt": "漢字「府」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "广（まだれ）",
+        "子（こ）",
+        "工（え）",
+        "山（やま）"
+      ],
+      "answer": "广（まだれ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「府」の部首は「广」、部首名は「まだれ」です。"
+    },
+    {
+      "id": "g7-bushu-0078",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "建",
+      "prompt": "漢字「建」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "子（こ）",
+        "廴（えんにょう）",
+        "工（え）",
+        "山（やま）"
+      ],
+      "answer": "廴（えんにょう）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「建」の部首は「廴」、部首名は「えんにょう」です。"
+    },
+    {
+      "id": "g7-bushu-0079",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "径",
+      "prompt": "漢字「径」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "子（こ）",
+        "工（え）",
+        "彳（ぎょうにんべん）",
+        "山（やま）"
+      ],
+      "answer": "彳（ぎょうにんべん）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「径」の部首は「彳」、部首名は「ぎょうにんべん」です。"
+    },
+    {
+      "id": "g7-bushu-0080",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "徒",
+      "prompt": "漢字「徒」の部首と部首名を選びなさい。",
+      "choices": [
+        "口（くち）",
+        "子（こ）",
+        "工（え）",
+        "山（やま）",
+        "彳（ぎょうにんべん）"
+      ],
+      "answer": "彳（ぎょうにんべん）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「徒」の部首は「彳」、部首名は「ぎょうにんべん」です。"
+    },
+    {
+      "id": "g7-bushu-0081",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "徳",
+      "prompt": "漢字「徳」の部首と部首名を選びなさい。",
+      "choices": [
+        "彳（ぎょうにんべん）",
+        "口（くち）",
+        "子（こ）",
+        "工（え）",
+        "山（やま）"
+      ],
+      "answer": "彳（ぎょうにんべん）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「徳」の部首は「彳」、部首名は「ぎょうにんべん」です。"
+    },
+    {
+      "id": "g7-bushu-0082",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "愛",
+      "prompt": "漢字「愛」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "心（こころ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "心（こころ）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「愛」の部首は「心」、部首名は「こころ」です。"
+    },
+    {
+      "id": "g7-bushu-0083",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "念",
+      "prompt": "漢字「念」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "心（こころ）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "心（こころ）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「念」の部首は「心」、部首名は「こころ」です。"
+    },
+    {
+      "id": "g7-bushu-0084",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "必",
+      "prompt": "漢字「必」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "心（こころ）",
+        "犬（いぬ）"
+      ],
+      "answer": "心（こころ）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「必」の部首は「心」、部首名は「こころ」です。"
+    },
+    {
+      "id": "g7-bushu-0085",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "成",
+      "prompt": "漢字「成」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）",
+        "戈（ほこ）"
+      ],
+      "answer": "戈（ほこ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「成」の部首は「戈」、部首名は「ほこ」です。"
+    },
+    {
+      "id": "g7-bushu-0086",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "戦",
+      "prompt": "漢字「戦」の部首と部首名を選びなさい。",
+      "choices": [
+        "戈（ほこ）",
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "戈（ほこ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「戦」の部首は「戈」、部首名は「ほこ」です。"
+    },
+    {
+      "id": "g7-bushu-0087",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "挙",
+      "prompt": "漢字「挙」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "手（て）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "手（て）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「挙」の部首は「手」、部首名は「て」です。"
+    },
+    {
+      "id": "g7-bushu-0088",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "折",
+      "prompt": "漢字「折」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "手（て）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "手（て）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「折」の部首は「手」、部首名は「て」です。"
+    },
+    {
+      "id": "g7-bushu-0089",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "改",
+      "prompt": "漢字「改」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "攴（のぶん）",
+        "犬（いぬ）"
+      ],
+      "answer": "攴（のぶん）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「改」の部首は「攴」、部首名は「のぶん」です。"
+    },
+    {
+      "id": "g7-bushu-0090",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "散",
+      "prompt": "漢字「散」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）",
+        "攴（のぶん）"
+      ],
+      "answer": "攴（のぶん）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「散」の部首は「攴」、部首名は「のぶん」です。"
+    },
+    {
+      "id": "g7-bushu-0091",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "敗",
+      "prompt": "漢字「敗」の部首と部首名を選びなさい。",
+      "choices": [
+        "攴（のぶん）",
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "攴（のぶん）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「敗」の部首は「攴」、部首名は「のぶん」です。"
+    },
+    {
+      "id": "g7-bushu-0092",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "料",
+      "prompt": "漢字「料」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "斗（とます）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "斗（とます）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「料」の部首は「斗」、部首名は「とます」です。"
+    },
+    {
+      "id": "g7-bushu-0093",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "旗",
+      "prompt": "漢字「旗」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "方（ほう）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "方（ほう）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「旗」の部首は「方」、部首名は「ほう」です。"
+    },
+    {
+      "id": "g7-bushu-0094",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "景",
+      "prompt": "漢字「景」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "日（ひ）",
+        "犬（いぬ）"
+      ],
+      "answer": "日（ひ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「景」の部首は「日」、部首名は「ひ」です。"
+    },
+    {
+      "id": "g7-bushu-0095",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "昨",
+      "prompt": "漢字「昨」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）",
+        "日（ひ）"
+      ],
+      "answer": "日（ひ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「昨」の部首は「日」、部首名は「ひ」です。"
+    },
+    {
+      "id": "g7-bushu-0096",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "最",
+      "prompt": "漢字「最」の部首と部首名を選びなさい。",
+      "choices": [
+        "曰（ひらび）",
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "曰（ひらび）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「最」の部首は「曰」、部首名は「ひらび」です。"
+    },
+    {
+      "id": "g7-bushu-0097",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "望",
+      "prompt": "漢字「望」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "月（つき）",
+        "气（きがまえ）",
+        "犬（いぬ）",
+        "木（き）"
+      ],
+      "answer": "月（つき）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「望」の部首は「月」、部首名は「つき」です。"
+    },
+    {
+      "id": "g7-bushu-0098",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "案",
+      "prompt": "漢字「案」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "木（き）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "木（き）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「案」の部首は「木」、部首名は「き」です。"
+    },
+    {
+      "id": "g7-bushu-0099",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "栄",
+      "prompt": "漢字「栄」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "木（き）",
+        "犬（いぬ）"
+      ],
+      "answer": "木（き）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「栄」の部首は「木」、部首名は「き」です。"
+    },
+    {
+      "id": "g7-bushu-0100",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "果",
+      "prompt": "漢字「果」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）",
+        "木（き）"
+      ],
+      "answer": "木（き）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「果」の部首は「木」、部首名は「き」です。"
+    },
+    {
+      "id": "g7-bushu-0101",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "械",
+      "prompt": "漢字「械」の部首と部首名を選びなさい。",
+      "choices": [
+        "木（き）",
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "木（き）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「械」の部首は「木」、部首名は「き」です。"
+    },
+    {
+      "id": "g7-bushu-0102",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "機",
+      "prompt": "漢字「機」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "木（き）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "木（き）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「機」の部首は「木」、部首名は「き」です。"
+    },
+    {
+      "id": "g7-bushu-0103",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "極",
+      "prompt": "漢字「極」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "木（き）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "木（き）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「極」の部首は「木」、部首名は「き」です。"
+    },
+    {
+      "id": "g7-bushu-0104",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "材",
+      "prompt": "漢字「材」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "木（き）",
+        "犬（いぬ）"
+      ],
+      "answer": "木（き）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「材」の部首は「木」、部首名は「き」です。"
+    },
+    {
+      "id": "g7-bushu-0105",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "札",
+      "prompt": "漢字「札」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）",
+        "木（き）"
+      ],
+      "answer": "木（き）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「札」の部首は「木」、部首名は「き」です。"
+    },
+    {
+      "id": "g7-bushu-0106",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "松",
+      "prompt": "漢字「松」の部首と部首名を選びなさい。",
+      "choices": [
+        "木（き）",
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "木（き）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「松」の部首は「木」、部首名は「き」です。"
+    },
+    {
+      "id": "g7-bushu-0107",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "束",
+      "prompt": "漢字「束」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "木（き）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "木（き）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「束」の部首は「木」、部首名は「き」です。"
+    },
+    {
+      "id": "g7-bushu-0108",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "栃",
+      "prompt": "漢字「栃」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "木（き）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "木（き）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「栃」の部首は「木」、部首名は「き」です。"
+    },
+    {
+      "id": "g7-bushu-0109",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "梅",
+      "prompt": "漢字「梅」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "木（き）",
+        "犬（いぬ）"
+      ],
+      "answer": "木（き）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「梅」の部首は「木」、部首名は「き」です。"
+    },
+    {
+      "id": "g7-bushu-0110",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "標",
+      "prompt": "漢字「標」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）",
+        "木（き）"
+      ],
+      "answer": "木（き）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「標」の部首は「木」、部首名は「き」です。"
+    },
+    {
+      "id": "g7-bushu-0111",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "末",
+      "prompt": "漢字「末」の部首と部首名を選びなさい。",
+      "choices": [
+        "木（き）",
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "木（き）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「末」の部首は「木」、部首名は「き」です。"
+    },
+    {
+      "id": "g7-bushu-0112",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "未",
+      "prompt": "漢字「未」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "木（き）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "木（き）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「未」の部首は「木」、部首名は「き」です。"
+    },
+    {
+      "id": "g7-bushu-0113",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "梨",
+      "prompt": "漢字「梨」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "木（き）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "木（き）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「梨」の部首は「木」、部首名は「き」です。"
+    },
+    {
+      "id": "g7-bushu-0114",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "欠",
+      "prompt": "漢字「欠」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "欠（あくび）",
+        "犬（いぬ）"
+      ],
+      "answer": "欠（あくび）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「欠」の部首は「欠」、部首名は「あくび」です。"
+    },
+    {
+      "id": "g7-bushu-0115",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "残",
+      "prompt": "漢字「残」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）",
+        "歹（かばねへん）"
+      ],
+      "answer": "歹（かばねへん）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「残」の部首は「歹」、部首名は「かばねへん」です。"
+    },
+    {
+      "id": "g7-bushu-0116",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "氏",
+      "prompt": "漢字「氏」の部首と部首名を選びなさい。",
+      "choices": [
+        "氏（うじ）",
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "氏（うじ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「氏」の部首は「氏」、部首名は「うじ」です。"
+    },
+    {
+      "id": "g7-bushu-0117",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "民",
+      "prompt": "漢字「民」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "氏（うじ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "氏（うじ）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「民」の部首は「氏」、部首名は「うじ」です。"
+    },
+    {
+      "id": "g7-bushu-0118",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "沖",
+      "prompt": "漢字「沖」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "水（みず）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "水（みず）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「沖」の部首は「水」、部首名は「みず」です。"
+    },
+    {
+      "id": "g7-bushu-0119",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "潟",
+      "prompt": "漢字「潟」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "水（みず）",
+        "犬（いぬ）"
+      ],
+      "answer": "水（みず）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「潟」の部首は「水」、部首名は「みず」です。"
+    },
+    {
+      "id": "g7-bushu-0120",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "求",
+      "prompt": "漢字「求」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）",
+        "水（みず）"
+      ],
+      "answer": "水（みず）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「求」の部首は「水」、部首名は「みず」です。"
+    },
+    {
+      "id": "g7-bushu-0121",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "泣",
+      "prompt": "漢字「泣」の部首と部首名を選びなさい。",
+      "choices": [
+        "水（みず）",
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "水（みず）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「泣」の部首は「水」、部首名は「みず」です。"
+    },
+    {
+      "id": "g7-bushu-0122",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "漁",
+      "prompt": "漢字「漁」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "水（みず）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "水（みず）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「漁」の部首は「水」、部首名は「みず」です。"
+    },
+    {
+      "id": "g7-bushu-0123",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "滋",
+      "prompt": "漢字「滋」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "水（みず）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "水（みず）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「滋」の部首は「水」、部首名は「みず」です。"
+    },
+    {
+      "id": "g7-bushu-0124",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "治",
+      "prompt": "漢字「治」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "水（みず）",
+        "犬（いぬ）"
+      ],
+      "answer": "水（みず）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「治」の部首は「水」、部首名は「みず」です。"
+    },
+    {
+      "id": "g7-bushu-0125",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "清",
+      "prompt": "漢字「清」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）",
+        "水（みず）"
+      ],
+      "answer": "水（みず）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「清」の部首は「水」、部首名は「みず」です。"
+    },
+    {
+      "id": "g7-bushu-0126",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "浅",
+      "prompt": "漢字「浅」の部首と部首名を選びなさい。",
+      "choices": [
+        "水（みず）",
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "水（みず）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「浅」の部首は「水」、部首名は「みず」です。"
+    },
+    {
+      "id": "g7-bushu-0127",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "法",
+      "prompt": "漢字「法」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "水（みず）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "水（みず）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「法」の部首は「水」、部首名は「みず」です。"
+    },
+    {
+      "id": "g7-bushu-0128",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "満",
+      "prompt": "漢字「満」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "水（みず）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "水（みず）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「満」の部首は「水」、部首名は「みず」です。"
+    },
+    {
+      "id": "g7-bushu-0129",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "浴",
+      "prompt": "漢字「浴」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "水（みず）",
+        "犬（いぬ）"
+      ],
+      "answer": "水（みず）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「浴」の部首は「水」、部首名は「みず」です。"
+    },
+    {
+      "id": "g7-bushu-0130",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "熊",
+      "prompt": "漢字「熊」の部首と部首名を選びなさい。",
+      "choices": [
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）",
+        "木（き）",
+        "火（ひ）"
+      ],
+      "answer": "火（ひ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「熊」の部首は「火」、部首名は「ひ」です。"
+    },
+    {
+      "id": "g7-bushu-0131",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "焼",
+      "prompt": "漢字「焼」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）",
+        "木（き）"
+      ],
+      "answer": "火（ひ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「焼」の部首は「火」、部首名は「ひ」です。"
+    },
+    {
+      "id": "g7-bushu-0132",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "照",
+      "prompt": "漢字「照」の部首と部首名を選びなさい。",
+      "choices": [
+        "气（きがまえ）",
+        "火（ひ）",
+        "月（つき）",
+        "犬（いぬ）",
+        "木（き）"
+      ],
+      "answer": "火（ひ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「照」の部首は「火」、部首名は「ひ」です。"
+    },
+    {
+      "id": "g7-bushu-0133",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "然",
+      "prompt": "漢字「然」の部首と部首名を選びなさい。",
+      "choices": [
+        "气（きがまえ）",
+        "月（つき）",
+        "火（ひ）",
+        "犬（いぬ）",
+        "木（き）"
+      ],
+      "answer": "火（ひ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「然」の部首は「火」、部首名は「ひ」です。"
+    },
+    {
+      "id": "g7-bushu-0134",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "灯",
+      "prompt": "漢字「灯」の部首と部首名を選びなさい。",
+      "choices": [
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）",
+        "火（ひ）",
+        "木（き）"
+      ],
+      "answer": "火（ひ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「灯」の部首は「火」、部首名は「ひ」です。"
+    },
+    {
+      "id": "g7-bushu-0135",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "熱",
+      "prompt": "漢字「熱」の部首と部首名を選びなさい。",
+      "choices": [
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）",
+        "木（き）",
+        "火（ひ）"
+      ],
+      "answer": "火（ひ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「熱」の部首は「火」、部首名は「ひ」です。"
+    },
+    {
+      "id": "g7-bushu-0136",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "無",
+      "prompt": "漢字「無」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）",
+        "木（き）"
+      ],
+      "answer": "火（ひ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「無」の部首は「火」、部首名は「ひ」です。"
+    },
+    {
+      "id": "g7-bushu-0137",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "特",
+      "prompt": "漢字「特」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "牛（うし）",
+        "气（きがまえ）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "牛（うし）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「特」の部首は「牛」、部首名は「うし」です。"
+    },
+    {
+      "id": "g7-bushu-0138",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "牧",
+      "prompt": "漢字「牧」の部首と部首名を選びなさい。",
+      "choices": [
+        "火（ひ）",
+        "气（きがまえ）",
+        "牛（うし）",
+        "月（つき）",
+        "犬（いぬ）"
+      ],
+      "answer": "牛（うし）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「牧」の部首は「牛」、部首名は「うし」です。"
+    },
+    {
+      "id": "g7-bushu-0139",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "産",
+      "prompt": "漢字「産」の部首と部首名を選びなさい。",
+      "choices": [
+        "玉（たま）",
+        "穴（あな）",
+        "石（いし）",
+        "生（うまれる）",
+        "田（た）"
+      ],
+      "answer": "生（うまれる）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「産」の部首は「生」、部首名は「うまれる」です。"
+    },
+    {
+      "id": "g7-bushu-0140",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "的",
+      "prompt": "漢字「的」の部首と部首名を選びなさい。",
+      "choices": [
+        "玉（たま）",
+        "穴（あな）",
+        "生（うまれる）",
+        "石（いし）",
+        "白（しろ）"
+      ],
+      "answer": "白（しろ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「的」の部首は「白」、部首名は「しろ」です。"
+    },
+    {
+      "id": "g7-bushu-0141",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "省",
+      "prompt": "漢字「省」の部首と部首名を選びなさい。",
+      "choices": [
+        "目（め）",
+        "玉（たま）",
+        "穴（あな）",
+        "生（うまれる）",
+        "石（いし）"
+      ],
+      "answer": "目（め）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「省」の部首は「目」、部首名は「め」です。"
+    },
+    {
+      "id": "g7-bushu-0142",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "祝",
+      "prompt": "漢字「祝」の部首と部首名を選びなさい。",
+      "choices": [
+        "玉（たま）",
+        "示（しめす）",
+        "穴（あな）",
+        "生（うまれる）",
+        "石（いし）"
+      ],
+      "answer": "示（しめす）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「祝」の部首は「示」、部首名は「しめす」です。"
+    },
+    {
+      "id": "g7-bushu-0143",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "票",
+      "prompt": "漢字「票」の部首と部首名を選びなさい。",
+      "choices": [
+        "玉（たま）",
+        "穴（あな）",
+        "示（しめす）",
+        "生（うまれる）",
+        "石（いし）"
+      ],
+      "answer": "示（しめす）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「票」の部首は「示」、部首名は「しめす」です。"
+    },
+    {
+      "id": "g7-bushu-0144",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "種",
+      "prompt": "漢字「種」の部首と部首名を選びなさい。",
+      "choices": [
+        "玉（たま）",
+        "穴（あな）",
+        "生（うまれる）",
+        "禾（のぎ）",
+        "石（いし）"
+      ],
+      "answer": "禾（のぎ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「種」の部首は「禾」、部首名は「のぎ」です。"
+    },
+    {
+      "id": "g7-bushu-0145",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "積",
+      "prompt": "漢字「積」の部首と部首名を選びなさい。",
+      "choices": [
+        "玉（たま）",
+        "穴（あな）",
+        "生（うまれる）",
+        "石（いし）",
+        "禾（のぎ）"
+      ],
+      "answer": "禾（のぎ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「積」の部首は「禾」、部首名は「のぎ」です。"
+    },
+    {
+      "id": "g7-bushu-0146",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "競",
+      "prompt": "漢字「競」の部首と部首名を選びなさい。",
+      "choices": [
+        "立（たつ）",
+        "玉（たま）",
+        "穴（あな）",
+        "生（うまれる）",
+        "石（いし）"
+      ],
+      "answer": "立（たつ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「競」の部首は「立」、部首名は「たつ」です。"
+    },
+    {
+      "id": "g7-bushu-0147",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "管",
+      "prompt": "漢字「管」の部首と部首名を選びなさい。",
+      "choices": [
+        "艸（くさ）",
+        "竹（たけ）",
+        "糸（いと）",
+        "耳（みみ）",
+        "虫（むし）"
+      ],
+      "answer": "竹（たけ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「管」の部首は「竹」、部首名は「たけ」です。"
+    },
+    {
+      "id": "g7-bushu-0148",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "笑",
+      "prompt": "漢字「笑」の部首と部首名を選びなさい。",
+      "choices": [
+        "艸（くさ）",
+        "糸（いと）",
+        "竹（たけ）",
+        "耳（みみ）",
+        "虫（むし）"
+      ],
+      "answer": "竹（たけ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「笑」の部首は「竹」、部首名は「たけ」です。"
+    },
+    {
+      "id": "g7-bushu-0149",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "節",
+      "prompt": "漢字「節」の部首と部首名を選びなさい。",
+      "choices": [
+        "艸（くさ）",
+        "糸（いと）",
+        "耳（みみ）",
+        "竹（たけ）",
+        "虫（むし）"
+      ],
+      "answer": "竹（たけ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「節」の部首は「竹」、部首名は「たけ」です。"
+    },
+    {
+      "id": "g7-bushu-0150",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "給",
+      "prompt": "漢字「給」の部首と部首名を選びなさい。",
+      "choices": [
+        "艸（くさ）",
+        "耳（みみ）",
+        "竹（たけ）",
+        "虫（むし）",
+        "糸（いと）"
+      ],
+      "answer": "糸（いと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「給」の部首は「糸」、部首名は「いと」です。"
+    },
+    {
+      "id": "g7-bushu-0151",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "結",
+      "prompt": "漢字「結」の部首と部首名を選びなさい。",
+      "choices": [
+        "糸（いと）",
+        "艸（くさ）",
+        "耳（みみ）",
+        "竹（たけ）",
+        "虫（むし）"
+      ],
+      "answer": "糸（いと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「結」の部首は「糸」、部首名は「いと」です。"
+    },
+    {
+      "id": "g7-bushu-0152",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "続",
+      "prompt": "漢字「続」の部首と部首名を選びなさい。",
+      "choices": [
+        "艸（くさ）",
+        "糸（いと）",
+        "耳（みみ）",
+        "竹（たけ）",
+        "虫（むし）"
+      ],
+      "answer": "糸（いと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「続」の部首は「糸」、部首名は「いと」です。"
+    },
+    {
+      "id": "g7-bushu-0153",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "縄",
+      "prompt": "漢字「縄」の部首と部首名を選びなさい。",
+      "choices": [
+        "艸（くさ）",
+        "耳（みみ）",
+        "糸（いと）",
+        "竹（たけ）",
+        "虫（むし）"
+      ],
+      "answer": "糸（いと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「縄」の部首は「糸」、部首名は「いと」です。"
+    },
+    {
+      "id": "g7-bushu-0154",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "約",
+      "prompt": "漢字「約」の部首と部首名を選びなさい。",
+      "choices": [
+        "艸（くさ）",
+        "耳（みみ）",
+        "竹（たけ）",
+        "糸（いと）",
+        "虫（むし）"
+      ],
+      "answer": "糸（いと）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「約」の部首は「糸」、部首名は「いと」です。"
+    },
+    {
+      "id": "g7-bushu-0155",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "置",
+      "prompt": "漢字「置」の部首と部首名を選びなさい。",
+      "choices": [
+        "艸（くさ）",
+        "糸（いと）",
+        "耳（みみ）",
+        "竹（たけ）",
+        "网（あみがしら）"
+      ],
+      "answer": "网（あみがしら）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「置」の部首は「网」、部首名は「あみがしら」です。"
+    },
+    {
+      "id": "g7-bushu-0156",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "群",
+      "prompt": "漢字「群」の部首と部首名を選びなさい。",
+      "choices": [
+        "羊（ひつじ）",
+        "艸（くさ）",
+        "糸（いと）",
+        "耳（みみ）",
+        "竹（たけ）"
+      ],
+      "answer": "羊（ひつじ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「群」の部首は「羊」、部首名は「ひつじ」です。"
+    },
+    {
+      "id": "g7-bushu-0157",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "老",
+      "prompt": "漢字「老」の部首と部首名を選びなさい。",
+      "choices": [
+        "艸（くさ）",
+        "老（おいかんむり）",
+        "糸（いと）",
+        "耳（みみ）",
+        "竹（たけ）"
+      ],
+      "answer": "老（おいかんむり）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「老」の部首は「老」、部首名は「おいかんむり」です。"
+    },
+    {
+      "id": "g7-bushu-0158",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "臣",
+      "prompt": "漢字「臣」の部首と部首名を選びなさい。",
+      "choices": [
+        "艸（くさ）",
+        "糸（いと）",
+        "臣（しん）",
+        "耳（みみ）",
+        "竹（たけ）"
+      ],
+      "answer": "臣（しん）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「臣」の部首は「臣」、部首名は「しん」です。"
+    },
+    {
+      "id": "g7-bushu-0159",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "良",
+      "prompt": "漢字「良」の部首と部首名を選びなさい。",
+      "choices": [
+        "艸（くさ）",
+        "糸（いと）",
+        "耳（みみ）",
+        "艮（ねづくり）",
+        "竹（たけ）"
+      ],
+      "answer": "艮（ねづくり）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「良」の部首は「艮」、部首名は「ねづくり」です。"
+    },
+    {
+      "id": "g7-bushu-0160",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "茨",
+      "prompt": "漢字「茨」の部首と部首名を選びなさい。",
+      "choices": [
+        "糸（いと）",
+        "耳（みみ）",
+        "竹（たけ）",
+        "虫（むし）",
+        "艸（くさ）"
+      ],
+      "answer": "艸（くさ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「茨」の部首は「艸」、部首名は「くさ」です。"
+    },
+    {
+      "id": "g7-bushu-0161",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "英",
+      "prompt": "漢字「英」の部首と部首名を選びなさい。",
+      "choices": [
+        "艸（くさ）",
+        "糸（いと）",
+        "耳（みみ）",
+        "竹（たけ）",
+        "虫（むし）"
+      ],
+      "answer": "艸（くさ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「英」の部首は「艸」、部首名は「くさ」です。"
+    },
+    {
+      "id": "g7-bushu-0162",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "芽",
+      "prompt": "漢字「芽」の部首と部首名を選びなさい。",
+      "choices": [
+        "糸（いと）",
+        "艸（くさ）",
+        "耳（みみ）",
+        "竹（たけ）",
+        "虫（むし）"
+      ],
+      "answer": "艸（くさ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「芽」の部首は「艸」、部首名は「くさ」です。"
+    },
+    {
+      "id": "g7-bushu-0163",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "芸",
+      "prompt": "漢字「芸」の部首と部首名を選びなさい。",
+      "choices": [
+        "糸（いと）",
+        "耳（みみ）",
+        "艸（くさ）",
+        "竹（たけ）",
+        "虫（むし）"
+      ],
+      "answer": "艸（くさ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「芸」の部首は「艸」、部首名は「くさ」です。"
+    },
+    {
+      "id": "g7-bushu-0164",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "菜",
+      "prompt": "漢字「菜」の部首と部首名を選びなさい。",
+      "choices": [
+        "糸（いと）",
+        "耳（みみ）",
+        "竹（たけ）",
+        "艸（くさ）",
+        "虫（むし）"
+      ],
+      "answer": "艸（くさ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「菜」の部首は「艸」、部首名は「くさ」です。"
+    },
+    {
+      "id": "g7-bushu-0165",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "街",
+      "prompt": "漢字「街」の部首と部首名を選びなさい。",
+      "choices": [
+        "艸（くさ）",
+        "糸（いと）",
+        "耳（みみ）",
+        "竹（たけ）",
+        "行（ぎょう）"
+      ],
+      "answer": "行（ぎょう）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「街」の部首は「行」、部首名は「ぎょう」です。"
+    },
+    {
+      "id": "g7-bushu-0166",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "衣",
+      "prompt": "漢字「衣」の部首と部首名を選びなさい。",
+      "choices": [
+        "衣（ころも）",
+        "艸（くさ）",
+        "糸（いと）",
+        "耳（みみ）",
+        "竹（たけ）"
+      ],
+      "answer": "衣（ころも）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「衣」の部首は「衣」、部首名は「ころも」です。"
+    },
+    {
+      "id": "g7-bushu-0167",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "要",
+      "prompt": "漢字「要」の部首と部首名を選びなさい。",
+      "choices": [
+        "艸（くさ）",
+        "襾（おおいかんむり）",
+        "糸（いと）",
+        "耳（みみ）",
+        "竹（たけ）"
+      ],
+      "answer": "襾（おおいかんむり）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「要」の部首は「襾」、部首名は「おおいかんむり」です。"
+    },
+    {
+      "id": "g7-bushu-0168",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "覚",
+      "prompt": "漢字「覚」の部首と部首名を選びなさい。",
+      "choices": [
+        "貝（かい）",
+        "車（くるま）",
+        "見（みる）",
+        "赤（あか）",
+        "足（あし）"
+      ],
+      "answer": "見（みる）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「覚」の部首は「見」、部首名は「みる」です。"
+    },
+    {
+      "id": "g7-bushu-0169",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "観",
+      "prompt": "漢字「観」の部首と部首名を選びなさい。",
+      "choices": [
+        "貝（かい）",
+        "車（くるま）",
+        "赤（あか）",
+        "見（みる）",
+        "足（あし）"
+      ],
+      "answer": "見（みる）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「観」の部首は「見」、部首名は「みる」です。"
+    },
+    {
+      "id": "g7-bushu-0170",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "課",
+      "prompt": "漢字「課」の部首と部首名を選びなさい。",
+      "choices": [
+        "貝（かい）",
+        "見（みる）",
+        "車（くるま）",
+        "赤（あか）",
+        "言（げん）"
+      ],
+      "answer": "言（げん）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「課」の部首は「言」、部首名は「げん」です。"
+    },
+    {
+      "id": "g7-bushu-0171",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "議",
+      "prompt": "漢字「議」の部首と部首名を選びなさい。",
+      "choices": [
+        "言（げん）",
+        "貝（かい）",
+        "見（みる）",
+        "車（くるま）",
+        "赤（あか）"
+      ],
+      "answer": "言（げん）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「議」の部首は「言」、部首名は「げん」です。"
+    },
+    {
+      "id": "g7-bushu-0172",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "訓",
+      "prompt": "漢字「訓」の部首と部首名を選びなさい。",
+      "choices": [
+        "貝（かい）",
+        "言（げん）",
+        "見（みる）",
+        "車（くるま）",
+        "赤（あか）"
+      ],
+      "answer": "言（げん）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「訓」の部首は「言」、部首名は「げん」です。"
+    },
+    {
+      "id": "g7-bushu-0173",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "試",
+      "prompt": "漢字「試」の部首と部首名を選びなさい。",
+      "choices": [
+        "貝（かい）",
+        "見（みる）",
+        "言（げん）",
+        "車（くるま）",
+        "赤（あか）"
+      ],
+      "answer": "言（げん）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「試」の部首は「言」、部首名は「げん」です。"
+    },
+    {
+      "id": "g7-bushu-0174",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "説",
+      "prompt": "漢字「説」の部首と部首名を選びなさい。",
+      "choices": [
+        "貝（かい）",
+        "見（みる）",
+        "車（くるま）",
+        "言（げん）",
+        "赤（あか）"
+      ],
+      "answer": "言（げん）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「説」の部首は「言」、部首名は「げん」です。"
+    },
+    {
+      "id": "g7-bushu-0175",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "貨",
+      "prompt": "漢字「貨」の部首と部首名を選びなさい。",
+      "choices": [
+        "見（みる）",
+        "車（くるま）",
+        "赤（あか）",
+        "足（あし）",
+        "貝（かい）"
+      ],
+      "answer": "貝（かい）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「貨」の部首は「貝」、部首名は「かい」です。"
+    },
+    {
+      "id": "g7-bushu-0176",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "賀",
+      "prompt": "漢字「賀」の部首と部首名を選びなさい。",
+      "choices": [
+        "貝（かい）",
+        "見（みる）",
+        "車（くるま）",
+        "赤（あか）",
+        "足（あし）"
+      ],
+      "answer": "貝（かい）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「賀」の部首は「貝」、部首名は「かい」です。"
+    },
+    {
+      "id": "g7-bushu-0177",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "軍",
+      "prompt": "漢字「軍」の部首と部首名を選びなさい。",
+      "choices": [
+        "貝（かい）",
+        "車（くるま）",
+        "見（みる）",
+        "赤（あか）",
+        "足（あし）"
+      ],
+      "answer": "車（くるま）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「軍」の部首は「車」、部首名は「くるま」です。"
+    },
+    {
+      "id": "g7-bushu-0178",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "輪",
+      "prompt": "漢字「輪」の部首と部首名を選びなさい。",
+      "choices": [
+        "貝（かい）",
+        "見（みる）",
+        "車（くるま）",
+        "赤（あか）",
+        "足（あし）"
+      ],
+      "answer": "車（くるま）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「輪」の部首は「車」、部首名は「くるま」です。"
+    },
+    {
+      "id": "g7-bushu-0179",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "辞",
+      "prompt": "漢字「辞」の部首と部首名を選びなさい。",
+      "choices": [
+        "貝（かい）",
+        "見（みる）",
+        "車（くるま）",
+        "辛（からい）",
+        "赤（あか）"
+      ],
+      "answer": "辛（からい）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「辞」の部首は「辛」、部首名は「からい」です。"
+    },
+    {
+      "id": "g7-bushu-0180",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "選",
+      "prompt": "漢字「選」の部首と部首名を選びなさい。",
+      "choices": [
+        "貝（かい）",
+        "見（みる）",
+        "車（くるま）",
+        "赤（あか）",
+        "辵（しんにょう）"
+      ],
+      "answer": "辵（しんにょう）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「選」の部首は「辵」、部首名は「しんにょう」です。"
+    },
+    {
+      "id": "g7-bushu-0181",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "達",
+      "prompt": "漢字「達」の部首と部首名を選びなさい。",
+      "choices": [
+        "辵（しんにょう）",
+        "貝（かい）",
+        "見（みる）",
+        "車（くるま）",
+        "赤（あか）"
+      ],
+      "answer": "辵（しんにょう）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「達」の部首は「辵」、部首名は「しんにょう」です。"
+    },
+    {
+      "id": "g7-bushu-0182",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "辺",
+      "prompt": "漢字「辺」の部首と部首名を選びなさい。",
+      "choices": [
+        "貝（かい）",
+        "辵（しんにょう）",
+        "見（みる）",
+        "車（くるま）",
+        "赤（あか）"
+      ],
+      "answer": "辵（しんにょう）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「辺」の部首は「辵」、部首名は「しんにょう」です。"
+    },
+    {
+      "id": "g7-bushu-0183",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "連",
+      "prompt": "漢字「連」の部首と部首名を選びなさい。",
+      "choices": [
+        "貝（かい）",
+        "見（みる）",
+        "辵（しんにょう）",
+        "車（くるま）",
+        "赤（あか）"
+      ],
+      "answer": "辵（しんにょう）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「連」の部首は「辵」、部首名は「しんにょう」です。"
+    },
+    {
+      "id": "g7-bushu-0184",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "郡",
+      "prompt": "漢字「郡」の部首と部首名を選びなさい。",
+      "choices": [
+        "貝（かい）",
+        "見（みる）",
+        "車（くるま）",
+        "邑（おおざと）",
+        "赤（あか）"
+      ],
+      "answer": "邑（おおざと）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「郡」の部首は「邑」、部首名は「おおざと」です。"
+    },
+    {
+      "id": "g7-bushu-0185",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "量",
+      "prompt": "漢字「量」の部首と部首名を選びなさい。",
+      "choices": [
+        "貝（かい）",
+        "見（みる）",
+        "車（くるま）",
+        "赤（あか）",
+        "里（さと）"
+      ],
+      "answer": "里（さと）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「量」の部首は「里」、部首名は「さと」です。"
+    },
+    {
+      "id": "g7-bushu-0186",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "鏡",
+      "prompt": "漢字「鏡」の部首と部首名を選びなさい。",
+      "choices": [
+        "金（かね）",
+        "雨（あめ）",
+        "靑（あお）",
+        "門（もん）",
+        "長（ながい）"
+      ],
+      "answer": "金（かね）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「鏡」の部首は「金」、部首名は「かね」です。"
+    },
+    {
+      "id": "g7-bushu-0187",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "録",
+      "prompt": "漢字「録」の部首と部首名を選びなさい。",
+      "choices": [
+        "雨（あめ）",
+        "金（かね）",
+        "靑（あお）",
+        "門（もん）",
+        "長（ながい）"
+      ],
+      "answer": "金（かね）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「録」の部首は「金」、部首名は「かね」です。"
+    },
+    {
+      "id": "g7-bushu-0188",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "関",
+      "prompt": "漢字「関」の部首と部首名を選びなさい。",
+      "choices": [
+        "雨（あめ）",
+        "金（かね）",
+        "門（もん）",
+        "靑（あお）",
+        "長（ながい）"
+      ],
+      "answer": "門（もん）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「関」の部首は「門」、部首名は「もん」です。"
+    },
+    {
+      "id": "g7-bushu-0189",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "阪",
+      "prompt": "漢字「阪」の部首と部首名を選びなさい。",
+      "choices": [
+        "雨（あめ）",
+        "金（かね）",
+        "靑（あお）",
+        "阜（おか）",
+        "門（もん）"
+      ],
+      "answer": "阜（おか）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「阪」の部首は「阜」、部首名は「おか」です。"
+    },
+    {
+      "id": "g7-bushu-0190",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "隊",
+      "prompt": "漢字「隊」の部首と部首名を選びなさい。",
+      "choices": [
+        "雨（あめ）",
+        "金（かね）",
+        "靑（あお）",
+        "門（もん）",
+        "阜（おか）"
+      ],
+      "answer": "阜（おか）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「隊」の部首は「阜」、部首名は「おか」です。"
+    },
+    {
+      "id": "g7-bushu-0191",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "阜",
+      "prompt": "漢字「阜」の部首と部首名を選びなさい。",
+      "choices": [
+        "阜（おか）",
+        "雨（あめ）",
+        "金（かね）",
+        "靑（あお）",
+        "門（もん）"
+      ],
+      "answer": "阜（おか）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「阜」の部首は「阜」、部首名は「おか」です。"
+    },
+    {
+      "id": "g7-bushu-0192",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "陸",
+      "prompt": "漢字「陸」の部首と部首名を選びなさい。",
+      "choices": [
+        "雨（あめ）",
+        "阜（おか）",
+        "金（かね）",
+        "靑（あお）",
+        "門（もん）"
+      ],
+      "answer": "阜（おか）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「陸」の部首は「阜」、部首名は「おか」です。"
+    },
+    {
+      "id": "g7-bushu-0193",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "静",
+      "prompt": "漢字「静」の部首と部首名を選びなさい。",
+      "choices": [
+        "雨（あめ）",
+        "金（かね）",
+        "靑（あお）",
+        "門（もん）",
+        "長（ながい）"
+      ],
+      "answer": "靑（あお）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「静」の部首は「靑」、部首名は「あお」です。"
+    },
+    {
+      "id": "g7-bushu-0194",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "願",
+      "prompt": "漢字「願」の部首と部首名を選びなさい。",
+      "choices": [
+        "音（おと）",
+        "首（くび）",
+        "食（しょく）",
+        "頁（おおがい）",
+        "風（かぜ）"
+      ],
+      "answer": "頁（おおがい）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「願」の部首は「頁」、部首名は「おおがい」です。"
+    },
+    {
+      "id": "g7-bushu-0195",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "順",
+      "prompt": "漢字「順」の部首と部首名を選びなさい。",
+      "choices": [
+        "音（おと）",
+        "首（くび）",
+        "食（しょく）",
+        "風（かぜ）",
+        "頁（おおがい）"
+      ],
+      "answer": "頁（おおがい）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「順」の部首は「頁」、部首名は「おおがい」です。"
+    },
+    {
+      "id": "g7-bushu-0196",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "類",
+      "prompt": "漢字「類」の部首と部首名を選びなさい。",
+      "choices": [
+        "頁（おおがい）",
+        "音（おと）",
+        "首（くび）",
+        "食（しょく）",
+        "風（かぜ）"
+      ],
+      "answer": "頁（おおがい）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「類」の部首は「頁」、部首名は「おおがい」です。"
+    },
+    {
+      "id": "g7-bushu-0197",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "飛",
+      "prompt": "漢字「飛」の部首と部首名を選びなさい。",
+      "choices": [
+        "音（おと）",
+        "飛（とぶ）",
+        "頁（おおがい）",
+        "首（くび）",
+        "食（しょく）"
+      ],
+      "answer": "飛（とぶ）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「飛」の部首は「飛」、部首名は「とぶ」です。"
+    },
+    {
+      "id": "g7-bushu-0198",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "飯",
+      "prompt": "漢字「飯」の部首と部首名を選びなさい。",
+      "choices": [
+        "音（おと）",
+        "頁（おおがい）",
+        "食（しょく）",
+        "首（くび）",
+        "風（かぜ）"
+      ],
+      "answer": "食（しょく）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「飯」の部首は「食」、部首名は「しょく」です。"
+    },
+    {
+      "id": "g7-bushu-0199",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "養",
+      "prompt": "漢字「養」の部首と部首名を選びなさい。",
+      "choices": [
+        "音（おと）",
+        "頁（おおがい）",
+        "首（くび）",
+        "食（しょく）",
+        "風（かぜ）"
+      ],
+      "answer": "食（しょく）",
+      "bushuConfidence": "check",
+      "needsReview": true,
+      "explanation": "「養」の部首は「食」、部首名は「しょく」です。"
+    },
+    {
+      "id": "g7-bushu-0200",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "香",
+      "prompt": "漢字「香」の部首と部首名を選びなさい。",
+      "choices": [
+        "音（おと）",
+        "頁（おおがい）",
+        "首（くび）",
+        "食（しょく）",
+        "香（か）"
+      ],
+      "answer": "香（か）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「香」の部首は「香」、部首名は「か」です。"
+    },
+    {
+      "id": "g7-bushu-0201",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "験",
+      "prompt": "漢字「験」の部首と部首名を選びなさい。",
+      "choices": [
+        "馬（うま）",
+        "高（たかい）",
+        "音（おと）",
+        "頁（おおがい）",
+        "首（くび）"
+      ],
+      "answer": "馬（うま）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「験」の部首は「馬」、部首名は「うま」です。"
+    },
+    {
+      "id": "g7-bushu-0202",
+      "field": "bushu",
+      "mode": "choice",
+      "targetChar": "鹿",
+      "prompt": "漢字「鹿」の部首と部首名を選びなさい。",
+      "choices": [
+        "魚（うお）",
+        "鹿（しか）",
+        "鳥（とり）",
+        "麥（むぎ）",
+        "高（たかい）"
+      ],
+      "answer": "鹿（しか）",
+      "bushuConfidence": "high",
+      "needsReview": false,
+      "explanation": "「鹿」の部首は「鹿」、部首名は「しか」です。"
+    }
+  ]
+}
