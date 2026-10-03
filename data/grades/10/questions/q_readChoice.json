@@ -1,0 +1,2596 @@
+{
+  "metadata": {
+    "grade": 10,
+    "field": "readChoice",
+    "count": 152,
+    "generatedFromPrimaryData": true,
+    "gradeReadingScopeVerified": false,
+    "note": "JMdictで一意の語読みだけを正解に使います。"
+  },
+  "questions": [
+    {
+      "id": "g10-read-choice-0001",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "一",
+      "word": "一つ",
+      "prompt": "「一つ」の読みを選びなさい。",
+      "choices": [
+        "ひとつ",
+        "ひとで",
+        "ひばな",
+        "げしゃ",
+        "したみ"
+      ],
+      "answer": "ひとつ",
+      "explanation": "「一つ」は「ひとつ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0002",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "下",
+      "word": "下車",
+      "prompt": "「下車」の読みを選びなさい。",
+      "choices": [
+        "ひとつ",
+        "げしゃ",
+        "したみ",
+        "さげる",
+        "さがる"
+      ],
+      "answer": "げしゃ",
+      "explanation": "「下車」は「げしゃ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0003",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "下",
+      "word": "下見",
+      "prompt": "「下見」の読みを選びなさい。",
+      "choices": [
+        "しろい",
+        "ひとつ",
+        "したみ",
+        "げしゃ",
+        "さげる"
+      ],
+      "answer": "したみ",
+      "explanation": "「下見」は「したみ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0004",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "下",
+      "word": "川下",
+      "prompt": "「川下」の読みを選びなさい。",
+      "choices": [
+        "かわかみ",
+        "くださる",
+        "のぼせる",
+        "かわしも",
+        "ここのつ"
+      ],
+      "answer": "かわしも",
+      "explanation": "「川下」は「かわしも」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0005",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "下",
+      "word": "下げる",
+      "prompt": "「下げる」の読みを選びなさい。",
+      "choices": [
+        "さがる",
+        "ひとつ",
+        "げしゃ",
+        "したみ",
+        "さげる"
+      ],
+      "answer": "さげる",
+      "explanation": "「下げる」は「さげる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0006",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "下",
+      "word": "下がる",
+      "prompt": "「下がる」の読みを選びなさい。",
+      "choices": [
+        "さがる",
+        "さげる",
+        "ひとつ",
+        "げしゃ",
+        "したみ"
+      ],
+      "answer": "さがる",
+      "explanation": "「下がる」は「さがる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0007",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "下",
+      "word": "下さる",
+      "prompt": "「下さる」の読みを選びなさい。",
+      "choices": [
+        "かわしも",
+        "くださる",
+        "かわかみ",
+        "のぼせる",
+        "ここのつ"
+      ],
+      "answer": "くださる",
+      "explanation": "「下さる」は「くださる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0008",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "下",
+      "word": "下ろす",
+      "prompt": "「下ろす」の読みを選びなさい。",
+      "choices": [
+        "おりる",
+        "おがわ",
+        "おろす",
+        "おうじ",
+        "ひとつ"
+      ],
+      "answer": "おろす",
+      "explanation": "「下ろす」は「おろす」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0009",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "下",
+      "word": "下りる",
+      "prompt": "「下りる」の読みを選びなさい。",
+      "choices": [
+        "おろす",
+        "おがわ",
+        "おうじ",
+        "おりる",
+        "ひとつ"
+      ],
+      "answer": "おりる",
+      "explanation": "「下りる」は「おりる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0010",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "七",
+      "word": "七つ",
+      "prompt": "「七つ」の読みを選びなさい。",
+      "choices": [
+        "ひとつ",
+        "げしゃ",
+        "したみ",
+        "さげる",
+        "ななつ"
+      ],
+      "answer": "ななつ",
+      "explanation": "「七つ」は「ななつ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0011",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "上",
+      "word": "上人",
+      "prompt": "「上人」の読みを選びなさい。",
+      "choices": [
+        "しょうにん",
+        "しょうがつ",
+        "にゅうがく",
+        "だいみょう",
+        "だいしょう"
+      ],
+      "answer": "しょうにん",
+      "explanation": "「上人」は「しょうにん」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0012",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "上",
+      "word": "川上",
+      "prompt": "「川上」の読みを選びなさい。",
+      "choices": [
+        "かわしも",
+        "かわかみ",
+        "くださる",
+        "のぼせる",
+        "ここのつ"
+      ],
+      "answer": "かわかみ",
+      "explanation": "「川上」は「かわかみ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0013",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "上",
+      "word": "上がり",
+      "prompt": "「上がり」の読みを選びなさい。",
+      "choices": [
+        "あかじ",
+        "あかい",
+        "あがり",
+        "あおい",
+        "ひとつ"
+      ],
+      "answer": "あがり",
+      "explanation": "「上がり」は「あがり」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0014",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "上",
+      "word": "上り",
+      "prompt": "「上り」の読みを選びなさい。",
+      "choices": [
+        "のぼす",
+        "ひとつ",
+        "げしゃ",
+        "のぼり",
+        "したみ"
+      ],
+      "answer": "のぼり",
+      "explanation": "「上り」は「のぼり」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0015",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "上",
+      "word": "上せる",
+      "prompt": "「上せる」の読みを選びなさい。",
+      "choices": [
+        "かわしも",
+        "くださる",
+        "かわかみ",
+        "ここのつ",
+        "のぼせる"
+      ],
+      "answer": "のぼせる",
+      "explanation": "「上せる」は「のぼせる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0016",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "上",
+      "word": "上す",
+      "prompt": "「上す」の読みを選びなさい。",
+      "choices": [
+        "のぼす",
+        "のぼり",
+        "ひとつ",
+        "げしゃ",
+        "したみ"
+      ],
+      "answer": "のぼす",
+      "explanation": "「上す」は「のぼす」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0017",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "九",
+      "word": "九月",
+      "prompt": "「九月」の読みを選びなさい。",
+      "choices": [
+        "ひとつ",
+        "くがつ",
+        "げしゃ",
+        "したみ",
+        "さげる"
+      ],
+      "answer": "くがつ",
+      "explanation": "「九月」は「くがつ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0018",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "九",
+      "word": "九つ",
+      "prompt": "「九つ」の読みを選びなさい。",
+      "choices": [
+        "かわしも",
+        "くださる",
+        "ここのつ",
+        "かわかみ",
+        "のぼせる"
+      ],
+      "answer": "ここのつ",
+      "explanation": "「九つ」は「ここのつ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0019",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "五",
+      "word": "五つ",
+      "prompt": "「五つ」の読みを選びなさい。",
+      "choices": [
+        "いれる",
+        "いきる",
+        "いかす",
+        "いつつ",
+        "いける"
+      ],
+      "answer": "いつつ",
+      "explanation": "「五つ」は「いつつ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0020",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "二",
+      "word": "十二月",
+      "prompt": "「十二月」の読みを選びなさい。",
+      "choices": [
+        "じゅうもんじ",
+        "しゅつにゅう",
+        "せんにんりき",
+        "おんならしい",
+        "じゅうにがつ"
+      ],
+      "answer": "じゅうにがつ",
+      "explanation": "「十二月」は「じゅうにがつ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0021",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "二",
+      "word": "二つ",
+      "prompt": "「二つ」の読みを選びなさい。",
+      "choices": [
+        "ふたつ",
+        "ひとつ",
+        "げしゃ",
+        "したみ",
+        "さげる"
+      ],
+      "answer": "ふたつ",
+      "explanation": "「二つ」は「ふたつ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0022",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "休",
+      "word": "休む",
+      "prompt": "「休む」の読みを選びなさい。",
+      "choices": [
+        "やすみ",
+        "やすむ",
+        "ひとつ",
+        "げしゃ",
+        "したみ"
+      ],
+      "answer": "やすむ",
+      "explanation": "「休む」は「やすむ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0023",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "休",
+      "word": "休み",
+      "prompt": "「休み」の読みを選びなさい。",
+      "choices": [
+        "やすむ",
+        "ひとつ",
+        "やすみ",
+        "げしゃ",
+        "したみ"
+      ],
+      "answer": "やすみ",
+      "explanation": "「休み」は「やすみ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0024",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "休",
+      "word": "休まる",
+      "prompt": "「休まる」の読みを選びなさい。",
+      "choices": [
+        "やすめる",
+        "かわしも",
+        "くださる",
+        "やすまる",
+        "かわかみ"
+      ],
+      "answer": "やすまる",
+      "explanation": "「休まる」は「やすまる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0025",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "休",
+      "word": "休める",
+      "prompt": "「休める」の読みを選びなさい。",
+      "choices": [
+        "やすまる",
+        "かわしも",
+        "くださる",
+        "かわかみ",
+        "やすめる"
+      ],
+      "answer": "やすめる",
+      "explanation": "「休める」は「やすめる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0026",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "休",
+      "word": "気休め",
+      "prompt": "「気休め」の読みを選びなさい。",
+      "choices": [
+        "きやすめ",
+        "きにいる",
+        "かわしも",
+        "くださる",
+        "かわかみ"
+      ],
+      "answer": "きやすめ",
+      "explanation": "「気休め」は「きやすめ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0027",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "人",
+      "word": "人手",
+      "prompt": "「人手」の読みを選びなさい。",
+      "choices": [
+        "ひとつ",
+        "ひとで",
+        "ひばな",
+        "げしゃ",
+        "したみ"
+      ],
+      "answer": "ひとで",
+      "explanation": "「人手」は「ひとで」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0028",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "先",
+      "word": "先立つ",
+      "prompt": "「先立つ」の読みを選びなさい。",
+      "choices": [
+        "さんりん",
+        "さおだけ",
+        "さきだつ",
+        "かわしも",
+        "くださる"
+      ],
+      "answer": "さきだつ",
+      "explanation": "「先立つ」は「さきだつ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0029",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "入",
+      "word": "入学",
+      "prompt": "「入学」の読みを選びなさい。",
+      "choices": [
+        "しょうにん",
+        "だいみょう",
+        "だいしょう",
+        "にゅうがく",
+        "あまくだり"
+      ],
+      "answer": "にゅうがく",
+      "explanation": "「入学」は「にゅうがく」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0030",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "入",
+      "word": "大入り",
+      "prompt": "「大入り」の読みを選びなさい。",
+      "choices": [
+        "おおいに",
+        "おおみず",
+        "おおきい",
+        "おおきさ",
+        "おおいり"
+      ],
+      "answer": "おおいり",
+      "explanation": "「大入り」は「おおいり」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0031",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "入",
+      "word": "気に入る",
+      "prompt": "「気に入る」の読みを選びなさい。",
+      "choices": [
+        "きにいる",
+        "きやすめ",
+        "かわしも",
+        "くださる",
+        "かわかみ"
+      ],
+      "answer": "きにいる",
+      "explanation": "「気に入る」は「きにいる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0032",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "入",
+      "word": "入れる",
+      "prompt": "「入れる」の読みを選びなさい。",
+      "choices": [
+        "いつつ",
+        "いれる",
+        "いきる",
+        "いかす",
+        "いける"
+      ],
+      "answer": "いれる",
+      "explanation": "「入れる」は「いれる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0033",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "八",
+      "word": "八月",
+      "prompt": "「八月」の読みを選びなさい。",
+      "choices": [
+        "はやまる",
+        "はやめる",
+        "はちがつ",
+        "はやみみ",
+        "かわしも"
+      ],
+      "answer": "はちがつ",
+      "explanation": "「八月」は「はちがつ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0034",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "八",
+      "word": "八日",
+      "prompt": "「八日」の読みを選びなさい。",
+      "choices": [
+        "ひとつ",
+        "げしゃ",
+        "したみ",
+        "ようか",
+        "さげる"
+      ],
+      "answer": "ようか",
+      "explanation": "「八日」は「ようか」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0035",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "六",
+      "word": "六月",
+      "prompt": "「六月」の読みを選びなさい。",
+      "choices": [
+        "かわしも",
+        "くださる",
+        "かわかみ",
+        "のぼせる",
+        "ろくがつ"
+      ],
+      "answer": "ろくがつ",
+      "explanation": "「六月」は「ろくがつ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0036",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "円",
+      "word": "一円",
+      "prompt": "「一円」の読みを選びなさい。",
+      "choices": [
+        "いちえん",
+        "かわしも",
+        "くださる",
+        "かわかみ",
+        "のぼせる"
+      ],
+      "answer": "いちえん",
+      "explanation": "「一円」は「いちえん」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0037",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "円",
+      "word": "円み",
+      "prompt": "「円み」の読みを選びなさい。",
+      "choices": [
+        "まなぶ",
+        "まるみ",
+        "まさに",
+        "ひとつ",
+        "げしゃ"
+      ],
+      "answer": "まるみ",
+      "explanation": "「円み」は「まるみ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0038",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "出",
+      "word": "出入",
+      "prompt": "「出入」の読みを選びなさい。",
+      "choices": [
+        "じゅうにがつ",
+        "じゅうもんじ",
+        "しゅつにゅう",
+        "せんにんりき",
+        "おんならしい"
+      ],
+      "answer": "しゅつにゅう",
+      "explanation": "「出入」は「しゅつにゅう」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0039",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "出",
+      "word": "出る",
+      "prompt": "「出る」の読みを選びなさい。",
+      "choices": [
+        "だす",
+        "みぎ",
+        "もり",
+        "でる",
+        "いぬ"
+      ],
+      "answer": "でる",
+      "explanation": "「出る」は「でる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0040",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "出",
+      "word": "出す",
+      "prompt": "「出す」の読みを選びなさい。",
+      "choices": [
+        "でる",
+        "みぎ",
+        "もり",
+        "いぬ",
+        "だす"
+      ],
+      "answer": "だす",
+      "explanation": "「出す」は「だす」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0041",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "十",
+      "word": "十文字",
+      "prompt": "「十文字」の読みを選びなさい。",
+      "choices": [
+        "じゅうもんじ",
+        "じゅうにがつ",
+        "しゅつにゅう",
+        "せんにんりき",
+        "おんならしい"
+      ],
+      "answer": "じゅうもんじ",
+      "explanation": "「十文字」は「じゅうもんじ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0042",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "十",
+      "word": "十日",
+      "prompt": "「十日」の読みを選びなさい。",
+      "choices": [
+        "としご",
+        "とおか",
+        "ひとつ",
+        "げしゃ",
+        "したみ"
+      ],
+      "answer": "とおか",
+      "explanation": "「十日」は「とおか」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0043",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "千",
+      "word": "千円",
+      "prompt": "「千円」の読みを選びなさい。",
+      "choices": [
+        "せいてん",
+        "せいねん",
+        "せんえん",
+        "かわしも",
+        "くださる"
+      ],
+      "answer": "せんえん",
+      "explanation": "「千円」は「せんえん」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0044",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "千",
+      "word": "千人力",
+      "prompt": "「千人力」の読みを選びなさい。",
+      "choices": [
+        "じゅうにがつ",
+        "しゅつにゅう",
+        "じゅうもんじ",
+        "せんにんりき",
+        "おんならしい"
+      ],
+      "answer": "せんにんりき",
+      "explanation": "「千人力」は「せんにんりき」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0045",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "千",
+      "word": "千々に",
+      "prompt": "「千々に」の読みを選びなさい。",
+      "choices": [
+        "ひとつ",
+        "げしゃ",
+        "したみ",
+        "さげる",
+        "ちぢに"
+      ],
+      "answer": "ちぢに",
+      "explanation": "「千々に」は「ちぢに」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0046",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "右",
+      "word": "右",
+      "prompt": "「右」の読みを選びなさい。",
+      "choices": [
+        "みぎ",
+        "みみ",
+        "みる",
+        "でる",
+        "だす"
+      ],
+      "answer": "みぎ",
+      "explanation": "「右」は「みぎ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0047",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "口",
+      "word": "人口",
+      "prompt": "「人口」の読みを選びなさい。",
+      "choices": [
+        "かわしも",
+        "じんこう",
+        "くださる",
+        "かわかみ",
+        "のぼせる"
+      ],
+      "answer": "じんこう",
+      "explanation": "「人口」は「じんこう」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0048",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "口",
+      "word": "出口",
+      "prompt": "「出口」の読みを選びなさい。",
+      "choices": [
+        "ひとつ",
+        "げしゃ",
+        "でぐち",
+        "したみ",
+        "さげる"
+      ],
+      "answer": "でぐち",
+      "explanation": "「出口」は「でぐち」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0049",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "名",
+      "word": "名字",
+      "prompt": "「名字」の読みを選びなさい。",
+      "choices": [
+        "かわしも",
+        "くださる",
+        "かわかみ",
+        "みょうじ",
+        "のぼせる"
+      ],
+      "answer": "みょうじ",
+      "explanation": "「名字」は「みょうじ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0050",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "名",
+      "word": "大名",
+      "prompt": "「大名」の読みを選びなさい。",
+      "choices": [
+        "だいしょう",
+        "しょうにん",
+        "にゅうがく",
+        "あまくだり",
+        "だいみょう"
+      ],
+      "answer": "だいみょう",
+      "explanation": "「大名」は「だいみょう」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0051",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "土",
+      "word": "土木",
+      "prompt": "「土木」の読みを選びなさい。",
+      "choices": [
+        "どぼく",
+        "ひとつ",
+        "げしゃ",
+        "したみ",
+        "さげる"
+      ],
+      "answer": "どぼく",
+      "explanation": "「土木」は「どぼく」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0052",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "土",
+      "word": "赤土",
+      "prompt": "「赤土」の読みを選びなさい。",
+      "choices": [
+        "あからむ",
+        "あかつち",
+        "あおぞら",
+        "あしおと",
+        "かわしも"
+      ],
+      "answer": "あかつち",
+      "explanation": "「赤土」は「あかつち」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0053",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "夕",
+      "word": "夕べ",
+      "prompt": "「夕べ」の読みを選びなさい。",
+      "choices": [
+        "ひとつ",
+        "げしゃ",
+        "ゆうべ",
+        "したみ",
+        "さげる"
+      ],
+      "answer": "ゆうべ",
+      "explanation": "「夕べ」は「ゆうべ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0054",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "大",
+      "word": "大小",
+      "prompt": "「大小」の読みを選びなさい。",
+      "choices": [
+        "だいみょう",
+        "しょうにん",
+        "にゅうがく",
+        "だいしょう",
+        "あまくだり"
+      ],
+      "answer": "だいしょう",
+      "explanation": "「大小」は「だいしょう」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0055",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "大",
+      "word": "大した",
+      "prompt": "「大した」の読みを選びなさい。",
+      "choices": [
+        "たいして",
+        "たいぼく",
+        "ただしい",
+        "たけやぶ",
+        "たいした"
+      ],
+      "answer": "たいした",
+      "explanation": "「大した」は「たいした」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0056",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "大",
+      "word": "大して",
+      "prompt": "「大して」の読みを選びなさい。",
+      "choices": [
+        "たいして",
+        "たいした",
+        "たいぼく",
+        "ただしい",
+        "たけやぶ"
+      ],
+      "answer": "たいして",
+      "explanation": "「大して」は「たいして」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0057",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "大",
+      "word": "大水",
+      "prompt": "「大水」の読みを選びなさい。",
+      "choices": [
+        "おおいり",
+        "おおみず",
+        "おおきい",
+        "おおきさ",
+        "おおきな"
+      ],
+      "answer": "おおみず",
+      "explanation": "「大水」は「おおみず」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0058",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "大",
+      "word": "大きい",
+      "prompt": "「大きい」の読みを選びなさい。",
+      "choices": [
+        "おおきさ",
+        "おおきな",
+        "おおきい",
+        "おおいり",
+        "おおみず"
+      ],
+      "answer": "おおきい",
+      "explanation": "「大きい」は「おおきい」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0059",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "大",
+      "word": "大きさ",
+      "prompt": "「大きさ」の読みを選びなさい。",
+      "choices": [
+        "おおきい",
+        "おおきな",
+        "おおいり",
+        "おおきさ",
+        "おおみず"
+      ],
+      "answer": "おおきさ",
+      "explanation": "「大きさ」は「おおきさ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0060",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "大",
+      "word": "大きな",
+      "prompt": "「大きな」の読みを選びなさい。",
+      "choices": [
+        "おおきい",
+        "おおきさ",
+        "おおいり",
+        "おおみず",
+        "おおきな"
+      ],
+      "answer": "おおきな",
+      "explanation": "「大きな」は「おおきな」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0061",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "大",
+      "word": "大いに",
+      "prompt": "「大いに」の読みを選びなさい。",
+      "choices": [
+        "おおいに",
+        "おおいり",
+        "おおみず",
+        "おおきい",
+        "おおきさ"
+      ],
+      "answer": "おおいに",
+      "explanation": "「大いに」は「おおいに」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0062",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "天",
+      "word": "雨天",
+      "prompt": "「雨天」の読みを選びなさい。",
+      "choices": [
+        "うまれ",
+        "うてん",
+        "ひとつ",
+        "げしゃ",
+        "したみ"
+      ],
+      "answer": "うてん",
+      "explanation": "「雨天」は「うてん」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0063",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "天",
+      "word": "天下り",
+      "prompt": "「天下り」の読みを選びなさい。",
+      "choices": [
+        "あからめる",
+        "あおざめる",
+        "あまくだり",
+        "しょうにん",
+        "にゅうがく"
+      ],
+      "answer": "あまくだり",
+      "explanation": "「天下り」は「あまくだり」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0064",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "女",
+      "word": "天女",
+      "prompt": "「天女」の読みを選びなさい。",
+      "choices": [
+        "かわしも",
+        "くださる",
+        "かわかみ",
+        "てんにょ",
+        "のぼせる"
+      ],
+      "answer": "てんにょ",
+      "explanation": "「天女」は「てんにょ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0065",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "女",
+      "word": "女らしい",
+      "prompt": "「女らしい」の読みを選びなさい。",
+      "choices": [
+        "おとこらしい",
+        "じゅうにがつ",
+        "しゅつにゅう",
+        "じゅうもんじ",
+        "おんならしい"
+      ],
+      "answer": "おんならしい",
+      "explanation": "「女らしい」は「おんならしい」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0066",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "女",
+      "word": "女々しい",
+      "prompt": "「女々しい」の読みを選びなさい。",
+      "choices": [
+        "めめしい",
+        "かわしも",
+        "くださる",
+        "かわかみ",
+        "のぼせる"
+      ],
+      "answer": "めめしい",
+      "explanation": "「女々しい」は「めめしい」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0067",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "学",
+      "word": "大学",
+      "prompt": "「大学」の読みを選びなさい。",
+      "choices": [
+        "かわしも",
+        "だいがく",
+        "くださる",
+        "かわかみ",
+        "のぼせる"
+      ],
+      "answer": "だいがく",
+      "explanation": "「大学」は「だいがく」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0068",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "学",
+      "word": "学ぶ",
+      "prompt": "「学ぶ」の読みを選びなさい。",
+      "choices": [
+        "まるみ",
+        "まさに",
+        "まなぶ",
+        "ひとつ",
+        "げしゃ"
+      ],
+      "answer": "まなぶ",
+      "explanation": "「学ぶ」は「まなぶ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0069",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "子",
+      "word": "金子",
+      "prompt": "「金子」の読みを選びなさい。",
+      "choices": [
+        "きいと",
+        "ひとつ",
+        "げしゃ",
+        "きんす",
+        "したみ"
+      ],
+      "answer": "きんす",
+      "explanation": "「金子」は「きんす」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0070",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "子",
+      "word": "年子",
+      "prompt": "「年子」の読みを選びなさい。",
+      "choices": [
+        "とおか",
+        "ひとつ",
+        "げしゃ",
+        "したみ",
+        "としご"
+      ],
+      "answer": "としご",
+      "explanation": "「年子」は「としご」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0071",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "小",
+      "word": "小さい",
+      "prompt": "「小さい」の読みを選びなさい。",
+      "choices": [
+        "ちいさい",
+        "ちいさな",
+        "かわしも",
+        "くださる",
+        "かわかみ"
+      ],
+      "answer": "ちいさい",
+      "explanation": "「小さい」は「ちいさい」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0072",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "小",
+      "word": "小さな",
+      "prompt": "「小さな」の読みを選びなさい。",
+      "choices": [
+        "ちいさい",
+        "ちいさな",
+        "かわしも",
+        "くださる",
+        "かわかみ"
+      ],
+      "answer": "ちいさな",
+      "explanation": "「小さな」は「ちいさな」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0073",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "小",
+      "word": "小川",
+      "prompt": "「小川」の読みを選びなさい。",
+      "choices": [
+        "おろす",
+        "おりる",
+        "おがわ",
+        "おうじ",
+        "ひとつ"
+      ],
+      "answer": "おがわ",
+      "explanation": "「小川」は「おがわ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0074",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "手",
+      "word": "手",
+      "prompt": "「手」の読みを選びなさい。",
+      "choices": [
+        "た",
+        "でる",
+        "だす",
+        "て",
+        "みぎ"
+      ],
+      "answer": "て",
+      "explanation": "「手」は「て」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0075",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "文",
+      "word": "文学",
+      "prompt": "「文学」の読みを選びなさい。",
+      "choices": [
+        "かわしも",
+        "くださる",
+        "かわかみ",
+        "のぼせる",
+        "ぶんがく"
+      ],
+      "answer": "ぶんがく",
+      "explanation": "「文学」は「ぶんがく」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0076",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "文",
+      "word": "天文学",
+      "prompt": "「天文学」の読みを選びなさい。",
+      "choices": [
+        "てんもんがく",
+        "じゅうにがつ",
+        "しゅつにゅう",
+        "じゅうもんじ",
+        "せんにんりき"
+      ],
+      "answer": "てんもんがく",
+      "explanation": "「天文学」は「てんもんがく」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0077",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "早",
+      "word": "早まる",
+      "prompt": "「早まる」の読みを選びなさい。",
+      "choices": [
+        "はやめる",
+        "はやまる",
+        "はやみみ",
+        "はちがつ",
+        "かわしも"
+      ],
+      "answer": "はやまる",
+      "explanation": "「早まる」は「はやまる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0078",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "早",
+      "word": "早める",
+      "prompt": "「早める」の読みを選びなさい。",
+      "choices": [
+        "はやまる",
+        "はやみみ",
+        "はやめる",
+        "はちがつ",
+        "かわしも"
+      ],
+      "answer": "はやめる",
+      "explanation": "「早める」は「はやめる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0079",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "日",
+      "word": "休日",
+      "prompt": "「休日」の読みを選びなさい。",
+      "choices": [
+        "きいっぽん",
+        "しょうにん",
+        "にゅうがく",
+        "きゅうじつ",
+        "だいみょう"
+      ],
+      "answer": "きゅうじつ",
+      "explanation": "「休日」は「きゅうじつ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0080",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "日",
+      "word": "三日",
+      "prompt": "「三日」の読みを選びなさい。",
+      "choices": [
+        "みせる",
+        "ひとつ",
+        "げしゃ",
+        "したみ",
+        "みっか"
+      ],
+      "answer": "みっか",
+      "explanation": "「三日」は「みっか」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0081",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "月",
+      "word": "正月",
+      "prompt": "「正月」の読みを選びなさい。",
+      "choices": [
+        "しょうがつ",
+        "しょうにん",
+        "にゅうがく",
+        "だいみょう",
+        "だいしょう"
+      ],
+      "answer": "しょうがつ",
+      "explanation": "「正月」は「しょうがつ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0082",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "月",
+      "word": "月見",
+      "prompt": "「月見」の読みを選びなさい。",
+      "choices": [
+        "ひとつ",
+        "つきみ",
+        "げしゃ",
+        "したみ",
+        "さげる"
+      ],
+      "answer": "つきみ",
+      "explanation": "「月見」は「つきみ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0083",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "校",
+      "word": "学校",
+      "prompt": "「学校」の読みを選びなさい。",
+      "choices": [
+        "かわしも",
+        "くださる",
+        "がっこう",
+        "かわかみ",
+        "のぼせる"
+      ],
+      "answer": "がっこう",
+      "explanation": "「学校」は「がっこう」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0084",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "森",
+      "word": "森林",
+      "prompt": "「森林」の読みを選びなさい。",
+      "choices": [
+        "しらける",
+        "かわしも",
+        "くださる",
+        "しんりん",
+        "かわかみ"
+      ],
+      "answer": "しんりん",
+      "explanation": "「森林」は「しんりん」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0085",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "森",
+      "word": "森",
+      "prompt": "「森」の読みを選びなさい。",
+      "choices": [
+        "でる",
+        "だす",
+        "みぎ",
+        "いぬ",
+        "もり"
+      ],
+      "answer": "もり",
+      "explanation": "「森」は「もり」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0086",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "木",
+      "word": "木石",
+      "prompt": "「木石」の読みを選びなさい。",
+      "choices": [
+        "ぼくせき",
+        "かわしも",
+        "くださる",
+        "かわかみ",
+        "のぼせる"
+      ],
+      "answer": "ぼくせき",
+      "explanation": "「木石」は「ぼくせき」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0087",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "木",
+      "word": "大木",
+      "prompt": "「大木」の読みを選びなさい。",
+      "choices": [
+        "たいした",
+        "たいぼく",
+        "たいして",
+        "ただしい",
+        "たけやぶ"
+      ],
+      "answer": "たいぼく",
+      "explanation": "「大木」は「たいぼく」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0088",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "木",
+      "word": "木立",
+      "prompt": "「木立」の読みを選びなさい。",
+      "choices": [
+        "こいし",
+        "ひとつ",
+        "こだち",
+        "げしゃ",
+        "したみ"
+      ],
+      "answer": "こだち",
+      "explanation": "「木立」は「こだち」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0089",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "林",
+      "word": "林立",
+      "prompt": "「林立」の読みを選びなさい。",
+      "choices": [
+        "かわしも",
+        "くださる",
+        "かわかみ",
+        "りんりつ",
+        "のぼせる"
+      ],
+      "answer": "りんりつ",
+      "explanation": "「林立」は「りんりつ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0090",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "林",
+      "word": "山林",
+      "prompt": "「山林」の読みを選びなさい。",
+      "choices": [
+        "さきだつ",
+        "さおだけ",
+        "かわしも",
+        "くださる",
+        "さんりん"
+      ],
+      "answer": "さんりん",
+      "explanation": "「山林」は「さんりん」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0091",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "林",
+      "word": "林",
+      "prompt": "「林」の読みを選びなさい。",
+      "choices": [
+        "はやし",
+        "はやす",
+        "はえる",
+        "はなび",
+        "ひとつ"
+      ],
+      "answer": "はやし",
+      "explanation": "「林」は「はやし」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0092",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "正",
+      "word": "正しい",
+      "prompt": "「正しい」の読みを選びなさい。",
+      "choices": [
+        "たいした",
+        "ただしい",
+        "たいして",
+        "たいぼく",
+        "たけやぶ"
+      ],
+      "answer": "ただしい",
+      "explanation": "「正しい」は「ただしい」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0093",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "正",
+      "word": "正す",
+      "prompt": "「正す」の読みを選びなさい。",
+      "choices": [
+        "たてる",
+        "たりる",
+        "ただす",
+        "ひとつ",
+        "げしゃ"
+      ],
+      "answer": "ただす",
+      "explanation": "「正す」は「ただす」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0094",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "正",
+      "word": "正に",
+      "prompt": "「正に」の読みを選びなさい。",
+      "choices": [
+        "まるみ",
+        "まなぶ",
+        "ひとつ",
+        "まさに",
+        "げしゃ"
+      ],
+      "answer": "まさに",
+      "explanation": "「正に」は「まさに」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0095",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "火",
+      "word": "火花",
+      "prompt": "「火花」の読みを選びなさい。",
+      "choices": [
+        "ひとつ",
+        "ひとで",
+        "げしゃ",
+        "したみ",
+        "ひばな"
+      ],
+      "answer": "ひばな",
+      "explanation": "「火花」は「ひばな」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0096",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "犬",
+      "word": "犬",
+      "prompt": "「犬」の読みを選びなさい。",
+      "choices": [
+        "いぬ",
+        "でる",
+        "だす",
+        "みぎ",
+        "もり"
+      ],
+      "answer": "いぬ",
+      "explanation": "「犬」は「いぬ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0097",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "王",
+      "word": "王子",
+      "prompt": "「王子」の読みを選びなさい。",
+      "choices": [
+        "おろす",
+        "おうじ",
+        "おりる",
+        "おがわ",
+        "ひとつ"
+      ],
+      "answer": "おうじ",
+      "explanation": "「王子」は「おうじ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0098",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "玉",
+      "word": "目玉",
+      "prompt": "「目玉」の読みを選びなさい。",
+      "choices": [
+        "めだつ",
+        "ひとつ",
+        "めだま",
+        "げしゃ",
+        "したみ"
+      ],
+      "answer": "めだま",
+      "explanation": "「目玉」は「めだま」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0099",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "生",
+      "word": "一生",
+      "prompt": "「一生」の読みを選びなさい。",
+      "choices": [
+        "しょうにん",
+        "にゅうがく",
+        "だいみょう",
+        "いっしょう",
+        "だいしょう"
+      ],
+      "answer": "いっしょう",
+      "explanation": "「一生」は「いっしょう」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0100",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "生",
+      "word": "生きる",
+      "prompt": "「生きる」の読みを選びなさい。",
+      "choices": [
+        "いつつ",
+        "いれる",
+        "いかす",
+        "いける",
+        "いきる"
+      ],
+      "answer": "いきる",
+      "explanation": "「生きる」は「いきる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0101",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "生",
+      "word": "生かす",
+      "prompt": "「生かす」の読みを選びなさい。",
+      "choices": [
+        "いかす",
+        "いつつ",
+        "いれる",
+        "いきる",
+        "いける"
+      ],
+      "answer": "いかす",
+      "explanation": "「生かす」は「いかす」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0102",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "生",
+      "word": "生ける",
+      "prompt": "「生ける」の読みを選びなさい。",
+      "choices": [
+        "いつつ",
+        "いける",
+        "いれる",
+        "いきる",
+        "いかす"
+      ],
+      "answer": "いける",
+      "explanation": "「生ける」は「いける」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0103",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "生",
+      "word": "生まれる",
+      "prompt": "「生まれる」の読みを選びなさい。",
+      "choices": [
+        "かわしも",
+        "くださる",
+        "うまれる",
+        "かわかみ",
+        "のぼせる"
+      ],
+      "answer": "うまれる",
+      "explanation": "「生まれる」は「うまれる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0104",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "生",
+      "word": "生まれ",
+      "prompt": "「生まれ」の読みを選びなさい。",
+      "choices": [
+        "うてん",
+        "ひとつ",
+        "げしゃ",
+        "うまれ",
+        "したみ"
+      ],
+      "answer": "うまれ",
+      "explanation": "「生まれ」は「うまれ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0105",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "生",
+      "word": "生む",
+      "prompt": "「生む」の読みを選びなさい。",
+      "choices": [
+        "でる",
+        "だす",
+        "みぎ",
+        "もり",
+        "うむ"
+      ],
+      "answer": "うむ",
+      "explanation": "「生む」は「うむ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0106",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "生",
+      "word": "生い立ち",
+      "prompt": "「生い立ち」の読みを選びなさい。",
+      "choices": [
+        "おいたち",
+        "おおいり",
+        "おおみず",
+        "おおきい",
+        "おおきさ"
+      ],
+      "answer": "おいたち",
+      "explanation": "「生い立ち」は「おいたち」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0107",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "生",
+      "word": "生える",
+      "prompt": "「生える」の読みを選びなさい。",
+      "choices": [
+        "はやし",
+        "はえる",
+        "はやす",
+        "はなび",
+        "ひとつ"
+      ],
+      "answer": "はえる",
+      "explanation": "「生える」は「はえる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0108",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "生",
+      "word": "生やす",
+      "prompt": "「生やす」の読みを選びなさい。",
+      "choices": [
+        "はやし",
+        "はえる",
+        "はやす",
+        "はなび",
+        "ひとつ"
+      ],
+      "answer": "はやす",
+      "explanation": "「生やす」は「はやす」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0109",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "生",
+      "word": "生糸",
+      "prompt": "「生糸」の読みを選びなさい。",
+      "choices": [
+        "きんす",
+        "ひとつ",
+        "げしゃ",
+        "きいと",
+        "したみ"
+      ],
+      "answer": "きいと",
+      "explanation": "「生糸」は「きいと」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0110",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "生",
+      "word": "生一本",
+      "prompt": "「生一本」の読みを選びなさい。",
+      "choices": [
+        "きゅうじつ",
+        "しょうにん",
+        "にゅうがく",
+        "だいみょう",
+        "きいっぽん"
+      ],
+      "answer": "きいっぽん",
+      "explanation": "「生一本」は「きいっぽん」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0111",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "生",
+      "word": "生水",
+      "prompt": "「生水」の読みを選びなさい。",
+      "choices": [
+        "なまみず",
+        "かわしも",
+        "くださる",
+        "かわかみ",
+        "のぼせる"
+      ],
+      "answer": "なまみず",
+      "explanation": "「生水」は「なまみず」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0112",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "生",
+      "word": "生々しい",
+      "prompt": "「生々しい」の読みを選びなさい。",
+      "choices": [
+        "じゅうにがつ",
+        "なまなましい",
+        "しゅつにゅう",
+        "じゅうもんじ",
+        "せんにんりき"
+      ],
+      "answer": "なまなましい",
+      "explanation": "「生々しい」は「なまなましい」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0113",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "男",
+      "word": "男子",
+      "prompt": "「男子」の読みを選びなさい。",
+      "choices": [
+        "ひとつ",
+        "げしゃ",
+        "だんし",
+        "したみ",
+        "さげる"
+      ],
+      "answer": "だんし",
+      "explanation": "「男子」は「だんし」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0114",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "男",
+      "word": "男らしい",
+      "prompt": "「男らしい」の読みを選びなさい。",
+      "choices": [
+        "おんならしい",
+        "じゅうにがつ",
+        "しゅつにゅう",
+        "おとこらしい",
+        "じゅうもんじ"
+      ],
+      "answer": "おとこらしい",
+      "explanation": "「男らしい」は「おとこらしい」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0115",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "田",
+      "word": "田",
+      "prompt": "「田」の読みを選びなさい。",
+      "choices": [
+        "て",
+        "たつ",
+        "たけ",
+        "たす",
+        "た"
+      ],
+      "answer": "た",
+      "explanation": "「田」は「た」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0116",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "白",
+      "word": "白ける",
+      "prompt": "「白ける」の読みを選びなさい。",
+      "choices": [
+        "しらける",
+        "しんりん",
+        "かわしも",
+        "くださる",
+        "かわかみ"
+      ],
+      "answer": "しらける",
+      "explanation": "「白ける」は「しらける」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0117",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "白",
+      "word": "白い",
+      "prompt": "「白い」の読みを選びなさい。",
+      "choices": [
+        "したみ",
+        "しろい",
+        "ひとつ",
+        "げしゃ",
+        "さげる"
+      ],
+      "answer": "しろい",
+      "explanation": "「白い」は「しろい」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0118",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "目",
+      "word": "目立つ",
+      "prompt": "「目立つ」の読みを選びなさい。",
+      "choices": [
+        "めだま",
+        "ひとつ",
+        "めだつ",
+        "げしゃ",
+        "したみ"
+      ],
+      "answer": "めだつ",
+      "explanation": "「目立つ」は「めだつ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0119",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "石",
+      "word": "小石",
+      "prompt": "「小石」の読みを選びなさい。",
+      "choices": [
+        "こだち",
+        "ひとつ",
+        "げしゃ",
+        "こいし",
+        "したみ"
+      ],
+      "answer": "こいし",
+      "explanation": "「小石」は「こいし」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0120",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "空",
+      "word": "上空",
+      "prompt": "「上空」の読みを選びなさい。",
+      "choices": [
+        "しょうにん",
+        "にゅうがく",
+        "だいみょう",
+        "だいしょう",
+        "じょうくう"
+      ],
+      "answer": "じょうくう",
+      "explanation": "「上空」は「じょうくう」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0121",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "空",
+      "word": "青空",
+      "prompt": "「青空」の読みを選びなさい。",
+      "choices": [
+        "あおぞら",
+        "あかつち",
+        "あからむ",
+        "あしおと",
+        "かわしも"
+      ],
+      "answer": "あおぞら",
+      "explanation": "「青空」は「あおぞら」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0122",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "空",
+      "word": "空手",
+      "prompt": "「空手」の読みを選びなさい。",
+      "choices": [
+        "ひとつ",
+        "からて",
+        "げしゃ",
+        "したみ",
+        "さげる"
+      ],
+      "answer": "からて",
+      "explanation": "「空手」は「からて」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0123",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "立",
+      "word": "立つ",
+      "prompt": "「立つ」の読みを選びなさい。",
+      "choices": [
+        "たけ",
+        "たす",
+        "たつ",
+        "でる",
+        "だす"
+      ],
+      "answer": "たつ",
+      "explanation": "「立つ」は「たつ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0124",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "立",
+      "word": "夕立",
+      "prompt": "「夕立」の読みを選びなさい。",
+      "choices": [
+        "かわしも",
+        "くださる",
+        "かわかみ",
+        "ゆうだち",
+        "のぼせる"
+      ],
+      "answer": "ゆうだち",
+      "explanation": "「夕立」は「ゆうだち」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0125",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "立",
+      "word": "立てる",
+      "prompt": "「立てる」の読みを選びなさい。",
+      "choices": [
+        "ただす",
+        "たりる",
+        "ひとつ",
+        "げしゃ",
+        "たてる"
+      ],
+      "answer": "たてる",
+      "explanation": "「立てる」は「たてる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0126",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "竹",
+      "word": "竹",
+      "prompt": "「竹」の読みを選びなさい。",
+      "choices": [
+        "たけ",
+        "たつ",
+        "たす",
+        "でる",
+        "だす"
+      ],
+      "answer": "たけ",
+      "explanation": "「竹」は「たけ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0127",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "竹",
+      "word": "竹やぶ",
+      "prompt": "「竹やぶ」の読みを選びなさい。",
+      "choices": [
+        "たいした",
+        "たけやぶ",
+        "たいして",
+        "たいぼく",
+        "ただしい"
+      ],
+      "answer": "たけやぶ",
+      "explanation": "「竹やぶ」は「たけやぶ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0128",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "竹",
+      "word": "さお竹",
+      "prompt": "「さお竹」の読みを選びなさい。",
+      "choices": [
+        "さきだつ",
+        "さんりん",
+        "さおだけ",
+        "かわしも",
+        "くださる"
+      ],
+      "answer": "さおだけ",
+      "explanation": "「さお竹」は「さおだけ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0129",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "糸",
+      "word": "糸目",
+      "prompt": "「糸目」の読みを選びなさい。",
+      "choices": [
+        "いつつ",
+        "いれる",
+        "いきる",
+        "いとめ",
+        "いかす"
+      ],
+      "answer": "いとめ",
+      "explanation": "「糸目」は「いとめ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0130",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "耳",
+      "word": "耳",
+      "prompt": "「耳」の読みを選びなさい。",
+      "choices": [
+        "みぎ",
+        "みる",
+        "でる",
+        "だす",
+        "みみ"
+      ],
+      "answer": "みみ",
+      "explanation": "「耳」は「みみ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0131",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "耳",
+      "word": "早耳",
+      "prompt": "「早耳」の読みを選びなさい。",
+      "choices": [
+        "はやみみ",
+        "はやまる",
+        "はやめる",
+        "はちがつ",
+        "かわしも"
+      ],
+      "answer": "はやみみ",
+      "explanation": "「早耳」は「はやみみ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0132",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "花",
+      "word": "花",
+      "prompt": "「花」の読みを選びなさい。",
+      "choices": [
+        "でる",
+        "はな",
+        "だす",
+        "みぎ",
+        "もり"
+      ],
+      "answer": "はな",
+      "explanation": "「花」は「はな」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0133",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "花",
+      "word": "花火",
+      "prompt": "「花火」の読みを選びなさい。",
+      "choices": [
+        "はやし",
+        "はえる",
+        "はなび",
+        "はやす",
+        "ひとつ"
+      ],
+      "answer": "はなび",
+      "explanation": "「花火」は「はなび」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0134",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "虫",
+      "word": "虫",
+      "prompt": "「虫」の読みを選びなさい。",
+      "choices": [
+        "でる",
+        "だす",
+        "みぎ",
+        "むし",
+        "もり"
+      ],
+      "answer": "むし",
+      "explanation": "「虫」は「むし」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0135",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "見",
+      "word": "見学",
+      "prompt": "「見学」の読みを選びなさい。",
+      "choices": [
+        "かわしも",
+        "くださる",
+        "かわかみ",
+        "のぼせる",
+        "けんがく"
+      ],
+      "answer": "けんがく",
+      "explanation": "「見学」は「けんがく」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0136",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "見",
+      "word": "見る",
+      "prompt": "「見る」の読みを選びなさい。",
+      "choices": [
+        "みる",
+        "みぎ",
+        "みみ",
+        "でる",
+        "だす"
+      ],
+      "answer": "みる",
+      "explanation": "「見る」は「みる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0137",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "見",
+      "word": "見せる",
+      "prompt": "「見せる」の読みを選びなさい。",
+      "choices": [
+        "みっか",
+        "みせる",
+        "ひとつ",
+        "げしゃ",
+        "したみ"
+      ],
+      "answer": "みせる",
+      "explanation": "「見せる」は「みせる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0138",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "貝",
+      "word": "ほら貝",
+      "prompt": "「ほら貝」の読みを選びなさい。",
+      "choices": [
+        "かわしも",
+        "くださる",
+        "ほらがい",
+        "かわかみ",
+        "のぼせる"
+      ],
+      "answer": "ほらがい",
+      "explanation": "「ほら貝」は「ほらがい」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0139",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "赤",
+      "word": "赤",
+      "prompt": "「赤」の読みを選びなさい。",
+      "choices": [
+        "あめ",
+        "あお",
+        "でる",
+        "あか",
+        "だす"
+      ],
+      "answer": "あか",
+      "explanation": "「赤」は「あか」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0140",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "赤",
+      "word": "赤字",
+      "prompt": "「赤字」の読みを選びなさい。",
+      "choices": [
+        "あかい",
+        "あがり",
+        "あおい",
+        "ひとつ",
+        "あかじ"
+      ],
+      "answer": "あかじ",
+      "explanation": "「赤字」は「あかじ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0141",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "赤",
+      "word": "赤い",
+      "prompt": "「赤い」の読みを選びなさい。",
+      "choices": [
+        "あかい",
+        "あかじ",
+        "あがり",
+        "あおい",
+        "ひとつ"
+      ],
+      "answer": "あかい",
+      "explanation": "「赤い」は「あかい」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0142",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "赤",
+      "word": "赤らむ",
+      "prompt": "「赤らむ」の読みを選びなさい。",
+      "choices": [
+        "あかつち",
+        "あからむ",
+        "あおぞら",
+        "あしおと",
+        "かわしも"
+      ],
+      "answer": "あからむ",
+      "explanation": "「赤らむ」は「あからむ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0143",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "赤",
+      "word": "赤らめる",
+      "prompt": "「赤らめる」の読みを選びなさい。",
+      "choices": [
+        "あまくだり",
+        "あおざめる",
+        "あからめる",
+        "しょうにん",
+        "にゅうがく"
+      ],
+      "answer": "あからめる",
+      "explanation": "「赤らめる」は「あからめる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0144",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "足",
+      "word": "足音",
+      "prompt": "「足音」の読みを選びなさい。",
+      "choices": [
+        "あかつち",
+        "あおぞら",
+        "あからむ",
+        "あしおと",
+        "かわしも"
+      ],
+      "answer": "あしおと",
+      "explanation": "「足音」は「あしおと」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0145",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "足",
+      "word": "足りる",
+      "prompt": "「足りる」の読みを選びなさい。",
+      "choices": [
+        "ただす",
+        "たてる",
+        "ひとつ",
+        "げしゃ",
+        "たりる"
+      ],
+      "answer": "たりる",
+      "explanation": "「足りる」は「たりる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0146",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "足",
+      "word": "足す",
+      "prompt": "「足す」の読みを選びなさい。",
+      "choices": [
+        "たす",
+        "たつ",
+        "たけ",
+        "でる",
+        "だす"
+      ],
+      "answer": "たす",
+      "explanation": "「足す」は「たす」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0147",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "雨",
+      "word": "雨",
+      "prompt": "「雨」の読みを選びなさい。",
+      "choices": [
+        "あか",
+        "あめ",
+        "あお",
+        "でる",
+        "だす"
+      ],
+      "answer": "あめ",
+      "explanation": "「雨」は「あめ」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0148",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "青",
+      "word": "青天",
+      "prompt": "「青天」の読みを選びなさい。",
+      "choices": [
+        "せいねん",
+        "せんえん",
+        "せいてん",
+        "かわしも",
+        "くださる"
+      ],
+      "answer": "せいてん",
+      "explanation": "「青天」は「せいてん」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0149",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "青",
+      "word": "青年",
+      "prompt": "「青年」の読みを選びなさい。",
+      "choices": [
+        "せいてん",
+        "せんえん",
+        "かわしも",
+        "せいねん",
+        "くださる"
+      ],
+      "answer": "せいねん",
+      "explanation": "「青年」は「せいねん」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0150",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "青",
+      "word": "青",
+      "prompt": "「青」の読みを選びなさい。",
+      "choices": [
+        "あか",
+        "あめ",
+        "でる",
+        "だす",
+        "あお"
+      ],
+      "answer": "あお",
+      "explanation": "「青」は「あお」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0151",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "青",
+      "word": "青ざめる",
+      "prompt": "「青ざめる」の読みを選びなさい。",
+      "choices": [
+        "あおざめる",
+        "あまくだり",
+        "あからめる",
+        "しょうにん",
+        "にゅうがく"
+      ],
+      "answer": "あおざめる",
+      "explanation": "「青ざめる」は「あおざめる」と読みます。"
+    },
+    {
+      "id": "g10-read-choice-0152",
+      "field": "readChoice",
+      "mode": "choice",
+      "targetChar": "青",
+      "word": "青い",
+      "prompt": "「青い」の読みを選びなさい。",
+      "choices": [
+        "あがり",
+        "あおい",
+        "あかじ",
+        "あかい",
+        "ひとつ"
+      ],
+      "answer": "あおい",
+      "explanation": "「青い」は「あおい」と読みます。"
+    }
+  ]
+}

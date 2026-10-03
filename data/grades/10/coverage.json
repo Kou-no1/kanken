@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "grade": 10,
+    "schoolYear": 1,
+    "generatedAt": "2026-10-03T03:08:10.921Z",
+    "gradeReadingScopeVerified": false,
+    "readingGrade": null
+  },
+  "characterCoverage": {
+    "expectedNew": 80,
+    "generatedNew": 80,
+    "base": 0,
+    "cumulative": 80,
+    "educationAndKankenSetsEqual": true
+  },
+  "readingCoverage": {
+    "total": 271,
+    "on": 114,
+    "kun": 157,
+    "gradeScopedReadings": null,
+    "omittedEmptyReadings": [],
+    "omittedEmptyReadingCount": 0,
+    "source": "文化庁「常用漢字表」由来データ"
+  },
+  "exampleCoverage": {
+    "total": 609,
+    "high": 429,
+    "check": 164,
+    "none": 15,
+    "exclude": 1,
+    "usableForQuestions": 160
+  },
+  "radicalCoverage": {
+    "high": 66,
+    "check": 14,
+    "needsReviewCharacters": [
+      "七",
+      "上",
+      "九",
+      "五",
+      "六",
+      "出",
+      "千",
+      "名",
+      "天",
+      "字",
+      "年",
+      "本",
+      "正",
+      "百"
+    ]
+  },
+  "strokeCoverage": {
+    "populated": 80,
+    "missing": []
+  },
+  "questionCounts": {
+    "q_yomi": 152,
+    "q_kakitori": 152,
+    "q_bushu": 80,
+    "q_strokes": 80,
+    "q_okurigana": 64,
+    "q_doon": 8,
+    "q_sameReading": 160,
+    "q_onkun": 134,
+    "q_sameBushu": 38,
+    "q_readChoice": 152,
+    "q_yomi_base": 0,
+    "q_kousei": 0,
+    "q_taigi": 0,
+    "q_yoji": 0,
+    "q_goji": 0,
+    "q_sanji": 0,
+    "q_hitsujun": 0,
+    "q_addYomi": 0,
+    "q_meaning": 0,
+    "q_shikibetsu": 0
+  },
+  "sourceManifest": "data/source/school_manifest.json",
+  "warnings": [
+    "漢字の配当級は確認済みですが、個々の音訓が当該級の出題範囲かは一次データで確認できません。",
+    "gradeReadingScopeVerified=false の間は、読み問題を公式級別読み範囲として表示しないでください。",
+    "confidence=check/none/exclude の用例は自動問題から除外しています。",
+    "部首分類が辞書内で割れる字はneedsReview=trueです。"
+  ],
+  "integrity": {
+    "everyReadingClassified": true,
+    "everyCharacterInStep": true
+  }
+}

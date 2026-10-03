@@ -1,0 +1,5822 @@
+{
+  "metadata": {
+    "grade": 10,
+    "schoolYear": 1,
+    "characterCount": 80,
+    "readingGrade": null,
+    "gradeReadingScopeVerified": false,
+    "omittedEmptyReadings": [],
+    "note": "音訓は文化庁の常用漢字表をそのまま収録し、この級での出題範囲とは未照合です。"
+  },
+  "items": [
+    {
+      "char": "一",
+      "on": [
+        "イチ",
+        "イツ"
+      ],
+      "kun": [
+        "ひと",
+        "ひと-つ"
+      ],
+      "bushu": "一",
+      "bushuRadical": "⼀",
+      "bushuName": "いち",
+      "bushuStrokes": 1,
+      "bushuConfidence": "high",
+      "strokes": 1,
+      "words": [
+        {
+          "w": "一度",
+          "r": "イチ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "一座",
+          "r": "イチ",
+          "reading": "いちざ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "第一",
+          "r": "イチ",
+          "reading": "だいいち",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "一般",
+          "r": "イツ",
+          "reading": "いっぱん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "同一",
+          "r": "イツ",
+          "reading": "どういつ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "統一",
+          "r": "イツ",
+          "reading": "とういつ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "一息",
+          "r": "ひと",
+          "reading": "ひといき",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "一筋",
+          "r": "ひと",
+          "reading": "ひとすじ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "一月目",
+          "r": "ひと",
+          "reading": "",
+          "confidence": "none",
+          "usableForQuestions": false
+        },
+        {
+          "w": "一つ",
+          "r": "ひとつ",
+          "reading": "ひとつ",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 1
+    },
+    {
+      "char": "下",
+      "on": [
+        "カ",
+        "ゲ"
+      ],
+      "kun": [
+        "した",
+        "しも",
+        "もと",
+        "さ-げる",
+        "さ-がる",
+        "くだ-る",
+        "くだ-す",
+        "くだ-さる",
+        "お-ろす",
+        "お-りる"
+      ],
+      "bushu": "一",
+      "bushuRadical": "⼀",
+      "bushuName": "いち",
+      "bushuStrokes": 1,
+      "bushuConfidence": "high",
+      "strokes": 3,
+      "words": [
+        {
+          "w": "下流",
+          "r": "カ",
+          "reading": "かりゅう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "下降",
+          "r": "カ",
+          "reading": "かこう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "落下",
+          "r": "カ",
+          "reading": "らっか",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "下水",
+          "r": "ゲ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "下車",
+          "r": "ゲ",
+          "reading": "げしゃ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "上下",
+          "r": "ゲ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "下",
+          "r": "した",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "下見",
+          "r": "した",
+          "reading": "したみ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "下",
+          "r": "しも",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "川下",
+          "r": "しも",
+          "reading": "かわしも",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "下",
+          "r": "もと",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "足下",
+          "r": "もと",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "下げる",
+          "r": "さげる",
+          "reading": "さげる",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "下がる",
+          "r": "さがる",
+          "reading": "さがる",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "下る",
+          "r": "くだる",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "下り",
+          "r": "くだる",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "下す",
+          "r": "くだす",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "下さる",
+          "r": "くださる",
+          "reading": "くださる",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "下ろす",
+          "r": "おろす",
+          "reading": "おろす",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "書き下ろす",
+          "r": "おろす",
+          "reading": "かきおろす",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "下りる",
+          "r": "おりる",
+          "reading": "おりる",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 1
+    },
+    {
+      "char": "三",
+      "on": [
+        "サン"
+      ],
+      "kun": [
+        "み",
+        "み-つ",
+        "みっ-つ"
+      ],
+      "bushu": "一",
+      "bushuRadical": "⼀",
+      "bushuName": "いち",
+      "bushuStrokes": 1,
+      "bushuConfidence": "high",
+      "strokes": 3,
+      "words": [
+        {
+          "w": "三角",
+          "r": "サン",
+          "reading": "さんかく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "三流",
+          "r": "サン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "再三",
+          "r": "サン",
+          "reading": "さいさん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "三日月",
+          "r": "み",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "三日（みっか）",
+          "r": "み",
+          "reading": "",
+          "confidence": "none",
+          "usableForQuestions": false
+        },
+        {
+          "w": "三つ指",
+          "r": "みつ",
+          "reading": "みつゆび",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "三つ",
+          "r": "みっつ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 1
+    },
+    {
+      "char": "七",
+      "on": [
+        "シチ"
+      ],
+      "kun": [
+        "なな",
+        "なな-つ",
+        "なの"
+      ],
+      "bushu": "一",
+      "bushuRadical": "⼀",
+      "bushuName": "いち",
+      "bushuStrokes": 1,
+      "bushuConfidence": "check",
+      "strokes": 2,
+      "words": [
+        {
+          "w": "七五三",
+          "r": "シチ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "七福神",
+          "r": "シチ",
+          "reading": "しちふくじん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "七月目",
+          "r": "なな",
+          "reading": "",
+          "confidence": "none",
+          "usableForQuestions": false
+        },
+        {
+          "w": "七つ",
+          "r": "ななつ",
+          "reading": "ななつ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "七日",
+          "r": "なの",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 1
+    },
+    {
+      "char": "上",
+      "on": [
+        "ジョウ",
+        "ショウ"
+      ],
+      "kun": [
+        "うえ",
+        "うわ",
+        "かみ",
+        "あ-げる",
+        "あ-がる",
+        "のぼ-る",
+        "のぼ-せる",
+        "のぼ-す"
+      ],
+      "bushu": "一",
+      "bushuRadical": "⼀",
+      "bushuName": "いち",
+      "bushuStrokes": 1,
+      "bushuConfidence": "check",
+      "strokes": 3,
+      "words": [
+        {
+          "w": "上旬",
+          "r": "ジョウ",
+          "reading": "じょうじゅん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "上昇",
+          "r": "ジョウ",
+          "reading": "じょうしょう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "地上",
+          "r": "ジョウ",
+          "reading": "ちじょう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "上人",
+          "r": "ショウ",
+          "reading": "しょうにん",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "身上を潰す",
+          "r": "ショウ",
+          "reading": "",
+          "confidence": "none",
+          "usableForQuestions": false
+        },
+        {
+          "w": "上",
+          "r": "うえ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "身の上",
+          "r": "うえ",
+          "reading": "みのうえ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "上着",
+          "r": "うわ",
+          "reading": "うわぎ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "上積み",
+          "r": "うわ",
+          "reading": "うわづみ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "上",
+          "r": "かみ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "川上",
+          "r": "かみ",
+          "reading": "かわかみ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "上げる",
+          "r": "あげる",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "売り上げ",
+          "r": "あげる",
+          "reading": "うりあげ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "上がる",
+          "r": "あがる",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "上がり",
+          "r": "あがる",
+          "reading": "あがり",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "上る",
+          "r": "のぼる",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "上り",
+          "r": "のぼる",
+          "reading": "のぼり",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "上せる",
+          "r": "のぼせる",
+          "reading": "のぼせる",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "上す",
+          "r": "のぼす",
+          "reading": "のぼす",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 2
+    },
+    {
+      "char": "中",
+      "on": [
+        "チュウ",
+        "ジュウ"
+      ],
+      "kun": [
+        "なか"
+      ],
+      "bushu": "丨",
+      "bushuRadical": "⼁",
+      "bushuName": "ぼう",
+      "bushuStrokes": 1,
+      "bushuConfidence": "high",
+      "strokes": 4,
+      "words": [
+        {
+          "w": "中央",
+          "r": "チュウ",
+          "reading": "ちゅうおう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "中毒",
+          "r": "チュウ",
+          "reading": "ちゅうどく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "胸中",
+          "r": "チュウ",
+          "reading": "きょうちゅう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "○○中",
+          "r": "ジュウ",
+          "reading": "",
+          "confidence": "exclude",
+          "usableForQuestions": false
+        },
+        {
+          "w": "中",
+          "r": "なか",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "中庭",
+          "r": "なか",
+          "reading": "なかにわ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "真ん中",
+          "r": "なか",
+          "reading": "まんなか",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 2
+    },
+    {
+      "char": "九",
+      "on": [
+        "キュウ",
+        "ク"
+      ],
+      "kun": [
+        "ここの",
+        "ここの-つ"
+      ],
+      "bushu": "乙",
+      "bushuRadical": "⼄",
+      "bushuName": "おつ",
+      "bushuStrokes": 1,
+      "bushuConfidence": "check",
+      "strokes": 2,
+      "words": [
+        {
+          "w": "九百",
+          "r": "キュウ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "三拝九拝",
+          "r": "キュウ",
+          "reading": "さんぱいきゅうはい",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "九分九厘",
+          "r": "ク",
+          "reading": "くぶくりん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "九月",
+          "r": "ク",
+          "reading": "くがつ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "九日",
+          "r": "ここの",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "九重",
+          "r": "ここの",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "九つ",
+          "r": "ここのつ",
+          "reading": "ここのつ",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 2
+    },
+    {
+      "char": "五",
+      "on": [
+        "ゴ"
+      ],
+      "kun": [
+        "いつ",
+        "いつ-つ"
+      ],
+      "bushu": "二",
+      "bushuRadical": "⼆",
+      "bushuName": "に",
+      "bushuStrokes": 2,
+      "bushuConfidence": "check",
+      "strokes": 4,
+      "words": [
+        {
+          "w": "五穀",
+          "r": "ゴ",
+          "reading": "ごこく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "五色",
+          "r": "ゴ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "五目飯",
+          "r": "ゴ",
+          "reading": "ごもくめし",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "五日",
+          "r": "いつ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "五つ",
+          "r": "いつつ",
+          "reading": "いつつ",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 2
+    },
+    {
+      "char": "二",
+      "on": [
+        "ニ"
+      ],
+      "kun": [
+        "ふた",
+        "ふた-つ"
+      ],
+      "bushu": "二",
+      "bushuRadical": "⼆",
+      "bushuName": "に",
+      "bushuStrokes": 2,
+      "bushuConfidence": "high",
+      "strokes": 2,
+      "words": [
+        {
+          "w": "二番目",
+          "r": "ニ",
+          "reading": "にばんめ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "二分",
+          "r": "ニ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "十二月",
+          "r": "ニ",
+          "reading": "じゅうにがつ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "二重まぶた",
+          "r": "ふた",
+          "reading": "ふたえまぶた",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "二つ",
+          "r": "ふたつ",
+          "reading": "ふたつ",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 3
+    },
+    {
+      "char": "休",
+      "on": [
+        "キュウ"
+      ],
+      "kun": [
+        "やす-む",
+        "やす-まる",
+        "やす-める"
+      ],
+      "bushu": "人",
+      "bushuRadical": "⼈",
+      "bushuName": "ひと",
+      "bushuStrokes": 2,
+      "bushuConfidence": "high",
+      "strokes": 6,
+      "words": [
+        {
+          "w": "休止",
+          "r": "キュウ",
+          "reading": "きゅうし",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "休憩",
+          "r": "キュウ",
+          "reading": "きゅうけい",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "定休",
+          "r": "キュウ",
+          "reading": "ていきゅう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "休む",
+          "r": "やすむ",
+          "reading": "やすむ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "休み",
+          "r": "やすむ",
+          "reading": "やすみ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "休まる",
+          "r": "やすまる",
+          "reading": "やすまる",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "休める",
+          "r": "やすめる",
+          "reading": "やすめる",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "気休め",
+          "r": "やすめる",
+          "reading": "きやすめ",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 3
+    },
+    {
+      "char": "人",
+      "on": [
+        "ジン",
+        "ニン"
+      ],
+      "kun": [
+        "ひと"
+      ],
+      "bushu": "人",
+      "bushuRadical": "⼈",
+      "bushuName": "ひと",
+      "bushuStrokes": 2,
+      "bushuConfidence": "high",
+      "strokes": 2,
+      "words": [
+        {
+          "w": "人道",
+          "r": "ジン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "人員",
+          "r": "ジン",
+          "reading": "じんいん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "成人",
+          "r": "ジン",
+          "reading": "せいじん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "人間",
+          "r": "ニン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "人情",
+          "r": "ニン",
+          "reading": "にんじょう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "人形",
+          "r": "ニン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "人",
+          "r": "ひと",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "人手",
+          "r": "ひと",
+          "reading": "ひとで",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "旅人",
+          "r": "ひと",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 3
+    },
+    {
+      "char": "先",
+      "on": [
+        "セン"
+      ],
+      "kun": [
+        "さき"
+      ],
+      "bushu": "儿",
+      "bushuRadical": "⼉",
+      "bushuName": "ひとあし",
+      "bushuStrokes": 2,
+      "bushuConfidence": "high",
+      "strokes": 6,
+      "words": [
+        {
+          "w": "先方",
+          "r": "セン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "先生",
+          "r": "セン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "率先",
+          "r": "セン",
+          "reading": "そっせん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "先",
+          "r": "さき",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "先立つ",
+          "r": "さき",
+          "reading": "さきだつ",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 3
+    },
+    {
+      "char": "入",
+      "on": [
+        "ニュウ"
+      ],
+      "kun": [
+        "い-る",
+        "い-れる",
+        "はい-る"
+      ],
+      "bushu": "入",
+      "bushuRadical": "⼊",
+      "bushuName": "いる",
+      "bushuStrokes": 2,
+      "bushuConfidence": "high",
+      "strokes": 2,
+      "words": [
+        {
+          "w": "入学",
+          "r": "ニュウ",
+          "reading": "にゅうがく",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "侵入",
+          "r": "ニュウ",
+          "reading": "しんにゅう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "収入",
+          "r": "ニュウ",
+          "reading": "しゅうにゅう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "寝入る",
+          "r": "いる",
+          "reading": "ねいる",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "大入り",
+          "r": "いる",
+          "reading": "おおいり",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "気に入る",
+          "r": "いる",
+          "reading": "きにいる",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "入れる",
+          "r": "いれる",
+          "reading": "いれる",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "入れ物",
+          "r": "いれる",
+          "reading": "いれもの",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "入る",
+          "r": "はいる",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 4
+    },
+    {
+      "char": "八",
+      "on": [
+        "ハチ"
+      ],
+      "kun": [
+        "や",
+        "や-つ",
+        "やっ-つ",
+        "よう"
+      ],
+      "bushu": "八",
+      "bushuRadical": "⼋",
+      "bushuName": "はち",
+      "bushuStrokes": 2,
+      "bushuConfidence": "high",
+      "strokes": 2,
+      "words": [
+        {
+          "w": "八月",
+          "r": "ハチ",
+          "reading": "はちがつ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "八方",
+          "r": "ハチ",
+          "reading": "はっぽう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "八重桜",
+          "r": "や",
+          "reading": "やえざくら",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "八つ当たり",
+          "r": "やつ",
+          "reading": "やつあたり",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "八つ",
+          "r": "やっつ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "八日",
+          "r": "よう",
+          "reading": "ようか",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 4
+    },
+    {
+      "char": "六",
+      "on": [
+        "ロク"
+      ],
+      "kun": [
+        "む",
+        "む-つ",
+        "むっ-つ",
+        "むい"
+      ],
+      "bushu": "八",
+      "bushuRadical": "⼋",
+      "bushuName": "はち",
+      "bushuStrokes": 2,
+      "bushuConfidence": "check",
+      "strokes": 4,
+      "words": [
+        {
+          "w": "六月",
+          "r": "ロク",
+          "reading": "ろくがつ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "六法",
+          "r": "ロク",
+          "reading": "ろっぽう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "丈六",
+          "r": "ロク",
+          "reading": "じょうろく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "六月目",
+          "r": "む",
+          "reading": "",
+          "confidence": "none",
+          "usableForQuestions": false
+        },
+        {
+          "w": "六つ切り",
+          "r": "むつ",
+          "reading": "むつぎり",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "六つ",
+          "r": "むっつ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "六日",
+          "r": "むい",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 4
+    },
+    {
+      "char": "円",
+      "on": [
+        "エン"
+      ],
+      "kun": [
+        "まる-い"
+      ],
+      "bushu": "冂",
+      "bushuRadical": "⼌",
+      "bushuName": "どうがまえ",
+      "bushuStrokes": 2,
+      "bushuConfidence": "high",
+      "strokes": 4,
+      "words": [
+        {
+          "w": "円卓",
+          "r": "エン",
+          "reading": "えんたく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "円熟",
+          "r": "エン",
+          "reading": "えんじゅく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "一円",
+          "r": "エン",
+          "reading": "いちえん",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "円い",
+          "r": "まるい",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "円さ",
+          "r": "まるい",
+          "reading": "",
+          "confidence": "none",
+          "usableForQuestions": false
+        },
+        {
+          "w": "円み",
+          "r": "まるい",
+          "reading": "まるみ",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 4
+    },
+    {
+      "char": "出",
+      "on": [
+        "シュツ",
+        "スイ"
+      ],
+      "kun": [
+        "で-る",
+        "だ-す"
+      ],
+      "bushu": "凵",
+      "bushuRadical": "⼐",
+      "bushuName": "うけばこ",
+      "bushuStrokes": 2,
+      "bushuConfidence": "check",
+      "strokes": 5,
+      "words": [
+        {
+          "w": "出入",
+          "r": "シュツ",
+          "reading": "しゅつにゅう",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "出現",
+          "r": "シュツ",
+          "reading": "しゅつげん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "提出",
+          "r": "シュツ",
+          "reading": "ていしゅつ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "出納",
+          "r": "スイ",
+          "reading": "すいとう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "出る",
+          "r": "でる",
+          "reading": "でる",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "出窓",
+          "r": "でる",
+          "reading": "でまど",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "遠出",
+          "r": "でる",
+          "reading": "とおで",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "出す",
+          "r": "だす",
+          "reading": "だす",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 5
+    },
+    {
+      "char": "力",
+      "on": [
+        "リョク",
+        "リキ"
+      ],
+      "kun": [
+        "ちから"
+      ],
+      "bushu": "力",
+      "bushuRadical": "⼒",
+      "bushuName": "ちから",
+      "bushuStrokes": 2,
+      "bushuConfidence": "high",
+      "strokes": 2,
+      "words": [
+        {
+          "w": "権力",
+          "r": "リョク",
+          "reading": "けんりょく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "努力",
+          "r": "リョク",
+          "reading": "どりょく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "能力",
+          "r": "リョク",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "力量",
+          "r": "リキ",
+          "reading": "りきりょう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "力作",
+          "r": "リキ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "馬力",
+          "r": "リキ",
+          "reading": "ばりき",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "力",
+          "r": "ちから",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "力仕事",
+          "r": "ちから",
+          "reading": "ちからしごと",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "底力",
+          "r": "ちから",
+          "reading": "そこぢから",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 5
+    },
+    {
+      "char": "十",
+      "on": [
+        "ジュウ",
+        "ジッ"
+      ],
+      "kun": [
+        "とお",
+        "と"
+      ],
+      "bushu": "十",
+      "bushuRadical": "⼗",
+      "bushuName": "じゅう",
+      "bushuStrokes": 2,
+      "bushuConfidence": "high",
+      "strokes": 2,
+      "words": [
+        {
+          "w": "十字架",
+          "r": "ジュウ",
+          "reading": "じゅうじか",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "十文字",
+          "r": "ジュウ",
+          "reading": "じゅうもんじ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "十回",
+          "r": "ジッ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "十",
+          "r": "とお",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "十日",
+          "r": "とお",
+          "reading": "とおか",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "十色",
+          "r": "と",
+          "reading": "",
+          "confidence": "none",
+          "usableForQuestions": false
+        },
+        {
+          "w": "十重",
+          "r": "と",
+          "reading": "とえ",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 5
+    },
+    {
+      "char": "千",
+      "on": [
+        "セン"
+      ],
+      "kun": [
+        "ち"
+      ],
+      "bushu": "十",
+      "bushuRadical": "⼗",
+      "bushuName": "じゅう",
+      "bushuStrokes": 2,
+      "bushuConfidence": "check",
+      "strokes": 3,
+      "words": [
+        {
+          "w": "千円",
+          "r": "セン",
+          "reading": "せんえん",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "千人力",
+          "r": "セン",
+          "reading": "せんにんりき",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "千差万別",
+          "r": "セン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "千草",
+          "r": "ち",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "千々に",
+          "r": "ち",
+          "reading": "ちぢに",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 5
+    },
+    {
+      "char": "右",
+      "on": [
+        "ウ",
+        "ユウ"
+      ],
+      "kun": [
+        "みぎ"
+      ],
+      "bushu": "口",
+      "bushuRadical": "⼝",
+      "bushuName": "くち",
+      "bushuStrokes": 3,
+      "bushuConfidence": "high",
+      "strokes": 5,
+      "words": [
+        {
+          "w": "右岸",
+          "r": "ウ",
+          "reading": "うがん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "右折",
+          "r": "ウ",
+          "reading": "うせつ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "右派",
+          "r": "ウ",
+          "reading": "うは",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "左右",
+          "r": "ユウ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "座右",
+          "r": "ユウ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "右",
+          "r": "みぎ",
+          "reading": "みぎ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "右手",
+          "r": "みぎ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 6
+    },
+    {
+      "char": "口",
+      "on": [
+        "コウ",
+        "ク"
+      ],
+      "kun": [
+        "くち"
+      ],
+      "bushu": "口",
+      "bushuRadical": "⼝",
+      "bushuName": "くち",
+      "bushuStrokes": 3,
+      "bushuConfidence": "high",
+      "strokes": 3,
+      "words": [
+        {
+          "w": "口述",
+          "r": "コウ",
+          "reading": "こうじゅつ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "人口",
+          "r": "コウ",
+          "reading": "じんこう",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "開口",
+          "r": "コウ",
+          "reading": "かいこう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "口調",
+          "r": "ク",
+          "reading": "くちょう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "口伝",
+          "r": "ク",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "異口同音",
+          "r": "ク",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "口",
+          "r": "くち",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "口絵",
+          "r": "くち",
+          "reading": "くちえ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "出口",
+          "r": "くち",
+          "reading": "でぐち",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 6
+    },
+    {
+      "char": "名",
+      "on": [
+        "メイ",
+        "ミョウ"
+      ],
+      "kun": [
+        "な"
+      ],
+      "bushu": "口",
+      "bushuRadical": "⼝",
+      "bushuName": "くち",
+      "bushuStrokes": 3,
+      "bushuConfidence": "check",
+      "strokes": 6,
+      "words": [
+        {
+          "w": "名誉",
+          "r": "メイ",
+          "reading": "めいよ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "氏名",
+          "r": "メイ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "有名",
+          "r": "メイ",
+          "reading": "ゆうめい",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "名字",
+          "r": "ミョウ",
+          "reading": "みょうじ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "本名",
+          "r": "ミョウ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "大名",
+          "r": "ミョウ",
+          "reading": "だいみょう",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "名",
+          "r": "な",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "名前",
+          "r": "な",
+          "reading": "なまえ",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 6
+    },
+    {
+      "char": "四",
+      "on": [
+        "シ"
+      ],
+      "kun": [
+        "よ",
+        "よ-つ",
+        "よっ-つ",
+        "よん"
+      ],
+      "bushu": "囗",
+      "bushuRadical": "⼞",
+      "bushuName": "くにがまえ",
+      "bushuStrokes": 3,
+      "bushuConfidence": "high",
+      "strokes": 5,
+      "words": [
+        {
+          "w": "四角",
+          "r": "シ",
+          "reading": "しかく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "四季",
+          "r": "シ",
+          "reading": "しき",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "四十七士",
+          "r": "シ",
+          "reading": "しじゅうしちし",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "四人",
+          "r": "よ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "四日（よっか）",
+          "r": "よ",
+          "reading": "",
+          "confidence": "none",
+          "usableForQuestions": false
+        },
+        {
+          "w": "四月目",
+          "r": "よ",
+          "reading": "",
+          "confidence": "none",
+          "usableForQuestions": false
+        },
+        {
+          "w": "四つ角",
+          "r": "よつ",
+          "reading": "よつかど",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "四つ",
+          "r": "よっつ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "四回",
+          "r": "よん",
+          "reading": "",
+          "confidence": "none",
+          "usableForQuestions": false
+        },
+        {
+          "w": "四階",
+          "r": "よん",
+          "reading": "",
+          "confidence": "none",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 6
+    },
+    {
+      "char": "土",
+      "on": [
+        "ド",
+        "ト"
+      ],
+      "kun": [
+        "つち"
+      ],
+      "bushu": "土",
+      "bushuRadical": "⼟",
+      "bushuName": "つち",
+      "bushuStrokes": 3,
+      "bushuConfidence": "high",
+      "strokes": 3,
+      "words": [
+        {
+          "w": "土木",
+          "r": "ド",
+          "reading": "どぼく",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "国土",
+          "r": "ド",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "粘土",
+          "r": "ド",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "土地",
+          "r": "ト",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "土",
+          "r": "つち",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "赤土",
+          "r": "つち",
+          "reading": "あかつち",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 7
+    },
+    {
+      "char": "夕",
+      "on": [
+        "セキ"
+      ],
+      "kun": [
+        "ゆう"
+      ],
+      "bushu": "夕",
+      "bushuRadical": "⼣",
+      "bushuName": "た",
+      "bushuStrokes": 3,
+      "bushuConfidence": "high",
+      "strokes": 3,
+      "words": [
+        {
+          "w": "今夕",
+          "r": "セキ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "一朝一夕",
+          "r": "セキ",
+          "reading": "いっちょういっせき",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "夕方",
+          "r": "ゆう",
+          "reading": "ゆうがた",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "夕日",
+          "r": "ゆう",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "夕べ",
+          "r": "ゆう",
+          "reading": "ゆうべ",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 7
+    },
+    {
+      "char": "大",
+      "on": [
+        "ダイ",
+        "タイ"
+      ],
+      "kun": [
+        "おお",
+        "おお-きい",
+        "おお-いに"
+      ],
+      "bushu": "大",
+      "bushuRadical": "⼤",
+      "bushuName": "だい",
+      "bushuStrokes": 3,
+      "bushuConfidence": "high",
+      "strokes": 3,
+      "words": [
+        {
+          "w": "大小",
+          "r": "ダイ",
+          "reading": "だいしょう",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "大胆",
+          "r": "ダイ",
+          "reading": "だいたん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "拡大",
+          "r": "ダイ",
+          "reading": "かくだい",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "大衆",
+          "r": "タイ",
+          "reading": "たいしゅう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "大した",
+          "r": "タイ",
+          "reading": "たいした",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "大して",
+          "r": "タイ",
+          "reading": "たいして",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "大型",
+          "r": "おお",
+          "reading": "おおがた",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "大通り",
+          "r": "おお",
+          "reading": "おおどおり",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "大水",
+          "r": "おお",
+          "reading": "おおみず",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "大きい",
+          "r": "おおきい",
+          "reading": "おおきい",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "大きさ",
+          "r": "おおきい",
+          "reading": "おおきさ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "大きな",
+          "r": "おおきい",
+          "reading": "おおきな",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "大いに",
+          "r": "おおいに",
+          "reading": "おおいに",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 7
+    },
+    {
+      "char": "天",
+      "on": [
+        "テン"
+      ],
+      "kun": [
+        "あめ",
+        "あま"
+      ],
+      "bushu": "大",
+      "bushuRadical": "⼤",
+      "bushuName": "だい",
+      "bushuStrokes": 3,
+      "bushuConfidence": "check",
+      "strokes": 4,
+      "words": [
+        {
+          "w": "天地",
+          "r": "テン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "天然",
+          "r": "テン",
+          "reading": "てんねん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "雨天",
+          "r": "テン",
+          "reading": "うてん",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "天",
+          "r": "あめ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "天の川",
+          "r": "あま",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "天下り",
+          "r": "あま",
+          "reading": "あまくだり",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 7
+    },
+    {
+      "char": "女",
+      "on": [
+        "ジョ",
+        "ニョ",
+        "ニョウ"
+      ],
+      "kun": [
+        "おんな",
+        "め"
+      ],
+      "bushu": "女",
+      "bushuRadical": "⼥",
+      "bushuName": "おんな",
+      "bushuStrokes": 3,
+      "bushuConfidence": "high",
+      "strokes": 3,
+      "words": [
+        {
+          "w": "女子",
+          "r": "ジョ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "女流",
+          "r": "ジョ",
+          "reading": "じょりゅう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "少女",
+          "r": "ジョ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "女人",
+          "r": "ニョ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "天女",
+          "r": "ニョ",
+          "reading": "てんにょ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "善男善女",
+          "r": "ニョ",
+          "reading": "ぜんなんぜんにょ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "女房",
+          "r": "ニョウ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "女",
+          "r": "おんな",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "女心",
+          "r": "おんな",
+          "reading": "おんなごころ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "女らしい",
+          "r": "おんな",
+          "reading": "おんならしい",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "女神",
+          "r": "め",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "女々しい",
+          "r": "め",
+          "reading": "めめしい",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 8
+    },
+    {
+      "char": "学",
+      "on": [
+        "ガク"
+      ],
+      "kun": [
+        "まな-ぶ"
+      ],
+      "bushu": "子",
+      "bushuRadical": "⼦",
+      "bushuName": "こ",
+      "bushuStrokes": 3,
+      "bushuConfidence": "high",
+      "strokes": 8,
+      "words": [
+        {
+          "w": "学習",
+          "r": "ガク",
+          "reading": "がくしゅう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "科学",
+          "r": "ガク",
+          "reading": "かがく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "大学",
+          "r": "ガク",
+          "reading": "だいがく",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "学ぶ",
+          "r": "まなぶ",
+          "reading": "まなぶ",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 8
+    },
+    {
+      "char": "子",
+      "on": [
+        "シ",
+        "ス"
+      ],
+      "kun": [
+        "こ"
+      ],
+      "bushu": "子",
+      "bushuRadical": "⼦",
+      "bushuName": "こ",
+      "bushuStrokes": 3,
+      "bushuConfidence": "high",
+      "strokes": 3,
+      "words": [
+        {
+          "w": "子孫",
+          "r": "シ",
+          "reading": "しそん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "女子",
+          "r": "シ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "帽子",
+          "r": "シ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "金子",
+          "r": "ス",
+          "reading": "きんす",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "扇子",
+          "r": "ス",
+          "reading": "せんす",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "様子",
+          "r": "ス",
+          "reading": "ようす",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "子",
+          "r": "こ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "親子",
+          "r": "こ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "年子",
+          "r": "こ",
+          "reading": "としご",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 8
+    },
+    {
+      "char": "字",
+      "on": [
+        "ジ"
+      ],
+      "kun": [
+        "あざ"
+      ],
+      "bushu": "子",
+      "bushuRadical": "⼦",
+      "bushuName": "こ",
+      "bushuStrokes": 3,
+      "bushuConfidence": "check",
+      "strokes": 6,
+      "words": [
+        {
+          "w": "字画",
+          "r": "ジ",
+          "reading": "じかく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "文字",
+          "r": "ジ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "活字",
+          "r": "ジ",
+          "reading": "かつじ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "字",
+          "r": "あざ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "大字",
+          "r": "あざ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 8
+    },
+    {
+      "char": "小",
+      "on": [
+        "ショウ"
+      ],
+      "kun": [
+        "ちい-さい",
+        "こ",
+        "お"
+      ],
+      "bushu": "小",
+      "bushuRadical": "⼩",
+      "bushuName": "しょう",
+      "bushuStrokes": 3,
+      "bushuConfidence": "high",
+      "strokes": 3,
+      "words": [
+        {
+          "w": "小心",
+          "r": "ショウ",
+          "reading": "しょうしん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "大小",
+          "r": "ショウ",
+          "reading": "だいしょう",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "縮小",
+          "r": "ショウ",
+          "reading": "しゅくしょう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "小さい",
+          "r": "ちいさい",
+          "reading": "ちいさい",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "小さな",
+          "r": "ちいさい",
+          "reading": "ちいさな",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "小型",
+          "r": "こ",
+          "reading": "こがた",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "小鳥",
+          "r": "こ",
+          "reading": "ことり",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "小切手",
+          "r": "こ",
+          "reading": "こぎって",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "小川",
+          "r": "お",
+          "reading": "おがわ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "小暗い",
+          "r": "お",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 9
+    },
+    {
+      "char": "山",
+      "on": [
+        "サン"
+      ],
+      "kun": [
+        "やま"
+      ],
+      "bushu": "山",
+      "bushuRadical": "⼭",
+      "bushuName": "やま",
+      "bushuStrokes": 3,
+      "bushuConfidence": "high",
+      "strokes": 3,
+      "words": [
+        {
+          "w": "山脈",
+          "r": "サン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "高山",
+          "r": "サン",
+          "reading": "こうざん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "登山",
+          "r": "サン",
+          "reading": "とざん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "山",
+          "r": "やま",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 9
+    },
+    {
+      "char": "川",
+      "on": [
+        "セン"
+      ],
+      "kun": [
+        "かわ"
+      ],
+      "bushu": "巛",
+      "bushuRadical": "⼮",
+      "bushuName": "かわ",
+      "bushuStrokes": 3,
+      "bushuConfidence": "high",
+      "strokes": 3,
+      "words": [
+        {
+          "w": "川柳",
+          "r": "セン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "河川",
+          "r": "セン",
+          "reading": "かせん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "川",
+          "r": "かわ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "川岸",
+          "r": "かわ",
+          "reading": "かわぎし",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "小川",
+          "r": "かわ",
+          "reading": "おがわ",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 9
+    },
+    {
+      "char": "左",
+      "on": [
+        "サ"
+      ],
+      "kun": [
+        "ひだり"
+      ],
+      "bushu": "工",
+      "bushuRadical": "⼯",
+      "bushuName": "え",
+      "bushuStrokes": 3,
+      "bushuConfidence": "high",
+      "strokes": 5,
+      "words": [
+        {
+          "w": "左右",
+          "r": "サ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "左翼",
+          "r": "サ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "左遷",
+          "r": "サ",
+          "reading": "させん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "左",
+          "r": "ひだり",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "左利き",
+          "r": "ひだり",
+          "reading": "ひだりきき",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 9
+    },
+    {
+      "char": "年",
+      "on": [
+        "ネン"
+      ],
+      "kun": [
+        "とし"
+      ],
+      "bushu": "干",
+      "bushuRadical": "⼲",
+      "bushuName": "かん",
+      "bushuStrokes": 3,
+      "bushuConfidence": "check",
+      "strokes": 6,
+      "words": [
+        {
+          "w": "年代",
+          "r": "ネン",
+          "reading": "ねんだい",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "少年",
+          "r": "ネン",
+          "reading": "しょうねん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "豊年",
+          "r": "ネン",
+          "reading": "ほうねん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "年",
+          "r": "とし",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "年子",
+          "r": "とし",
+          "reading": "としご",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "年寄り",
+          "r": "とし",
+          "reading": "としより",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 10
+    },
+    {
+      "char": "手",
+      "on": [
+        "シュ"
+      ],
+      "kun": [
+        "て",
+        "た"
+      ],
+      "bushu": "手",
+      "bushuRadical": "⼿",
+      "bushuName": "て",
+      "bushuStrokes": 4,
+      "bushuConfidence": "high",
+      "strokes": 4,
+      "words": [
+        {
+          "w": "手腕",
+          "r": "シュ",
+          "reading": "しゅわん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "挙手",
+          "r": "シュ",
+          "reading": "きょしゅ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "選手",
+          "r": "シュ",
+          "reading": "せんしゅ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "手",
+          "r": "て",
+          "reading": "て",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "手柄",
+          "r": "て",
+          "reading": "てがら",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "素手",
+          "r": "て",
+          "reading": "すで",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "手綱",
+          "r": "た",
+          "reading": "たづな",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "手繰る",
+          "r": "た",
+          "reading": "たぐる",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 10
+    },
+    {
+      "char": "文",
+      "on": [
+        "ブン",
+        "モン"
+      ],
+      "kun": [
+        "ふみ"
+      ],
+      "bushu": "文",
+      "bushuRadical": "⽂",
+      "bushuName": "ぶん",
+      "bushuStrokes": 4,
+      "bushuConfidence": "high",
+      "strokes": 4,
+      "words": [
+        {
+          "w": "文学",
+          "r": "ブン",
+          "reading": "ぶんがく",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "文化",
+          "r": "ブン",
+          "reading": "ぶんか",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "作文",
+          "r": "ブン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "文字",
+          "r": "モン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "経文",
+          "r": "モン",
+          "reading": "きょうもん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "天文学",
+          "r": "モン",
+          "reading": "てんもんがく",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "恋文",
+          "r": "ふみ",
+          "reading": "こいぶみ",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 10
+    },
+    {
+      "char": "早",
+      "on": [
+        "ソウ",
+        "サッ"
+      ],
+      "kun": [
+        "はや-い",
+        "はや-まる",
+        "はや-める"
+      ],
+      "bushu": "日",
+      "bushuRadical": "⽇",
+      "bushuName": "ひ",
+      "bushuStrokes": 4,
+      "bushuConfidence": "high",
+      "strokes": 6,
+      "words": [
+        {
+          "w": "早朝",
+          "r": "ソウ",
+          "reading": "そうちょう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "早晩",
+          "r": "ソウ",
+          "reading": "そうばん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "早々に",
+          "r": "ソウ",
+          "reading": "",
+          "confidence": "none",
+          "usableForQuestions": false
+        },
+        {
+          "w": "早速",
+          "r": "サッ",
+          "reading": "さっそく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "早急",
+          "r": "サッ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "早い",
+          "r": "はやい",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "早口",
+          "r": "はやい",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "素早い",
+          "r": "はやい",
+          "reading": "すばやい",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "早まる",
+          "r": "はやまる",
+          "reading": "はやまる",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "早める",
+          "r": "はやめる",
+          "reading": "はやめる",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 10
+    },
+    {
+      "char": "日",
+      "on": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kun": [
+        "ひ",
+        "か"
+      ],
+      "bushu": "日",
+      "bushuRadical": "⽇",
+      "bushuName": "ひ",
+      "bushuStrokes": 4,
+      "bushuConfidence": "high",
+      "strokes": 4,
+      "words": [
+        {
+          "w": "日時",
+          "r": "ニチ",
+          "reading": "にちじ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "日光",
+          "r": "ニチ",
+          "reading": "にっこう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "毎日",
+          "r": "ニチ",
+          "reading": "まいにち",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "連日",
+          "r": "ジツ",
+          "reading": "れんじつ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "平日",
+          "r": "ジツ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "休日",
+          "r": "ジツ",
+          "reading": "きゅうじつ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "日",
+          "r": "ひ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "日帰り",
+          "r": "ひ",
+          "reading": "ひがえり",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "月曜日",
+          "r": "ひ",
+          "reading": "げつようび",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "三日",
+          "r": "か",
+          "reading": "みっか",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "十日",
+          "r": "か",
+          "reading": "とおか",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 11
+    },
+    {
+      "char": "月",
+      "on": [
+        "ゲツ",
+        "ガツ"
+      ],
+      "kun": [
+        "つき"
+      ],
+      "bushu": "月",
+      "bushuRadical": "⽉",
+      "bushuName": "つき",
+      "bushuStrokes": 4,
+      "bushuConfidence": "high",
+      "strokes": 4,
+      "words": [
+        {
+          "w": "月曜",
+          "r": "ゲツ",
+          "reading": "げつよう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "明月",
+          "r": "ゲツ",
+          "reading": "めいげつ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "歳月",
+          "r": "ゲツ",
+          "reading": "さいげつ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "正月",
+          "r": "ガツ",
+          "reading": "しょうがつ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "九月",
+          "r": "ガツ",
+          "reading": "くがつ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "月",
+          "r": "つき",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "月見",
+          "r": "つき",
+          "reading": "つきみ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "三日月",
+          "r": "つき",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 11
+    },
+    {
+      "char": "校",
+      "on": [
+        "コウ"
+      ],
+      "kun": [],
+      "bushu": "木",
+      "bushuRadical": "⽊",
+      "bushuName": "き",
+      "bushuStrokes": 4,
+      "bushuConfidence": "high",
+      "strokes": 10,
+      "words": [
+        {
+          "w": "校閲",
+          "r": "コウ",
+          "reading": "こうえつ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "将校",
+          "r": "コウ",
+          "reading": "しょうこう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "学校",
+          "r": "コウ",
+          "reading": "がっこう",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 11
+    },
+    {
+      "char": "森",
+      "on": [
+        "シン"
+      ],
+      "kun": [
+        "もり"
+      ],
+      "bushu": "木",
+      "bushuRadical": "⽊",
+      "bushuName": "き",
+      "bushuStrokes": 4,
+      "bushuConfidence": "high",
+      "strokes": 12,
+      "words": [
+        {
+          "w": "森林",
+          "r": "シン",
+          "reading": "しんりん",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "森閑",
+          "r": "シン",
+          "reading": "しんかん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "森厳",
+          "r": "シン",
+          "reading": "しんげん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "森",
+          "r": "もり",
+          "reading": "もり",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 11
+    },
+    {
+      "char": "村",
+      "on": [
+        "ソン"
+      ],
+      "kun": [
+        "むら"
+      ],
+      "bushu": "木",
+      "bushuRadical": "⽊",
+      "bushuName": "き",
+      "bushuStrokes": 4,
+      "bushuConfidence": "high",
+      "strokes": 7,
+      "words": [
+        {
+          "w": "村長",
+          "r": "ソン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "村落",
+          "r": "ソン",
+          "reading": "そんらく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "農村",
+          "r": "ソン",
+          "reading": "のうそん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "村",
+          "r": "むら",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "村里",
+          "r": "むら",
+          "reading": "むらざと",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "村芝居",
+          "r": "むら",
+          "reading": "むらしばい",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 12
+    },
+    {
+      "char": "本",
+      "on": [
+        "ホン"
+      ],
+      "kun": [
+        "もと"
+      ],
+      "bushu": "木",
+      "bushuRadical": "⽊",
+      "bushuName": "き",
+      "bushuStrokes": 4,
+      "bushuConfidence": "check",
+      "strokes": 5,
+      "words": [
+        {
+          "w": "本質",
+          "r": "ホン",
+          "reading": "ほんしつ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "本来",
+          "r": "ホン",
+          "reading": "ほんらい",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "資本",
+          "r": "ホン",
+          "reading": "しほん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "本",
+          "r": "もと",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "旗本",
+          "r": "もと",
+          "reading": "はたもと",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 12
+    },
+    {
+      "char": "木",
+      "on": [
+        "ボク",
+        "モク"
+      ],
+      "kun": [
+        "き",
+        "こ"
+      ],
+      "bushu": "木",
+      "bushuRadical": "⽊",
+      "bushuName": "き",
+      "bushuStrokes": 4,
+      "bushuConfidence": "high",
+      "strokes": 4,
+      "words": [
+        {
+          "w": "木石",
+          "r": "ボク",
+          "reading": "ぼくせき",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "大木",
+          "r": "ボク",
+          "reading": "たいぼく",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "土木",
+          "r": "ボク",
+          "reading": "どぼく",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "木造",
+          "r": "モク",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "樹木",
+          "r": "モク",
+          "reading": "じゅもく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "材木",
+          "r": "モク",
+          "reading": "ざいもく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "木",
+          "r": "き",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "並木",
+          "r": "き",
+          "reading": "なみき",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "拍子木",
+          "r": "き",
+          "reading": "ひょうしぎ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "木立",
+          "r": "こ",
+          "reading": "こだち",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "木陰",
+          "r": "こ",
+          "reading": "こかげ",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 12
+    },
+    {
+      "char": "林",
+      "on": [
+        "リン"
+      ],
+      "kun": [
+        "はやし"
+      ],
+      "bushu": "木",
+      "bushuRadical": "⽊",
+      "bushuName": "き",
+      "bushuStrokes": 4,
+      "bushuConfidence": "high",
+      "strokes": 8,
+      "words": [
+        {
+          "w": "林業",
+          "r": "リン",
+          "reading": "りんぎょう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "林立",
+          "r": "リン",
+          "reading": "りんりつ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "山林",
+          "r": "リン",
+          "reading": "さんりん",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "林",
+          "r": "はやし",
+          "reading": "はやし",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "松林",
+          "r": "はやし",
+          "reading": "まつばやし",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 12
+    },
+    {
+      "char": "正",
+      "on": [
+        "セイ",
+        "ショウ"
+      ],
+      "kun": [
+        "ただ-しい",
+        "ただ-す",
+        "まさ"
+      ],
+      "bushu": "止",
+      "bushuRadical": "⽌",
+      "bushuName": "とめる",
+      "bushuStrokes": 4,
+      "bushuConfidence": "check",
+      "strokes": 5,
+      "words": [
+        {
+          "w": "正義",
+          "r": "セイ",
+          "reading": "せいぎ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "正誤",
+          "r": "セイ",
+          "reading": "せいご",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "訂正",
+          "r": "セイ",
+          "reading": "ていせい",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "正直",
+          "r": "ショウ",
+          "reading": "しょうじき",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "正面",
+          "r": "ショウ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "正月",
+          "r": "ショウ",
+          "reading": "しょうがつ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "正しい",
+          "r": "ただしい",
+          "reading": "ただしい",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "正しさ",
+          "r": "ただしい",
+          "reading": "",
+          "confidence": "none",
+          "usableForQuestions": false
+        },
+        {
+          "w": "正す",
+          "r": "ただす",
+          "reading": "ただす",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "正に",
+          "r": "まさ",
+          "reading": "まさに",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "正夢",
+          "r": "まさ",
+          "reading": "まさゆめ",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 13
+    },
+    {
+      "char": "気",
+      "on": [
+        "キ",
+        "ケ"
+      ],
+      "kun": [],
+      "bushu": "气",
+      "bushuRadical": "⽓",
+      "bushuName": "きがまえ",
+      "bushuStrokes": 4,
+      "bushuConfidence": "high",
+      "strokes": 6,
+      "words": [
+        {
+          "w": "気体",
+          "r": "キ",
+          "reading": "きたい",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "気候",
+          "r": "キ",
+          "reading": "きこう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "元気",
+          "r": "キ",
+          "reading": "げんき",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "気配",
+          "r": "ケ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "気色ばむ",
+          "r": "ケ",
+          "reading": "けしきばむ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "火の気",
+          "r": "ケ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 13
+    },
+    {
+      "char": "水",
+      "on": [
+        "スイ"
+      ],
+      "kun": [
+        "みず"
+      ],
+      "bushu": "水",
+      "bushuRadical": "⽔",
+      "bushuName": "みず",
+      "bushuStrokes": 4,
+      "bushuConfidence": "high",
+      "strokes": 4,
+      "words": [
+        {
+          "w": "水分",
+          "r": "スイ",
+          "reading": "すいぶん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "水陸",
+          "r": "スイ",
+          "reading": "すいりく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "海水",
+          "r": "スイ",
+          "reading": "かいすい",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "水",
+          "r": "みず",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "水色",
+          "r": "みず",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "水浴び",
+          "r": "みず",
+          "reading": "みずあび",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 13
+    },
+    {
+      "char": "火",
+      "on": [
+        "カ"
+      ],
+      "kun": [
+        "ひ",
+        "ほ"
+      ],
+      "bushu": "火",
+      "bushuRadical": "⽕",
+      "bushuName": "ひ",
+      "bushuStrokes": 4,
+      "bushuConfidence": "high",
+      "strokes": 4,
+      "words": [
+        {
+          "w": "火災",
+          "r": "カ",
+          "reading": "かさい",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "灯火",
+          "r": "カ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "発火",
+          "r": "カ",
+          "reading": "はっか",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "火",
+          "r": "ひ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "火花",
+          "r": "ひ",
+          "reading": "ひばな",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "炭火",
+          "r": "ひ",
+          "reading": "すみび",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "火影",
+          "r": "ほ",
+          "reading": "ほかげ",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 13
+    },
+    {
+      "char": "犬",
+      "on": [
+        "ケン"
+      ],
+      "kun": [
+        "いぬ"
+      ],
+      "bushu": "犬",
+      "bushuRadical": "⽝",
+      "bushuName": "いぬ",
+      "bushuStrokes": 4,
+      "bushuConfidence": "high",
+      "strokes": 4,
+      "words": [
+        {
+          "w": "犬歯",
+          "r": "ケン",
+          "reading": "けんし",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "愛犬",
+          "r": "ケン",
+          "reading": "あいけん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "野犬",
+          "r": "ケン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "犬",
+          "r": "いぬ",
+          "reading": "いぬ",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 14
+    },
+    {
+      "char": "王",
+      "on": [
+        "オウ"
+      ],
+      "kun": [],
+      "bushu": "玉",
+      "bushuRadical": "⽟",
+      "bushuName": "たま",
+      "bushuStrokes": 5,
+      "bushuConfidence": "high",
+      "strokes": 4,
+      "words": [
+        {
+          "w": "王子",
+          "r": "オウ",
+          "reading": "おうじ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "帝王",
+          "r": "オウ",
+          "reading": "ていおう",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 14
+    },
+    {
+      "char": "玉",
+      "on": [
+        "ギョク"
+      ],
+      "kun": [
+        "たま"
+      ],
+      "bushu": "玉",
+      "bushuRadical": "⽟",
+      "bushuName": "たま",
+      "bushuStrokes": 5,
+      "bushuConfidence": "high",
+      "strokes": 5,
+      "words": [
+        {
+          "w": "玉座",
+          "r": "ギョク",
+          "reading": "ぎょくざ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "玉石",
+          "r": "ギョク",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "宝玉",
+          "r": "ギョク",
+          "reading": "ほうぎょく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "玉",
+          "r": "たま",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "目玉",
+          "r": "たま",
+          "reading": "めだま",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 14
+    },
+    {
+      "char": "生",
+      "on": [
+        "セイ",
+        "ショウ"
+      ],
+      "kun": [
+        "い-きる",
+        "い-かす",
+        "い-ける",
+        "う-まれる",
+        "う-む",
+        "おう",
+        "は-える",
+        "は-やす",
+        "き",
+        "なま"
+      ],
+      "bushu": "生",
+      "bushuRadical": "⽣",
+      "bushuName": "うまれる",
+      "bushuStrokes": 5,
+      "bushuConfidence": "high",
+      "strokes": 5,
+      "words": [
+        {
+          "w": "生活",
+          "r": "セイ",
+          "reading": "せいかつ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "発生",
+          "r": "セイ",
+          "reading": "はっせい",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "先生",
+          "r": "セイ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "生滅",
+          "r": "ショウ",
+          "reading": "しょうめつ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "一生",
+          "r": "ショウ",
+          "reading": "いっしょう",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "誕生",
+          "r": "ショウ",
+          "reading": "たんじょう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "生きる",
+          "r": "いきる",
+          "reading": "いきる",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "長生き",
+          "r": "いきる",
+          "reading": "ながいき",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "生かす",
+          "r": "いかす",
+          "reading": "いかす",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "生ける",
+          "r": "いける",
+          "reading": "いける",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "生け捕り",
+          "r": "いける",
+          "reading": "いけどり",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "生まれる",
+          "r": "うまれる",
+          "reading": "うまれる",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "生まれ",
+          "r": "うまれる",
+          "reading": "うまれ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "生む",
+          "r": "うむ",
+          "reading": "うむ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "生い立ち",
+          "r": "おう",
+          "reading": "おいたち",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "生い茂る",
+          "r": "おう",
+          "reading": "おいしげる",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "生える",
+          "r": "はえる",
+          "reading": "はえる",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "芽生える",
+          "r": "はえる",
+          "reading": "めばえる",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "生やす",
+          "r": "はやす",
+          "reading": "はやす",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "生糸",
+          "r": "き",
+          "reading": "きいと",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "生地",
+          "r": "き",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "生一本",
+          "r": "き",
+          "reading": "きいっぽん",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "生の野菜",
+          "r": "なま",
+          "reading": "",
+          "confidence": "none",
+          "usableForQuestions": false
+        },
+        {
+          "w": "生水",
+          "r": "なま",
+          "reading": "なまみず",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "生々しい",
+          "r": "なま",
+          "reading": "なまなましい",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 14
+    },
+    {
+      "char": "男",
+      "on": [
+        "ダン",
+        "ナン"
+      ],
+      "kun": [
+        "おとこ"
+      ],
+      "bushu": "田",
+      "bushuRadical": "⽥",
+      "bushuName": "た",
+      "bushuStrokes": 5,
+      "bushuConfidence": "high",
+      "strokes": 7,
+      "words": [
+        {
+          "w": "男子",
+          "r": "ダン",
+          "reading": "だんし",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "男女",
+          "r": "ダン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "男性",
+          "r": "ダン",
+          "reading": "だんせい",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "長男",
+          "r": "ナン",
+          "reading": "ちょうなん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "美男",
+          "r": "ナン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "善男善女",
+          "r": "ナン",
+          "reading": "ぜんなんぜんにょ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "男",
+          "r": "おとこ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "男らしい",
+          "r": "おとこ",
+          "reading": "おとこらしい",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 15
+    },
+    {
+      "char": "町",
+      "on": [
+        "チョウ"
+      ],
+      "kun": [
+        "まち"
+      ],
+      "bushu": "田",
+      "bushuRadical": "⽥",
+      "bushuName": "た",
+      "bushuStrokes": 5,
+      "bushuConfidence": "high",
+      "strokes": 7,
+      "words": [
+        {
+          "w": "町会",
+          "r": "チョウ",
+          "reading": "ちょうかい",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "市町村",
+          "r": "チョウ",
+          "reading": "しちょうそん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "町",
+          "r": "まち",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "町外れ",
+          "r": "まち",
+          "reading": "まちはずれ",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 15
+    },
+    {
+      "char": "田",
+      "on": [
+        "デン"
+      ],
+      "kun": [
+        "た"
+      ],
+      "bushu": "田",
+      "bushuRadical": "⽥",
+      "bushuName": "た",
+      "bushuStrokes": 5,
+      "bushuConfidence": "high",
+      "strokes": 5,
+      "words": [
+        {
+          "w": "田地",
+          "r": "デン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "水田",
+          "r": "デン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "油田",
+          "r": "デン",
+          "reading": "ゆでん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "田",
+          "r": "た",
+          "reading": "た",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "田植え",
+          "r": "た",
+          "reading": "たうえ",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 15
+    },
+    {
+      "char": "白",
+      "on": [
+        "ハク",
+        "ビャク"
+      ],
+      "kun": [
+        "しろ",
+        "しら",
+        "しろ-い"
+      ],
+      "bushu": "白",
+      "bushuRadical": "⽩",
+      "bushuName": "しろ",
+      "bushuStrokes": 5,
+      "bushuConfidence": "high",
+      "strokes": 5,
+      "words": [
+        {
+          "w": "白髪",
+          "r": "ハク",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "紅白",
+          "r": "ハク",
+          "reading": "こうはく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "明白",
+          "r": "ハク",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "黒白",
+          "r": "ビャク",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "白",
+          "r": "しろ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "白黒",
+          "r": "しろ",
+          "reading": "しろくろ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "真っ白",
+          "r": "しろ",
+          "reading": "まっしろ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "白壁",
+          "r": "しら",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "白む",
+          "r": "しら",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "白ける",
+          "r": "しら",
+          "reading": "しらける",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "白い",
+          "r": "しろい",
+          "reading": "しろい",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 15
+    },
+    {
+      "char": "百",
+      "on": [
+        "ヒャク"
+      ],
+      "kun": [],
+      "bushu": "白",
+      "bushuRadical": "⽩",
+      "bushuName": "しろ",
+      "bushuStrokes": 5,
+      "bushuConfidence": "check",
+      "strokes": 6,
+      "words": [
+        {
+          "w": "百貨店",
+          "r": "ヒャク",
+          "reading": "ひゃっかてん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "百科全書",
+          "r": "ヒャク",
+          "reading": "ひゃっかぜんしょ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "数百",
+          "r": "ヒャク",
+          "reading": "すうひゃく",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 16
+    },
+    {
+      "char": "目",
+      "on": [
+        "モク",
+        "ボク"
+      ],
+      "kun": [
+        "め",
+        "ま"
+      ],
+      "bushu": "目",
+      "bushuRadical": "⽬",
+      "bushuName": "め",
+      "bushuStrokes": 5,
+      "bushuConfidence": "high",
+      "strokes": 5,
+      "words": [
+        {
+          "w": "目的",
+          "r": "モク",
+          "reading": "もくてき",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "目前",
+          "r": "モク",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "項目",
+          "r": "モク",
+          "reading": "こうもく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "面目",
+          "r": "ボク",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "目",
+          "r": "め",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "目立つ",
+          "r": "め",
+          "reading": "めだつ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "結び目",
+          "r": "め",
+          "reading": "むすびめ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "目の当たり",
+          "r": "ま",
+          "reading": "まのあたり",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "目深",
+          "r": "ま",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 16
+    },
+    {
+      "char": "石",
+      "on": [
+        "セキ",
+        "シャク",
+        "コク"
+      ],
+      "kun": [
+        "いし"
+      ],
+      "bushu": "石",
+      "bushuRadical": "⽯",
+      "bushuName": "いし",
+      "bushuStrokes": 5,
+      "bushuConfidence": "high",
+      "strokes": 5,
+      "words": [
+        {
+          "w": "石材",
+          "r": "セキ",
+          "reading": "せきざい",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "岩石",
+          "r": "セキ",
+          "reading": "がんせき",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "宝石",
+          "r": "セキ",
+          "reading": "ほうせき",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "磁石",
+          "r": "シャク",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "石高",
+          "r": "コク",
+          "reading": "こくだか",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "千石船",
+          "r": "コク",
+          "reading": "せんごくぶね",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "石",
+          "r": "いし",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "小石",
+          "r": "いし",
+          "reading": "こいし",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 16
+    },
+    {
+      "char": "空",
+      "on": [
+        "クウ"
+      ],
+      "kun": [
+        "そら",
+        "あ-く",
+        "あ-ける",
+        "から"
+      ],
+      "bushu": "穴",
+      "bushuRadical": "⽳",
+      "bushuName": "あな",
+      "bushuStrokes": 5,
+      "bushuConfidence": "high",
+      "strokes": 8,
+      "words": [
+        {
+          "w": "空想",
+          "r": "クウ",
+          "reading": "くうそう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "空港",
+          "r": "クウ",
+          "reading": "くうこう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "上空",
+          "r": "クウ",
+          "reading": "じょうくう",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "空",
+          "r": "そら",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "空色",
+          "r": "そら",
+          "reading": "そらいろ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "青空",
+          "r": "そら",
+          "reading": "あおぞら",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "空く",
+          "r": "あく",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "空き巣",
+          "r": "あく",
+          "reading": "あきす",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "空ける",
+          "r": "あける",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "空",
+          "r": "から",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "空手",
+          "r": "から",
+          "reading": "からて",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "空手形",
+          "r": "から",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 16
+    },
+    {
+      "char": "立",
+      "on": [
+        "リツ",
+        "リュウ"
+      ],
+      "kun": [
+        "た-つ",
+        "た-てる"
+      ],
+      "bushu": "立",
+      "bushuRadical": "⽴",
+      "bushuName": "たつ",
+      "bushuStrokes": 5,
+      "bushuConfidence": "high",
+      "strokes": 5,
+      "words": [
+        {
+          "w": "立案",
+          "r": "リツ",
+          "reading": "りつあん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "起立",
+          "r": "リツ",
+          "reading": "きりつ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "独立",
+          "r": "リツ",
+          "reading": "どくりつ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "建立",
+          "r": "リュウ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "立つ",
+          "r": "たつ",
+          "reading": "たつ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "立場",
+          "r": "たつ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "夕立",
+          "r": "たつ",
+          "reading": "ゆうだち",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "立てる",
+          "r": "たてる",
+          "reading": "たてる",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "立て札",
+          "r": "たてる",
+          "reading": "たてふだ",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 17
+    },
+    {
+      "char": "竹",
+      "on": [
+        "チク"
+      ],
+      "kun": [
+        "たけ"
+      ],
+      "bushu": "竹",
+      "bushuRadical": "⽵",
+      "bushuName": "たけ",
+      "bushuStrokes": 6,
+      "bushuConfidence": "high",
+      "strokes": 6,
+      "words": [
+        {
+          "w": "竹林",
+          "r": "チク",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "竹馬の友",
+          "r": "チク",
+          "reading": "ちくばのとも",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "爆竹",
+          "r": "チク",
+          "reading": "ばくちく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "竹",
+          "r": "たけ",
+          "reading": "たけ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "竹やぶ",
+          "r": "たけ",
+          "reading": "たけやぶ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "さお竹",
+          "r": "たけ",
+          "reading": "さおだけ",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 17
+    },
+    {
+      "char": "糸",
+      "on": [
+        "シ"
+      ],
+      "kun": [
+        "いと"
+      ],
+      "bushu": "糸",
+      "bushuRadical": "⽷",
+      "bushuName": "いと",
+      "bushuStrokes": 6,
+      "bushuConfidence": "high",
+      "strokes": 6,
+      "words": [
+        {
+          "w": "綿糸",
+          "r": "シ",
+          "reading": "めんし",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "蚕糸",
+          "r": "シ",
+          "reading": "さんし",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "製糸",
+          "r": "シ",
+          "reading": "せいし",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "糸",
+          "r": "いと",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "糸目",
+          "r": "いと",
+          "reading": "いとめ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "毛糸",
+          "r": "いと",
+          "reading": "けいと",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 17
+    },
+    {
+      "char": "耳",
+      "on": [
+        "ジ"
+      ],
+      "kun": [
+        "みみ"
+      ],
+      "bushu": "耳",
+      "bushuRadical": "⽿",
+      "bushuName": "みみ",
+      "bushuStrokes": 6,
+      "bushuConfidence": "high",
+      "strokes": 6,
+      "words": [
+        {
+          "w": "耳鼻科",
+          "r": "ジ",
+          "reading": "じびか",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "中耳炎",
+          "r": "ジ",
+          "reading": "ちゅうじえん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "耳",
+          "r": "みみ",
+          "reading": "みみ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "早耳",
+          "r": "みみ",
+          "reading": "はやみみ",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 17
+    },
+    {
+      "char": "花",
+      "on": [
+        "カ"
+      ],
+      "kun": [
+        "はな"
+      ],
+      "bushu": "艸",
+      "bushuRadical": "⾋",
+      "bushuName": "くさ",
+      "bushuStrokes": 6,
+      "bushuConfidence": "high",
+      "strokes": 7,
+      "words": [
+        {
+          "w": "花弁",
+          "r": "カ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "花壇",
+          "r": "カ",
+          "reading": "かだん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "落花",
+          "r": "カ",
+          "reading": "らっか",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "花",
+          "r": "はな",
+          "reading": "はな",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "花火",
+          "r": "はな",
+          "reading": "はなび",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "草花",
+          "r": "はな",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 18
+    },
+    {
+      "char": "草",
+      "on": [
+        "ソウ"
+      ],
+      "kun": [
+        "くさ"
+      ],
+      "bushu": "艸",
+      "bushuRadical": "⾋",
+      "bushuName": "くさ",
+      "bushuStrokes": 6,
+      "bushuConfidence": "high",
+      "strokes": 9,
+      "words": [
+        {
+          "w": "草案",
+          "r": "ソウ",
+          "reading": "そうあん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "雑草",
+          "r": "ソウ",
+          "reading": "ざっそう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "牧草",
+          "r": "ソウ",
+          "reading": "ぼくそう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "草",
+          "r": "くさ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "草花",
+          "r": "くさ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "語り草",
+          "r": "くさ",
+          "reading": "かたりぐさ",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 18
+    },
+    {
+      "char": "虫",
+      "on": [
+        "チュウ"
+      ],
+      "kun": [
+        "むし"
+      ],
+      "bushu": "虫",
+      "bushuRadical": "⾍",
+      "bushuName": "むし",
+      "bushuStrokes": 6,
+      "bushuConfidence": "high",
+      "strokes": 6,
+      "words": [
+        {
+          "w": "虫類",
+          "r": "チュウ",
+          "reading": "ちゅうるい",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "幼虫",
+          "r": "チュウ",
+          "reading": "ようちゅう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "害虫",
+          "r": "チュウ",
+          "reading": "がいちゅう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "虫",
+          "r": "むし",
+          "reading": "むし",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "毛虫",
+          "r": "むし",
+          "reading": "けむし",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 18
+    },
+    {
+      "char": "見",
+      "on": [
+        "ケン"
+      ],
+      "kun": [
+        "み-る",
+        "み-える",
+        "み-せる"
+      ],
+      "bushu": "見",
+      "bushuRadical": "⾒",
+      "bushuName": "みる",
+      "bushuStrokes": 7,
+      "bushuConfidence": "high",
+      "strokes": 7,
+      "words": [
+        {
+          "w": "見学",
+          "r": "ケン",
+          "reading": "けんがく",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "見地",
+          "r": "ケン",
+          "reading": "けんち",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "意見",
+          "r": "ケン",
+          "reading": "いけん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "見る",
+          "r": "みる",
+          "reading": "みる",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "下見",
+          "r": "みる",
+          "reading": "したみ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "見える",
+          "r": "みえる",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "見せる",
+          "r": "みせる",
+          "reading": "みせる",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "顔見せ",
+          "r": "みせる",
+          "reading": "かおみせ",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 18
+    },
+    {
+      "char": "貝",
+      "on": [],
+      "kun": [
+        "かい"
+      ],
+      "bushu": "貝",
+      "bushuRadical": "⾙",
+      "bushuName": "かい",
+      "bushuStrokes": 7,
+      "bushuConfidence": "high",
+      "strokes": 7,
+      "words": [
+        {
+          "w": "貝",
+          "r": "かい",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "貝細工",
+          "r": "かい",
+          "reading": "かいざいく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "ほら貝",
+          "r": "かい",
+          "reading": "ほらがい",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 19
+    },
+    {
+      "char": "赤",
+      "on": [
+        "セキ",
+        "シャク"
+      ],
+      "kun": [
+        "あか",
+        "あか-い",
+        "あか-らむ",
+        "あか-らめる"
+      ],
+      "bushu": "赤",
+      "bushuRadical": "⾚",
+      "bushuName": "あか",
+      "bushuStrokes": 7,
+      "bushuConfidence": "high",
+      "strokes": 7,
+      "words": [
+        {
+          "w": "赤道",
+          "r": "セキ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "赤貧",
+          "r": "セキ",
+          "reading": "せきひん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "発赤",
+          "r": "セキ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "赤銅",
+          "r": "シャク",
+          "reading": "しゃくどう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "赤",
+          "r": "あか",
+          "reading": "あか",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "赤字",
+          "r": "あか",
+          "reading": "あかじ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "赤ん坊",
+          "r": "あか",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "赤い",
+          "r": "あかい",
+          "reading": "あかい",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "赤らむ",
+          "r": "あからむ",
+          "reading": "あからむ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "赤らめる",
+          "r": "あからめる",
+          "reading": "あからめる",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 19
+    },
+    {
+      "char": "足",
+      "on": [
+        "ソク"
+      ],
+      "kun": [
+        "あし",
+        "た-りる",
+        "たる",
+        "た-す"
+      ],
+      "bushu": "足",
+      "bushuRadical": "⾜",
+      "bushuName": "あし",
+      "bushuStrokes": 7,
+      "bushuConfidence": "high",
+      "strokes": 7,
+      "words": [
+        {
+          "w": "足跡",
+          "r": "ソク",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "遠足",
+          "r": "ソク",
+          "reading": "えんそく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "補足",
+          "r": "ソク",
+          "reading": "ほそく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "足",
+          "r": "あし",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "足音",
+          "r": "あし",
+          "reading": "あしおと",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "素足",
+          "r": "あし",
+          "reading": "すあし",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "足りる",
+          "r": "たりる",
+          "reading": "たりる",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "舌足らず",
+          "r": "たる",
+          "reading": "したたらず",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "足す",
+          "r": "たす",
+          "reading": "たす",
+          "confidence": "high",
+          "usableForQuestions": true
+        }
+      ],
+      "step": 19
+    },
+    {
+      "char": "車",
+      "on": [
+        "シャ"
+      ],
+      "kun": [
+        "くるま"
+      ],
+      "bushu": "車",
+      "bushuRadical": "⾞",
+      "bushuName": "くるま",
+      "bushuStrokes": 7,
+      "bushuConfidence": "high",
+      "strokes": 7,
+      "words": [
+        {
+          "w": "車輪",
+          "r": "シャ",
+          "reading": "しゃりん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "車庫",
+          "r": "シャ",
+          "reading": "しゃこ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "電車",
+          "r": "シャ",
+          "reading": "でんしゃ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "車",
+          "r": "くるま",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "歯車",
+          "r": "くるま",
+          "reading": "はぐるま",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 19
+    },
+    {
+      "char": "金",
+      "on": [
+        "キン",
+        "コン"
+      ],
+      "kun": [
+        "かね",
+        "かな"
+      ],
+      "bushu": "金",
+      "bushuRadical": "⾦",
+      "bushuName": "かね",
+      "bushuStrokes": 8,
+      "bushuConfidence": "high",
+      "strokes": 8,
+      "words": [
+        {
+          "w": "金属",
+          "r": "キン",
+          "reading": "きんぞく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "金銭",
+          "r": "キン",
+          "reading": "きんせん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "純金",
+          "r": "キン",
+          "reading": "じゅんきん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "金色",
+          "r": "コン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "金剛力",
+          "r": "コン",
+          "reading": "こんごうりき",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "黄金",
+          "r": "コン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "金",
+          "r": "かね",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "金持ち",
+          "r": "かね",
+          "reading": "かねもち",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "針金",
+          "r": "かね",
+          "reading": "はりがね",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "金物",
+          "r": "かな",
+          "reading": "かなもの",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "金具",
+          "r": "かな",
+          "reading": "かなぐ",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "金縛り",
+          "r": "かな",
+          "reading": "かなしばり",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 20
+    },
+    {
+      "char": "雨",
+      "on": [
+        "ウ"
+      ],
+      "kun": [
+        "あめ",
+        "あま"
+      ],
+      "bushu": "雨",
+      "bushuRadical": "⾬",
+      "bushuName": "あめ",
+      "bushuStrokes": 8,
+      "bushuConfidence": "high",
+      "strokes": 8,
+      "words": [
+        {
+          "w": "雨量",
+          "r": "ウ",
+          "reading": "うりょう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "降雨",
+          "r": "ウ",
+          "reading": "こうう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "梅雨",
+          "r": "ウ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "雨",
+          "r": "あめ",
+          "reading": "あめ",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "大雨",
+          "r": "あめ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "雨雲",
+          "r": "あま",
+          "reading": "あまぐも",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "雨戸",
+          "r": "あま",
+          "reading": "あまど",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "雨具",
+          "r": "あま",
+          "reading": "あまぐ",
+          "confidence": "high",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 20
+    },
+    {
+      "char": "青",
+      "on": [
+        "セイ",
+        "ショウ"
+      ],
+      "kun": [
+        "あお",
+        "あお-い"
+      ],
+      "bushu": "靑",
+      "bushuRadical": "⾭",
+      "bushuName": "あお",
+      "bushuStrokes": 8,
+      "bushuConfidence": "high",
+      "strokes": 8,
+      "words": [
+        {
+          "w": "青天",
+          "r": "セイ",
+          "reading": "せいてん",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "青銅",
+          "r": "セイ",
+          "reading": "せいどう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "青年",
+          "r": "セイ",
+          "reading": "せいねん",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "緑青",
+          "r": "ショウ",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "紺青",
+          "r": "ショウ",
+          "reading": "こんじょう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "群青",
+          "r": "ショウ",
+          "reading": "ぐんじょう",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "青",
+          "r": "あお",
+          "reading": "あお",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "青ざめる",
+          "r": "あお",
+          "reading": "あおざめる",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "青い",
+          "r": "あおい",
+          "reading": "あおい",
+          "confidence": "high",
+          "usableForQuestions": true
+        },
+        {
+          "w": "青さ",
+          "r": "あおい",
+          "reading": "",
+          "confidence": "none",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 20
+    },
+    {
+      "char": "音",
+      "on": [
+        "オン",
+        "イン"
+      ],
+      "kun": [
+        "おと",
+        "ね"
+      ],
+      "bushu": "音",
+      "bushuRadical": "⾳",
+      "bushuName": "おと",
+      "bushuStrokes": 9,
+      "bushuConfidence": "high",
+      "strokes": 9,
+      "words": [
+        {
+          "w": "音楽",
+          "r": "オン",
+          "reading": "おんがく",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "発音",
+          "r": "オン",
+          "reading": "はつおん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "騒音",
+          "r": "オン",
+          "reading": "そうおん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "福音",
+          "r": "イン",
+          "reading": "ふくいん",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "母音",
+          "r": "イン",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "音",
+          "r": "おと",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "物音",
+          "r": "おと",
+          "reading": "ものおと",
+          "confidence": "high",
+          "usableForQuestions": false
+        },
+        {
+          "w": "音",
+          "r": "ね",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        },
+        {
+          "w": "音色",
+          "r": "ね",
+          "reading": "",
+          "confidence": "check",
+          "usableForQuestions": false
+        }
+      ],
+      "step": 20
+    }
+  ]
+}

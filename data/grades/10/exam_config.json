@@ -1,0 +1,85 @@
+{
+  "metadata": {
+    "title": "漢検10級 練習検定の基準構成",
+    "source": "https://www.kanken.or.jp/kanken/grades/sample/data/outline_degree_example_10m_3.pdf",
+    "note": "2026年度第1回過去問の実測。筆順・画数は別分野に分割。自作教材は本番の問題文を複製しない。"
+  },
+  "grade": 10,
+  "gradeReadingScopeVerified": false,
+  "durationMinutes": 40,
+  "totalQuestions": 81,
+  "totalPoints": 150,
+  "passScore": 120,
+  "fields": [
+    {
+      "id": "yomi",
+      "number": 1,
+      "name": "かんじのよみ",
+      "questionCount": 20,
+      "pointsPerQuestion": 2,
+      "maxPoints": 40,
+      "format": "writtenKana",
+      "answerUi": "kanapad"
+    },
+    {
+      "id": "hitsujun",
+      "number": 2,
+      "name": "かきじゅん",
+      "questionCount": 12,
+      "pointsPerQuestion": 1,
+      "maxPoints": 12,
+      "format": "written",
+      "answerUi": "handwrite"
+    },
+    {
+      "id": "sameReading",
+      "number": 3,
+      "name": "いろいろなよみかた",
+      "questionCount": 8,
+      "pointsPerQuestion": 2,
+      "maxPoints": 16,
+      "format": "writtenKana",
+      "answerUi": "kanapad"
+    },
+    {
+      "id": "readChoice",
+      "number": 4,
+      "name": "ただしいよみかた",
+      "questionCount": 5,
+      "pointsPerQuestion": 2,
+      "maxPoints": 10,
+      "format": "choice",
+      "answerUi": "choice"
+    },
+    {
+      "id": "addYomi",
+      "number": 5,
+      "name": "よみがなをたす",
+      "questionCount": 6,
+      "pointsPerQuestion": 2,
+      "maxPoints": 12,
+      "format": "writtenKana",
+      "answerUi": "kanapad"
+    },
+    {
+      "id": "taigi",
+      "number": 6,
+      "name": "はんたい・たいおうのことば",
+      "questionCount": 10,
+      "pointsPerQuestion": 2,
+      "maxPoints": 20,
+      "format": "written",
+      "answerUi": "handwrite"
+    },
+    {
+      "id": "kakitori",
+      "number": 7,
+      "name": "かんじをかく",
+      "questionCount": 20,
+      "pointsPerQuestion": 2,
+      "maxPoints": 40,
+      "format": "written",
+      "answerUi": "handwrite"
+    }
+  ]
+}

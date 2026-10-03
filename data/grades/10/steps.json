@@ -1,0 +1,231 @@
+{
+  "metadata": {
+    "grade": 10,
+    "totalSteps": 20,
+    "totalKanji": 80,
+    "stepSize": 4,
+    "note": "stepSizeは設定上の1日目安です。学習時は生成済みの固定step割当を優先します。"
+  },
+  "steps": [
+    {
+      "id": 1,
+      "label": "Step 1",
+      "capacity": 4,
+      "chars": [
+        "一",
+        "下",
+        "三",
+        "七"
+      ]
+    },
+    {
+      "id": 2,
+      "label": "Step 2",
+      "capacity": 4,
+      "chars": [
+        "上",
+        "中",
+        "九",
+        "五"
+      ]
+    },
+    {
+      "id": 3,
+      "label": "Step 3",
+      "capacity": 4,
+      "chars": [
+        "二",
+        "休",
+        "人",
+        "先"
+      ]
+    },
+    {
+      "id": 4,
+      "label": "Step 4",
+      "capacity": 4,
+      "chars": [
+        "入",
+        "八",
+        "六",
+        "円"
+      ]
+    },
+    {
+      "id": 5,
+      "label": "Step 5",
+      "capacity": 4,
+      "chars": [
+        "出",
+        "力",
+        "十",
+        "千"
+      ]
+    },
+    {
+      "id": 6,
+      "label": "Step 6",
+      "capacity": 4,
+      "chars": [
+        "右",
+        "口",
+        "名",
+        "四"
+      ]
+    },
+    {
+      "id": 7,
+      "label": "Step 7",
+      "capacity": 4,
+      "chars": [
+        "土",
+        "夕",
+        "大",
+        "天"
+      ]
+    },
+    {
+      "id": 8,
+      "label": "Step 8",
+      "capacity": 4,
+      "chars": [
+        "女",
+        "学",
+        "子",
+        "字"
+      ]
+    },
+    {
+      "id": 9,
+      "label": "Step 9",
+      "capacity": 4,
+      "chars": [
+        "小",
+        "山",
+        "川",
+        "左"
+      ]
+    },
+    {
+      "id": 10,
+      "label": "Step 10",
+      "capacity": 4,
+      "chars": [
+        "年",
+        "手",
+        "文",
+        "早"
+      ]
+    },
+    {
+      "id": 11,
+      "label": "Step 11",
+      "capacity": 4,
+      "chars": [
+        "日",
+        "月",
+        "校",
+        "森"
+      ]
+    },
+    {
+      "id": 12,
+      "label": "Step 12",
+      "capacity": 4,
+      "chars": [
+        "村",
+        "本",
+        "木",
+        "林"
+      ]
+    },
+    {
+      "id": 13,
+      "label": "Step 13",
+      "capacity": 4,
+      "chars": [
+        "正",
+        "気",
+        "水",
+        "火"
+      ]
+    },
+    {
+      "id": 14,
+      "label": "Step 14",
+      "capacity": 4,
+      "chars": [
+        "犬",
+        "王",
+        "玉",
+        "生"
+      ]
+    },
+    {
+      "id": 15,
+      "label": "Step 15",
+      "capacity": 4,
+      "chars": [
+        "男",
+        "町",
+        "田",
+        "白"
+      ]
+    },
+    {
+      "id": 16,
+      "label": "Step 16",
+      "capacity": 4,
+      "chars": [
+        "百",
+        "目",
+        "石",
+        "空"
+      ]
+    },
+    {
+      "id": 17,
+      "label": "Step 17",
+      "capacity": 4,
+      "chars": [
+        "立",
+        "竹",
+        "糸",
+        "耳"
+      ]
+    },
+    {
+      "id": 18,
+      "label": "Step 18",
+      "capacity": 4,
+      "chars": [
+        "花",
+        "草",
+        "虫",
+        "見"
+      ]
+    },
+    {
+      "id": 19,
+      "label": "Step 19",
+      "capacity": 4,
+      "chars": [
+        "貝",
+        "赤",
+        "足",
+        "車"
+      ]
+    },
+    {
+      "id": 20,
+      "label": "Step 20",
+      "capacity": 4,
+      "chars": [
+        "金",
+        "雨",
+        "青",
+        "音"
+      ]
+    }
+  ]
+}

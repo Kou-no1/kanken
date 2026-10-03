@@ -1,0 +1,156 @@
+{
+  "metadata": {
+    "grade": 10,
+    "field": "doon",
+    "count": 8,
+    "generatedFromPrimaryData": true,
+    "gradeReadingScopeVerified": false,
+    "note": "同じ全体読みの実在語になる候補を除外します。"
+  },
+  "questions": [
+    {
+      "id": "g10-doon-0001",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "上",
+      "word": "上人",
+      "prompt": "「□人」（しょうにん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "上",
+        "小",
+        "正",
+        "生",
+        "青"
+      ],
+      "answer": "上",
+      "reading": "しょう",
+      "wordReading": "しょうにん",
+      "explanation": "「上人」では「上」を使います。"
+    },
+    {
+      "id": "g10-doon-0002",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "千",
+      "word": "千円",
+      "prompt": "「□円」（せんえん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "川",
+        "千",
+        "先"
+      ],
+      "answer": "千",
+      "reading": "せん",
+      "wordReading": "せんえん",
+      "explanation": "「千円」では「千」を使います。"
+    },
+    {
+      "id": "g10-doon-0003",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "千",
+      "word": "千人力",
+      "prompt": "「□人力」（せんにんりき）の□に入る漢字を選びなさい。",
+      "choices": [
+        "川",
+        "先",
+        "千"
+      ],
+      "answer": "千",
+      "reading": "せん",
+      "wordReading": "せんにんりき",
+      "explanation": "「千人力」では「千」を使います。"
+    },
+    {
+      "id": "g10-doon-0004",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "小",
+      "word": "大小",
+      "prompt": "「大□」（だいしょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "上",
+        "正",
+        "生",
+        "小",
+        "青"
+      ],
+      "answer": "小",
+      "reading": "しょう",
+      "wordReading": "だいしょう",
+      "explanation": "「大小」では「小」を使います。"
+    },
+    {
+      "id": "g10-doon-0005",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "正",
+      "word": "正月",
+      "prompt": "「□月」（しょうがつ）の□に入る漢字を選びなさい。",
+      "choices": [
+        "小",
+        "上",
+        "生",
+        "青",
+        "正"
+      ],
+      "answer": "正",
+      "reading": "しょう",
+      "wordReading": "しょうがつ",
+      "explanation": "「正月」では「正」を使います。"
+    },
+    {
+      "id": "g10-doon-0006",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "生",
+      "word": "一生",
+      "prompt": "「一□」（いっしょう）の□に入る漢字を選びなさい。",
+      "choices": [
+        "生",
+        "小",
+        "上",
+        "正",
+        "青"
+      ],
+      "answer": "生",
+      "reading": "しょう",
+      "wordReading": "いっしょう",
+      "explanation": "「一生」では「生」を使います。"
+    },
+    {
+      "id": "g10-doon-0007",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "青",
+      "word": "青天",
+      "prompt": "「□天」（せいてん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "青",
+        "正",
+        "生"
+      ],
+      "answer": "青",
+      "reading": "せい",
+      "wordReading": "せいてん",
+      "explanation": "「青天」では「青」を使います。"
+    },
+    {
+      "id": "g10-doon-0008",
+      "field": "doon",
+      "mode": "choice",
+      "targetChar": "青",
+      "word": "青年",
+      "prompt": "「□年」（せいねん）の□に入る漢字を選びなさい。",
+      "choices": [
+        "正",
+        "青",
+        "生"
+      ],
+      "answer": "青",
+      "reading": "せい",
+      "wordReading": "せいねん",
+      "explanation": "「青年」では「青」を使います。"
+    }
+  ]
+}
