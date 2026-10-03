@@ -1,0 +1,146 @@
+{
+  "metadata": {
+    "grade": 8,
+    "schoolYear": 3,
+    "generatedAt": "2026-10-03T03:08:10.921Z",
+    "gradeReadingScopeVerified": false,
+    "readingGrade": null
+  },
+  "characterCoverage": {
+    "expectedNew": 200,
+    "generatedNew": 200,
+    "base": 240,
+    "cumulative": 440,
+    "educationAndKankenSetsEqual": true
+  },
+  "readingCoverage": {
+    "total": 494,
+    "on": 245,
+    "kun": 249,
+    "gradeScopedReadings": null,
+    "omittedEmptyReadings": [
+      {
+        "char": "真",
+        "examples": [
+          "真ん中"
+        ]
+      }
+    ],
+    "omittedEmptyReadingCount": 1,
+    "source": "文化庁「常用漢字表」由来データ"
+  },
+  "exampleCoverage": {
+    "total": 1125,
+    "high": 917,
+    "check": 184,
+    "none": 19,
+    "exclude": 5,
+    "usableForQuestions": 621
+  },
+  "radicalCoverage": {
+    "high": 137,
+    "check": 63,
+    "needsReviewCharacters": [
+      "世",
+      "主",
+      "全",
+      "具",
+      "列",
+      "勝",
+      "勉",
+      "化",
+      "医",
+      "区",
+      "去",
+      "取",
+      "受",
+      "反",
+      "向",
+      "商",
+      "命",
+      "問",
+      "和",
+      "央",
+      "委",
+      "対",
+      "島",
+      "州",
+      "幸",
+      "平",
+      "悪",
+      "意",
+      "息",
+      "悲",
+      "整",
+      "放",
+      "曲",
+      "期",
+      "服",
+      "有",
+      "業",
+      "次",
+      "歯",
+      "氷",
+      "炭",
+      "申",
+      "畑",
+      "由",
+      "県",
+      "真",
+      "相",
+      "着",
+      "章",
+      "育",
+      "表",
+      "運",
+      "進",
+      "送",
+      "速",
+      "追",
+      "返",
+      "遊",
+      "都",
+      "部",
+      "酒",
+      "重",
+      "題"
+    ]
+  },
+  "strokeCoverage": {
+    "populated": 200,
+    "missing": []
+  },
+  "questionCounts": {
+    "q_yomi": 595,
+    "q_kakitori": 595,
+    "q_bushu": 200,
+    "q_strokes": 200,
+    "q_okurigana": 157,
+    "q_doon": 209,
+    "q_sameReading": 621,
+    "q_onkun": 392,
+    "q_sameBushu": 184,
+    "q_readChoice": 595,
+    "q_yomi_base": 725,
+    "q_kousei": 0,
+    "q_taigi": 0,
+    "q_yoji": 0,
+    "q_goji": 0,
+    "q_sanji": 0,
+    "q_hitsujun": 0,
+    "q_addYomi": 0,
+    "q_meaning": 0,
+    "q_shikibetsu": 0
+  },
+  "sourceManifest": "data/source/school_manifest.json",
+  "warnings": [
+    "漢字の配当級は確認済みですが、個々の音訓が当該級の出題範囲かは一次データで確認できません。",
+    "gradeReadingScopeVerified=false の間は、読み問題を公式級別読み範囲として表示しないでください。",
+    "confidence=check/none/exclude の用例は自動問題から除外しています。",
+    "部首分類が辞書内で割れる字はneedsReview=trueです。"
+  ],
+  "integrity": {
+    "everyReadingClassified": true,
+    "everyCharacterInStep": true
+  }
+}

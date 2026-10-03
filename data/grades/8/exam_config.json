@@ -1,0 +1,95 @@
+{
+  "metadata": {
+    "title": "漢検8級 練習検定の基準構成",
+    "source": "https://www.kanken.or.jp/kanken/grades/sample/data/outline_degree_example_8m_3.pdf",
+    "note": "2026年度第1回過去問の実測。筆順・画数は別分野に分割。自作教材は本番の問題文を複製しない。"
+  },
+  "grade": 8,
+  "gradeReadingScopeVerified": false,
+  "durationMinutes": 40,
+  "totalQuestions": 100,
+  "totalPoints": 150,
+  "passScore": 120,
+  "fields": [
+    {
+      "id": "yomi",
+      "number": 1,
+      "name": "漢字の読み",
+      "questionCount": 30,
+      "pointsPerQuestion": 1,
+      "maxPoints": 30,
+      "format": "writtenKana",
+      "answerUi": "kanapad"
+    },
+    {
+      "id": "hitsujun",
+      "number": 2,
+      "name": "筆順",
+      "questionCount": 10,
+      "pointsPerQuestion": 1,
+      "maxPoints": 10,
+      "format": "written",
+      "answerUi": "handwrite"
+    },
+    {
+      "id": "taigi",
+      "number": 3,
+      "name": "反対の意味のことば",
+      "questionCount": 5,
+      "pointsPerQuestion": 2,
+      "maxPoints": 10,
+      "format": "written",
+      "answerUi": "handwrite"
+    },
+    {
+      "id": "sameBushu",
+      "number": 4,
+      "name": "同じ部首の漢字",
+      "questionCount": 10,
+      "pointsPerQuestion": 2,
+      "maxPoints": 20,
+      "format": "choice",
+      "answerUi": "choice"
+    },
+    {
+      "id": "doon",
+      "number": 5,
+      "name": "同じ読みの漢字",
+      "questionCount": 10,
+      "pointsPerQuestion": 2,
+      "maxPoints": 20,
+      "format": "choice",
+      "answerUi": "choice"
+    },
+    {
+      "id": "okurigana",
+      "number": 6,
+      "name": "送り仮名",
+      "questionCount": 5,
+      "pointsPerQuestion": 2,
+      "maxPoints": 10,
+      "format": "written",
+      "answerUi": "handwrite"
+    },
+    {
+      "id": "onkun",
+      "number": 7,
+      "name": "音読み・訓読み",
+      "questionCount": 10,
+      "pointsPerQuestion": 1,
+      "maxPoints": 10,
+      "format": "choice",
+      "answerUi": "choice"
+    },
+    {
+      "id": "kakitori",
+      "number": 8,
+      "name": "書き取り",
+      "questionCount": 20,
+      "pointsPerQuestion": 2,
+      "maxPoints": 40,
+      "format": "written",
+      "answerUi": "handwrite"
+    }
+  ]
+}

@@ -1,0 +1,1582 @@
+{
+  "metadata": {
+    "grade": 8,
+    "field": "okurigana",
+    "count": 157,
+    "generatedFromPrimaryData": true,
+    "gradeReadingScopeVerified": false,
+    "note": "送り仮名を一意に導出できた読みだけです。"
+  },
+  "questions": [
+    {
+      "id": "g8-okurigana-0001",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "乗",
+      "prompt": "「のる」を漢字と送りがなで書きなさい。",
+      "answer": "乗る",
+      "reading": "のる",
+      "explanation": "「のる」は「乗る」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0002",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "乗",
+      "prompt": "「のせる」を漢字と送りがなで書きなさい。",
+      "answer": "乗せる",
+      "reading": "のせる",
+      "explanation": "「のせる」は「乗せる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0003",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "係",
+      "prompt": "「かかる」を漢字と送りがなで書きなさい。",
+      "answer": "係る",
+      "reading": "かかる",
+      "explanation": "「かかる」は「係る」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0004",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "仕",
+      "prompt": "「つかえる」を漢字と送りがなで書きなさい。",
+      "answer": "仕える",
+      "reading": "つかえる",
+      "explanation": "「つかえる」は「仕える」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0005",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "使",
+      "prompt": "「つかう」を漢字と送りがなで書きなさい。",
+      "answer": "使う",
+      "reading": "つかう",
+      "explanation": "「つかう」は「使う」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0006",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "住",
+      "prompt": "「すむ」を漢字と送りがなで書きなさい。",
+      "answer": "住む",
+      "reading": "すむ",
+      "explanation": "「すむ」は「住む」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0007",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "住",
+      "prompt": "「すまう」を漢字と送りがなで書きなさい。",
+      "answer": "住まう",
+      "reading": "すまう",
+      "explanation": "「すまう」は「住まう」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0008",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "代",
+      "prompt": "「かわる」を漢字と送りがなで書きなさい。",
+      "answer": "代わる",
+      "reading": "かわる",
+      "explanation": "「かわる」は「代わる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0009",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "代",
+      "prompt": "「かえる」を漢字と送りがなで書きなさい。",
+      "answer": "代える",
+      "reading": "かえる",
+      "explanation": "「かえる」は「代える」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0010",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "全",
+      "prompt": "「まったく」を漢字と送りがなで書きなさい。",
+      "answer": "全く",
+      "reading": "まったく",
+      "explanation": "「まったく」は「全く」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0011",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "全",
+      "prompt": "「すべて」を漢字と送りがなで書きなさい。",
+      "answer": "全て",
+      "reading": "すべて",
+      "explanation": "「すべて」は「全て」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0012",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "写",
+      "prompt": "「うつす」を漢字と送りがなで書きなさい。",
+      "answer": "写す",
+      "reading": "うつす",
+      "explanation": "「うつす」は「写す」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0013",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "写",
+      "prompt": "「うつる」を漢字と送りがなで書きなさい。",
+      "answer": "写る",
+      "reading": "うつる",
+      "explanation": "「うつる」は「写る」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0014",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "助",
+      "prompt": "「たすける」を漢字と送りがなで書きなさい。",
+      "answer": "助ける",
+      "reading": "たすける",
+      "explanation": "「たすける」は「助ける」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0015",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "助",
+      "prompt": "「たすかる」を漢字と送りがなで書きなさい。",
+      "answer": "助かる",
+      "reading": "たすかる",
+      "explanation": "「たすかる」は「助かる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0016",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "勝",
+      "prompt": "「かつ」を漢字と送りがなで書きなさい。",
+      "answer": "勝つ",
+      "reading": "かつ",
+      "explanation": "「かつ」は「勝つ」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0017",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "勝",
+      "prompt": "「まさる」を漢字と送りがなで書きなさい。",
+      "answer": "勝る",
+      "reading": "まさる",
+      "explanation": "「まさる」は「勝る」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0018",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "動",
+      "prompt": "「うごく」を漢字と送りがなで書きなさい。",
+      "answer": "動く",
+      "reading": "うごく",
+      "explanation": "「うごく」は「動く」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0019",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "動",
+      "prompt": "「うごかす」を漢字と送りがなで書きなさい。",
+      "answer": "動かす",
+      "reading": "うごかす",
+      "explanation": "「うごかす」は「動かす」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0020",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "化",
+      "prompt": "「ばける」を漢字と送りがなで書きなさい。",
+      "answer": "化ける",
+      "reading": "ばける",
+      "explanation": "「ばける」は「化ける」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0021",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "化",
+      "prompt": "「ばかす」を漢字と送りがなで書きなさい。",
+      "answer": "化かす",
+      "reading": "ばかす",
+      "explanation": "「ばかす」は「化かす」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0022",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "去",
+      "prompt": "「さる」を漢字と送りがなで書きなさい。",
+      "answer": "去る",
+      "reading": "さる",
+      "explanation": "「さる」は「去る」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0023",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "取",
+      "prompt": "「とる」を漢字と送りがなで書きなさい。",
+      "answer": "取る",
+      "reading": "とる",
+      "explanation": "「とる」は「取る」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0024",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "受",
+      "prompt": "「うける」を漢字と送りがなで書きなさい。",
+      "answer": "受ける",
+      "reading": "うける",
+      "explanation": "「うける」は「受ける」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0025",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "受",
+      "prompt": "「うかる」を漢字と送りがなで書きなさい。",
+      "answer": "受かる",
+      "reading": "うかる",
+      "explanation": "「うかる」は「受かる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0026",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "反",
+      "prompt": "「そる」を漢字と送りがなで書きなさい。",
+      "answer": "反る",
+      "reading": "そる",
+      "explanation": "「そる」は「反る」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0027",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "反",
+      "prompt": "「そらす」を漢字と送りがなで書きなさい。",
+      "answer": "反らす",
+      "reading": "そらす",
+      "explanation": "「そらす」は「反らす」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0028",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "向",
+      "prompt": "「むく」を漢字と送りがなで書きなさい。",
+      "answer": "向く",
+      "reading": "むく",
+      "explanation": "「むく」は「向く」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0029",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "向",
+      "prompt": "「むける」を漢字と送りがなで書きなさい。",
+      "answer": "向ける",
+      "reading": "むける",
+      "explanation": "「むける」は「向ける」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0030",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "向",
+      "prompt": "「むかう」を漢字と送りがなで書きなさい。",
+      "answer": "向かう",
+      "reading": "むかう",
+      "explanation": "「むかう」は「向かう」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0031",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "向",
+      "prompt": "「むこう」を漢字と送りがなで書きなさい。",
+      "answer": "向こう",
+      "reading": "むこう",
+      "explanation": "「むこう」は「向こう」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0032",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "商",
+      "prompt": "「あきなう」を漢字と送りがなで書きなさい。",
+      "answer": "商う",
+      "reading": "あきなう",
+      "explanation": "「あきなう」は「商う」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0033",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "味",
+      "prompt": "「あじわう」を漢字と送りがなで書きなさい。",
+      "answer": "味わう",
+      "reading": "あじわう",
+      "explanation": "「あじわう」は「味わう」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0034",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "問",
+      "prompt": "「とう」を漢字と送りがなで書きなさい。",
+      "answer": "問う",
+      "reading": "とう",
+      "explanation": "「とう」は「問う」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0035",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "問",
+      "prompt": "「とい」を漢字と送りがなで書きなさい。",
+      "answer": "問い",
+      "reading": "とい",
+      "explanation": "「とい」は「問い」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0036",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "和",
+      "prompt": "「やわらぐ」を漢字と送りがなで書きなさい。",
+      "answer": "和らぐ",
+      "reading": "やわらぐ",
+      "explanation": "「やわらぐ」は「和らぐ」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0037",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "和",
+      "prompt": "「やわらげる」を漢字と送りがなで書きなさい。",
+      "answer": "和らげる",
+      "reading": "やわらげる",
+      "explanation": "「やわらげる」は「和らげる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0038",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "和",
+      "prompt": "「なごむ」を漢字と送りがなで書きなさい。",
+      "answer": "和む",
+      "reading": "なごむ",
+      "explanation": "「なごむ」は「和む」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0039",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "委",
+      "prompt": "「ゆだねる」を漢字と送りがなで書きなさい。",
+      "answer": "委ねる",
+      "reading": "ゆだねる",
+      "explanation": "「ゆだねる」は「委ねる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0040",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "始",
+      "prompt": "「はじめる」を漢字と送りがなで書きなさい。",
+      "answer": "始める",
+      "reading": "はじめる",
+      "explanation": "「はじめる」は「始める」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0041",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "始",
+      "prompt": "「はじまる」を漢字と送りがなで書きなさい。",
+      "answer": "始まる",
+      "reading": "はじまる",
+      "explanation": "「はじまる」は「始まる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0042",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "安",
+      "prompt": "「やすい」を漢字と送りがなで書きなさい。",
+      "answer": "安い",
+      "reading": "やすい",
+      "explanation": "「やすい」は「安い」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0043",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "寒",
+      "prompt": "「さむい」を漢字と送りがなで書きなさい。",
+      "answer": "寒い",
+      "reading": "さむい",
+      "explanation": "「さむい」は「寒い」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0044",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "実",
+      "prompt": "「みのる」を漢字と送りがなで書きなさい。",
+      "answer": "実る",
+      "reading": "みのる",
+      "explanation": "「みのる」は「実る」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0045",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "守",
+      "prompt": "「まもる」を漢字と送りがなで書きなさい。",
+      "answer": "守る",
+      "reading": "まもる",
+      "explanation": "「まもる」は「守る」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0046",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "守",
+      "prompt": "「もり」を漢字と送りがなで書きなさい。",
+      "answer": "守り",
+      "reading": "もり",
+      "explanation": "「もり」は「守り」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0047",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "宿",
+      "prompt": "「やどる」を漢字と送りがなで書きなさい。",
+      "answer": "宿る",
+      "reading": "やどる",
+      "explanation": "「やどる」は「宿る」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0048",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "宿",
+      "prompt": "「やどす」を漢字と送りがなで書きなさい。",
+      "answer": "宿す",
+      "reading": "やどす",
+      "explanation": "「やどす」は「宿す」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0049",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "定",
+      "prompt": "「さだめる」を漢字と送りがなで書きなさい。",
+      "answer": "定める",
+      "reading": "さだめる",
+      "explanation": "「さだめる」は「定める」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0050",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "定",
+      "prompt": "「さだまる」を漢字と送りがなで書きなさい。",
+      "answer": "定まる",
+      "reading": "さだまる",
+      "explanation": "「さだまる」は「定まる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0051",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "幸",
+      "prompt": "「さいわい」を漢字と送りがなで書きなさい。",
+      "answer": "幸い",
+      "reading": "さいわい",
+      "explanation": "「さいわい」は「幸い」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0052",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "幸",
+      "prompt": "「しあわせ」を漢字と送りがなで書きなさい。",
+      "answer": "幸せ",
+      "reading": "しあわせ",
+      "explanation": "「しあわせ」は「幸せ」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0053",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "待",
+      "prompt": "「まつ」を漢字と送りがなで書きなさい。",
+      "answer": "待つ",
+      "reading": "まつ",
+      "explanation": "「まつ」は「待つ」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0054",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "悪",
+      "prompt": "「わるい」を漢字と送りがなで書きなさい。",
+      "answer": "悪い",
+      "reading": "わるい",
+      "explanation": "「わるい」は「悪い」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0055",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "急",
+      "prompt": "「いそぐ」を漢字と送りがなで書きなさい。",
+      "answer": "急ぐ",
+      "reading": "いそぐ",
+      "explanation": "「いそぐ」は「急ぐ」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0056",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "悲",
+      "prompt": "「かなしい」を漢字と送りがなで書きなさい。",
+      "answer": "悲しい",
+      "reading": "かなしい",
+      "explanation": "「かなしい」は「悲しい」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0057",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "悲",
+      "prompt": "「かなしむ」を漢字と送りがなで書きなさい。",
+      "answer": "悲しむ",
+      "reading": "かなしむ",
+      "explanation": "「かなしむ」は「悲しむ」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0058",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "指",
+      "prompt": "「さす」を漢字と送りがなで書きなさい。",
+      "answer": "指す",
+      "reading": "さす",
+      "explanation": "「さす」は「指す」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0059",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "持",
+      "prompt": "「もつ」を漢字と送りがなで書きなさい。",
+      "answer": "持つ",
+      "reading": "もつ",
+      "explanation": "「もつ」は「持つ」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0060",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "拾",
+      "prompt": "「ひろう」を漢字と送りがなで書きなさい。",
+      "answer": "拾う",
+      "reading": "ひろう",
+      "explanation": "「ひろう」は「拾う」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0061",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "打",
+      "prompt": "「うつ」を漢字と送りがなで書きなさい。",
+      "answer": "打つ",
+      "reading": "うつ",
+      "explanation": "「うつ」は「打つ」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0062",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "投",
+      "prompt": "「なげる」を漢字と送りがなで書きなさい。",
+      "answer": "投げる",
+      "reading": "なげる",
+      "explanation": "「なげる」は「投げる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0063",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "整",
+      "prompt": "「ととのえる」を漢字と送りがなで書きなさい。",
+      "answer": "整える",
+      "reading": "ととのえる",
+      "explanation": "「ととのえる」は「整える」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0064",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "整",
+      "prompt": "「ととのう」を漢字と送りがなで書きなさい。",
+      "answer": "整う",
+      "reading": "ととのう",
+      "explanation": "「ととのう」は「整う」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0065",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "放",
+      "prompt": "「はなす」を漢字と送りがなで書きなさい。",
+      "answer": "放す",
+      "reading": "はなす",
+      "explanation": "「はなす」は「放す」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0066",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "放",
+      "prompt": "「はなつ」を漢字と送りがなで書きなさい。",
+      "answer": "放つ",
+      "reading": "はなつ",
+      "explanation": "「はなつ」は「放つ」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0067",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "放",
+      "prompt": "「はなれる」を漢字と送りがなで書きなさい。",
+      "answer": "放れる",
+      "reading": "はなれる",
+      "explanation": "「はなれる」は「放れる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0068",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "放",
+      "prompt": "「ほうる」を漢字と送りがなで書きなさい。",
+      "answer": "放る",
+      "reading": "ほうる",
+      "explanation": "「ほうる」は「放る」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0069",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "暗",
+      "prompt": "「くらい」を漢字と送りがなで書きなさい。",
+      "answer": "暗い",
+      "reading": "くらい",
+      "explanation": "「くらい」は「暗い」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0070",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "暑",
+      "prompt": "「あつい」を漢字と送りがなで書きなさい。",
+      "answer": "暑い",
+      "reading": "あつい",
+      "explanation": "「あつい」は「暑い」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0071",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "曲",
+      "prompt": "「まがる」を漢字と送りがなで書きなさい。",
+      "answer": "曲がる",
+      "reading": "まがる",
+      "explanation": "「まがる」は「曲がる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0072",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "曲",
+      "prompt": "「まげる」を漢字と送りがなで書きなさい。",
+      "answer": "曲げる",
+      "reading": "まげる",
+      "explanation": "「まげる」は「曲げる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0073",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "有",
+      "prompt": "「ある」を漢字と送りがなで書きなさい。",
+      "answer": "有る",
+      "reading": "ある",
+      "explanation": "「ある」は「有る」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0074",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "植",
+      "prompt": "「うえる」を漢字と送りがなで書きなさい。",
+      "answer": "植える",
+      "reading": "うえる",
+      "explanation": "「うえる」は「植える」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0075",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "植",
+      "prompt": "「うわる」を漢字と送りがなで書きなさい。",
+      "answer": "植わる",
+      "reading": "うわる",
+      "explanation": "「うわる」は「植わる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0076",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "次",
+      "prompt": "「つぐ」を漢字と送りがなで書きなさい。",
+      "answer": "次ぐ",
+      "reading": "つぐ",
+      "explanation": "「つぐ」は「次ぐ」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0077",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "死",
+      "prompt": "「しぬ」を漢字と送りがなで書きなさい。",
+      "answer": "死ぬ",
+      "reading": "しぬ",
+      "explanation": "「しぬ」は「死ぬ」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0078",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "泳",
+      "prompt": "「およぐ」を漢字と送りがなで書きなさい。",
+      "answer": "泳ぐ",
+      "reading": "およぐ",
+      "explanation": "「およぐ」は「泳ぐ」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0079",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "温",
+      "prompt": "「あたたかい」を漢字と送りがなで書きなさい。",
+      "answer": "温かい",
+      "reading": "あたたかい",
+      "explanation": "「あたたかい」は「温かい」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0080",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "温",
+      "prompt": "「あたたまる」を漢字と送りがなで書きなさい。",
+      "answer": "温まる",
+      "reading": "あたたまる",
+      "explanation": "「あたたまる」は「温まる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0081",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "温",
+      "prompt": "「あたためる」を漢字と送りがなで書きなさい。",
+      "answer": "温める",
+      "reading": "あたためる",
+      "explanation": "「あたためる」は「温める」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0082",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "決",
+      "prompt": "「きめる」を漢字と送りがなで書きなさい。",
+      "answer": "決める",
+      "reading": "きめる",
+      "explanation": "「きめる」は「決める」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0083",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "決",
+      "prompt": "「きまる」を漢字と送りがなで書きなさい。",
+      "answer": "決まる",
+      "reading": "きまる",
+      "explanation": "「きまる」は「決まる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0084",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "消",
+      "prompt": "「きえる」を漢字と送りがなで書きなさい。",
+      "answer": "消える",
+      "reading": "きえる",
+      "explanation": "「きえる」は「消える」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0085",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "消",
+      "prompt": "「けす」を漢字と送りがなで書きなさい。",
+      "answer": "消す",
+      "reading": "けす",
+      "explanation": "「けす」は「消す」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0086",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "深",
+      "prompt": "「ふかい」を漢字と送りがなで書きなさい。",
+      "answer": "深い",
+      "reading": "ふかい",
+      "explanation": "「ふかい」は「深い」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0087",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "深",
+      "prompt": "「ふかまる」を漢字と送りがなで書きなさい。",
+      "answer": "深まる",
+      "reading": "ふかまる",
+      "explanation": "「ふかまる」は「深まる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0088",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "深",
+      "prompt": "「ふかめる」を漢字と送りがなで書きなさい。",
+      "answer": "深める",
+      "reading": "ふかめる",
+      "explanation": "「ふかめる」は「深める」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0089",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "注",
+      "prompt": "「そそぐ」を漢字と送りがなで書きなさい。",
+      "answer": "注ぐ",
+      "reading": "そそぐ",
+      "explanation": "「そそぐ」は「注ぐ」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0090",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "流",
+      "prompt": "「ながれる」を漢字と送りがなで書きなさい。",
+      "answer": "流れる",
+      "reading": "ながれる",
+      "explanation": "「ながれる」は「流れる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0091",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "流",
+      "prompt": "「ながす」を漢字と送りがなで書きなさい。",
+      "answer": "流す",
+      "reading": "ながす",
+      "explanation": "「ながす」は「流す」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0092",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "申",
+      "prompt": "「もうす」を漢字と送りがなで書きなさい。",
+      "answer": "申す",
+      "reading": "もうす",
+      "explanation": "「もうす」は「申す」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0093",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "病",
+      "prompt": "「やむ」を漢字と送りがなで書きなさい。",
+      "answer": "病む",
+      "reading": "やむ",
+      "explanation": "「やむ」は「病む」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0094",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "登",
+      "prompt": "「のぼる」を漢字と送りがなで書きなさい。",
+      "answer": "登る",
+      "reading": "のぼる",
+      "explanation": "「のぼる」は「登る」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0095",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "着",
+      "prompt": "「きる」を漢字と送りがなで書きなさい。",
+      "answer": "着る",
+      "reading": "きる",
+      "explanation": "「きる」は「着る」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0096",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "着",
+      "prompt": "「きせる」を漢字と送りがなで書きなさい。",
+      "answer": "着せる",
+      "reading": "きせる",
+      "explanation": "「きせる」は「着せる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0097",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "着",
+      "prompt": "「つく」を漢字と送りがなで書きなさい。",
+      "answer": "着く",
+      "reading": "つく",
+      "explanation": "「つく」は「着く」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0098",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "着",
+      "prompt": "「つける」を漢字と送りがなで書きなさい。",
+      "answer": "着ける",
+      "reading": "つける",
+      "explanation": "「つける」は「着ける」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0099",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "短",
+      "prompt": "「みじかい」を漢字と送りがなで書きなさい。",
+      "answer": "短い",
+      "reading": "みじかい",
+      "explanation": "「みじかい」は「短い」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0100",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "研",
+      "prompt": "「とぐ」を漢字と送りがなで書きなさい。",
+      "answer": "研ぐ",
+      "reading": "とぐ",
+      "explanation": "「とぐ」は「研ぐ」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0101",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "祭",
+      "prompt": "「まつる」を漢字と送りがなで書きなさい。",
+      "answer": "祭る",
+      "reading": "まつる",
+      "explanation": "「まつる」は「祭る」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0102",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "祭",
+      "prompt": "「まつり」を漢字と送りがなで書きなさい。",
+      "answer": "祭り",
+      "reading": "まつり",
+      "explanation": "「まつり」は「祭り」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0103",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "究",
+      "prompt": "「きわめる」を漢字と送りがなで書きなさい。",
+      "answer": "究める",
+      "reading": "きわめる",
+      "explanation": "「きわめる」は「究める」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0104",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "等",
+      "prompt": "「ひとしい」を漢字と送りがなで書きなさい。",
+      "answer": "等しい",
+      "reading": "ひとしい",
+      "explanation": "「ひとしい」は「等しい」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0105",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "終",
+      "prompt": "「おわる」を漢字と送りがなで書きなさい。",
+      "answer": "終わる",
+      "reading": "おわる",
+      "explanation": "「おわる」は「終わる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0106",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "終",
+      "prompt": "「おえる」を漢字と送りがなで書きなさい。",
+      "answer": "終える",
+      "reading": "おえる",
+      "explanation": "「おえる」は「終える」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0107",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "練",
+      "prompt": "「ねる」を漢字と送りがなで書きなさい。",
+      "answer": "練る",
+      "reading": "ねる",
+      "explanation": "「ねる」は「練る」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0108",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "美",
+      "prompt": "「うつくしい」を漢字と送りがなで書きなさい。",
+      "answer": "美しい",
+      "reading": "うつくしい",
+      "explanation": "「うつくしい」は「美しい」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0109",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "習",
+      "prompt": "「ならう」を漢字と送りがなで書きなさい。",
+      "answer": "習う",
+      "reading": "ならう",
+      "explanation": "「ならう」は「習う」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0110",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "育",
+      "prompt": "「そだつ」を漢字と送りがなで書きなさい。",
+      "answer": "育つ",
+      "reading": "そだつ",
+      "explanation": "「そだつ」は「育つ」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0111",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "育",
+      "prompt": "「そだてる」を漢字と送りがなで書きなさい。",
+      "answer": "育てる",
+      "reading": "そだてる",
+      "explanation": "「そだてる」は「育てる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0112",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "育",
+      "prompt": "「はぐくむ」を漢字と送りがなで書きなさい。",
+      "answer": "育む",
+      "reading": "はぐくむ",
+      "explanation": "「はぐくむ」は「育む」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0113",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "苦",
+      "prompt": "「くるしい」を漢字と送りがなで書きなさい。",
+      "answer": "苦しい",
+      "reading": "くるしい",
+      "explanation": "「くるしい」は「苦しい」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0114",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "苦",
+      "prompt": "「くるしむ」を漢字と送りがなで書きなさい。",
+      "answer": "苦しむ",
+      "reading": "くるしむ",
+      "explanation": "「くるしむ」は「苦しむ」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0115",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "苦",
+      "prompt": "「くるしめる」を漢字と送りがなで書きなさい。",
+      "answer": "苦しめる",
+      "reading": "くるしめる",
+      "explanation": "「くるしめる」は「苦しめる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0116",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "苦",
+      "prompt": "「にがい」を漢字と送りがなで書きなさい。",
+      "answer": "苦い",
+      "reading": "にがい",
+      "explanation": "「にがい」は「苦い」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0117",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "落",
+      "prompt": "「おちる」を漢字と送りがなで書きなさい。",
+      "answer": "落ちる",
+      "reading": "おちる",
+      "explanation": "「おちる」は「落ちる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0118",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "落",
+      "prompt": "「おとす」を漢字と送りがなで書きなさい。",
+      "answer": "落とす",
+      "reading": "おとす",
+      "explanation": "「おとす」は「落とす」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0119",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "表",
+      "prompt": "「あらわす」を漢字と送りがなで書きなさい。",
+      "answer": "表す",
+      "reading": "あらわす",
+      "explanation": "「あらわす」は「表す」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0120",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "表",
+      "prompt": "「あらわれる」を漢字と送りがなで書きなさい。",
+      "answer": "表れる",
+      "reading": "あらわれる",
+      "explanation": "「あらわれる」は「表れる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0121",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "調",
+      "prompt": "「しらべる」を漢字と送りがなで書きなさい。",
+      "answer": "調べる",
+      "reading": "しらべる",
+      "explanation": "「しらべる」は「調べる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0122",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "調",
+      "prompt": "「ととのう」を漢字と送りがなで書きなさい。",
+      "answer": "調う",
+      "reading": "ととのう",
+      "explanation": "「ととのう」は「調う」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0123",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "調",
+      "prompt": "「ととのえる」を漢字と送りがなで書きなさい。",
+      "answer": "調える",
+      "reading": "ととのえる",
+      "explanation": "「ととのえる」は「調える」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0124",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "負",
+      "prompt": "「まける」を漢字と送りがなで書きなさい。",
+      "answer": "負ける",
+      "reading": "まける",
+      "explanation": "「まける」は「負ける」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0125",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "負",
+      "prompt": "「まかす」を漢字と送りがなで書きなさい。",
+      "answer": "負かす",
+      "reading": "まかす",
+      "explanation": "「まかす」は「負かす」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0126",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "負",
+      "prompt": "「おう」を漢字と送りがなで書きなさい。",
+      "answer": "負う",
+      "reading": "おう",
+      "explanation": "「おう」は「負う」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0127",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "起",
+      "prompt": "「おきる」を漢字と送りがなで書きなさい。",
+      "answer": "起きる",
+      "reading": "おきる",
+      "explanation": "「おきる」は「起きる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0128",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "起",
+      "prompt": "「おこる」を漢字と送りがなで書きなさい。",
+      "answer": "起こる",
+      "reading": "おこる",
+      "explanation": "「おこる」は「起こる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0129",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "起",
+      "prompt": "「おこす」を漢字と送りがなで書きなさい。",
+      "answer": "起こす",
+      "reading": "おこす",
+      "explanation": "「おこす」は「起こす」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0130",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "軽",
+      "prompt": "「かるい」を漢字と送りがなで書きなさい。",
+      "answer": "軽い",
+      "reading": "かるい",
+      "explanation": "「かるい」は「軽い」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0131",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "転",
+      "prompt": "「ころがる」を漢字と送りがなで書きなさい。",
+      "answer": "転がる",
+      "reading": "ころがる",
+      "explanation": "「ころがる」は「転がる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0132",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "転",
+      "prompt": "「ころげる」を漢字と送りがなで書きなさい。",
+      "answer": "転げる",
+      "reading": "ころげる",
+      "explanation": "「ころげる」は「転げる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0133",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "転",
+      "prompt": "「ころがす」を漢字と送りがなで書きなさい。",
+      "answer": "転がす",
+      "reading": "ころがす",
+      "explanation": "「ころがす」は「転がす」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0134",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "転",
+      "prompt": "「ころぶ」を漢字と送りがなで書きなさい。",
+      "answer": "転ぶ",
+      "reading": "ころぶ",
+      "explanation": "「ころぶ」は「転ぶ」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0135",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "運",
+      "prompt": "「はこぶ」を漢字と送りがなで書きなさい。",
+      "answer": "運ぶ",
+      "reading": "はこぶ",
+      "explanation": "「はこぶ」は「運ぶ」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0136",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "進",
+      "prompt": "「すすむ」を漢字と送りがなで書きなさい。",
+      "answer": "進む",
+      "reading": "すすむ",
+      "explanation": "「すすむ」は「進む」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0137",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "進",
+      "prompt": "「すすめる」を漢字と送りがなで書きなさい。",
+      "answer": "進める",
+      "reading": "すすめる",
+      "explanation": "「すすめる」は「進める」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0138",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "送",
+      "prompt": "「おくる」を漢字と送りがなで書きなさい。",
+      "answer": "送る",
+      "reading": "おくる",
+      "explanation": "「おくる」は「送る」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0139",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "速",
+      "prompt": "「はやい」を漢字と送りがなで書きなさい。",
+      "answer": "速い",
+      "reading": "はやい",
+      "explanation": "「はやい」は「速い」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0140",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "速",
+      "prompt": "「はやめる」を漢字と送りがなで書きなさい。",
+      "answer": "速める",
+      "reading": "はやめる",
+      "explanation": "「はやめる」は「速める」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0141",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "速",
+      "prompt": "「はやまる」を漢字と送りがなで書きなさい。",
+      "answer": "速まる",
+      "reading": "はやまる",
+      "explanation": "「はやまる」は「速まる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0142",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "追",
+      "prompt": "「おう」を漢字と送りがなで書きなさい。",
+      "answer": "追う",
+      "reading": "おう",
+      "explanation": "「おう」は「追う」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0143",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "返",
+      "prompt": "「かえす」を漢字と送りがなで書きなさい。",
+      "answer": "返す",
+      "reading": "かえす",
+      "explanation": "「かえす」は「返す」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0144",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "返",
+      "prompt": "「かえる」を漢字と送りがなで書きなさい。",
+      "answer": "返る",
+      "reading": "かえる",
+      "explanation": "「かえる」は「返る」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0145",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "遊",
+      "prompt": "「あそぶ」を漢字と送りがなで書きなさい。",
+      "answer": "遊ぶ",
+      "reading": "あそぶ",
+      "explanation": "「あそぶ」は「遊ぶ」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0146",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "配",
+      "prompt": "「くばる」を漢字と送りがなで書きなさい。",
+      "answer": "配る",
+      "reading": "くばる",
+      "explanation": "「くばる」は「配る」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0147",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "重",
+      "prompt": "「おもい」を漢字と送りがなで書きなさい。",
+      "answer": "重い",
+      "reading": "おもい",
+      "explanation": "「おもい」は「重い」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0148",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "重",
+      "prompt": "「かさねる」を漢字と送りがなで書きなさい。",
+      "answer": "重ねる",
+      "reading": "かさねる",
+      "explanation": "「かさねる」は「重ねる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0149",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "重",
+      "prompt": "「かさなる」を漢字と送りがなで書きなさい。",
+      "answer": "重なる",
+      "reading": "かさなる",
+      "explanation": "「かさなる」は「重なる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0150",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "開",
+      "prompt": "「ひらく」を漢字と送りがなで書きなさい。",
+      "answer": "開く",
+      "reading": "ひらく",
+      "explanation": "「ひらく」は「開く」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0151",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "開",
+      "prompt": "「ひらける」を漢字と送りがなで書きなさい。",
+      "answer": "開ける",
+      "reading": "ひらける",
+      "explanation": "「ひらける」は「開ける」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0152",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "開",
+      "prompt": "「あく」を漢字と送りがなで書きなさい。",
+      "answer": "開く",
+      "reading": "あく",
+      "explanation": "「あく」は「開く」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0153",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "開",
+      "prompt": "「あける」を漢字と送りがなで書きなさい。",
+      "answer": "開ける",
+      "reading": "あける",
+      "explanation": "「あける」は「開ける」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0154",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "集",
+      "prompt": "「あつまる」を漢字と送りがなで書きなさい。",
+      "answer": "集まる",
+      "reading": "あつまる",
+      "explanation": "「あつまる」は「集まる」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0155",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "集",
+      "prompt": "「あつめる」を漢字と送りがなで書きなさい。",
+      "answer": "集める",
+      "reading": "あつめる",
+      "explanation": "「あつめる」は「集める」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0156",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "集",
+      "prompt": "「つどう」を漢字と送りがなで書きなさい。",
+      "answer": "集う",
+      "reading": "つどう",
+      "explanation": "「つどう」は「集う」と書きます。"
+    },
+    {
+      "id": "g8-okurigana-0157",
+      "field": "okurigana",
+      "mode": "handwrite",
+      "targetChar": "飲",
+      "prompt": "「のむ」を漢字と送りがなで書きなさい。",
+      "answer": "飲む",
+      "reading": "のむ",
+      "explanation": "「のむ」は「飲む」と書きます。"
+    }
+  ]
+}
