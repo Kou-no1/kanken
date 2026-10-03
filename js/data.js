@@ -1,4 +1,5 @@
 // 漢検4級アプリ — JSON教材の取得とメモリキャッシュ
+import { getDataRoot, getGradeProfile } from './grade-runtime.js';
 const cache = new Map();
 
 async function loadJson(path) {
@@ -17,25 +18,25 @@ async function loadJson(path) {
 }
 
 export async function loadKanji() {
-  const data = await loadJson('./data/kanji4.json');
+  const data = await loadJson(`${getDataRoot()}/${getGradeProfile().masterFile}`);
   return Array.isArray(data) ? data : (data.kanji || data.items || []);
 }
 
 export async function loadSteps() {
-  const data = await loadJson('./data/steps.json');
+  const data = await loadJson(`${getDataRoot()}/steps.json`);
   return Array.isArray(data) ? data : (data.steps || data.items || []);
 }
 
 export async function loadExamConfig() {
-  return loadJson('./data/exam_config.json');
+  return loadJson(`${getDataRoot()}/exam_config.json`);
 }
 
 export async function loadConfig() {
-  return loadJson('./data/config.json');
+  return loadJson(`${getDataRoot()}/config.json`);
 }
 
 export async function loadTitles() {
-  const data = await loadJson('./data/titles.json');
+  const data = await loadJson(`${getDataRoot()}/titles.json`);
   return Array.isArray(data) ? data : (data.titles || data.items || []);
 }
 
@@ -50,18 +51,33 @@ export async function loadQuestions(field) {
     okurigana: 'q_okurigana.json',
     yoji: 'q_yoji.json',
     goji: 'q_goji.json',
-    kakitori: 'q_kakitori.json'
+    kakitori: 'q_kakitori.json',
+    strokes: 'q_strokes.json',
+    hitsujun: 'q_hitsujun.json',
+    sanji: 'q_sanji.json',
+    sameReading: 'q_sameReading.json',
+    onkun: 'q_onkun.json',
+    meaning: 'q_meaning.json',
+    sameBushu: 'q_sameBushu.json',
+    readChoice: 'q_readChoice.json',
+    addYomi: 'q_addYomi.json'
   };
   if (!files[field]) throw new Error('不明な分野です');
-  const data = await loadJson(`./data/questions/${files[field]}`);
+  const data = await loadJson(`${getDataRoot()}/questions/${files[field]}`);
   return Array.isArray(data) ? data : (data.questions || data.items || []);
 }
 
 export async function loadBaseYomiQuestions() {
-  const data = await loadJson('./data/questions/q_yomi_base.json');
+  if (!getGradeProfile().diagnostic.enabled) return [];
+  const data = await loadJson(`${getDataRoot()}/questions/q_yomi_base.json`);
   return Array.isArray(data) ? data : (data.questions || data.items || []);
 }
 
 export function clearDataCache() {
   cache.clear();
+}
+
+export async function loadCoverage() {
+  if (getGradeProfile().grade === 4) return null;
+  return loadJson(`${getDataRoot()}/coverage.json`);
 }

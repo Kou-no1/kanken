@@ -1,5 +1,5 @@
 // 漢検4級アプリ — 8字ずつ進める新出漢字ステップ学習
-import { loadKanji } from '../data.js';
+import { loadExamConfig, loadKanji } from '../data.js';
 import { loadState, updateState } from '../store.js';
 import { createHandwriteCanvas } from '../handwrite.js';
 import { recordSrsResult } from '../srs.js';
@@ -18,13 +18,38 @@ function readingList(values) {
   return Array.isArray(values) && values.length ? values.join('・') : '—';
 }
 
+function hasConfirmedWordReading(word) {
+  return word?.confidence === 'high' && typeof word.reading === 'string' && Boolean(word.reading);
+}
+
+function stepWordExamples(words) {
+  return (Array.isArray(words) ? words : [])
+    .map((word, index) => ({
+      word,
+      index,
+      priority: word?.usableForQuestions === true && hasConfirmedWordReading(word)
+        ? 0
+        : hasConfirmedWordReading(word) ? 1 : 2
+    }))
+    .sort((left, right) => left.priority - right.priority || left.index - right.index)
+    .slice(0, 3)
+    .map(({ word }) => word);
+}
+
+function wordReadingLabel(word) {
+  if (hasConfirmedWordReading(word)) return `読み：${word.reading}`;
+  if (word?.r) return `この字の音訓：${word.r}（語全体の読みは未確認）`;
+  return '語全体の読みは未確認';
+}
+
 function scoreLabel(score) {
   return { good: '○ 完璧', again: '△ 惜しい', wrong: '× 書けなかった' }[score] || '';
 }
 
 export async function renderStep({ outlet }) {
   outlet.innerHTML = '<section class="loading-card" role="status">教材を準備しています</section>';
-  const allKanji = await loadKanji();
+  const [allKanji, examConfig] = await Promise.all([loadKanji(), loadExamConfig()]);
+  const readingScopeUnverified = examConfig.gradeReadingScopeVerified === false;
   const initialState = loadState();
   const attentionItems = getRequireRelearnItems(initialState);
   if (attentionItems.length) {
@@ -83,12 +108,13 @@ export async function renderStep({ outlet }) {
               <dl>
                 <div><dt>音読み</dt><dd>${readingList(item.on)}</dd></div>
                 <div><dt>訓読み</dt><dd>${readingList(item.kun)}</dd></div>
-                <div><dt>部首</dt><dd>${item.bushu || '—'} <small>${item.bushuName || ''}</small></dd></div>
+                <div><dt>部首</dt><dd>${item.bushu || '—'} <small>${item.bushuName || ''}${item.bushuConfidence === 'check' ? '（漢検の分類は確認中）' : ''}</small></dd></div>
                 <div><dt>画数</dt><dd>${Number(item.strokes) || '—'}画</dd></div>
               </dl>
+              ${readingScopeUnverified ? '<p class="source-note">音訓と用例は文化庁「常用漢字表」に基づく参考教材です。この級で扱う読みの範囲は確認中のため、読みは練習として学びます。</p>' : ''}
               <h2>ことばで覚える</h2>
               <ul class="word-list">
-                ${(item.words || []).slice(0, 3).map((word) => `<li><strong>${word.w}</strong><span>この字：${word.r}</span></li>`).join('')}
+                ${stepWordExamples(item.words).map((word) => `<li><strong>${word.w}</strong><span>${wordReadingLabel(word)}</span></li>`).join('')}
               </ul>
             </div>
           </article>

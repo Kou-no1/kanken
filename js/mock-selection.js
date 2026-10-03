@@ -53,22 +53,7 @@ function selectForField(pool, count, recentHistory, random) {
   const targetCount = Math.max(0, Number(count) || 0);
   const priority = prioritizedPool(pool, recentHistory, random);
   if (!targetCount || !priority.length) return [];
-
-  const selected = [];
-  let round = 0;
-  while (selected.length < targetCount) {
-    let candidates = round === 0 ? priority : shuffled(priority, random);
-    const previous = selected[selected.length - 1];
-    if (candidates.length > 1 && previous?.source.id === candidates[0].id) {
-      candidates = [...candidates.slice(1), candidates[0]];
-    }
-    for (const source of candidates) {
-      if (selected.length >= targetCount) break;
-      selected.push({ source, round });
-    }
-    round += 1;
-  }
-  return selected;
+  return priority.slice(0, targetCount).map((source) => ({ source, round: 0 }));
 }
 
 export function buildMockQuestionSet(config, pools, mockScores = [], random = Math.random) {

@@ -12,6 +12,14 @@ import { initializeGamification } from './gamify-runtime.js';
 import { startNotificationWatcher } from './notifications.js';
 import { initializeConfiguration } from './config-runtime.js';
 import { initSync } from './sync.js';
+import { configureSyncForGrade } from './sync.js';
+import { configureStoreForGrade } from './store.js';
+import { initializeGrade } from './grade-runtime.js';
+import { loadExamConfig } from './data.js';
+import { configureScoring, FIELD_DEFINITIONS } from './scoring.js';
+import { configureGamify } from './gamify.js';
+import { renderGrades } from './views/grades.js';
+import { configureSrsLimit } from './srs.js';
 
 const outlet = document.querySelector('#app-main');
 
@@ -39,6 +47,7 @@ const router = createRouter({
   outlet,
   routes: {
     home: renderHome,
+    grades: renderGrades,
     diagnostic: renderDiagnostic,
     step: renderStep,
     drill: renderDrill,
@@ -52,11 +61,21 @@ const router = createRouter({
 
 async function startApp() {
   try {
-    await initializeConfiguration();
-    await initializeGamification();
+    const profile = await initializeGrade();
+    configureStoreForGrade(profile);
+    configureSyncForGrade(profile.grade);
+    configureScoring(await loadExamConfig());
+    configureGamify(profile, FIELD_DEFINITIONS.map((field) => field.id));
+    document.title = `漢検${profile.label} まなび帖`;
+    document.querySelectorAll('[data-grade-label]').forEach((element) => { element.textContent = `漢検${profile.label}`; });
+    document.querySelectorAll('[data-grade-mark]').forEach((element) => { element.textContent = profile.mark; });
+    const config = await initializeConfiguration();
+    configureSrsLimit(config.reviewLimit);
   } catch (_error) {
-    // 継続機能の初期化に失敗しても、学習画面は開く。
+    outlet.innerHTML = '<section class="empty-state" role="alert"><div><h1>教材を開けませんでした</h1><p>オンラインで一度開いてから、もう一度お試しください。</p><a class="primary-button" href="?grade=4#/home">4級へ戻る</a></div></section>';
+    return;
   }
+  try { await initializeGamification(); } catch (_error) { /* 継続機能が使えなくても学習は開始する */ }
   router.start();
   startNotificationWatcher();
   initSync().catch(() => undefined);

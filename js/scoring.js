@@ -1,5 +1,5 @@
 // 漢検4級アプリ — 10分野の採点と200点換算
-export const FIELD_DEFINITIONS = Object.freeze([
+export let FIELD_DEFINITIONS = Object.freeze([
   { id: 'yomi', number: '一', label: '漢字の読み', count: 30, pointsEach: 1, mode: 'kana' },
   { id: 'doon', number: '二', label: '同音・同訓異字', count: 15, pointsEach: 2, mode: 'choice' },
   { id: 'shikibetsu', number: '三', label: '漢字識別', count: 5, pointsEach: 2, mode: 'choice' },
@@ -11,6 +11,19 @@ export const FIELD_DEFINITIONS = Object.freeze([
   { id: 'goji', number: '九', label: '誤字訂正', count: 5, pointsEach: 2, mode: 'correction' },
   { id: 'kakitori', number: '十', label: '書き取り', count: 20, pointsEach: 2, mode: 'writing' }
 ]);
+let examDefinition = { grade: 4, durationMinutes: 60, passScore: 140, totalPoints: 200 };
+
+export function configureScoring(config) {
+  examDefinition = config;
+  const numerals = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二'];
+  FIELD_DEFINITIONS = Object.freeze(config.fields.map((field, index) => ({
+    id: field.id, number: numerals[index] || String(index + 1), label: field.name,
+    count: field.questionCount, pointsEach: field.pointsPerQuestion,
+    mode: field.answerUi === 'kanapad' ? 'kana' : field.format === 'choice' ? 'choice' : 'writing'
+  })));
+}
+
+export function getExamDefinition() { return examDefinition; }
 
 function toHiragana(value) {
   return Array.from(String(value || '')).map((char) => {
@@ -54,12 +67,17 @@ export function scoreField(fieldId, results) {
 export function scoreMock(resultsByField) {
   const byField = {};
   let total = 0;
+  let availablePoints = 0;
+  let complete = examDefinition.gradeReadingScopeVerified !== false;
   FIELD_DEFINITIONS.forEach((field) => {
-    const summary = scoreField(field.id, resultsByField[field.id] || []);
+    const results = resultsByField[field.id] || [];
+    const summary = scoreField(field.id, results.slice(0, field.count));
+    availablePoints += summary.possible;
+    if (results.length < field.count) complete = false;
     byField[field.id] = summary.points;
     total += summary.points;
   });
-  return { total, possible: 200, passed: total >= 140, byField };
+  return { total, possible: examDefinition.totalPoints, passed: complete && total >= examDefinition.passScore, byField, complete, availablePoints };
 }
 
 export function scaleSampleScore(fieldId, correct, answeredCount) {
@@ -67,4 +85,3 @@ export function scaleSampleScore(fieldId, correct, answeredCount) {
   if (!field || !answeredCount) return 0;
   return Math.round((correct / answeredCount) * field.count * field.pointsEach);
 }
-

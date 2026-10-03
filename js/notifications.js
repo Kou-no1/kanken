@@ -1,6 +1,7 @@
 // 漢検4級アプリ — 24時間リトライの許可制通知
 import { getDueRetries } from './retry24.js';
 import { loadState, updateState } from './store.js';
+import { getGradeProfile } from './grade-runtime.js';
 
 let watcher = 0;
 
@@ -31,9 +32,9 @@ async function showRetryNotification(count) {
   const registration = await navigator.serviceWorker.ready;
   await registration.showNotification('学び直しの時間です', {
     body: `昨日までにまちがえた${count}問を、もう一度確かめましょう。`,
-    tag: 'kanken4-retry24',
+    tag: `kanken${getGradeProfile().grade}-retry24`,
     renotify: false,
-    data: { route: '#/review' }
+    data: { route: `?grade=${getGradeProfile().grade}#/review` }
   });
 }
 
@@ -63,4 +64,3 @@ export function startNotificationWatcher() {
   watcher = window.setInterval(() => checkRetryNotifications(), 60000);
   return () => window.clearInterval(watcher);
 }
-

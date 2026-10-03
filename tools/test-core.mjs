@@ -90,6 +90,36 @@ award = gamify.awardMissionStamp(award.state, { newStepDone: true, dueReviews: 0
 assert(award.awarded && Object.keys(award.state.stamps).length === 2, "日付をまたいだ押印判定が不正です");
 assert(gamify.getStampTier(2).id === "bronze" && gamify.getStampTier(3).id === "silver" && gamify.getStampTier(7).id === "gold" && gamify.getStampTier(14).id === "rainbow", "スタンプ色の段階が不正です");
 
+// 昨日の完了記録で今日アプリを開いただけでは押印せず、要注意が残る間も復習完了にしない。
+const gamifyDataStubUrl = dataUrl('export async function loadTitles() { return []; }');
+const gradeRuntimeStubUrl = dataUrl('export function getGradeProfile() { return { injectTitlesIntoSrs: false }; }');
+let gamifyRuntimeCode = replaceImport(source('js/gamify-runtime.js'), './data.js', gamifyDataStubUrl);
+gamifyRuntimeCode = replaceImport(gamifyRuntimeCode, './gamify.js', dataUrl(source('js/gamify.js')));
+gamifyRuntimeCode = replaceImport(gamifyRuntimeCode, './retry24.js', dataUrl(retryCode));
+gamifyRuntimeCode = replaceImport(gamifyRuntimeCode, './srs.js', srsUrl);
+gamifyRuntimeCode = replaceImport(gamifyRuntimeCode, './store.js', storeUrl);
+gamifyRuntimeCode = replaceImport(gamifyRuntimeCode, './grade-runtime.js', gradeRuntimeStubUrl);
+const gamifyRuntime = await import(dataUrl(gamifyRuntimeCode));
+const now = new Date();
+const yesterday = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 1, 12);
+const todayKey = gamify.localDateKey(now);
+store.resetState();
+store.updateState((state) => {
+  state.learning.today = { date: gamify.localDateKey(yesterday), newStepDone: true };
+  return state;
+});
+await gamifyRuntime.refreshGamification({ checkMission: true });
+assert(!store.loadState().gamify.stamps[todayKey], '昨日の完了記録だけで今日の起動時に押印しました');
+store.resetState();
+store.updateState((state) => {
+  state.learning.today = { date: todayKey, newStepDone: true };
+  state.requireRelearn = [{ itemId: 'question:attention', field: 'yomi', tries: 3, failedAt: Date.now(), createdAt: Date.now(), lastWrongAt: Date.now() }];
+  return state;
+});
+await gamifyRuntime.refreshGamification({ checkMission: true });
+assert(!store.loadState().gamify.stamps[todayKey], '要注意問題が残っているのに復習完了として押印しました');
+localStorage.clear();
+
 // 分野別配点をすべて正解したとき200点になる。
 const allCorrect = Object.fromEntries(scoring.FIELD_DEFINITIONS.map((field) => [field.id, Array.from({ length: field.count }, () => ({ correct: true }))]));
 assert(scoring.scoreMock(allCorrect).total === 200, "模試満点が200点になりません");
@@ -100,6 +130,31 @@ const assignedKanji = assignedSteps.flatMap((step) => step.chars.map((char) => (
 assert(stepPlan.chooseStepItems(assignedKanji, 8, 38).items.length === 9, "Step 39の9字目が切り捨てられました");
 assert(stepPlan.chooseStepItems(assignedKanji, 8, 39).items.length === 0, "Step 39完了後に重複出題しました");
 assert(stepPlan.chooseStepItems(assignedKanji, 4, 0).items.length === 8, "割り当て済みStep 1が分割されました");
+
+// 漢字復習では未確認の熟語読みを使わず、確認済みの用例を優先する。
+const resolverDataStubUrl = dataUrl(`
+  export async function loadKanji() { return [
+    { char: '試', on: ['シ'], kun: ['こころ-みる'], bushuName: 'ごんべん', strokes: 13, words: [
+      { w: '試着', r: 'シ', reading: '', confidence: 'check', usableForQuestions: false },
+      { w: '試験', r: 'シ', reading: 'しけん', confidence: 'high', usableForQuestions: true }
+    ] },
+    { char: '謎', on: [], kun: ['なぞ'], bushuName: 'ごんべん', strokes: 16, words: [
+      { w: '謎々', r: 'なぞ', reading: '', confidence: 'none', usableForQuestions: false }
+    ] }
+  ]; }
+  export async function loadTitles() { return []; }
+  export async function loadBaseYomiQuestions() { return []; }
+  export async function loadQuestions() { return []; }
+`);
+const resolverScoringStubUrl = dataUrl('export const FIELD_DEFINITIONS = [];');
+let resolverCode = replaceImport(source('js/item-resolver.js'), './data.js', resolverDataStubUrl);
+resolverCode = replaceImport(resolverCode, './scoring.js', resolverScoringStubUrl);
+const resolver = await import(dataUrl(resolverCode));
+const trustedReview = await resolver.resolveLearningItem('kanji:試');
+assert(trustedReview.prompt.includes('□験') && !trustedReview.prompt.includes('試着'), '未確認の熟語より確認済み用例を優先できません');
+assert(trustedReview.explanation.includes('しけん'), '確認済みの熟語全体読みを解説に表示できません');
+const fallbackReview = await resolver.resolveLearningItem('kanji:謎');
+assert(fallbackReview.prompt.includes('常用漢字表の音訓「なぞ」') && !fallbackReview.prompt.includes('謎々'), '未確認読みしかない字を安全な音訓ヒントへ切り替えられません');
 
 // オフライン時は送信キューを保持し、オンライン復帰後に正常送信する。
 globalThis.window = new EventTarget();

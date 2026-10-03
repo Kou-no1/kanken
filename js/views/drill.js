@@ -1,5 +1,5 @@
 // 漢検4級アプリ — 10分野を10問ずつ練習するドリル
-import { loadQuestions } from '../data.js';
+import { loadExamConfig, loadQuestions } from '../data.js';
 import { createKanaPad } from '../kanapad.js';
 import { createHandwriteCanvas } from '../handwrite.js';
 import { FIELD_DEFINITIONS, fieldDefinition, isAnswerCorrect, scoreField } from '../scoring.js';
@@ -15,6 +15,7 @@ const KOUSEI_RULES = [
   ['目的語・補語', '下→上に「を・に」を入れる', '登山・着席'],
   ['打消し', '上の字が下の意味を打ち消す', '不明・未定']
 ];
+const READING_SCOPE_FIELDS = new Set(['yomi', 'doon', 'okurigana', 'kakitori', 'sameReading', 'onkun', 'readChoice', 'addYomi']);
 
 function shuffled(values) {
   const result = [...values];
@@ -70,10 +71,11 @@ export function renderDrill({ outlet }) {
   async function startSession(fieldId) {
     cleanup();
     outlet.innerHTML = '<section class="loading-card" role="status">問題を選んでいます</section>';
-    const pool = await loadQuestions(fieldId);
+    const [pool, examConfig] = await Promise.all([loadQuestions(fieldId), loadExamConfig()]);
     const questions = shuffled(pool).slice(0, 10).map((question) => ({ ...question, immediateAttempt: 0 }));
     if (!questions.length) {
-      outlet.innerHTML = '<section class="empty-state"><div><h1>この分野の問題は準備中です</h1><button class="secondary-button" data-back>分野選択へ</button></div></section>';
+      const rules = rulesPanel(fieldId);
+      outlet.innerHTML = `<section class="drill-layout ${rules ? 'has-rules' : ''}">${rules}<div class="empty-state"><div><h1>この分野の問題は準備中です</h1><button class="secondary-button" data-back>分野選択へ</button></div></div></section>`;
       outlet.querySelector('[data-back]').addEventListener('click', renderFieldPicker);
       return;
     }
@@ -84,7 +86,8 @@ export function renderDrill({ outlet }) {
       index: 0,
       results: [],
       startedAt: Date.now(),
-      answered: false
+      answered: false,
+      readingScopeUnverified: examConfig.gradeReadingScopeVerified === false
     };
     renderQuestion(session);
   }
@@ -115,8 +118,10 @@ export function renderDrill({ outlet }) {
           ${rulesPanel(session.fieldId)}
           <article class="card question-card">
             <p class="question-instruction">${escapeHtml(question.instruction || '問題に答えましょう')}</p>
+            ${question.needsReview ? '<p class="reading-scope-note">辞書の部首分類を使っています。漢検での分類は確認中です。</p>' : ''}
             <h1 id="question-title">${escapeHtml(question.prompt)}</h1>
             ${question.context ? `<p class="question-context">${escapeHtml(question.context)}</p>` : ''}
+            ${session.readingScopeUnverified && READING_SCOPE_FIELDS.has(session.fieldId) ? '<p class="source-note">この級で扱う読みの範囲は確認中です。この問題は常用漢字表と辞書に基づく練習教材です。</p>' : ''}
             <div class="answer-area"></div>
             <div class="feedback" hidden aria-live="polite"></div>
             <div class="question-bottom"></div>

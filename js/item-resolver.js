@@ -24,22 +24,38 @@ function firstAnswer(value) {
   return Array.isArray(value) ? value[0] : value;
 }
 
+function trustedWordExample(words, char) {
+  return (Array.isArray(words) ? words : []).find((word) => (
+    typeof word?.w === 'string'
+    && word.w.includes(char)
+    && word.usableForQuestions === true
+    && word.confidence === 'high'
+    && typeof word.reading === 'string'
+    && Boolean(word.reading)
+  ));
+}
+
 export async function resolveLearningItem(itemId, fieldHint = '') {
   const data = await materials();
   if (itemId.startsWith('kanji:')) {
     const char = itemId.slice(6);
     const item = data.kanji.get(char);
     if (!item) return null;
-    const example = (item.words || []).find((word) => typeof word?.w === 'string' && word.w.includes(char));
+    const example = trustedWordExample(item.words, char);
     const maskedWord = example ? example.w.split(char).join('□') : '□';
+    const sourceReadings = [...(item.on || []), ...(item.kun || [])].filter(Boolean).join('・') || '—';
+    const prompt = example
+      ? `「${maskedWord}」の□に入る漢字を書きましょう${example.r ? `（この字の音訓：${example.r}）` : ''}`
+      : `常用漢字表の音訓「${sourceReadings}」、部首「${item.bushuName || item.bushu || '—'}」、${item.strokes || '—'}画を手がかりに漢字を一字書きましょう`;
     return {
       itemId,
       field: fieldHint || 'kakitori',
       mode: 'writing',
-      prompt: `「${maskedWord}」の□に入る漢字を書きましょう${example?.r ? `（この字：${example.r}）` : ''}`,
+      prompt,
       answer: char,
       answerChar: char,
-      explanation: `${item.char}は${item.strokes}画、部首は${item.bushuName}です。`
+      needsReview: item.bushuConfidence === 'check',
+      explanation: `${example ? `「${example.w}」は「${example.reading}」と読みます。` : ''}${item.char}は${item.strokes}画、部首は${item.bushuName}です。`
     };
   }
   if (itemId.startsWith('title:')) {

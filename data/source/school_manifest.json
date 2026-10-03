@@ -1,0 +1,28 @@
+{
+  "_comment": "教育漢字1026字に必要なEDRDGデータだけを抽出し、巨大な生XMLは保存しません。",
+  "fetchedAt": "2026-10-03T03:08:10.921Z",
+  "baseData": {
+    "manifest": "data/source/manifest.json",
+    "manifestSha256": "1e3c7be617243cc491f9f579a9e42b89bcad77d6a91c1e445b5448d1eb561c8b",
+    "revision": "0be3577f7939ec85d2b4e373a7a94262e7449e13"
+  },
+  "sources": {
+    "kanjidic2": {
+      "url": "https://www.edrdg.org/kanjidic/kanjidic2.xml.gz",
+      "lastModified": "Sat, 03 Oct 2026 02:35:04 GMT",
+      "etag": "\"16b6be-65ce67f162100\"",
+      "compressedBytes": 1488574,
+      "compressedSha256": "d13ae54a6a0c63a09684f1ab7829c23a93f27214af802258cabf07f11b7a1b5d",
+      "extractedCharacters": 1026
+    },
+    "jmdict": {
+      "url": "https://www.edrdg.org/pub/Nihongo/JMdict_e.gz",
+      "lastModified": "Fri, 02 Oct 2026 03:30:26 GMT",
+      "etag": "\"a17088-65cd32743b863\"",
+      "compressedBytes": 10580104,
+      "compressedSha256": "0606397c7e8fdde67cca199168dac75422002cfe39f9dcdca644c4fab9dca94a",
+      "requestedWords": 5065,
+      "matchedWords": 4954
+    }
+  }
+}

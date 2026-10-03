@@ -1,4 +1,4 @@
-// 漢検4級アプリ — 記録画面用の依存なしCanvasグラフ
+// 漢検まなび帖 — 記録画面用の依存なしCanvasグラフ
 function setupCanvas(canvas, height) {
   const width = Math.max(280, canvas.getBoundingClientRect().width || 600);
   const ratio = Math.max(1, window.devicePixelRatio || 1);
@@ -22,9 +22,17 @@ function chartColors(canvas) {
   };
 }
 
-export function drawScoreLine(canvas, scores) {
+function scoreTicks(maxScore, passScore) {
+  const quarters = [0, .25, .5, .75, 1].map((ratio) => Math.round(maxScore * ratio));
+  return [...new Set([...quarters, passScore])].filter((value) => value >= 0 && value <= maxScore).sort((a, b) => a - b);
+}
+
+export function drawScoreLine(canvas, scores, options = {}) {
   const { context, width, height } = setupCanvas(canvas, 260);
   const colors = chartColors(canvas);
+  const formalScores = (Array.isArray(scores) ? scores : []).filter((score) => score?.complete !== false);
+  const maxScore = Math.max(1, Number(options.maxScore) || 200);
+  const passScore = Math.min(maxScore, Math.max(0, Number(options.passScore) || Math.round(maxScore * .7)));
   const padding = { top: 24, right: 24, bottom: 44, left: 42 };
   const graphWidth = width - padding.left - padding.right;
   const graphHeight = height - padding.top - padding.bottom;
@@ -33,21 +41,21 @@ export function drawScoreLine(canvas, scores) {
   context.textAlign = 'right';
   context.textBaseline = 'middle';
 
-  [0, 50, 100, 140, 200].forEach((value) => {
-    const y = padding.top + graphHeight * (1 - value / 200);
+  scoreTicks(maxScore, passScore).forEach((value) => {
+    const y = padding.top + graphHeight * (1 - value / maxScore);
     context.beginPath();
-    context.strokeStyle = value === 140 ? colors.vermillion : colors.line;
-    context.lineWidth = value === 140 ? 2 : 1;
-    context.setLineDash(value === 140 ? [6, 5] : []);
+    context.strokeStyle = value === passScore ? colors.vermillion : colors.line;
+    context.lineWidth = value === passScore ? 2 : 1;
+    context.setLineDash(value === passScore ? [6, 5] : []);
     context.moveTo(padding.left, y);
     context.lineTo(width - padding.right, y);
     context.stroke();
-    context.fillStyle = value === 140 ? colors.vermillion : colors.muted;
+    context.fillStyle = value === passScore ? colors.vermillion : colors.muted;
     context.fillText(String(value), padding.left - 8, y);
   });
   context.setLineDash([]);
 
-  if (!scores.length) {
+  if (!formalScores.length) {
     context.fillStyle = colors.muted;
     context.textAlign = 'center';
     context.font = '14px system-ui, sans-serif';
@@ -55,9 +63,9 @@ export function drawScoreLine(canvas, scores) {
     return;
   }
 
-  const points = scores.map((score, index) => ({
-    x: scores.length === 1 ? padding.left + graphWidth / 2 : padding.left + graphWidth * index / (scores.length - 1),
-    y: padding.top + graphHeight * (1 - Math.min(200, Math.max(0, Number(score.total) || 0)) / 200),
+  const points = formalScores.map((score, index) => ({
+    x: formalScores.length === 1 ? padding.left + graphWidth / 2 : padding.left + graphWidth * index / (formalScores.length - 1),
+    y: padding.top + graphHeight * (1 - Math.min(maxScore, Math.max(0, Number(score.total) || 0)) / maxScore),
     value: Number(score.total) || 0,
     label: score.date ? score.date.slice(5).replace('-', '/') : String(index + 1)
   }));
@@ -148,4 +156,3 @@ export function observeChart(canvas, draw) {
     else window.removeEventListener('resize', redraw);
   };
 }
-

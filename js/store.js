@@ -1,5 +1,8 @@
 // 漢検4級アプリ — localStorageの安全な読み書きと進捗モデル
-const STORAGE_KEY = 'kanken4_progress_v2';
+let STORAGE_KEY = 'kanken4_progress_v2';
+let activeGrade = 4;
+let dailyOptions = [4, 8, 12];
+let defaultDailyCount = 8;
 
 const DEFAULT_STATE = Object.freeze({
   version: 3,
@@ -81,14 +84,15 @@ function mergeDefaults(defaults, saved) {
 function normalizeState(candidate) {
   const savedVersion = Number(candidate?.version) || 0;
   const savedDiagnostic = isPlainObject(candidate?.diagnostic) ? candidate.diagnostic : null;
-  const state = mergeDefaults(DEFAULT_STATE, isPlainObject(candidate) ? candidate : {});
+  const state = mergeDefaults({ ...DEFAULT_STATE, dailyNewCount: defaultDailyCount }, isPlainObject(candidate) ? candidate : {});
+  state.grade = activeGrade;
   state.version = DEFAULT_STATE.version;
   if (savedVersion > 0 && savedVersion < 3 && state.examDate === '2026-10-18') {
     state.examDate = DEFAULT_STATE.examDate;
   }
-  state.dailyNewCount = [4, 8, 12].includes(Number(state.dailyNewCount))
+  state.dailyNewCount = dailyOptions.includes(Number(state.dailyNewCount))
     ? Number(state.dailyNewCount)
-    : DEFAULT_STATE.dailyNewCount;
+    : defaultDailyCount;
   if (state.examDate && !/^\d{4}-\d{2}-\d{2}$/.test(state.examDate)) state.examDate = DEFAULT_STATE.examDate;
   if (!Array.isArray(state.mockScores)) state.mockScores = [];
   if (!Array.isArray(state.retryQueue)) state.retryQueue = [];
@@ -118,6 +122,7 @@ export function loadState() {
 }
 
 export function saveState(nextState) {
+  if (nextState?.grade && Number(nextState.grade) !== activeGrade) return false;
   const normalized = normalizeState(nextState);
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(normalized));
@@ -151,9 +156,16 @@ export function subscribe(listener) {
 }
 
 export function getDefaultState() {
-  return clone(DEFAULT_STATE);
+  return { ...clone(DEFAULT_STATE), grade: activeGrade, dailyNewCount: defaultDailyCount };
 }
 
 export function getStorageKey() {
   return STORAGE_KEY;
+}
+
+export function configureStoreForGrade(profile) {
+  activeGrade = Number(profile.grade);
+  STORAGE_KEY = `kanken${activeGrade}_progress_v2`;
+  dailyOptions = [...profile.dailyNewOptions];
+  defaultDailyCount = profile.defaultDailyNewCount;
 }

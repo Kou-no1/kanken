@@ -6,14 +6,16 @@ import {
   countMasteredKanji,
   evaluateTitleUnlocks,
   initializeGamify,
+  localDateKey,
   normalizeGamifyState,
   recordDrillSet,
   refreshRestTickets,
   useRestTicket
 } from './gamify.js';
-import { getDueRetries } from './retry24.js';
+import { getDueRetries, getRequireRelearnItems } from './retry24.js';
 import { addToSrs, getDueItems } from './srs.js';
 import { loadState, updateState } from './store.js';
+import { getGradeProfile } from './grade-runtime.js';
 
 function titleMetrics(state) {
   return {
@@ -22,7 +24,7 @@ function titleMetrics(state) {
     streak: Number(state.gamify?.streak?.days) || Number(state.streak?.days) || 0,
     masteredKanji: countMasteredKanji(state.srs),
     retryCount: Number(state.gamify?.retryCompleted) || 0,
-    mockCompleted: Array.isArray(state.mockScores) ? state.mockScores.length : 0,
+    mockCompleted: Array.isArray(state.mockScores) ? state.mockScores.filter((score) => score.complete !== false).length : 0,
     mockScores: Array.isArray(state.mockScores) ? state.mockScores : []
   };
 }
@@ -51,6 +53,7 @@ function saveGamifyResult(state, gamifyState, events = []) {
 }
 
 function addUnlockedTitlesToSrs(events) {
+  if (!getGradeProfile().injectTitlesIntoSrs) return;
   (events || []).filter((event) => event.type === 'titleUnlocked').forEach((event) => {
     addToSrs(`title:${event.title.word}`, { level: 0, source: 'title' });
   });
@@ -85,10 +88,11 @@ export async function refreshGamification(options = {}) {
     const retryIds = new Set((snapshot.retryQueue || []).map((item) => item.itemId));
     const dueRegular = getDueItems(new Date(), snapshot).filter((item) => !retryIds.has(item.itemId));
     const dueRetry = getDueRetries(Date.now(), snapshot);
+    const requireRelearn = getRequireRelearnItems(snapshot);
     const todayLearning = snapshot.learning?.today || {};
     stampResult = awardMissionStamp(gamifyState, {
-      newStepCompleted: todayLearning.newStepDone === true,
-      reviewQueueEmpty: dueRegular.length + dueRetry.length === 0
+      newStepCompleted: todayLearning.date === localDateKey() && todayLearning.newStepDone === true,
+      reviewQueueEmpty: dueRegular.length + dueRetry.length + requireRelearn.length === 0
     });
     gamifyState = stampResult.state;
     events.push(...stampResult.events);
@@ -153,4 +157,3 @@ export function takePendingCelebrations() {
   });
   return pending;
 }
-

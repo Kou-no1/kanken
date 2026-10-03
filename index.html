@@ -1,15 +1,15 @@
 <!doctype html>
-<!-- 漢検4級アプリ — SPAの入口 -->
+<!-- 漢検学習アプリ — SPAの入口 -->
 <html lang="ja">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#173f5f">
-    <meta name="description" content="漢検4級合格へ、毎日少しずつ積み重ねるタブレット学習アプリ">
+    <meta name="description" content="漢検合格へ、毎日少しずつ積み重ねるタブレット学習アプリ">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
-    <meta name="apple-mobile-web-app-title" content="漢検4級">
-    <title>漢検4級 まなび帖</title>
+    <meta name="apple-mobile-web-app-title" content="漢検まなび帖">
+    <title>漢検 まなび帖</title>
     <link rel="manifest" href="./manifest.json">
     <link rel="stylesheet" href="./css/style.css">
     <link rel="stylesheet" href="./css/learn.css">
@@ -18,14 +18,15 @@
     <link rel="stylesheet" href="./css/stats-settings.css">
     <link rel="stylesheet" href="./css/gamify.css">
     <link rel="stylesheet" href="./css/diagnostic.css">
+    <link rel="stylesheet" href="./css/grades.css">
   </head>
   <body>
     <a class="skip-link" href="#app-main">本文へ移動</a>
     <header class="app-header">
-      <a class="brand" href="#/home" aria-label="漢検4級 まなび帖 ホーム">
-        <span class="brand-mark" aria-hidden="true">四</span>
+      <a class="brand" href="#/home" aria-label="漢検 まなび帖 ホーム" data-grade-home-link>
+        <span class="brand-mark" aria-hidden="true" data-grade-mark>漢</span>
         <span>
-          <strong>漢検4級</strong>
+          <strong data-grade-label>漢検</strong>
           <small>まなび帖</small>
         </span>
       </a>

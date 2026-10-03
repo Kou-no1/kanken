@@ -1,0 +1,113 @@
+// 漢検まなび帖 — 導入済みのブラウザ確認環境で級別の画面・入力・オフラインを点検。
+import assert from 'node:assert/strict';
+import { createRequire } from 'node:module';
+import { mkdir } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+const require = createRequire(import.meta.url);
+const { chromium } = require(process.argv[2] || 'playwright');
+const baseUrl = process.argv[3] || 'http://127.0.0.1:8127/';
+const browser = await chromium.launch({ channel: 'msedge', headless: true });
+const context = await browser.newContext({ viewport: { width: 1024, height: 768 } });
+const page = await context.newPage();
+const errors = [];
+page.on('pageerror', (error) => errors.push(error.message));
+const closeCelebrations = async () => {
+  while (await page.locator('[data-close-celebration]').count()) await page.locator('[data-close-celebration]').click();
+};
+async function navigate(grade, route) {
+  await page.goto(`${baseUrl}?grade=${grade}#/${route}`);
+  await page.locator('#app-main[aria-busy]').waitFor({ state: 'hidden' });
+  await page.waitForFunction(() => !document.querySelector('.loading-card'));
+  await closeCelebrations();
+  assert.equal(await page.locator('[data-grade-label]').first().textContent(), `漢検${grade}級`);
+  assert.equal(await page.locator('#app-main').getAttribute('aria-busy'), null);
+  assert.equal(await page.locator('#app-main [role="alert"]').count(), 0, `${grade}級/${route}の画面取得`);
+}
+async function checkWidth(grade, route) {
+  const widths = await page.evaluate(() => ({ full: document.documentElement.scrollWidth, viewport: innerWidth }));
+  assert.ok(widths.full <= widths.viewport + 1, `${grade}級/${route}の横はみ出し (${widths.full})`);
+}
+try {
+  for (const viewport of [{ width: 1024, height: 768 }, { width: 768, height: 1024 }]) {
+    await page.setViewportSize(viewport);
+    for (const grade of [4, 5, 6, 7, 8, 9, 10]) {
+      for (const route of ['home', 'grades', 'step', 'drill', 'mock', 'stats', 'settings']) {
+        await navigate(grade, route);
+        await checkWidth(grade, route);
+      }
+      await navigate(grade, 'drill');
+      await page.locator('[data-field="yomi"]').click();
+      await page.locator('.kana-pad-host button').first().waitFor();
+      await page.locator('.kana-pad-host button').first().click();
+      assert.ok(await page.locator('.kana-answer input').inputValue(), `${grade}級のかな入力`);
+      await page.locator('.answer-submit').click();
+      await page.locator('[data-next]').waitFor();
+      assert.ok(await page.locator('.feedback').isVisible(), `${grade}級の解説`);
+      await checkWidth(grade, '読みドリル');
+    }
+    process.stdout.write(`${viewport.width}×${viewport.height}: 7級種×全画面・かな入力に成功\n`);
+  }
+  // 手書きは実際に一画入力し、提出後にも採点・次へが独立していることを確認。
+  await navigate(5, 'step');
+  const canvas = page.locator('.handwrite-canvas').first();
+  const box = await canvas.boundingBox();
+  await page.mouse.move(box.x + 60, box.y + 70);
+  await page.mouse.down();
+  await page.mouse.move(box.x + 150, box.y + 150, { steps: 10 });
+  await page.mouse.up();
+  await page.locator('[data-action="submit"]').click();
+  await page.locator('[data-score="good"]').click();
+  assert.ok(await page.locator('[data-action="next"]').isVisible(), '手書き採点後の次へ');
+  await mkdir(new URL('./out/qa/', import.meta.url), { recursive: true });
+  await page.screenshot({ path: fileURLToPath(new URL('./out/qa/grade5-portrait.png', import.meta.url)), fullPage: true });
+  // 回答直後に中断しても、その回答は一度だけ記録され、再開時に再採点されない。
+  await navigate(10, 'mock');
+  await page.locator('[data-new]').click();
+  await page.locator('[data-mock-timer]').waitFor();
+  assert.match(await page.locator('[data-mock-timer]').textContent(), /^(40:00|39:5\d)$/, '10級は40分');
+  await page.locator('.kana-pad-host button').first().click();
+  await page.locator('.mock-confirm').click();
+  await page.locator('[data-mock-next]').waitFor();
+  await page.locator('[data-pause]').click();
+  const paused = await page.evaluate(() => JSON.parse(localStorage.getItem('kanken10_progress_v2')).mockInProgress);
+  assert.equal(paused.results.length, 1);
+  assert.equal(paused.answered, true);
+  await page.locator('[data-resume]').click();
+  await page.locator('[data-mock-next]').waitFor();
+  assert.equal(await page.locator('.mock-confirm').count(), 0, '解答済み問題を再採点しない');
+  await page.locator('[data-mock-next]').click();
+  await page.locator('[data-pause]').click();
+  const resumed = await page.evaluate(() => JSON.parse(localStorage.getItem('kanken10_progress_v2')).mockInProgress);
+  assert.equal(resumed.results.length, 1);
+  assert.equal(resumed.index, 1);
+  // 時間切れを再現し、未完答の記録が合格扱いにならないことを確認。
+  await page.evaluate(() => {
+    const state = JSON.parse(localStorage.getItem('kanken10_progress_v2'));
+    state.mockInProgress.remainingSeconds = 1;
+    localStorage.setItem('kanken10_progress_v2', JSON.stringify(state));
+  });
+  await page.locator('[data-resume]').click();
+  await page.locator('.mock-results').waitFor();
+  assert.equal(await page.locator('.practice-label').textContent(), '練習検定');
+  assert.match(await page.locator('.pass-label').textContent(), /合否を判定しません/);
+  const score = await page.evaluate(() => JSON.parse(localStorage.getItem('kanken10_progress_v2')).mockScores.at(-1));
+  assert.equal(score.complete, false);
+  assert.equal(score.seconds, 2400);
+  await navigate(5, 'mock');
+  await page.locator('[data-new]').click();
+  await page.locator('[data-mock-timer]').waitFor();
+  assert.match(await page.locator('[data-mock-timer]').textContent(), /^(60:00|59:5\d)$/, '5級は60分');
+  await page.locator('[data-pause]').click();
+  process.stdout.write('模試: 40/60分・中断再開の一重採点・時間切れの合否停止に成功\n');
+  // 他アプリのキャッシュを作ってからSWを更新し、削除されないことを確認。
+  await page.evaluate(async () => { await caches.open('unrelated-app-test'); await navigator.serviceWorker.ready; });
+  await context.setOffline(true);
+  for (const grade of [4, 5, 6, 7, 8, 9, 10]) {
+    await navigate(grade, 'home');
+    await navigate(grade, 'step');
+  }
+  assert.ok(await page.evaluate(async () => (await caches.keys()).includes('unrelated-app-test')), '他のアプリのキャッシュを維持');
+  await context.setOffline(false);
+  assert.deepEqual(errors, [], '全画面で未捕捉エラーなし');
+  process.stdout.write('画面テスト成功: 手書き・全級オフライン切替・他アプリのキャッシュ保持\n');
+} finally { await browser.close(); }

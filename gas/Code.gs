@@ -1,15 +1,15 @@
 /**
- * 漢検4級学習アプリ用 Google Apps Script バックエンド。
- * スプレッドシートにバインドし、CONFIGを設定してsetup()を一度実行する。
+ * 漢検4〜10級学習アプリ用 Google Apps Script バックエンド。
+ * 級ごとに別のスプレッドシートへバインドし、CONFIGを設定してsetup()を一度実行する。
  */
 const CONFIG = Object.freeze({
+  GRADE: 4,
   TOKEN: '',
   REPORT_TO: '',
   EXAM_DATE: '2026-10-24',
   TIME_ZONE: 'Asia/Tokyo',
   SPREADSHEET_ID: '',
-  MAIL_SENDER_NAME: '漢検4級 学習レポート',
-  TOTAL_KANJI: 313,
+  MAIL_SENDER_NAME: '漢検 学習レポート',
   MAX_POST_CHARS: 200000
 });
 
@@ -20,14 +20,6 @@ const HEADERS = Object.freeze({
   mock_log: ['id', 'receivedAt', 'date', 'total', 'byField'],
   weak_items: ['key', 'char', 'field', 'wrong', 'lastWrong', 'level', 'updatedAt']
 });
-
-const FIELD_INFO = Object.freeze([
-  ['yomi', '漢字の読み', 30], ['doon', '同音・同訓異字', 30],
-  ['shikibetsu', '漢字識別', 10], ['kousei', '熟語の構成', 20],
-  ['bushu', '部首・部首名', 10], ['taigi', '対義語・類義語', 20],
-  ['okurigana', '漢字と送りがな', 10], ['yoji', '四字熟語', 20],
-  ['goji', '誤字訂正', 10], ['kakitori', '書き取り', 40]
-]);
 
 function setup() {
   validateSetupConfig_();
@@ -100,6 +92,7 @@ function doGet(e) {
 
 function test_post() {
   const payload = {
+    grade: CONFIG.GRADE,
     token: CONFIG.TOKEN,
     sessions: [{ at: Utilities.formatDate(new Date(), CONFIG.TIME_ZONE, 'yyyy-MM-dd HH:mm:ss'),
       type: 'connection_test', field: 'system', count: 0, correct: 0, wrong: 0, seconds: 0 }]
@@ -111,10 +104,15 @@ function test_post() {
 function test_sendDaily() { sendDailyReport(); }
 
 function normalizePayload_(payload) {
+  const grade = payload.grade == null ? 4 : Number(payload.grade);
+  if (!Number.isInteger(grade) || grade < 4 || grade > 10) throw new Error('gradeは4〜10の整数で指定してください。');
+  if (grade !== Number(CONFIG.GRADE)) {
+    throw new Error('送信データの級がこのGASの設定級と一致しません。');
+  }
   const daily = payload.daily == null ? null : normalizeDaily_(payload.daily);
   if (payload.progress != null && !isPlainObject_(payload.progress)) throw new Error('progressの形式が不正です。');
   const progress = payload.progress == null ? null : {
-    masteredKanji: integer_(payload.progress.masteredKanji, 0, CONFIG.TOTAL_KANJI),
+    masteredKanji: integer_(payload.progress.masteredKanji, 0, gradeInfo_().totalKanji),
     byField: numericMap_(payload.progress.byField, 0, 1)
   };
   if (payload.gamify != null && !isPlainObject_(payload.gamify)) throw new Error('gamifyの形式が不正です。');
@@ -123,51 +121,63 @@ function normalizePayload_(payload) {
     stamps: integer_(payload.gamify.stamps, 0, 100000), badges: integer_(payload.gamify.badges, 0, 30)
   };
   if (payload.sessions != null && !Array.isArray(payload.sessions)) throw new Error('sessionsの形式が不正です。');
-  const sessions = Array.isArray(payload.sessions) ? payload.sessions.slice(0, 100).map(normalizeSession_) : [];
-  const mock = payload.mock == null ? null : normalizeMock_(payload.mock);
+  const sessions = Array.isArray(payload.sessions) ? payload.sessions.slice(0, 100).map(function (item) {
+    return normalizeSession_(item, grade);
+  }) : [];
+  const mock = payload.mock == null ? null : normalizeMock_(payload.mock, grade);
   const hasWeakItems = Object.prototype.hasOwnProperty.call(payload, 'weakItems');
   if (hasWeakItems && !Array.isArray(payload.weakItems)) throw new Error('weakItemsの形式が不正です。');
   const weakItems = hasWeakItems && Array.isArray(payload.weakItems)
-    ? payload.weakItems.slice(0, 30).map(normalizeWeak_) : [];
-  return { daily: daily, progress: progress, gamify: gamify, sessions: sessions,
+    ? payload.weakItems.slice(0, 30).map(function (item) { return normalizeWeak_(item, grade); }) : [];
+  return { grade: grade, daily: daily, progress: progress, gamify: gamify, sessions: sessions,
     mock: mock, hasWeakItems: hasWeakItems, weakItems: weakItems };
 }
 
 function normalizeDaily_(value) {
   if (!isPlainObject_(value)) throw new Error('dailyの形式が不正です。');
   return { date: isoDate_(value.date), studyMinutes: integer_(value.studyMinutes, 0, 1440),
-    newKanji: integer_(value.newKanji, 0, 313), reviewCount: integer_(value.reviewCount, 0, 10000),
+    newKanji: integer_(value.newKanji, 0, gradeInfo_().totalKanji), reviewCount: integer_(value.reviewCount, 0, 10000),
     correct: integer_(value.correct, 0, 10000), wrong: integer_(value.wrong, 0, 10000) };
 }
 
-function normalizeSession_(value) {
+function normalizeSession_(value, grade) {
   if (!isPlainObject_(value)) throw new Error('sessionsの形式が不正です。');
   const row = { at: dateTime_(value.at), type: safeRequired_(value.type, 40),
     field: safeRequired_(value.field, 40), count: integer_(value.count, 0, 10000),
     correct: integer_(value.correct, 0, 10000), wrong: integer_(value.wrong, 0, 10000),
     seconds: integer_(value.seconds, 0, 86400) };
   if (row.correct + row.wrong > row.count) throw new Error('セッションの正誤数が問題数を超えています。');
-  row.id = stableId_('session', row); return row;
+  row.id = stableId_('session', { grade: grade, data: row }); return row;
 }
 
-function normalizeMock_(value) {
+function normalizeMock_(value, grade) {
   if (!isPlainObject_(value)) throw new Error('mockの形式が不正です。');
-  const row = { date: isoDate_(value.date), total: integer_(value.total, 0, 200),
-    byField: numericMap_(value.byField, 0, 200) };
-  FIELD_INFO.forEach(function (field) {
+  const info = gradeInfo_();
+  const complete = value.complete == null ? true : boolean_(value.complete, 'complete');
+  const possible = integer_(value.possible == null ? info.totalPoints : value.possible, 1, info.totalPoints);
+  const availablePoints = integer_(value.availablePoints == null ? possible : value.availablePoints,
+    complete ? 1 : 0, possible);
+  if (complete && (possible !== info.totalPoints || availablePoints !== possible)) {
+    throw new Error('完全な模試の満点情報が級設定と一致しません。');
+  }
+  const row = { grade: grade, date: isoDate_(value.date),
+    total: integer_(value.total, 0, complete ? possible : availablePoints),
+    possible: possible, availablePoints: availablePoints, complete: complete,
+    byField: numericMap_(value.byField, 0, info.totalPoints) };
+  info.fields.forEach(function (field) {
     if (Object.prototype.hasOwnProperty.call(row.byField, field[0]) && row.byField[field[0]] > field[2]) {
       throw new Error(field[1] + 'の得点が配点を超えています。');
     }
   });
-  row.id = stableId_('mock', row); return row;
+  row.id = stableId_('mock', { grade: grade, data: row }); return row;
 }
 
-function normalizeWeak_(value) {
+function normalizeWeak_(value, grade) {
   if (!isPlainObject_(value)) throw new Error('weakItemsの形式が不正です。');
   const row = { char: safeRequired_(value.char, 12), field: safeRequired_(value.field, 40),
     wrong: integer_(value.wrong, 0, 10000), lastWrong: isoDate_(value.lastWrong),
     level: integer_(value.level, 0, 6) };
-  row.key = row.char + '|' + row.field; return row;
+  row.key = grade + '|' + row.char + '|' + row.field; return row;
 }
 
 function savePayload_(payload) {
@@ -207,7 +217,10 @@ function appendSessions_(ss, sessions) {
 
 function appendMocks_(ss, mocks) {
   const rows = mocks.map(function (item) {
-    return [item.id, nowText_(), item.date, item.total, JSON.stringify(item.byField)];
+    const stored = Object.assign({}, item.byField, { _meta: {
+      grade: item.grade, possible: item.possible, availablePoints: item.availablePoints, complete: item.complete
+    } });
+    return [item.id, nowText_(), item.date, item.total, JSON.stringify(stored)];
   });
   return appendUniqueRows_(requiredSheet_(ss, 'mock_log'), rows);
 }
@@ -238,11 +251,15 @@ function buildSummary_() {
   const daily = records_('daily_log');
   const latest = latestByDate_(daily) || {};
   const mocks = records_('mock_log').sort(function (a, b) { return String(a.date).localeCompare(String(b.date)); }).slice(-10);
-  return { latestDaily: latest.date ? dailyPublic_(latest) : null,
+  return { grade: Number(CONFIG.GRADE), latestDaily: latest.date ? dailyPublic_(latest) : null,
     progress: { masteredKanji: number_(latest.masteredKanji), byField: parseJsonObject_(latest.byField) },
     gamify: { streak: number_(latest.streak), title: String(latest.title || ''),
       stamps: number_(latest.stamps), badges: number_(latest.badges) },
-    mockScores: mocks.map(function (row) { return { date: row.date, total: number_(row.total), byField: parseJsonObject_(row.byField) }; }),
+    mockScores: mocks.map(function (row) {
+      const details = mockDetails_(row);
+      return { date: row.date, total: number_(row.total), possible: details.possible,
+        availablePoints: details.availablePoints, complete: details.complete, byField: details.fields };
+    }),
     weakItems: weakItems_().slice(0, 30), generatedAt: nowText_() };
 }
 
@@ -301,7 +318,7 @@ function hasStudy_(row) {
 
 function countdownInfo_(today, mastered) {
   const days = Math.max(0, dayNumber_(CONFIG.EXAM_DATE) - dayNumber_(today));
-  const remaining = Math.max(0, CONFIG.TOTAL_KANJI - mastered);
+  const remaining = Math.max(0, gradeInfo_().totalKanji - mastered);
   return { days: days, remaining: remaining, perDay: days ? Math.ceil(remaining / days) : remaining };
 }
 
@@ -325,6 +342,7 @@ function requiredSheet_(ss, name) {
 }
 
 function validateSetupConfig_() {
+  gradeInfo_();
   if (!CONFIG.TOKEN || CONFIG.TOKEN.length < 16) throw new Error('CONFIG.TOKENを16文字以上で設定してください。');
   if (!CONFIG.REPORT_TO || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(CONFIG.REPORT_TO)) {
     throw new Error('CONFIG.REPORT_TOに送信先メールアドレスを設定してください。');
@@ -333,6 +351,20 @@ function validateSetupConfig_() {
 }
 
 function assertMailConfig_() { validateSetupConfig_(); }
+
+function mockDetails_(value) {
+  const info = gradeInfo_();
+  const stored = typeof value.byField === 'string' ? parseJsonObject_(value.byField) : Object.assign({}, value.byField || {});
+  const meta = isPlainObject_(stored._meta) ? stored._meta : {};
+  delete stored._meta;
+  const completeSource = value.complete == null ? meta.complete : value.complete;
+  const possibleSource = value.possible == null ? meta.possible : value.possible;
+  const availableSource = value.availablePoints == null ? meta.availablePoints : value.availablePoints;
+  const complete = completeSource == null ? true : completeSource === true;
+  const possible = numberInRangeOr_(possibleSource, 1, info.totalPoints, info.totalPoints);
+  const available = numberInRangeOr_(availableSource, complete ? 1 : 0, possible, possible);
+  return { fields: stored, complete: complete, possible: possible, availablePoints: available };
+}
 
 function numericMap_(value, min, max) {
   if (value == null) return {};
@@ -345,6 +377,16 @@ function numericMap_(value, min, max) {
 }
 
 function integer_(value, min, max) { return Math.round(numberInRange_(value, min, max)); }
+
+function boolean_(value, name) {
+  if (value !== true && value !== false) throw new Error(name + 'は真偽値で指定してください。');
+  return value;
+}
+
+function numberInRangeOr_(value, min, max, fallback) {
+  const number = Number(value);
+  return Number.isFinite(number) && number >= min && number <= max ? number : fallback;
+}
 
 function numberInRange_(value, min, max) {
   const number = Number(value);

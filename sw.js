@@ -1,5 +1,6 @@
 // 漢検4級アプリ — オフライン利用のためのService Worker
-const CACHE_NAME = 'kanken4-shell-v7';
+const CACHE_PREFIX = `kanken-manabicho-${new URL(self.registration.scope).pathname}-`;
+const CACHE_NAME = `${CACHE_PREFIX}v8`;
 const APP_SHELL = [
   './',
   './index.html',
@@ -12,8 +13,10 @@ const APP_SHELL = [
   './css/stats-settings.css',
   './css/gamify.css',
   './css/diagnostic.css',
+  './css/grades.css',
   './js/charts.js',
   './js/config-runtime.js',
+  './js/grade-runtime.js',
   './js/gamify.js',
   './js/gamify-runtime.js',
   './js/main.js',
@@ -31,6 +34,7 @@ const APP_SHELL = [
   './js/step-plan.js',
   './js/sync.js',
   './js/views/home.js',
+  './js/views/grades.js',
   './js/views/diagnostic.js',
   './js/views/step.js',
   './js/views/drill.js',
@@ -43,6 +47,7 @@ const APP_SHELL = [
   './data/exam_config.json',
   './data/exceptions.json',
   './data/config.json',
+  './data/grades.json',
   './data/titles.json',
   './data/questions/q_yomi.json',
   './data/questions/q_yomi_base.json',
@@ -57,28 +62,44 @@ const APP_SHELL = [
   './data/questions/q_kakitori.json'
 ];
 
+async function schoolAssets() {
+  const registry = await fetch('./data/grades.json').then((response) => response.json());
+  const assets = [];
+  for (const profile of registry.grades.filter((item) => item.grade !== 4)) {
+    const root = profile.dataRoot;
+    assets.push(`${root}/${profile.masterFile}`, `${root}/base.json`, `${root}/steps.json`, `${root}/config.json`, `${root}/titles.json`, `${root}/coverage.json`, `${root}/exam_config.json`);
+    const config = await fetch(`${root}/exam_config.json`).then((response) => response.json());
+    config.fields.forEach((field) => assets.push(`${root}/questions/q_${field.id}.json`));
+    if (profile.diagnostic.enabled) assets.push(`${root}/questions/q_yomi_base.json`);
+  }
+  return [...new Set(assets)];
+}
+
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL)));
+  event.waitUntil(schoolAssets().then((assets) => caches.open(CACHE_NAME).then((cache) => cache.addAll([...APP_SHELL, ...assets]))));
   self.skipWaiting();
 });
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))))
+      .then((keys) => Promise.all(keys.filter((key) => (
+        (key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME)
+        || /^kanken4-shell-v\d+$/.test(key)
+      )).map((key) => caches.delete(key))))
       .then(() => self.clients.claim())
   );
 });
 
 self.addEventListener('fetch', (event) => {
-  if (event.request.method !== 'GET') return;
+  if (event.request.method !== 'GET' || new URL(event.request.url).origin !== self.location.origin) return;
   event.respondWith(
-    caches.match(event.request).then((cached) => cached || fetch(event.request).then((response) => {
+    caches.open(CACHE_NAME).then((cache) => cache.match(event.request).then((cached) => cached || fetch(event.request).then((response) => {
       if (!response || response.status !== 200 || response.type === 'opaque') return response;
       const copy = response.clone();
-      caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+      cache.put(event.request, copy);
       return response;
-    }).catch(() => caches.match('./index.html')))
+    }).catch(() => event.request.mode === 'navigate' ? cache.match('./index.html') : Response.error())))
   );
 });
 
@@ -88,7 +109,7 @@ self.addEventListener('notificationclick', (event) => {
   const targetUrl = new URL(`./${route}`, self.registration.scope).href;
   event.waitUntil(
     self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((clients) => {
-      const existing = clients[0];
+      const existing = clients.find((client) => client.url && client.url.startsWith(self.registration.scope));
       if (existing) return existing.navigate(targetUrl).then(() => existing.focus());
       return self.clients.openWindow(targetUrl);
     })

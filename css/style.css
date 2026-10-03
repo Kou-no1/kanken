@@ -1,4 +1,6 @@
 /* 漢検4級アプリ — 共通レイアウトと和色テーマ */
+[hidden] { display: none !important; }
+
 :root {
   color-scheme: light dark;
   --indigo-950: #102f46;
@@ -349,4 +351,3 @@ a { color: inherit; }
   .progress-ring { background: conic-gradient(#5ea180 var(--progress), #344246 0); }
   .bottom-nav { background: rgb(32 44 49 / 96%); }
 }
-

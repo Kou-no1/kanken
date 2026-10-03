@@ -1,0 +1,10755 @@
+{
+  "metadata": {
+    "source": "https://www.edrdg.org/kanjidic/kanjidic2.xml.gz",
+    "license": "CC BY-SA 4.0",
+    "characterCount": 1026
+  },
+  "items": [
+    {
+      "char": "愛",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [
+        87
+      ],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "悪",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [
+        1
+      ],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "圧",
+      "classicalRadicals": [
+        32
+      ],
+      "nelsonRadicals": [
+        27
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "安",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "暗",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "案",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [
+        40
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "以",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "位",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "囲",
+      "classicalRadicals": [
+        31
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "委",
+      "classicalRadicals": [
+        38
+      ],
+      "nelsonRadicals": [
+        115
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "意",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [
+        180
+      ],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "易",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "異",
+      "classicalRadicals": [
+        102
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "移",
+      "classicalRadicals": [
+        115
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "胃",
+      "classicalRadicals": [
+        130
+      ],
+      "nelsonRadicals": [
+        102
+      ],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "衣",
+      "classicalRadicals": [
+        145
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "遺",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15,
+        14
+      ]
+    },
+    {
+      "char": "医",
+      "classicalRadicals": [
+        23
+      ],
+      "nelsonRadicals": [
+        22
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "井",
+      "classicalRadicals": [
+        7
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "域",
+      "classicalRadicals": [
+        32
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "育",
+      "classicalRadicals": [
+        130
+      ],
+      "nelsonRadicals": [
+        8
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "一",
+      "classicalRadicals": [
+        1
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        1
+      ]
+    },
+    {
+      "char": "茨",
+      "classicalRadicals": [
+        140
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "印",
+      "classicalRadicals": [
+        26
+      ],
+      "nelsonRadicals": [
+        2
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "員",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "因",
+      "classicalRadicals": [
+        31
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "引",
+      "classicalRadicals": [
+        57
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "飲",
+      "classicalRadicals": [
+        184
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "院",
+      "classicalRadicals": [
+        170
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "右",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "宇",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "羽",
+      "classicalRadicals": [
+        124
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "雨",
+      "classicalRadicals": [
+        173
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "運",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12,
+        11
+      ]
+    },
+    {
+      "char": "雲",
+      "classicalRadicals": [
+        173
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "営",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "映",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "栄",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "永",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [
+        3
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "泳",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "英",
+      "classicalRadicals": [
+        140
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "衛",
+      "classicalRadicals": [
+        144
+      ],
+      "nelsonRadicals": [
+        60
+      ],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "液",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "益",
+      "classicalRadicals": [
+        108
+      ],
+      "nelsonRadicals": [
+        12
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "駅",
+      "classicalRadicals": [
+        187
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "円",
+      "classicalRadicals": [
+        13
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "園",
+      "classicalRadicals": [
+        31
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "延",
+      "classicalRadicals": [
+        54
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8,
+        7
+      ]
+    },
+    {
+      "char": "沿",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "演",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "遠",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13,
+        12
+      ]
+    },
+    {
+      "char": "塩",
+      "classicalRadicals": [
+        32
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "央",
+      "classicalRadicals": [
+        37
+      ],
+      "nelsonRadicals": [
+        2
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "往",
+      "classicalRadicals": [
+        60
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "応",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [
+        53
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "横",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "王",
+      "classicalRadicals": [
+        96
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "黄",
+      "classicalRadicals": [
+        201
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "岡",
+      "classicalRadicals": [
+        46
+      ],
+      "nelsonRadicals": [
+        13
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "沖",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "億",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "屋",
+      "classicalRadicals": [
+        44
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "恩",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "温",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "音",
+      "classicalRadicals": [
+        180
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "下",
+      "classicalRadicals": [
+        1
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "化",
+      "classicalRadicals": [
+        21
+      ],
+      "nelsonRadicals": [
+        9
+      ],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "仮",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "何",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "価",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "加",
+      "classicalRadicals": [
+        19
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "可",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [
+        1
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "夏",
+      "classicalRadicals": [
+        35
+      ],
+      "nelsonRadicals": [
+        1
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "家",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "科",
+      "classicalRadicals": [
+        115
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "果",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [
+        2
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "歌",
+      "classicalRadicals": [
+        76
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "河",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "火",
+      "classicalRadicals": [
+        86
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "花",
+      "classicalRadicals": [
+        140
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "荷",
+      "classicalRadicals": [
+        140
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "課",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "貨",
+      "classicalRadicals": [
+        154
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "過",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12,
+        11
+      ]
+    },
+    {
+      "char": "我",
+      "classicalRadicals": [
+        62
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "画",
+      "classicalRadicals": [
+        102
+      ],
+      "nelsonRadicals": [
+        1
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "芽",
+      "classicalRadicals": [
+        140
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "賀",
+      "classicalRadicals": [
+        154
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "会",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "解",
+      "classicalRadicals": [
+        148
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "回",
+      "classicalRadicals": [
+        31
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "快",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "改",
+      "classicalRadicals": [
+        66
+      ],
+      "nelsonRadicals": [
+        49
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "械",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "海",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "灰",
+      "classicalRadicals": [
+        86
+      ],
+      "nelsonRadicals": [
+        27
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "界",
+      "classicalRadicals": [
+        102
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "絵",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "開",
+      "classicalRadicals": [
+        169
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "階",
+      "classicalRadicals": [
+        170
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "貝",
+      "classicalRadicals": [
+        154
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "外",
+      "classicalRadicals": [
+        36
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "害",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "街",
+      "classicalRadicals": [
+        144
+      ],
+      "nelsonRadicals": [
+        60
+      ],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "各",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [
+        34
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "拡",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "格",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "確",
+      "classicalRadicals": [
+        112
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "覚",
+      "classicalRadicals": [
+        147
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "角",
+      "classicalRadicals": [
+        148
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "閣",
+      "classicalRadicals": [
+        169
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "革",
+      "classicalRadicals": [
+        177
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "学",
+      "classicalRadicals": [
+        39
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "楽",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "額",
+      "classicalRadicals": [
+        181
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        18
+      ]
+    },
+    {
+      "char": "潟",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "割",
+      "classicalRadicals": [
+        18
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "活",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "株",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "寒",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "刊",
+      "classicalRadicals": [
+        18
+      ],
+      "nelsonRadicals": [
+        51
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "巻",
+      "classicalRadicals": [
+        49
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "完",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "官",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "干",
+      "classicalRadicals": [
+        51
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "幹",
+      "classicalRadicals": [
+        51
+      ],
+      "nelsonRadicals": [
+        24
+      ],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "感",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "慣",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "漢",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "看",
+      "classicalRadicals": [
+        109
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "管",
+      "classicalRadicals": [
+        118
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "簡",
+      "classicalRadicals": [
+        118
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        18
+      ]
+    },
+    {
+      "char": "観",
+      "classicalRadicals": [
+        147
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        18
+      ]
+    },
+    {
+      "char": "間",
+      "classicalRadicals": [
+        169
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "関",
+      "classicalRadicals": [
+        169
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "館",
+      "classicalRadicals": [
+        184
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "丸",
+      "classicalRadicals": [
+        3
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "岸",
+      "classicalRadicals": [
+        46
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "眼",
+      "classicalRadicals": [
+        109
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "岩",
+      "classicalRadicals": [
+        46
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "顔",
+      "classicalRadicals": [
+        181
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        18
+      ]
+    },
+    {
+      "char": "願",
+      "classicalRadicals": [
+        181
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        19
+      ]
+    },
+    {
+      "char": "危",
+      "classicalRadicals": [
+        26
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "喜",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [
+        32
+      ],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "器",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "基",
+      "classicalRadicals": [
+        32
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "寄",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "岐",
+      "classicalRadicals": [
+        46
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "希",
+      "classicalRadicals": [
+        50
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "揮",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "机",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "旗",
+      "classicalRadicals": [
+        70
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "期",
+      "classicalRadicals": [
+        74
+      ],
+      "nelsonRadicals": [
+        130
+      ],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "機",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "帰",
+      "classicalRadicals": [
+        50
+      ],
+      "nelsonRadicals": [
+        58
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "気",
+      "classicalRadicals": [
+        84
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "汽",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "季",
+      "classicalRadicals": [
+        39
+      ],
+      "nelsonRadicals": [
+        115
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "紀",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "規",
+      "classicalRadicals": [
+        147
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "記",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "貴",
+      "classicalRadicals": [
+        154
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "起",
+      "classicalRadicals": [
+        156
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "技",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "疑",
+      "classicalRadicals": [
+        103
+      ],
+      "nelsonRadicals": [
+        21
+      ],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "義",
+      "classicalRadicals": [
+        123
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "議",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        20
+      ]
+    },
+    {
+      "char": "客",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "逆",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9,
+        8
+      ]
+    },
+    {
+      "char": "久",
+      "classicalRadicals": [
+        4
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "休",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "吸",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "宮",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "弓",
+      "classicalRadicals": [
+        57
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "急",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "救",
+      "classicalRadicals": [
+        66
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "求",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [
+        3
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "泣",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "球",
+      "classicalRadicals": [
+        96
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "究",
+      "classicalRadicals": [
+        116
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "級",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "給",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "旧",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [
+        2
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "牛",
+      "classicalRadicals": [
+        93
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "去",
+      "classicalRadicals": [
+        28
+      ],
+      "nelsonRadicals": [
+        32
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "居",
+      "classicalRadicals": [
+        44
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "挙",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "許",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "漁",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "魚",
+      "classicalRadicals": [
+        195
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "京",
+      "classicalRadicals": [
+        8
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "供",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "競",
+      "classicalRadicals": [
+        117
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        20
+      ]
+    },
+    {
+      "char": "共",
+      "classicalRadicals": [
+        12
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "協",
+      "classicalRadicals": [
+        24
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "境",
+      "classicalRadicals": [
+        32
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "強",
+      "classicalRadicals": [
+        57
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "教",
+      "classicalRadicals": [
+        66
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "橋",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "胸",
+      "classicalRadicals": [
+        130
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "興",
+      "classicalRadicals": [
+        134
+      ],
+      "nelsonRadicals": [
+        12
+      ],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "郷",
+      "classicalRadicals": [
+        163
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11,
+        10
+      ]
+    },
+    {
+      "char": "鏡",
+      "classicalRadicals": [
+        167
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        19
+      ]
+    },
+    {
+      "char": "業",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [
+        3
+      ],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "局",
+      "classicalRadicals": [
+        44
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "曲",
+      "classicalRadicals": [
+        73
+      ],
+      "nelsonRadicals": [
+        2
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "極",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12,
+        13
+      ]
+    },
+    {
+      "char": "玉",
+      "classicalRadicals": [
+        96
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "勤",
+      "classicalRadicals": [
+        19
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "均",
+      "classicalRadicals": [
+        32
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "禁",
+      "classicalRadicals": [
+        113
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "筋",
+      "classicalRadicals": [
+        118
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "近",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7,
+        6
+      ]
+    },
+    {
+      "char": "金",
+      "classicalRadicals": [
+        167
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "銀",
+      "classicalRadicals": [
+        167
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "九",
+      "classicalRadicals": [
+        5
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        2
+      ]
+    },
+    {
+      "char": "句",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [
+        20
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "区",
+      "classicalRadicals": [
+        23
+      ],
+      "nelsonRadicals": [
+        22
+      ],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "苦",
+      "classicalRadicals": [
+        140
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "具",
+      "classicalRadicals": [
+        12
+      ],
+      "nelsonRadicals": [
+        109
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "空",
+      "classicalRadicals": [
+        116
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "熊",
+      "classicalRadicals": [
+        86
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "君",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "訓",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "群",
+      "classicalRadicals": [
+        123
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "軍",
+      "classicalRadicals": [
+        159
+      ],
+      "nelsonRadicals": [
+        14
+      ],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "郡",
+      "classicalRadicals": [
+        163
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10,
+        9
+      ]
+    },
+    {
+      "char": "係",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "兄",
+      "classicalRadicals": [
+        10
+      ],
+      "nelsonRadicals": [
+        30
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "型",
+      "classicalRadicals": [
+        32
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "形",
+      "classicalRadicals": [
+        59
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "径",
+      "classicalRadicals": [
+        60
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "敬",
+      "classicalRadicals": [
+        66
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "景",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "系",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "経",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "計",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "警",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        19
+      ]
+    },
+    {
+      "char": "軽",
+      "classicalRadicals": [
+        159
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "芸",
+      "classicalRadicals": [
+        140
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "劇",
+      "classicalRadicals": [
+        18
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "激",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "欠",
+      "classicalRadicals": [
+        76
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "決",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "潔",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "穴",
+      "classicalRadicals": [
+        116
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "結",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "血",
+      "classicalRadicals": [
+        143
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "月",
+      "classicalRadicals": [
+        74
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "件",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "健",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "券",
+      "classicalRadicals": [
+        18
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "建",
+      "classicalRadicals": [
+        54
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "憲",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [
+        40
+      ],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "検",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "権",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "犬",
+      "classicalRadicals": [
+        94
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "研",
+      "classicalRadicals": [
+        112
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "絹",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "県",
+      "classicalRadicals": [
+        109
+      ],
+      "nelsonRadicals": [
+        42
+      ],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "見",
+      "classicalRadicals": [
+        147
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "険",
+      "classicalRadicals": [
+        170
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "験",
+      "classicalRadicals": [
+        187
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        18
+      ]
+    },
+    {
+      "char": "元",
+      "classicalRadicals": [
+        10
+      ],
+      "nelsonRadicals": [
+        7
+      ],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "原",
+      "classicalRadicals": [
+        27
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "厳",
+      "classicalRadicals": [
+        27
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        17
+      ]
+    },
+    {
+      "char": "減",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "源",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "現",
+      "classicalRadicals": [
+        96
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "言",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "限",
+      "classicalRadicals": [
+        170
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "個",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "古",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [
+        24
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "呼",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "固",
+      "classicalRadicals": [
+        31
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "己",
+      "classicalRadicals": [
+        49
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "庫",
+      "classicalRadicals": [
+        53
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "戸",
+      "classicalRadicals": [
+        63
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "故",
+      "classicalRadicals": [
+        66
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "湖",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "五",
+      "classicalRadicals": [
+        7
+      ],
+      "nelsonRadicals": [
+        1
+      ],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "午",
+      "classicalRadicals": [
+        24
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "後",
+      "classicalRadicals": [
+        60
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "語",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "誤",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "護",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        20
+      ]
+    },
+    {
+      "char": "交",
+      "classicalRadicals": [
+        8
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "候",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "光",
+      "classicalRadicals": [
+        10
+      ],
+      "nelsonRadicals": [
+        42
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "公",
+      "classicalRadicals": [
+        12
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "功",
+      "classicalRadicals": [
+        19
+      ],
+      "nelsonRadicals": [
+        48
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "効",
+      "classicalRadicals": [
+        19
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "厚",
+      "classicalRadicals": [
+        27
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "口",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "向",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [
+        2
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "后",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "好",
+      "classicalRadicals": [
+        38
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "孝",
+      "classicalRadicals": [
+        39
+      ],
+      "nelsonRadicals": [
+        24
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "工",
+      "classicalRadicals": [
+        48
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "幸",
+      "classicalRadicals": [
+        51
+      ],
+      "nelsonRadicals": [
+        32
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "広",
+      "classicalRadicals": [
+        53
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "康",
+      "classicalRadicals": [
+        53
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "校",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "構",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "港",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "皇",
+      "classicalRadicals": [
+        106
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "紅",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "耕",
+      "classicalRadicals": [
+        127
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "考",
+      "classicalRadicals": [
+        125
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "航",
+      "classicalRadicals": [
+        137
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "行",
+      "classicalRadicals": [
+        144
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "講",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        17
+      ]
+    },
+    {
+      "char": "鉱",
+      "classicalRadicals": [
+        167
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "鋼",
+      "classicalRadicals": [
+        167
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "降",
+      "classicalRadicals": [
+        170
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "香",
+      "classicalRadicals": [
+        186
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "高",
+      "classicalRadicals": [
+        189
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "号",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "合",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [
+        9
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "刻",
+      "classicalRadicals": [
+        18
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "告",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "国",
+      "classicalRadicals": [
+        31
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "穀",
+      "classicalRadicals": [
+        115
+      ],
+      "nelsonRadicals": [
+        79
+      ],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "黒",
+      "classicalRadicals": [
+        203
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "骨",
+      "classicalRadicals": [
+        188
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "今",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "困",
+      "classicalRadicals": [
+        31
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "根",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "混",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "佐",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "左",
+      "classicalRadicals": [
+        48
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "差",
+      "classicalRadicals": [
+        48
+      ],
+      "nelsonRadicals": [
+        123
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "査",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "砂",
+      "classicalRadicals": [
+        112
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "座",
+      "classicalRadicals": [
+        53
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "再",
+      "classicalRadicals": [
+        13
+      ],
+      "nelsonRadicals": [
+        1
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "最",
+      "classicalRadicals": [
+        73
+      ],
+      "nelsonRadicals": [
+        72
+      ],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "妻",
+      "classicalRadicals": [
+        38
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "才",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [
+        6
+      ],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "採",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "済",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "災",
+      "classicalRadicals": [
+        86
+      ],
+      "nelsonRadicals": [
+        47
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "祭",
+      "classicalRadicals": [
+        113
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "細",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "菜",
+      "classicalRadicals": [
+        140
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "裁",
+      "classicalRadicals": [
+        145
+      ],
+      "nelsonRadicals": [
+        24
+      ],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "際",
+      "classicalRadicals": [
+        170
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "在",
+      "classicalRadicals": [
+        32
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "材",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "罪",
+      "classicalRadicals": [
+        122
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "財",
+      "classicalRadicals": [
+        154
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "坂",
+      "classicalRadicals": [
+        32
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "阪",
+      "classicalRadicals": [
+        170
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "崎",
+      "classicalRadicals": [
+        46
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "埼",
+      "classicalRadicals": [
+        32
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "作",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "昨",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "策",
+      "classicalRadicals": [
+        118
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "桜",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "冊",
+      "classicalRadicals": [
+        13
+      ],
+      "nelsonRadicals": [
+        2
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "刷",
+      "classicalRadicals": [
+        18
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "察",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "札",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "殺",
+      "classicalRadicals": [
+        79
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "雑",
+      "classicalRadicals": [
+        172
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "皿",
+      "classicalRadicals": [
+        108
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "三",
+      "classicalRadicals": [
+        1
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "参",
+      "classicalRadicals": [
+        28
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "山",
+      "classicalRadicals": [
+        46
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "散",
+      "classicalRadicals": [
+        66
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "産",
+      "classicalRadicals": [
+        100
+      ],
+      "nelsonRadicals": [
+        117
+      ],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "算",
+      "classicalRadicals": [
+        118
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "蚕",
+      "classicalRadicals": [
+        142
+      ],
+      "nelsonRadicals": [
+        1
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "賛",
+      "classicalRadicals": [
+        154
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "酸",
+      "classicalRadicals": [
+        164
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "残",
+      "classicalRadicals": [
+        78
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "仕",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "使",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "司",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "史",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [
+        2
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "四",
+      "classicalRadicals": [
+        31
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "士",
+      "classicalRadicals": [
+        33
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "始",
+      "classicalRadicals": [
+        38
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "姉",
+      "classicalRadicals": [
+        38
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "姿",
+      "classicalRadicals": [
+        38
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "子",
+      "classicalRadicals": [
+        39
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "市",
+      "classicalRadicals": [
+        50
+      ],
+      "nelsonRadicals": [
+        8
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "師",
+      "classicalRadicals": [
+        50
+      ],
+      "nelsonRadicals": [
+        2
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "志",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [
+        32
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "思",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [
+        102
+      ],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "指",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "支",
+      "classicalRadicals": [
+        65
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "枝",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "止",
+      "classicalRadicals": [
+        77
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "死",
+      "classicalRadicals": [
+        78
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "氏",
+      "classicalRadicals": [
+        83
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "私",
+      "classicalRadicals": [
+        115
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "糸",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "紙",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "至",
+      "classicalRadicals": [
+        133
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "視",
+      "classicalRadicals": [
+        147
+      ],
+      "nelsonRadicals": [
+        113
+      ],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "詞",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "詩",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "試",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "誌",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "資",
+      "classicalRadicals": [
+        154
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "飼",
+      "classicalRadicals": [
+        184
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "歯",
+      "classicalRadicals": [
+        77
+      ],
+      "nelsonRadicals": [
+        211
+      ],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "事",
+      "classicalRadicals": [
+        6
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "似",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "児",
+      "classicalRadicals": [
+        10
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "字",
+      "classicalRadicals": [
+        39
+      ],
+      "nelsonRadicals": [
+        40
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "寺",
+      "classicalRadicals": [
+        41
+      ],
+      "nelsonRadicals": [
+        32
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "持",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "時",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "次",
+      "classicalRadicals": [
+        76
+      ],
+      "nelsonRadicals": [
+        15
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "滋",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "治",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "磁",
+      "classicalRadicals": [
+        112
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "示",
+      "classicalRadicals": [
+        113
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "耳",
+      "classicalRadicals": [
+        128
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "自",
+      "classicalRadicals": [
+        132
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "辞",
+      "classicalRadicals": [
+        160
+      ],
+      "nelsonRadicals": [
+        135
+      ],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "鹿",
+      "classicalRadicals": [
+        198
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "式",
+      "classicalRadicals": [
+        56
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "識",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        19
+      ]
+    },
+    {
+      "char": "七",
+      "classicalRadicals": [
+        1
+      ],
+      "nelsonRadicals": [
+        5
+      ],
+      "strokeCounts": [
+        2
+      ]
+    },
+    {
+      "char": "失",
+      "classicalRadicals": [
+        37
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "室",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "質",
+      "classicalRadicals": [
+        154
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "実",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "舎",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "写",
+      "classicalRadicals": [
+        14
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "射",
+      "classicalRadicals": [
+        41
+      ],
+      "nelsonRadicals": [
+        158
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "捨",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "社",
+      "classicalRadicals": [
+        113
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "者",
+      "classicalRadicals": [
+        125
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "謝",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        17
+      ]
+    },
+    {
+      "char": "車",
+      "classicalRadicals": [
+        159
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "借",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "尺",
+      "classicalRadicals": [
+        44
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "若",
+      "classicalRadicals": [
+        140
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "弱",
+      "classicalRadicals": [
+        57
+      ],
+      "nelsonRadicals": [
+        15
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "主",
+      "classicalRadicals": [
+        3
+      ],
+      "nelsonRadicals": [
+        8
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "取",
+      "classicalRadicals": [
+        29
+      ],
+      "nelsonRadicals": [
+        128
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "守",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "手",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "種",
+      "classicalRadicals": [
+        115
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "酒",
+      "classicalRadicals": [
+        164
+      ],
+      "nelsonRadicals": [
+        85
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "首",
+      "classicalRadicals": [
+        185
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "受",
+      "classicalRadicals": [
+        29
+      ],
+      "nelsonRadicals": [
+        87
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "授",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "樹",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "収",
+      "classicalRadicals": [
+        29
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4,
+        5
+      ]
+    },
+    {
+      "char": "周",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [
+        13
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "宗",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "就",
+      "classicalRadicals": [
+        43
+      ],
+      "nelsonRadicals": [
+        8
+      ],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "州",
+      "classicalRadicals": [
+        47
+      ],
+      "nelsonRadicals": [
+        2
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "修",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "拾",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "秋",
+      "classicalRadicals": [
+        115
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "終",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "習",
+      "classicalRadicals": [
+        124
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "衆",
+      "classicalRadicals": [
+        143
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "週",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11,
+        10
+      ]
+    },
+    {
+      "char": "集",
+      "classicalRadicals": [
+        172
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "住",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "十",
+      "classicalRadicals": [
+        24
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        2
+      ]
+    },
+    {
+      "char": "従",
+      "classicalRadicals": [
+        60
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "縦",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "重",
+      "classicalRadicals": [
+        166
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "宿",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "祝",
+      "classicalRadicals": [
+        113
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "縮",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        17
+      ]
+    },
+    {
+      "char": "熟",
+      "classicalRadicals": [
+        86
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "出",
+      "classicalRadicals": [
+        17
+      ],
+      "nelsonRadicals": [
+        2
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "術",
+      "classicalRadicals": [
+        144
+      ],
+      "nelsonRadicals": [
+        60
+      ],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "述",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8,
+        7
+      ]
+    },
+    {
+      "char": "春",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "準",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [
+        24
+      ],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "純",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "順",
+      "classicalRadicals": [
+        181
+      ],
+      "nelsonRadicals": [
+        47
+      ],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "処",
+      "classicalRadicals": [
+        16
+      ],
+      "nelsonRadicals": [
+        34
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "初",
+      "classicalRadicals": [
+        18
+      ],
+      "nelsonRadicals": [
+        145
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "所",
+      "classicalRadicals": [
+        63
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "暑",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "署",
+      "classicalRadicals": [
+        122
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "書",
+      "classicalRadicals": [
+        73
+      ],
+      "nelsonRadicals": [
+        129
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "諸",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "助",
+      "classicalRadicals": [
+        19
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "女",
+      "classicalRadicals": [
+        38
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "序",
+      "classicalRadicals": [
+        53
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "除",
+      "classicalRadicals": [
+        170
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "傷",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "勝",
+      "classicalRadicals": [
+        19
+      ],
+      "nelsonRadicals": [
+        130
+      ],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "商",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [
+        8
+      ],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "唱",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "将",
+      "classicalRadicals": [
+        41
+      ],
+      "nelsonRadicals": [
+        90
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "小",
+      "classicalRadicals": [
+        42
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "少",
+      "classicalRadicals": [
+        42
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "承",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "招",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "昭",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "松",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "消",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "焼",
+      "classicalRadicals": [
+        86
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "照",
+      "classicalRadicals": [
+        86
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "省",
+      "classicalRadicals": [
+        109
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "章",
+      "classicalRadicals": [
+        117
+      ],
+      "nelsonRadicals": [
+        180
+      ],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "笑",
+      "classicalRadicals": [
+        118
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "証",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "象",
+      "classicalRadicals": [
+        152
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "賞",
+      "classicalRadicals": [
+        154
+      ],
+      "nelsonRadicals": [
+        42
+      ],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "障",
+      "classicalRadicals": [
+        170
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "上",
+      "classicalRadicals": [
+        1
+      ],
+      "nelsonRadicals": [
+        25
+      ],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "乗",
+      "classicalRadicals": [
+        4
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "城",
+      "classicalRadicals": [
+        32
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "場",
+      "classicalRadicals": [
+        32
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "常",
+      "classicalRadicals": [
+        50
+      ],
+      "nelsonRadicals": [
+        42
+      ],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "情",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "条",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [
+        34
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "状",
+      "classicalRadicals": [
+        94
+      ],
+      "nelsonRadicals": [
+        90
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "蒸",
+      "classicalRadicals": [
+        140
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "植",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "織",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        18
+      ]
+    },
+    {
+      "char": "職",
+      "classicalRadicals": [
+        128
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        18
+      ]
+    },
+    {
+      "char": "色",
+      "classicalRadicals": [
+        139
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "食",
+      "classicalRadicals": [
+        184
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "信",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "心",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "新",
+      "classicalRadicals": [
+        69
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "森",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "深",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "申",
+      "classicalRadicals": [
+        102
+      ],
+      "nelsonRadicals": [
+        2
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "真",
+      "classicalRadicals": [
+        109
+      ],
+      "nelsonRadicals": [
+        24
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "神",
+      "classicalRadicals": [
+        113
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "臣",
+      "classicalRadicals": [
+        131
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "親",
+      "classicalRadicals": [
+        147
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "身",
+      "classicalRadicals": [
+        158
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "進",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11,
+        10
+      ]
+    },
+    {
+      "char": "針",
+      "classicalRadicals": [
+        167
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "人",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        2
+      ]
+    },
+    {
+      "char": "仁",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "図",
+      "classicalRadicals": [
+        31
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "垂",
+      "classicalRadicals": [
+        32
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "推",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "水",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "数",
+      "classicalRadicals": [
+        66
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "寸",
+      "classicalRadicals": [
+        41
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "世",
+      "classicalRadicals": [
+        1
+      ],
+      "nelsonRadicals": [
+        2
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "制",
+      "classicalRadicals": [
+        18
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "勢",
+      "classicalRadicals": [
+        19
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "性",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "成",
+      "classicalRadicals": [
+        62
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "政",
+      "classicalRadicals": [
+        66
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "整",
+      "classicalRadicals": [
+        66
+      ],
+      "nelsonRadicals": [
+        77
+      ],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "星",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "晴",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "正",
+      "classicalRadicals": [
+        77
+      ],
+      "nelsonRadicals": [
+        1
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "清",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "生",
+      "classicalRadicals": [
+        100
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "盛",
+      "classicalRadicals": [
+        108
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "精",
+      "classicalRadicals": [
+        119
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "聖",
+      "classicalRadicals": [
+        128
+      ],
+      "nelsonRadicals": [
+        96
+      ],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "声",
+      "classicalRadicals": [
+        33
+      ],
+      "nelsonRadicals": [
+        32
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "製",
+      "classicalRadicals": [
+        145
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "西",
+      "classicalRadicals": [
+        146
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "誠",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "青",
+      "classicalRadicals": [
+        174
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "静",
+      "classicalRadicals": [
+        174
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "税",
+      "classicalRadicals": [
+        115
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "席",
+      "classicalRadicals": [
+        50
+      ],
+      "nelsonRadicals": [
+        53
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "昔",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "石",
+      "classicalRadicals": [
+        112
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "積",
+      "classicalRadicals": [
+        115
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "績",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        17
+      ]
+    },
+    {
+      "char": "責",
+      "classicalRadicals": [
+        154
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "赤",
+      "classicalRadicals": [
+        155
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "切",
+      "classicalRadicals": [
+        18
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "接",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "折",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "設",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "節",
+      "classicalRadicals": [
+        118
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "説",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "雪",
+      "classicalRadicals": [
+        173
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "絶",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "舌",
+      "classicalRadicals": [
+        135
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "先",
+      "classicalRadicals": [
+        10
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "千",
+      "classicalRadicals": [
+        24
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "宣",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "専",
+      "classicalRadicals": [
+        41
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "川",
+      "classicalRadicals": [
+        47
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "戦",
+      "classicalRadicals": [
+        62
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "泉",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [
+        106
+      ],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "浅",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "洗",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "染",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "線",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "船",
+      "classicalRadicals": [
+        137
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "選",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15,
+        14
+      ]
+    },
+    {
+      "char": "銭",
+      "classicalRadicals": [
+        167
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "前",
+      "classicalRadicals": [
+        18
+      ],
+      "nelsonRadicals": [
+        12
+      ],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "善",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [
+        12
+      ],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "然",
+      "classicalRadicals": [
+        86
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "全",
+      "classicalRadicals": [
+        11
+      ],
+      "nelsonRadicals": [
+        9
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "祖",
+      "classicalRadicals": [
+        113
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "素",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "組",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "創",
+      "classicalRadicals": [
+        18
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "倉",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "奏",
+      "classicalRadicals": [
+        37
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "層",
+      "classicalRadicals": [
+        44
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "想",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "操",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "早",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "巣",
+      "classicalRadicals": [
+        47
+      ],
+      "nelsonRadicals": [
+        3
+      ],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "争",
+      "classicalRadicals": [
+        6
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "相",
+      "classicalRadicals": [
+        109
+      ],
+      "nelsonRadicals": [
+        75
+      ],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "窓",
+      "classicalRadicals": [
+        116
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "総",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "草",
+      "classicalRadicals": [
+        140
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "装",
+      "classicalRadicals": [
+        145
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "走",
+      "classicalRadicals": [
+        156
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "送",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9,
+        8
+      ]
+    },
+    {
+      "char": "像",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "増",
+      "classicalRadicals": [
+        32
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "臓",
+      "classicalRadicals": [
+        130
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        19
+      ]
+    },
+    {
+      "char": "蔵",
+      "classicalRadicals": [
+        140
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "造",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10,
+        9
+      ]
+    },
+    {
+      "char": "側",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "則",
+      "classicalRadicals": [
+        18
+      ],
+      "nelsonRadicals": [
+        154
+      ],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "息",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [
+        132
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "束",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "測",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "足",
+      "classicalRadicals": [
+        157
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "速",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10,
+        9
+      ]
+    },
+    {
+      "char": "属",
+      "classicalRadicals": [
+        44
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "族",
+      "classicalRadicals": [
+        70
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "続",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "卒",
+      "classicalRadicals": [
+        24
+      ],
+      "nelsonRadicals": [
+        8
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "存",
+      "classicalRadicals": [
+        39
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "孫",
+      "classicalRadicals": [
+        39
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "尊",
+      "classicalRadicals": [
+        41
+      ],
+      "nelsonRadicals": [
+        12
+      ],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "損",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "村",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "他",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "多",
+      "classicalRadicals": [
+        36
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "太",
+      "classicalRadicals": [
+        37
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "打",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "体",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "対",
+      "classicalRadicals": [
+        41
+      ],
+      "nelsonRadicals": [
+        67
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "帯",
+      "classicalRadicals": [
+        50
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "待",
+      "classicalRadicals": [
+        60
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "態",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "貸",
+      "classicalRadicals": [
+        154
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "退",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9,
+        8
+      ]
+    },
+    {
+      "char": "隊",
+      "classicalRadicals": [
+        170
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "代",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "台",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [
+        28
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "大",
+      "classicalRadicals": [
+        37
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "第",
+      "classicalRadicals": [
+        118
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "題",
+      "classicalRadicals": [
+        181
+      ],
+      "nelsonRadicals": [
+        72
+      ],
+      "strokeCounts": [
+        18
+      ]
+    },
+    {
+      "char": "宅",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "達",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12,
+        11
+      ]
+    },
+    {
+      "char": "谷",
+      "classicalRadicals": [
+        150
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "単",
+      "classicalRadicals": [
+        24
+      ],
+      "nelsonRadicals": [
+        3
+      ],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "担",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "探",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "炭",
+      "classicalRadicals": [
+        86
+      ],
+      "nelsonRadicals": [
+        46
+      ],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "短",
+      "classicalRadicals": [
+        111
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "誕",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "団",
+      "classicalRadicals": [
+        31
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "断",
+      "classicalRadicals": [
+        69
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "暖",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "段",
+      "classicalRadicals": [
+        79
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "男",
+      "classicalRadicals": [
+        102
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "談",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "値",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "知",
+      "classicalRadicals": [
+        111
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "地",
+      "classicalRadicals": [
+        32
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "池",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "置",
+      "classicalRadicals": [
+        122
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "築",
+      "classicalRadicals": [
+        118
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "竹",
+      "classicalRadicals": [
+        118
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "茶",
+      "classicalRadicals": [
+        140
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "着",
+      "classicalRadicals": [
+        109
+      ],
+      "nelsonRadicals": [
+        123
+      ],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "中",
+      "classicalRadicals": [
+        2
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "仲",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "宙",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "忠",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "昼",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [
+        1
+      ],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "柱",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "注",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "虫",
+      "classicalRadicals": [
+        142
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "著",
+      "classicalRadicals": [
+        140
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "貯",
+      "classicalRadicals": [
+        154
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "丁",
+      "classicalRadicals": [
+        1
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        2
+      ]
+    },
+    {
+      "char": "兆",
+      "classicalRadicals": [
+        10
+      ],
+      "nelsonRadicals": [
+        15
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "帳",
+      "classicalRadicals": [
+        50
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "庁",
+      "classicalRadicals": [
+        53
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "張",
+      "classicalRadicals": [
+        57
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "朝",
+      "classicalRadicals": [
+        74
+      ],
+      "nelsonRadicals": [
+        130
+      ],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "潮",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "町",
+      "classicalRadicals": [
+        102
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "腸",
+      "classicalRadicals": [
+        130
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "調",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "長",
+      "classicalRadicals": [
+        168
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "頂",
+      "classicalRadicals": [
+        181
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "鳥",
+      "classicalRadicals": [
+        196
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "直",
+      "classicalRadicals": [
+        109
+      ],
+      "nelsonRadicals": [
+        24
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "賃",
+      "classicalRadicals": [
+        154
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "追",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9,
+        8
+      ]
+    },
+    {
+      "char": "痛",
+      "classicalRadicals": [
+        104
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "通",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10,
+        9
+      ]
+    },
+    {
+      "char": "低",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "停",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "定",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "底",
+      "classicalRadicals": [
+        53
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "庭",
+      "classicalRadicals": [
+        53
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "弟",
+      "classicalRadicals": [
+        57
+      ],
+      "nelsonRadicals": [
+        12
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "提",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "程",
+      "classicalRadicals": [
+        115
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "敵",
+      "classicalRadicals": [
+        66
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "的",
+      "classicalRadicals": [
+        106
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "笛",
+      "classicalRadicals": [
+        118
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "適",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14,
+        13
+      ]
+    },
+    {
+      "char": "鉄",
+      "classicalRadicals": [
+        167
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "典",
+      "classicalRadicals": [
+        12
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "天",
+      "classicalRadicals": [
+        37
+      ],
+      "nelsonRadicals": [
+        1
+      ],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "展",
+      "classicalRadicals": [
+        44
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "店",
+      "classicalRadicals": [
+        53
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "転",
+      "classicalRadicals": [
+        159
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "点",
+      "classicalRadicals": [
+        86
+      ],
+      "nelsonRadicals": [
+        25
+      ],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "伝",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "田",
+      "classicalRadicals": [
+        102
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "電",
+      "classicalRadicals": [
+        173
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "徒",
+      "classicalRadicals": [
+        60
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "登",
+      "classicalRadicals": [
+        105
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "都",
+      "classicalRadicals": [
+        163
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11,
+        10
+      ]
+    },
+    {
+      "char": "努",
+      "classicalRadicals": [
+        19
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "度",
+      "classicalRadicals": [
+        53
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "土",
+      "classicalRadicals": [
+        32
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "党",
+      "classicalRadicals": [
+        10
+      ],
+      "nelsonRadicals": [
+        42
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "冬",
+      "classicalRadicals": [
+        15
+      ],
+      "nelsonRadicals": [
+        34
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "刀",
+      "classicalRadicals": [
+        18
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        2
+      ]
+    },
+    {
+      "char": "島",
+      "classicalRadicals": [
+        46
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "投",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "東",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "湯",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "灯",
+      "classicalRadicals": [
+        86
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "当",
+      "classicalRadicals": [
+        58
+      ],
+      "nelsonRadicals": [
+        42
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "等",
+      "classicalRadicals": [
+        118
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "答",
+      "classicalRadicals": [
+        118
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "糖",
+      "classicalRadicals": [
+        119
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "統",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "討",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "豆",
+      "classicalRadicals": [
+        151
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "頭",
+      "classicalRadicals": [
+        181
+      ],
+      "nelsonRadicals": [
+        151
+      ],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "働",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "動",
+      "classicalRadicals": [
+        19
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "同",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [
+        13
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "堂",
+      "classicalRadicals": [
+        32
+      ],
+      "nelsonRadicals": [
+        42
+      ],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "導",
+      "classicalRadicals": [
+        41
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "童",
+      "classicalRadicals": [
+        117
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "道",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12,
+        11
+      ]
+    },
+    {
+      "char": "銅",
+      "classicalRadicals": [
+        167
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "得",
+      "classicalRadicals": [
+        60
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "徳",
+      "classicalRadicals": [
+        60
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "特",
+      "classicalRadicals": [
+        93
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "毒",
+      "classicalRadicals": [
+        80
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "独",
+      "classicalRadicals": [
+        94
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "読",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "栃",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "届",
+      "classicalRadicals": [
+        44
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "奈",
+      "classicalRadicals": [
+        37
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "内",
+      "classicalRadicals": [
+        13
+      ],
+      "nelsonRadicals": [
+        2
+      ],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "縄",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "南",
+      "classicalRadicals": [
+        24
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "難",
+      "classicalRadicals": [
+        172
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        18
+      ]
+    },
+    {
+      "char": "二",
+      "classicalRadicals": [
+        7
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        2
+      ]
+    },
+    {
+      "char": "肉",
+      "classicalRadicals": [
+        130
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "日",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "乳",
+      "classicalRadicals": [
+        5
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "入",
+      "classicalRadicals": [
+        11
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        2
+      ]
+    },
+    {
+      "char": "任",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "認",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "熱",
+      "classicalRadicals": [
+        86
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "年",
+      "classicalRadicals": [
+        51
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "念",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [
+        9
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "燃",
+      "classicalRadicals": [
+        86
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "納",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "能",
+      "classicalRadicals": [
+        130
+      ],
+      "nelsonRadicals": [
+        28
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "脳",
+      "classicalRadicals": [
+        130
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "農",
+      "classicalRadicals": [
+        161
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "波",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "派",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "破",
+      "classicalRadicals": [
+        112
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "馬",
+      "classicalRadicals": [
+        187
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "俳",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "拝",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "敗",
+      "classicalRadicals": [
+        66
+      ],
+      "nelsonRadicals": [
+        154
+      ],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "背",
+      "classicalRadicals": [
+        130
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "肺",
+      "classicalRadicals": [
+        130
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "配",
+      "classicalRadicals": [
+        164
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "倍",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "梅",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "買",
+      "classicalRadicals": [
+        154
+      ],
+      "nelsonRadicals": [
+        122
+      ],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "売",
+      "classicalRadicals": [
+        33
+      ],
+      "nelsonRadicals": [
+        32
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "博",
+      "classicalRadicals": [
+        24
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "白",
+      "classicalRadicals": [
+        106
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "麦",
+      "classicalRadicals": [
+        199
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "箱",
+      "classicalRadicals": [
+        118
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "畑",
+      "classicalRadicals": [
+        102
+      ],
+      "nelsonRadicals": [
+        86
+      ],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "八",
+      "classicalRadicals": [
+        12
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        2
+      ]
+    },
+    {
+      "char": "発",
+      "classicalRadicals": [
+        105
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "判",
+      "classicalRadicals": [
+        18
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "半",
+      "classicalRadicals": [
+        24
+      ],
+      "nelsonRadicals": [
+        3
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "反",
+      "classicalRadicals": [
+        29
+      ],
+      "nelsonRadicals": [
+        27
+      ],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "板",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "版",
+      "classicalRadicals": [
+        91
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "犯",
+      "classicalRadicals": [
+        94
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "班",
+      "classicalRadicals": [
+        96
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "飯",
+      "classicalRadicals": [
+        184
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "晩",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "番",
+      "classicalRadicals": [
+        102
+      ],
+      "nelsonRadicals": [
+        165
+      ],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "否",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [
+        1
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "悲",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [
+        175
+      ],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "批",
+      "classicalRadicals": [
+        64
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "比",
+      "classicalRadicals": [
+        81
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "皮",
+      "classicalRadicals": [
+        107
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "秘",
+      "classicalRadicals": [
+        115
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "肥",
+      "classicalRadicals": [
+        130
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "費",
+      "classicalRadicals": [
+        154
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "非",
+      "classicalRadicals": [
+        175
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "飛",
+      "classicalRadicals": [
+        183
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "備",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "美",
+      "classicalRadicals": [
+        123
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "鼻",
+      "classicalRadicals": [
+        209
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "必",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [
+        3
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "筆",
+      "classicalRadicals": [
+        118
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "媛",
+      "classicalRadicals": [
+        38
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "百",
+      "classicalRadicals": [
+        106
+      ],
+      "nelsonRadicals": [
+        1
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "俵",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "標",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "氷",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [
+        3
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "票",
+      "classicalRadicals": [
+        113
+      ],
+      "nelsonRadicals": [
+        146
+      ],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "表",
+      "classicalRadicals": [
+        145
+      ],
+      "nelsonRadicals": [
+        2
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "評",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "病",
+      "classicalRadicals": [
+        104
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "秒",
+      "classicalRadicals": [
+        115
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "品",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "貧",
+      "classicalRadicals": [
+        154
+      ],
+      "nelsonRadicals": [
+        12
+      ],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "不",
+      "classicalRadicals": [
+        1
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "付",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "夫",
+      "classicalRadicals": [
+        37
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "婦",
+      "classicalRadicals": [
+        38
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "富",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "布",
+      "classicalRadicals": [
+        50
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "府",
+      "classicalRadicals": [
+        53
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "父",
+      "classicalRadicals": [
+        88
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "負",
+      "classicalRadicals": [
+        154
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "阜",
+      "classicalRadicals": [
+        170
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "武",
+      "classicalRadicals": [
+        77
+      ],
+      "nelsonRadicals": [
+        1
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "部",
+      "classicalRadicals": [
+        163
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11,
+        10
+      ]
+    },
+    {
+      "char": "風",
+      "classicalRadicals": [
+        182
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "副",
+      "classicalRadicals": [
+        18
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "復",
+      "classicalRadicals": [
+        60
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "服",
+      "classicalRadicals": [
+        74
+      ],
+      "nelsonRadicals": [
+        130
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "福",
+      "classicalRadicals": [
+        113
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "腹",
+      "classicalRadicals": [
+        130
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "複",
+      "classicalRadicals": [
+        145
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "仏",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "物",
+      "classicalRadicals": [
+        93
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "分",
+      "classicalRadicals": [
+        18
+      ],
+      "nelsonRadicals": [
+        12
+      ],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "奮",
+      "classicalRadicals": [
+        37
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "粉",
+      "classicalRadicals": [
+        119
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "文",
+      "classicalRadicals": [
+        67
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "聞",
+      "classicalRadicals": [
+        128
+      ],
+      "nelsonRadicals": [
+        169
+      ],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "兵",
+      "classicalRadicals": [
+        12
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "平",
+      "classicalRadicals": [
+        51
+      ],
+      "nelsonRadicals": [
+        1
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "並",
+      "classicalRadicals": [
+        1
+      ],
+      "nelsonRadicals": [
+        12
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "閉",
+      "classicalRadicals": [
+        169
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "陛",
+      "classicalRadicals": [
+        170
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "米",
+      "classicalRadicals": [
+        119
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "別",
+      "classicalRadicals": [
+        18
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "変",
+      "classicalRadicals": [
+        34
+      ],
+      "nelsonRadicals": [
+        8
+      ],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "片",
+      "classicalRadicals": [
+        91
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "編",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "辺",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5,
+        4
+      ]
+    },
+    {
+      "char": "返",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7,
+        6
+      ]
+    },
+    {
+      "char": "便",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "勉",
+      "classicalRadicals": [
+        19
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "弁",
+      "classicalRadicals": [
+        55
+      ],
+      "nelsonRadicals": [
+        28
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "保",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "歩",
+      "classicalRadicals": [
+        77
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "補",
+      "classicalRadicals": [
+        145
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "墓",
+      "classicalRadicals": [
+        32
+      ],
+      "nelsonRadicals": [
+        140
+      ],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "暮",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [
+        140
+      ],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "母",
+      "classicalRadicals": [
+        80
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "包",
+      "classicalRadicals": [
+        20
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "報",
+      "classicalRadicals": [
+        32
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "宝",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "放",
+      "classicalRadicals": [
+        66
+      ],
+      "nelsonRadicals": [
+        70
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "方",
+      "classicalRadicals": [
+        70
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "法",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "訪",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "豊",
+      "classicalRadicals": [
+        151
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "亡",
+      "classicalRadicals": [
+        8
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "忘",
+      "classicalRadicals": [
+        61
+      ],
+      "nelsonRadicals": [
+        8
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "暴",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "望",
+      "classicalRadicals": [
+        74
+      ],
+      "nelsonRadicals": [
+        96
+      ],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "棒",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "貿",
+      "classicalRadicals": [
+        154
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "防",
+      "classicalRadicals": [
+        170
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "北",
+      "classicalRadicals": [
+        21
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "牧",
+      "classicalRadicals": [
+        93
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "本",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [
+        2
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "妹",
+      "classicalRadicals": [
+        38
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "枚",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "毎",
+      "classicalRadicals": [
+        80
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "幕",
+      "classicalRadicals": [
+        50
+      ],
+      "nelsonRadicals": [
+        140
+      ],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "末",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "万",
+      "classicalRadicals": [
+        1
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "満",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "味",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "未",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "密",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "脈",
+      "classicalRadicals": [
+        130
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "民",
+      "classicalRadicals": [
+        83
+      ],
+      "nelsonRadicals": [
+        1
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "務",
+      "classicalRadicals": [
+        19
+      ],
+      "nelsonRadicals": [
+        110
+      ],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "夢",
+      "classicalRadicals": [
+        36
+      ],
+      "nelsonRadicals": [
+        140
+      ],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "無",
+      "classicalRadicals": [
+        86
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "名",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [
+        36
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "命",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [
+        9
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "明",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "盟",
+      "classicalRadicals": [
+        108
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "迷",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9,
+        8
+      ]
+    },
+    {
+      "char": "鳴",
+      "classicalRadicals": [
+        196
+      ],
+      "nelsonRadicals": [
+        30
+      ],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "綿",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "面",
+      "classicalRadicals": [
+        176
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "模",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "毛",
+      "classicalRadicals": [
+        82
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "木",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "目",
+      "classicalRadicals": [
+        109
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "問",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [
+        169
+      ],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "門",
+      "classicalRadicals": [
+        169
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "夜",
+      "classicalRadicals": [
+        36
+      ],
+      "nelsonRadicals": [
+        8
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "野",
+      "classicalRadicals": [
+        166
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "矢",
+      "classicalRadicals": [
+        111
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "役",
+      "classicalRadicals": [
+        60
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "約",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "薬",
+      "classicalRadicals": [
+        140
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "訳",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "油",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "輸",
+      "classicalRadicals": [
+        159
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "優",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        17
+      ]
+    },
+    {
+      "char": "勇",
+      "classicalRadicals": [
+        19
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "友",
+      "classicalRadicals": [
+        29
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "有",
+      "classicalRadicals": [
+        74
+      ],
+      "nelsonRadicals": [
+        130
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "由",
+      "classicalRadicals": [
+        102
+      ],
+      "nelsonRadicals": [
+        2
+      ],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "遊",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12,
+        11
+      ]
+    },
+    {
+      "char": "郵",
+      "classicalRadicals": [
+        163
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11,
+        10
+      ]
+    },
+    {
+      "char": "夕",
+      "classicalRadicals": [
+        36
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        3
+      ]
+    },
+    {
+      "char": "予",
+      "classicalRadicals": [
+        6
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "余",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "預",
+      "classicalRadicals": [
+        181
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "幼",
+      "classicalRadicals": [
+        52
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "容",
+      "classicalRadicals": [
+        40
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "曜",
+      "classicalRadicals": [
+        72
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        18
+      ]
+    },
+    {
+      "char": "様",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "洋",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "用",
+      "classicalRadicals": [
+        101
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "羊",
+      "classicalRadicals": [
+        123
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "葉",
+      "classicalRadicals": [
+        140
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "要",
+      "classicalRadicals": [
+        146
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "陽",
+      "classicalRadicals": [
+        170
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "養",
+      "classicalRadicals": [
+        184
+      ],
+      "nelsonRadicals": [
+        123
+      ],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "欲",
+      "classicalRadicals": [
+        76
+      ],
+      "nelsonRadicals": [
+        150
+      ],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "浴",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "翌",
+      "classicalRadicals": [
+        124
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "来",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "落",
+      "classicalRadicals": [
+        140
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "乱",
+      "classicalRadicals": [
+        5
+      ],
+      "nelsonRadicals": [
+        135
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "卵",
+      "classicalRadicals": [
+        26
+      ],
+      "nelsonRadicals": [
+        4
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "覧",
+      "classicalRadicals": [
+        147
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        17
+      ]
+    },
+    {
+      "char": "利",
+      "classicalRadicals": [
+        18
+      ],
+      "nelsonRadicals": [
+        115
+      ],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "梨",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "理",
+      "classicalRadicals": [
+        96
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "裏",
+      "classicalRadicals": [
+        145
+      ],
+      "nelsonRadicals": [
+        8
+      ],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "里",
+      "classicalRadicals": [
+        166
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "陸",
+      "classicalRadicals": [
+        170
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "律",
+      "classicalRadicals": [
+        60
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        9
+      ]
+    },
+    {
+      "char": "率",
+      "classicalRadicals": [
+        95
+      ],
+      "nelsonRadicals": [
+        8
+      ],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "立",
+      "classicalRadicals": [
+        117
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "略",
+      "classicalRadicals": [
+        102
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        11
+      ]
+    },
+    {
+      "char": "流",
+      "classicalRadicals": [
+        85
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "留",
+      "classicalRadicals": [
+        102
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "旅",
+      "classicalRadicals": [
+        70
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "両",
+      "classicalRadicals": [
+        1
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "料",
+      "classicalRadicals": [
+        68
+      ],
+      "nelsonRadicals": [
+        119
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "良",
+      "classicalRadicals": [
+        138
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "量",
+      "classicalRadicals": [
+        166
+      ],
+      "nelsonRadicals": [
+        72
+      ],
+      "strokeCounts": [
+        12
+      ]
+    },
+    {
+      "char": "領",
+      "classicalRadicals": [
+        181
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "力",
+      "classicalRadicals": [
+        19
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        2
+      ]
+    },
+    {
+      "char": "緑",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "林",
+      "classicalRadicals": [
+        75
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "臨",
+      "classicalRadicals": [
+        131
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        18
+      ]
+    },
+    {
+      "char": "輪",
+      "classicalRadicals": [
+        159
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "類",
+      "classicalRadicals": [
+        181
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        18
+      ]
+    },
+    {
+      "char": "令",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "例",
+      "classicalRadicals": [
+        9
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "冷",
+      "classicalRadicals": [
+        15
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "礼",
+      "classicalRadicals": [
+        113
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        5
+      ]
+    },
+    {
+      "char": "歴",
+      "classicalRadicals": [
+        77
+      ],
+      "nelsonRadicals": [
+        27
+      ],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "列",
+      "classicalRadicals": [
+        18
+      ],
+      "nelsonRadicals": [
+        78
+      ],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "練",
+      "classicalRadicals": [
+        120
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        14
+      ]
+    },
+    {
+      "char": "連",
+      "classicalRadicals": [
+        162
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        10,
+        9
+      ]
+    },
+    {
+      "char": "路",
+      "classicalRadicals": [
+        157
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    },
+    {
+      "char": "労",
+      "classicalRadicals": [
+        19
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        7
+      ]
+    },
+    {
+      "char": "朗",
+      "classicalRadicals": [
+        74
+      ],
+      "nelsonRadicals": [
+        130
+      ],
+      "strokeCounts": [
+        10
+      ]
+    },
+    {
+      "char": "老",
+      "classicalRadicals": [
+        125
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        6
+      ]
+    },
+    {
+      "char": "六",
+      "classicalRadicals": [
+        12
+      ],
+      "nelsonRadicals": [
+        8
+      ],
+      "strokeCounts": [
+        4
+      ]
+    },
+    {
+      "char": "録",
+      "classicalRadicals": [
+        167
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        16
+      ]
+    },
+    {
+      "char": "論",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        15
+      ]
+    },
+    {
+      "char": "和",
+      "classicalRadicals": [
+        30
+      ],
+      "nelsonRadicals": [
+        115
+      ],
+      "strokeCounts": [
+        8
+      ]
+    },
+    {
+      "char": "話",
+      "classicalRadicals": [
+        149
+      ],
+      "nelsonRadicals": [],
+      "strokeCounts": [
+        13
+      ]
+    }
+  ]
+}

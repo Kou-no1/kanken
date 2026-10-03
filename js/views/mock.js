@@ -1,8 +1,9 @@
-// 漢検4級アプリ — 60分・200点満点の模擬検定
+// 漢検まなび帖 — 級別構成に対応する模擬検定
 import { loadExamConfig, loadQuestions } from '../data.js';
 import { createKanaPad } from '../kanapad.js';
 import { createHandwriteCanvas } from '../handwrite.js';
-import { FIELD_DEFINITIONS, fieldDefinition, isAnswerCorrect, scoreMock } from '../scoring.js';
+import { FIELD_DEFINITIONS, fieldDefinition, getExamDefinition, isAnswerCorrect, scoreMock } from '../scoring.js';
+import { getGradeProfile } from '../grade-runtime.js';
 import { loadState, updateState } from '../store.js';
 import { recordSrsResult } from '../srs.js';
 import { registerRetry } from '../retry24.js';
@@ -32,11 +33,17 @@ function localDateText(date = new Date()) {
 }
 
 async function loadPools() {
-  const entries = await Promise.all(FIELD_DEFINITIONS.map(async (field) => [field.id, await loadQuestions(field.id)]));
+  const entries = await Promise.all(FIELD_DEFINITIONS.map(async (field) => [
+    field.id,
+    await loadQuestions(field.id).catch(() => [])
+  ]));
   return Object.fromEntries(entries);
 }
 
 export function renderMock({ outlet }) {
+  const profile = getGradeProfile();
+  const exam = getExamDefinition();
+  const examSeconds = Math.max(60, Number(exam.durationMinutes || 60) * 60);
   let timer = 0;
   let answerCleanup = null;
   let activeSession = null;
@@ -54,7 +61,9 @@ export function renderMock({ outlet }) {
         id: activeSession.id,
         status,
         remainingSeconds: activeSession.remainingSeconds,
+        durationSeconds: activeSession.durationSeconds,
         index: activeSession.index,
+        answered: activeSession.answered,
         questionRefs: questionRefsForSession(activeSession.questions),
         results: activeSession.results,
         startedAt: activeSession.startedAt
@@ -75,11 +84,11 @@ export function renderMock({ outlet }) {
     outlet.innerHTML = `
       <section class="mock-intro" aria-labelledby="mock-title">
         <div class="mock-hero card">
-          <p class="page-eyebrow">本番と同じ60分</p>
+          <p class="page-eyebrow">漢検${profile.label}・本番と同じ${exam.durationMinutes}分</p>
           <h1 id="mock-title">模擬検定</h1>
-          <p class="mock-lead">本番構成は10分野・200点満点。静かな場所で、時間を計って取り組みましょう。</p>
-          <dl class="mock-facts"><div><dt>制限時間</dt><dd>60分</dd></div><div><dt>合格ライン</dt><dd>140点</dd></div><div><dt>出題</dt><dd>最大10分野</dd></div></dl>
-          <p class="sample-notice">準備済みの問題プールから出題し、直近3回との重複を避けます。手入力教材が空の分野は、問題追加後に自動で加わります。</p>
+          <p class="mock-lead">練習する分野は${exam.fields.length}分野。本番の基準は${exam.totalPoints}点満点です。静かな場所で、時間を計って取り組みましょう。</p>
+          <dl class="mock-facts"><div><dt>制限時間</dt><dd>${exam.durationMinutes}分</dd></div><div><dt>合格ライン</dt><dd>${exam.passScore}点</dd></div><div><dt>出題</dt><dd>${exam.fields.length}分野</dd></div></dl>
+          <p class="sample-notice">準備済みの問題プールから出題し、直近3回との重複を避けます。教材の確認中や未完答の分野がある場合は練習検定として記録し、合否判定は行いません。</p>
           <div class="button-row">
             ${saved ? '<button type="button" class="primary-button" data-resume>途中から再開</button><button type="button" class="secondary-button" data-new>新しく始める</button>' : '<button type="button" class="primary-button" data-new>模擬検定を始める</button>'}
           </div>
@@ -102,7 +111,9 @@ export function renderMock({ outlet }) {
     activeSession = {
       id: `mock-${Date.now()}`,
       remainingSeconds: Number(config.durationMinutes || 60) * 60,
+      durationSeconds: Number(config.durationMinutes || 60) * 60,
       index: 0,
+      answered: false,
       questions,
       results: [],
       startedAt: new Date().toISOString()
@@ -134,12 +145,16 @@ export function renderMock({ outlet }) {
     }
     const savedIndex = Number.isInteger(Number(saved.index)) ? Number(saved.index) : 0;
     const savedSeconds = Number(saved.remainingSeconds);
+    const index = Math.max(0, Math.min(savedIndex, questions.length - 1));
+    const results = Array.isArray(saved.results) ? saved.results : [];
     activeSession = {
       ...saved,
-      index: Math.max(0, Math.min(savedIndex, questions.length - 1)),
+      index,
+      answered: Boolean(saved.answered) || results.length > index,
       questions,
-      results: Array.isArray(saved.results) ? saved.results : [],
-      remainingSeconds: Number.isFinite(savedSeconds) && savedSeconds > 0 ? savedSeconds : 3600
+      results,
+      remainingSeconds: Number.isFinite(savedSeconds) && savedSeconds > 0 ? savedSeconds : examSeconds,
+      durationSeconds: Math.max(60, Number(saved.durationSeconds) || examSeconds)
     };
     renderCurrent();
     startTimer();
@@ -161,7 +176,7 @@ export function renderMock({ outlet }) {
     const element = outlet.querySelector('[data-mock-timer]');
     if (!element || !activeSession) return;
     element.textContent = timeText(activeSession.remainingSeconds);
-    element.classList.toggle('is-low', activeSession.remainingSeconds <= 600);
+    element.classList.toggle('is-low', activeSession.remainingSeconds <= Math.min(600, Math.round(activeSession.durationSeconds * .2)));
   }
 
   function renderCurrent() {
@@ -179,6 +194,7 @@ export function renderMock({ outlet }) {
         <p class="mock-question-count">${activeSession.index + 1} / ${activeSession.questions.length}問</p>
         <article class="card mock-question">
           <p class="question-instruction">${escapeHtml(question.instruction || '答えを選ぶか、書いて答えましょう')}</p>
+          ${question.needsReview ? '<p class="reading-scope-note">辞書の部首分類を使っています。漢検での分類は確認中です。</p>' : ''}
           <h1>${escapeHtml(question.prompt)}</h1>
           ${question.context ? `<p class="question-context">${escapeHtml(question.context)}</p>` : ''}
           <div data-mock-answer></div>
@@ -190,22 +206,35 @@ export function renderMock({ outlet }) {
       activeSession = null;
       renderIntro();
     });
-    answerCleanup = renderAnswer(question);
+    if (activeSession.answered) {
+      outlet.querySelector('[data-mock-answer]').innerHTML = '<p class="feedback is-correct">解答済みです。次の問題へ進んでください。</p>';
+      renderNextButton();
+    } else {
+      answerCleanup = renderAnswer(question);
+    }
     updateTimerDisplay();
   }
 
   function nextWithResult(question, result) {
+    if (!activeSession || activeSession.answered) return;
     const stored = { field: question.field, itemId: question.id, ...result };
     activeSession.results.push(stored);
     if (!result.correct) {
       recordSrsResult(`question:${question.id}`, result.rating || 'wrong');
       if (result.rating !== 'again') registerRetry(`question:${question.id}`, question.field);
     }
+    activeSession.answered = true;
+    persistSession();
+    renderNextButton();
+  }
+
+  function renderNextButton() {
     const bottom = outlet.querySelector('[data-mock-bottom]');
     bottom.innerHTML = `<button type="button" class="primary-button" data-mock-next>${activeSession.index === activeSession.questions.length - 1 ? '採点する' : '次の問題へ'}</button>`;
     bottom.querySelector('[data-mock-next]').addEventListener('click', () => {
       if (activeSession.index >= activeSession.questions.length - 1) finishExam();
       else {
+        activeSession.answered = false;
         activeSession.index += 1;
         persistSession();
         renderCurrent();
@@ -278,12 +307,15 @@ export function renderMock({ outlet }) {
     const resultsByField = Object.fromEntries(FIELD_DEFINITIONS.map((field) => [field.id, activeSession.results.filter((result) => result.field === field.id)]));
     const score = scoreMock(resultsByField);
     const completedAt = new Date();
-    const elapsedSeconds = 3600 - Math.max(0, activeSession.remainingSeconds);
+    const elapsedSeconds = Math.max(0, activeSession.durationSeconds - Math.max(0, activeSession.remainingSeconds));
     updateState((state) => {
       delete state.mockInProgress;
       state.mockScores.push({
         date: localDateText(completedAt),
         total: score.total,
+        possible: score.possible,
+        availablePoints: score.availablePoints,
+        complete: score.complete,
         byField: score.byField,
         seconds: elapsedSeconds,
         questionIds: questionIdsForHistory(activeSession.questions)
@@ -298,14 +330,20 @@ export function renderMock({ outlet }) {
   }
 
   function renderResult(score, resultsByField) {
+    const displayPossible = score.complete ? score.possible : score.availablePoints;
+    const resultMessage = score.complete
+      ? score.passed ? '合格圏です' : `合格まであと${Math.max(0, exam.passScore - score.total)}点`
+      : '教材の確認中または未完答の分野があるため、今回は合否を判定しません';
     outlet.innerHTML = `
       <section class="mock-results" aria-labelledby="mock-result-title">
         <article class="card mock-score-card">
-          <p class="page-eyebrow">模擬検定 結果</p><h1 id="mock-result-title">${score.total}<small> / 200点</small></h1>
-          <p class="pass-label ${score.passed ? 'is-pass' : ''}">${score.passed ? '合格圏です' : `合格まであと${Math.max(0, 140 - score.total)}点`}</p>
+          ${score.complete ? '' : '<span class="practice-label">練習検定</span>'}
+          <p class="page-eyebrow">${score.complete ? '模擬検定' : '準備済み分野'} 結果</p><h1 id="mock-result-title">${score.total}<small> / ${displayPossible}点</small></h1>
+          <p class="pass-label ${score.complete && score.passed ? 'is-pass' : ''}">${resultMessage}</p>
+          ${score.complete ? '' : `<p class="practice-exam-note">本番の基準は${exam.totalPoints}点満点です。全分野の教材と読みの範囲を確認し、最後まで解答できた模試では合格目安を表示します。</p>`}
         </article>
         <article class="card mock-table-card"><h2>分野別スコア</h2><div class="mock-score-table">
-          ${FIELD_DEFINITIONS.map((field) => { const possible = field.count * field.pointsEach; return `<div><span>${field.number} ${field.label}</span><strong>${score.byField[field.id]} / ${possible}</strong><small>${resultsByField[field.id].filter((item) => item.correct).length}問正解</small></div>`; }).join('')}
+          ${FIELD_DEFINITIONS.map((field) => { const possible = field.count * field.pointsEach; const answered = resultsByField[field.id].length; return `<div class="${answered < field.count ? 'is-unavailable' : ''}"><span>${field.number} ${field.label}</span><strong>${score.byField[field.id]} / ${possible}</strong><small>${answered < field.count ? `${answered} / ${field.count}問を実施` : `${resultsByField[field.id].filter((item) => item.correct).length}問正解`}</small></div>`; }).join('')}
         </div><div class="button-row"><a class="primary-button" href="#/review">まちがいを復習</a><button type="button" class="secondary-button" data-back-mock>模試トップへ</button></div></article>
       </section>`;
     outlet.querySelector('[data-back-mock]').addEventListener('click', () => { completing = false; renderIntro(); });

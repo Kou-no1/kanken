@@ -2,7 +2,11 @@
 import { loadState, updateState } from './store.js';
 
 export const SRS_INTERVALS = Object.freeze([0, 1, 2, 4, 7, 15, 30]);
-export const DAILY_REVIEW_LIMIT = 60;
+export let DAILY_REVIEW_LIMIT = 60;
+
+export function configureSrsLimit(limit) {
+  DAILY_REVIEW_LIMIT = Math.max(1, Math.min(60, Number(limit) || 60));
+}
 
 function localDateText(date = new Date()) {
   const year = date.getFullYear();
@@ -91,4 +95,3 @@ export function getDueItems(date = new Date(), state = loadState()) {
 export function isMastered(item) {
   return Boolean(item) && Number(item.level) >= 5;
 }
-

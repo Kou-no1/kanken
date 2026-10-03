@@ -1,6 +1,7 @@
-/** 漢検4級学習アプリの保護者向けHTMLメールを生成・送信する。 */
+/** 漢検4〜10級学習アプリの保護者向けHTMLメールを生成・送信する。 */
 function sendDailyReport() {
   assertMailConfig_();
+  const info = gradeInfo_();
   const today = todayIso_();
   const allDaily = records_('daily_log');
   const todayData = allDaily.find(function (row) { return row.date === today; });
@@ -24,13 +25,14 @@ function sendDailyReport() {
     ['問題数', (correct + wrong) + '問'], ['正答率', accuracy + '%'],
     ['連続日数', number_(progress.streak) + '日'], ['現在の称号', progress.title || '未取得']
   ]) + progressHtml_(mastered, countdown) + '<h3>いま苦手な漢字 トップ10</h3>' + weakListHtml_(10);
-  sendHtmlMail_('【漢検4級】' + today + ' 学習レポート',
+  sendHtmlMail_('【漢検' + info.label + '】' + today + ' 学習レポート',
     learned ? '今日の学習記録をお送りします。' : '今日はまだ学習記録がありません。',
     reportShell_('デイリー学習レポート', today, body));
 }
 
 function sendWeeklyReport() {
   assertMailConfig_();
+  const info = gradeInfo_();
   const today = todayIso_();
   const dates = [];
   for (let i = 6; i >= 0; i -= 1) dates.push(shiftIso_(today, -i));
@@ -57,32 +59,43 @@ function sendWeeklyReport() {
   ]) + progressHtml_(mastered, countdown) + '<h3>7日間の学習時間</h3>' + studyGraph_(week)
     + '<h3>模試スコアの推移</h3>' + mockGraph_()
     + '<h3>苦手な漢字</h3>' + weakListHtml_(15);
-  sendHtmlMail_('【漢検4級】' + dates[0] + '〜' + today + ' 週次レポート',
+  sendHtmlMail_('【漢検' + info.label + '】' + dates[0] + '〜' + today + ' 週次レポート',
     '今週の学習状況: ' + pace, reportShell_('ウィークリー学習レポート', dates[0] + '〜' + today, body));
 }
 
 function sendMockReport(mock) {
   assertMailConfig_();
+  const info = gradeInfo_();
   const value = mock || latestMock_();
   if (!value) throw new Error('送信できる模試結果がありません。');
-  const fields = typeof value.byField === 'string' ? parseJsonObject_(value.byField) : value.byField || {};
+  const details = mockDetails_(value);
+  const fields = details.fields;
   const total = number_(value.total);
-  const passed = total >= 140;
+  const passed = details.complete && total >= info.passScore;
+  const denominator = details.complete ? details.possible : details.availablePoints;
   let fieldHtml = '';
-  FIELD_INFO.forEach(function (field) {
+  info.fields.forEach(function (field) {
     fieldHtml += '<div style="margin:10px 0"><b>' + escapeHtml_(field[1]) + '</b> '
       + number_(fields[field[0]]) + '/' + field[2] + barHtml_(number_(fields[field[0]]), field[2], '#315b7d') + '</div>';
   });
-  const result = passed ? '合格圏です' : '合格目安まであと' + (140 - total) + '点です';
-  const body = '<p style="font-size:24px"><b>' + total + '/200点</b> — ' + result + '</p>'
-    + barHtml_(total, 200, passed ? '#2f7d62' : '#b87333') + '<h3>分野別得点</h3>' + fieldHtml;
-  sendHtmlMail_('【漢検4級】模試結果 ' + total + '点', '模試結果: ' + total + '/200点。' + result,
-    reportShell_('模試レポート', safeText_(value.date, 10), body));
+  const result = !details.complete ? '練習検定のため合否判定はありません'
+    : passed ? '合格圏です' : '合格目安まであと' + (info.passScore - total) + '点です';
+  const body = '<p style="font-size:24px"><b>' + total + '/' + denominator + '点</b> — ' + result + '</p>'
+    + barHtml_(total, denominator, !details.complete ? '#6688a3' : passed ? '#2f7d62' : '#b87333')
+    + metricTable_([['実施区分', details.complete ? '本番形式の模試' : '練習検定'],
+      ['本番満点', details.possible + '点'], ['今回の配点', details.availablePoints + '点'],
+      ['全分野完了', details.complete ? 'はい' : 'いいえ']])
+    + '<h3>分野別得点</h3>' + fieldHtml;
+  const kind = details.complete ? '模試結果' : '練習検定結果';
+  sendHtmlMail_('【漢検' + info.label + '】' + kind + ' ' + total + '点',
+    kind + ': ' + total + '/' + denominator + '点。' + result,
+    reportShell_(details.complete ? '模試レポート' : '練習検定レポート', safeText_(value.date, 10), body));
 }
 
 function progressHtml_(mastered, info) {
-  return '<h3>313字の進捗</h3><p><b>' + mastered + '/313字</b></p>'
-    + barHtml_(mastered, CONFIG.TOTAL_KANJI, '#2f7d62')
+  const grade = gradeInfo_();
+  return '<h3>' + grade.totalKanji + '字の進捗</h3><p><b>' + mastered + '/' + grade.totalKanji + '字</b></p>'
+    + barHtml_(mastered, grade.totalKanji, '#2f7d62')
     + '<p>受検日まであと<b>' + info.days + '日</b>。残り' + info.remaining
     + '字（1日あたり約' + info.perDay + '字）です。</p>';
 }
@@ -98,11 +111,15 @@ function studyGraph_(week) {
 }
 
 function mockGraph_() {
+  const info = gradeInfo_();
   const rows = records_('mock_log').slice(-8);
   if (!rows.length) return '<p>模試の記録はまだありません。</p>';
   return rows.map(function (row) {
-    return '<div style="margin:8px 0">' + escapeHtml_(String(row.date)) + '　<b>' + number_(row.total)
-      + '点</b>' + barHtml_(number_(row.total), 200, '#8b6f47') + '</div>';
+    const details = mockDetails_(row);
+    const maximum = details.complete ? details.possible : details.availablePoints;
+    const kind = details.complete ? '' : '（練習）';
+    return '<div style="margin:8px 0">' + escapeHtml_(String(row.date)) + kind + '　<b>' + number_(row.total)
+      + '/' + maximum + '点</b>' + barHtml_(number_(row.total), maximum || info.totalPoints, '#8b6f47') + '</div>';
   }).join('');
 }
 
@@ -129,10 +146,12 @@ function barHtml_(value, max, color) {
 }
 
 function reportShell_(title, subtitle, body) {
+  const info = gradeInfo_();
   return '<div style="font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;color:#24323c;max-width:680px;margin:auto">'
     + '<div style="background:#244b67;color:white;padding:18px;border-radius:10px 10px 0 0"><h2 style="margin:0">'
     + escapeHtml_(title) + '</h2><div>' + escapeHtml_(subtitle) + '</div></div><div style="padding:18px;border:1px solid #ddd">'
-    + body + '</div><p style="color:#777;font-size:12px">このメールは漢検4級学習アプリの記録から自動送信されました。</p></div>';
+    + body + '</div><p style="color:#777;font-size:12px">このメールは漢検' + escapeHtml_(info.label)
+    + '学習アプリの記録から自動送信されました。</p></div>';
 }
 
 function sendHtmlMail_(subject, plain, html) {

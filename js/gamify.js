@@ -1,8 +1,14 @@
 // 漢検4級アプリ — スタンプ・称号・分野別バッジの純粋ロジック
-export const FIELD_IDS = Object.freeze([
+export let FIELD_IDS = Object.freeze([
   'yomi', 'doon', 'shikibetsu', 'kousei', 'bushu',
   'taigi', 'okurigana', 'yoji', 'goji', 'kakitori'
 ]);
+let kanjiLimit = 313;
+
+export function configureGamify(profile, fieldIds) {
+  kanjiLimit = profile.newKanjiCount;
+  FIELD_IDS = Object.freeze([...fieldIds]);
+}
 
 export const STAMP_TIERS = Object.freeze({
   bronze: Object.freeze({ id: 'bronze', label: '銅', color: '#b87333', background: '#b87333' }),
@@ -341,11 +347,11 @@ export function countMasteredKanji(srs = {}, minimumLevel = 5) {
   const count = Object.entries(isObject(srs) ? srs : {})
     .filter(([itemId, item]) => itemId.startsWith('kanji:') && Number(item?.level) >= minimumLevel)
     .length;
-  return Math.min(313, count);
+  return Math.min(kanjiLimit, count);
 }
 
 function mockScores(metrics) {
-  return Array.isArray(metrics.mockScores) ? metrics.mockScores : [];
+  return Array.isArray(metrics.mockScores) ? metrics.mockScores.filter((item) => item.complete !== false) : [];
 }
 
 function conditionMet(condition, metrics, state) {

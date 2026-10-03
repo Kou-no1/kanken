@@ -1,12 +1,15 @@
 // 漢検4級アプリ — 24時間リトライを最優先する弱点復習
 import { createHandwriteCanvas } from '../handwrite.js';
 import { createKanaPad } from '../kanapad.js';
+import { loadExamConfig } from '../data.js';
 import { resolveLearningItems } from '../item-resolver.js';
 import { isAnswerCorrect } from '../scoring.js';
 import { loadState, updateState } from '../store.js';
-import { getDueItems, recordSrsResult } from '../srs.js';
+import { DAILY_REVIEW_LIMIT, getDueItems, recordSrsResult } from '../srs.js';
 import { getDueRetries, getRequireRelearnItems, markRelearnIntroduced, recordRetryResult, registerRetry } from '../retry24.js';
 import { recordRetryPractice, refreshGamification } from '../gamify-runtime.js';
+
+const READING_SCOPE_FIELDS = new Set(['yomi', 'doon', 'okurigana', 'kakitori', 'sameReading', 'onkun', 'readChoice', 'addYomi']);
 
 function escapeHtml(value) {
   return String(value ?? '').replace(/[&<>"']/g, (character) => ({
@@ -29,15 +32,16 @@ export async function renderReview({ outlet }) {
     ...attention.map((item) => ({ ...item, queueType: 'relearn' })),
     ...retryDue.map((item) => ({ ...item, queueType: 'retry24' })),
     ...regularDue.map((item) => ({ ...item, queueType: 'srs' }))
-  ].slice(0, 60);
-  const questions = await resolveLearningItems(entries);
+  ].slice(0, DAILY_REVIEW_LIMIT);
+  const [questions, examConfig] = await Promise.all([resolveLearningItems(entries), loadExamConfig()]);
+  const readingScopeUnverified = examConfig.gradeReadingScopeVerified === false;
 
   if (!questions.length) {
     outlet.innerHTML = `
       <section class="review-empty card">
         <p class="review-empty-mark" aria-hidden="true">済</p>
         <p class="page-eyebrow">今日の復習</p><h1>復習キューは空です</h1>
-        <p>いま覚え直す問題はありません。新しい8字へ進めます。</p>
+        <p>いま覚え直す問題はありません。新しい漢字のステップへ進めます。</p>
         <div class="button-row"><a class="primary-button" href="#/step">新出漢字へ</a><a class="secondary-button" href="#/home">ホームへ</a></div>
       </section>`;
     return undefined;
@@ -67,6 +71,8 @@ export async function renderReview({ outlet }) {
           ${question.queueType === 'relearn' ? '<span class="retry-priority-label">3回むずかしかった要注意問題</span>' : question.queueType === 'retry24' ? '<span class="retry-priority-label">昨日までにまちがえた問題</span>' : ''}
           <h2 id="review-question">${escapeHtml(question.prompt)}</h2>
           ${question.context ? `<p class="question-context">${escapeHtml(question.context)}</p>` : ''}
+          ${question.needsReview ? '<p class="reading-scope-note">辞書の部首分類を使っています。漢検での分類は確認中です。</p>' : ''}
+          ${readingScopeUnverified && READING_SCOPE_FIELDS.has(question.field) ? '<p class="source-note">この級で扱う読みの範囲は確認中です。この問題は常用漢字表と辞書に基づく練習教材です。</p>' : ''}
           <div data-review-answer></div>
           <div class="feedback" hidden aria-live="polite"></div>
           <div class="question-bottom" data-review-bottom></div>

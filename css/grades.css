@@ -1,0 +1,126 @@
+/* 漢検学習アプリ — 級選択と級別表示 */
+.grade-page > p {
+  margin: -4px 0 22px;
+  color: var(--muted);
+}
+
+.grade-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.grade-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  min-height: 112px;
+  padding: 18px;
+  text-decoration: none;
+  transition: transform .16s ease, border-color .16s ease;
+}
+
+.grade-card:hover,
+.grade-card:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--indigo-800);
+}
+
+.grade-card.is-current {
+  border: 2px solid var(--green);
+  background: rgba(62, 119, 95, .08);
+}
+
+.grade-card h2,
+.grade-card p { margin: 0; }
+.grade-card p { color: var(--muted); }
+.grade-card small { display: block; margin-top: 6px; color: var(--muted); }
+.grade-card > strong { color: var(--indigo-800); white-space: nowrap; }
+
+.grade-seal {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  border-radius: 50%;
+  color: white;
+  background: var(--indigo-900);
+  font-family: serif;
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+.grade-card.is-current .grade-seal { background: var(--green); }
+
+.grade-heading-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.grade-switch-link {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--indigo-800);
+  background: var(--paper, #fffdf7);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.grade-switch-link:hover,
+.grade-switch-link:focus-visible {
+  border-color: var(--indigo-800);
+  outline: none;
+}
+
+.practice-exam-note {
+  margin: 14px 0 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(212, 175, 55, .14);
+  color: var(--ink);
+}
+
+.reading-scope-note {
+  margin: -4px 2px 16px;
+  color: var(--muted);
+  font-size: .82rem;
+  line-height: 1.6;
+}
+
+.practice-label {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  margin-bottom: 8px;
+  padding: 3px 12px;
+  border-radius: 999px;
+  background: #efe3be;
+  color: #6c5420;
+  font-size: .84rem;
+  font-weight: 800;
+}
+
+.mock-score-table .is-unavailable {
+  color: var(--muted);
+}
+
+@media (max-width: 700px) {
+  .grade-grid { grid-template-columns: 1fr; }
+  .grade-card { grid-template-columns: auto minmax(0, 1fr); }
+  .grade-card > strong { grid-column: 2; }
+}
+
+@media (prefers-color-scheme: dark) {
+  .grade-switch-link { background: rgba(255, 255, 255, .06); }
+  .practice-exam-note { background: rgba(212, 175, 55, .13); }
+  .practice-label { background: rgba(212, 175, 55, .2); color: #f0d98a; }
+}

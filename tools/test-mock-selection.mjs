@@ -1,4 +1,4 @@
-// 模試問題抽出 — 直近3回の回避と不足時再利用の回帰テスト
+// 模試問題抽出 — 直近3回の回避と同一模試内の重複防止を確認。
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import {
@@ -34,8 +34,8 @@ const shortPool = buildMockQuestionSet(
   scores,
   noShuffle
 );
-assert.deepEqual(shortPool.map((question) => question.id), ['a', 'b', 'a', 'b', 'a'], 'プール不足時だけ安全に周回する');
-assert.equal(new Set(shortPool.map((question) => question.instanceId)).size, 5, '周回してもインスタンスIDは重複しない');
+assert.deepEqual(shortPool.map((question) => question.id), ['a', 'b'], 'プール不足時は問題を重複させず不足のまま返す');
+assert.equal(new Set(shortPool.map((question) => question.instanceId)).size, 2, '不足時もインスタンスIDは重複しない');
 
 assert.deepEqual(buildMockQuestionSet(config, { yomi: [] }, scores, noShuffle), [], '空のプールでもクラッシュしない');
 assert.deepEqual(
@@ -68,8 +68,10 @@ const actualQuestions = buildMockQuestionSet(actualConfig, actualPools, [], noSh
 assert.equal(actualConfig.fields.length, 10, '模試設定は10分野');
 actualConfig.fields.forEach((field) => {
   const selectedForField = actualQuestions.filter((question) => question.field === field.id);
-  const expectedCount = actualPools[field.id].length ? field.questionCount : 0;
-  assert.equal(selectedForField.length, expectedCount, `${field.id}は利用可能な問題があれば設定問数を抽出する`);
+  const uniquePoolSize = new Set(actualPools[field.id].map((question) => question?.id).filter(Boolean)).size;
+  const expectedCount = Math.min(uniquePoolSize, field.questionCount);
+  assert.equal(selectedForField.length, expectedCount, `${field.id}は重複なしで利用可能な問数だけ抽出する`);
+  assert.equal(new Set(selectedForField.map((question) => question.id)).size, selectedForField.length, `${field.id}は同一模試内で問題IDを重複させない`);
   assert.ok(selectedForField.every((question) => actualPools[field.id].some((source) => source.id === question.id)), `${field.id}は実データのIDを保つ`);
 });
 
@@ -120,4 +122,4 @@ legacyState.mockScores.push({ date: '2026-08-02', total: 120, byField: {}, quest
 store.saveState(legacyState);
 assert.deepEqual(store.loadState().mockScores[1].questionIds, ['yomi-auto-001'], '新しい問題ID履歴をlocalStorageで保持する');
 
-process.stdout.write('模試抽出テスト成功: 10分野・直近3回回避・履歴復元・不足時再利用・旧形式互換を確認\n');
+process.stdout.write('模試抽出テスト成功: 10分野・直近3回回避・履歴復元・不足時partial・旧形式互換を確認\n');

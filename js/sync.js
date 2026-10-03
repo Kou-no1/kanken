@@ -3,10 +3,16 @@ import { loadConfig, loadKanji, loadQuestions, loadTitles } from './data.js';
 import { loadState, updateState } from './store.js';
 import { FIELD_DEFINITIONS } from './scoring.js';
 
-const QUEUE_KEY = 'k4_sendQueue';
+let QUEUE_KEY = 'k4_sendQueue';
+let syncGrade = 4;
 const BACKOFF = [60000, 300000, 1800000, 7200000, 86400000];
 let flushPromise = null;
 let initialized = false;
+
+export function configureSyncForGrade(grade) {
+  syncGrade = Number(grade);
+  QUEUE_KEY = `k${syncGrade}_sendQueue`;
+}
 
 function safeQueue() {
   try {
@@ -145,6 +151,7 @@ export async function buildPayload(options = {}) {
   const titles = await loadTitles().catch(() => []);
   return {
     token: settings.syncToken,
+    grade: syncGrade,
     daily: dailySummary(state, date),
     progress: { masteredKanji, byField: fieldProgress(sessions) },
     gamify: { streak: Number(state.streak?.days) || 0, title: currentTitle(state, titles), stamps: stampCount(state), badges: goldBadgeCount(state) },
@@ -271,7 +278,9 @@ export async function initSync() {
       const settings = await getSyncSettings();
       if (!settings.gasUrl || !settings.syncToken) return;
       const detail = event.detail || {};
-      const payload = await buildPayload({ mock: { date: detail.date, total: detail.score?.total || 0, byField: detail.score?.byField || {} } });
+      const payload = await buildPayload({ mock: { date: detail.date, total: detail.score?.total || 0,
+        byField: detail.score?.byField || {}, complete: detail.score?.complete !== false,
+        possible: detail.score?.possible, availablePoints: detail.score?.availablePoints } });
       enqueuePayload(payload);
     });
   }

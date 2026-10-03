@@ -1,5 +1,6 @@
-// 漢検4級アプリ — 日程・目標・バックアップの設定画面
+// 漢検まなび帖 — 日程・目標・バックアップの設定画面
 import { getDefaultState, loadState, resetState, saveState, updateState } from '../store.js';
+import { getGradeProfile } from '../grade-runtime.js';
 import { notificationSupport, requestNotificationPermission } from '../notifications.js';
 import { clearSyncQueue, getPendingCount, getSyncSettings, initSync, syncAllNow, testConnection } from '../sync.js';
 import { initializeConfiguration } from '../config-runtime.js';
@@ -17,19 +18,40 @@ function showMessage(outlet, message, type = 'success') {
   region.hidden = false;
 }
 
-function downloadState(state) {
-  const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+function downloadState(state, profile) {
+  const backup = {
+    format: 'kanken-grade-backup',
+    version: 1,
+    grade: profile.grade,
+    exportedAt: new Date().toISOString(),
+    state
+  };
+  const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' });
   const url = URL.createObjectURL(blob);
   const anchor = document.createElement('a');
   anchor.href = url;
-  anchor.download = `kanken4-backup-${new Date().toISOString().slice(0, 10)}.json`;
+  anchor.download = `kanken${profile.grade}-backup-${new Date().toISOString().slice(0, 10)}.json`;
   document.body.appendChild(anchor);
   anchor.click();
   anchor.remove();
   setTimeout(() => URL.revokeObjectURL(url), 0);
 }
 
+function stateFromBackup(value, profile) {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error('invalid');
+  if (value.format === 'kanken-grade-backup') {
+    if (Number(value.grade) !== Number(profile.grade)) throw new Error(`grade:${value.grade}`);
+    if (!value.state || typeof value.state !== 'object' || Array.isArray(value.state)) throw new Error('invalid');
+    return value.state;
+  }
+  if (value.grade !== undefined && Number(value.grade) !== Number(profile.grade)) throw new Error(`grade:${value.grade}`);
+  // 旧形式には級情報がないため、既存の4級だけ後方互換で受け付ける。
+  if (Number(profile.grade) === 4) return value;
+  throw new Error('grade:unknown');
+}
+
 export async function renderSettings({ outlet }) {
+  const profile = getGradeProfile();
   const state = loadState();
   const effectiveSync = await getSyncSettings();
   const notification = notificationSupport();
@@ -39,13 +61,13 @@ export async function renderSettings({ outlet }) {
     : 'まだ同期していません';
   outlet.innerHTML = `
     <section class="settings-page" aria-labelledby="settings-title">
-      <div class="page-heading"><div><p class="page-eyebrow">自分に合わせる</p><h1 id="settings-title">設定</h1></div></div>
+      <div class="page-heading"><div><p class="page-eyebrow">漢検${profile.label}を自分に合わせる</p><h1 id="settings-title">設定</h1></div><a class="grade-switch-link" href="#/grades">級を選ぶ</a></div>
       <p class="settings-message" data-settings-message role="status" hidden></p>
       <form class="card settings-card" data-study-settings>
-        <div class="settings-heading"><span class="settings-index">一</span><div><h2>学習プラン</h2><p>受検日と1日の学習量を変更できます。</p></div></div>
+        <div class="settings-heading"><span class="settings-index">一</span><div><h2>学習プラン</h2><p>受検日と1日の学習量の目安を変更できます。ステップの区切りは、教材ごとの覚えやすいまとまりで固定されています。</p></div></div>
         <label class="form-field"><span>受検日</span><input type="date" name="examDate" value="${state.examDate}" required></label>
-        <fieldset class="choice-field"><legend>1日の新出漢字</legend><div>
-          ${[4, 8, 12].map((count) => `<label><input type="radio" name="dailyNewCount" value="${count}" ${state.dailyNewCount === count ? 'checked' : ''}><span>${count}字</span></label>`).join('')}
+        <fieldset class="choice-field"><legend>1日の新出漢字の目安</legend><div>
+          ${profile.dailyNewOptions.map((count) => `<label><input type="radio" name="dailyNewCount" value="${count}" ${state.dailyNewCount === count ? 'checked' : ''}><span>${count}字</span></label>`).join('')}
         </div></fieldset>
         <button type="submit" class="primary-button">変更を保存</button>
       </form>
@@ -127,7 +149,7 @@ export async function renderSettings({ outlet }) {
   });
 
   outlet.querySelector('[data-export]').addEventListener('click', () => {
-    downloadState(loadState());
+    downloadState(loadState(), profile);
     showMessage(outlet, 'バックアップを書き出しました。');
   });
 
@@ -209,14 +231,17 @@ export async function renderSettings({ outlet }) {
     if (!file) return;
     try {
       const imported = JSON.parse(await file.text());
-      if (!imported || typeof imported !== 'object' || Array.isArray(imported)) throw new Error('invalid');
+      const importedState = stateFromBackup(imported, profile);
       const confirmed = window.confirm('現在の進捗を、選んだバックアップで置き換えますか？');
       if (!confirmed) return;
-      saveState({ ...getDefaultState(), ...imported });
+      if (!saveState({ ...getDefaultState(), ...importedState })) throw new Error('save');
       await renderSettings({ outlet });
       showMessage(outlet, 'バックアップを読み込みました。');
-    } catch (_error) {
-      showMessage(outlet, 'このファイルは読み込めません。バックアップJSONを確認してください。', 'error');
+    } catch (error) {
+      const gradeMismatch = String(error?.message || '').startsWith('grade:');
+      showMessage(outlet, gradeMismatch
+        ? `このバックアップは漢検${profile.label}用ではありません。同じ級のファイルを選んでください。`
+        : 'このファイルは読み込めません。バックアップJSONを確認してください。', 'error');
     }
   });
 

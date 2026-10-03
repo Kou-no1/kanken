@@ -1,11 +1,11 @@
-// 漢検4級アプリ — 教育漢字の読みの穴を15分で見つける診断
+// 漢検まなび帖 — 既習漢字の読みの穴を短時間で見つける診断
 import { createKanaPad } from '../kanapad.js';
 import { loadBaseYomiQuestions } from '../data.js';
+import { getGradeProfile } from '../grade-runtime.js';
 import { isAnswerCorrect } from '../scoring.js';
 import { addToSrs } from '../srs.js';
 import { loadState, updateState } from '../store.js';
 
-const RUN_LIMIT_MS = 15 * 60 * 1000;
 const KNOWN_LIMIT_MS = 3000;
 
 function escapeHtml(value) {
@@ -55,6 +55,14 @@ export function classifyDiagnosticAnswer(given, expected, responseMs, forcedWron
 }
 
 export async function renderDiagnostic({ outlet, signal }) {
+  const profile = getGradeProfile();
+  if (!profile.diagnostic.enabled || profile.baseKanjiCount === 0) {
+    outlet.innerHTML = `
+      <section class="empty-state"><div><p class="page-eyebrow">漢検${profile.label}</p><h1>よみの診断はありません</h1><p>この級では、新しい漢字の学習から始められます。</p><div class="button-row"><a class="primary-button" href="#/step">学習を始める</a><a class="secondary-button" href="#/grades">級を選ぶ</a></div></div></section>`;
+    return undefined;
+  }
+  const durationMinutes = Math.max(1, Number(profile.diagnostic.durationMinutes) || 15);
+  const runLimitMs = durationMinutes * 60 * 1000;
   outlet.innerHTML = '<section class="loading-card" role="status">読みの診断を準備しています</section>';
   const questions = await loadBaseYomiQuestions();
   if (signal?.aborted) return undefined;
@@ -72,7 +80,7 @@ export async function renderDiagnostic({ outlet, signal }) {
   }
 
   function currentElapsed() {
-    return Math.min(RUN_LIMIT_MS, baseElapsedMs + (active ? Date.now() - segmentStartedAt : 0));
+    return Math.min(runLimitMs, baseElapsedMs + (active ? Date.now() - segmentStartedAt : 0));
   }
 
   function persistElapsed() {
@@ -109,13 +117,13 @@ export async function renderDiagnostic({ outlet, signal }) {
     const continued = diagnosed > 0 || data.runElapsedMs > 0;
     outlet.innerHTML = `
       <section class="diagnostic-landing" aria-labelledby="diagnostic-title">
-        <div class="page-heading"><div><p class="page-eyebrow">最初にやること</p><h1 id="diagnostic-title">よみの診断</h1></div><p class="date-label">1回15分</p></div>
+        <div class="page-heading"><div><p class="page-eyebrow">漢検${profile.label}・最初にやること</p><h1 id="diagnostic-title">よみの診断</h1></div><p class="date-label">1回${durationMinutes}分</p></div>
         <article class="card diagnostic-intro-card">
           <div class="diagnostic-seal" aria-hidden="true">診</div>
-          <div><h2>知っている読みは、すばやく卒業。</h2><p>教育漢字1026字の常用漢字表にある音訓を、一問ずつ確認します。3秒以内の正解は既知として外し、3秒を超えた読みや誤答だけを復習へ送ります。</p>
+          <div><h2>知っている読みは、すばやく卒業。</h2><p>既習${profile.baseKanjiCount}字の確認問題を、一問ずつ進めます。3秒以内の正解は既知として外し、3秒を超えた読みや誤答だけを復習へ送ります。</p>
           <dl class="diagnostic-summary"><div><dt>診断済み</dt><dd>${diagnosed}問</dd></div><div><dt>見つかった穴</dt><dd>${data.holes.length}問</dd></div><div><dt>残り</dt><dd>${remaining}問</dd></div></dl>
           <p class="source-note">問題の音訓と用例は、文化庁「常用漢字表」由来です。熟語全体の表層音ではなく、親字の基底の音訓を答えます。</p>
-          <div class="button-row"><button type="button" class="primary-button" data-start-diagnostic>${continued ? '続きから始める' : '15分診断を始める'}</button><a class="secondary-button" href="#/home">ホームへ</a></div></div>
+          <div class="button-row"><button type="button" class="primary-button" data-start-diagnostic>${continued ? '続きから始める' : `${durationMinutes}分診断を始める`}</button><a class="secondary-button" href="#/home">ホームへ</a></div></div>
         </article>
       </section>`;
     outlet.querySelector('[data-start-diagnostic]').addEventListener('click', startSession, { once: true });
@@ -133,7 +141,7 @@ export async function renderDiagnostic({ outlet, signal }) {
       finishRun(true);
       return;
     }
-    if (data.runElapsedMs >= RUN_LIMIT_MS) data.runElapsedMs = 0;
+    if (data.runElapsedMs >= runLimitMs) data.runElapsedMs = 0;
     if (data.runElapsedMs === 0) {
       data.runStartKnownCount = data.known.length;
       data.runStartHoleCount = data.holes.length;
@@ -171,7 +179,7 @@ export async function renderDiagnostic({ outlet, signal }) {
     questionStartedAt = Date.now();
     outlet.innerHTML = `
       <section class="diagnostic-session" aria-labelledby="diagnostic-question">
-        <header class="diagnostic-header"><button type="button" class="tool-button" data-exit-diagnostic>中断</button><div><p class="page-eyebrow">よみの診断</p><strong data-run-clock>${formatClock(RUN_LIMIT_MS - currentElapsed())}</strong></div><div class="question-progress"><span>${cursor + 1}</span> / ${questions.length}</div></header>
+        <header class="diagnostic-header"><button type="button" class="tool-button" data-exit-diagnostic>中断</button><div><p class="page-eyebrow">よみの診断</p><strong data-run-clock>${formatClock(runLimitMs - currentElapsed())}</strong></div><div class="question-progress"><span>${cursor + 1}</span> / ${questions.length}</div></header>
         <div class="progress-track"><span style="width:${(cursor / questions.length) * 100}%"></span></div>
         <article class="card diagnostic-question-card">
           <div class="speed-meter" data-speed-meter><span data-speed-fill></span><strong data-speed-label>3.0秒</strong></div>
@@ -196,7 +204,7 @@ export async function renderDiagnostic({ outlet, signal }) {
 
   function updateTimers() {
     if (!active) return;
-    const remaining = RUN_LIMIT_MS - currentElapsed();
+    const remaining = runLimitMs - currentElapsed();
     const runClock = outlet.querySelector('[data-run-clock]');
     if (runClock) runClock.textContent = formatClock(remaining);
     if (remaining <= 0) {
@@ -283,10 +291,10 @@ export async function renderDiagnostic({ outlet, signal }) {
     const displayedHoles = completed && runKnown === 0 && runHoles === 0 ? data.holes.length : runHoles;
     outlet.innerHTML = `
       <section class="card diagnostic-result">
-        <p class="diagnostic-result-mark" aria-hidden="true">${completed ? '完' : '診'}</p><p class="page-eyebrow">${completed ? '全問診断完了' : '15分の診断完了'}</p>
+        <p class="diagnostic-result-mark" aria-hidden="true">${completed ? '完' : '診'}</p><p class="page-eyebrow">${completed ? '全問診断完了' : `${durationMinutes}分の診断完了`}</p>
         <h1>${completed && runKnown === 0 && runHoles === 0 ? 'これまでに見つかった穴' : '見つかった穴'} <strong>${displayedHoles}</strong>問</h1><p>${runKnown ? `すばやく答えられた読みは${runKnown}問でした。` : ''}穴は通常の復習キューに入っています。</p>
         <dl class="diagnostic-summary"><div><dt>診断済み合計</dt><dd>${answerCount(data)}問</dd></div><div><dt>穴の合計</dt><dd>${data.holes.length}問</dd></div><div><dt>実施回数</dt><dd>${data.runs}回</dd></div></dl>
-        <div class="button-row">${completed ? '' : '<button type="button" class="primary-button" data-continue-diagnostic>次の15分へ</button>'}<a class="secondary-button" href="#/review">復習を見る</a><a class="secondary-button" href="#/home">ホームへ</a></div>
+        <div class="button-row">${completed ? '' : `<button type="button" class="primary-button" data-continue-diagnostic>次の${durationMinutes}分へ</button>`}<a class="secondary-button" href="#/review">復習を見る</a><a class="secondary-button" href="#/home">ホームへ</a></div>
       </section>`;
     const continueButton = outlet.querySelector('[data-continue-diagnostic]');
     if (continueButton) continueButton.addEventListener('click', startSession, { once: true });

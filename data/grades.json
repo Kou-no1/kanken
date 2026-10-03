@@ -1,0 +1,14 @@
+{
+  "_comment": "漢検4〜10級の級別教材・保存領域を定義。対象字数は漢検公式と一次データを照合。",
+  "version": 1,
+  "source": "https://www.kanken.or.jp/kanken/grades/overview/",
+  "grades": [
+    { "grade": 4, "label": "4級", "mark": "四", "dataRoot": "./data", "masterFile": "kanji4.json", "newKanjiCount": 313, "baseKanjiCount": 1026, "scopeKanjiCount": 1339, "dailyNewOptions": [4,8,12], "defaultDailyNewCount": 8, "diagnostic": {"enabled": true, "durationMinutes": 15}, "injectTitlesIntoSrs": true },
+    { "grade": 5, "label": "5級", "mark": "五", "schoolYear": 6, "dataRoot": "./data/grades/5", "masterFile": "kanji.json", "newKanjiCount": 191, "baseKanjiCount": 835, "scopeKanjiCount": 1026, "dailyNewOptions": [4,8,12], "defaultDailyNewCount": 8, "diagnostic": {"enabled": true, "durationMinutes": 15}, "injectTitlesIntoSrs": false },
+    { "grade": 6, "label": "6級", "mark": "六", "schoolYear": 5, "dataRoot": "./data/grades/6", "masterFile": "kanji.json", "newKanjiCount": 193, "baseKanjiCount": 642, "scopeKanjiCount": 835, "dailyNewOptions": [4,8,12], "defaultDailyNewCount": 8, "diagnostic": {"enabled": true, "durationMinutes": 10}, "injectTitlesIntoSrs": false },
+    { "grade": 7, "label": "7級", "mark": "七", "schoolYear": 4, "dataRoot": "./data/grades/7", "masterFile": "kanji.json", "newKanjiCount": 202, "baseKanjiCount": 440, "scopeKanjiCount": 642, "dailyNewOptions": [4,6,8], "defaultDailyNewCount": 8, "diagnostic": {"enabled": true, "durationMinutes": 10}, "injectTitlesIntoSrs": false },
+    { "grade": 8, "label": "8級", "mark": "八", "schoolYear": 3, "dataRoot": "./data/grades/8", "masterFile": "kanji.json", "newKanjiCount": 200, "baseKanjiCount": 240, "scopeKanjiCount": 440, "dailyNewOptions": [4,6,8], "defaultDailyNewCount": 8, "diagnostic": {"enabled": true, "durationMinutes": 5}, "injectTitlesIntoSrs": false },
+    { "grade": 9, "label": "9級", "mark": "九", "schoolYear": 2, "dataRoot": "./data/grades/9", "masterFile": "kanji.json", "newKanjiCount": 160, "baseKanjiCount": 80, "scopeKanjiCount": 240, "dailyNewOptions": [4,6,8], "defaultDailyNewCount": 4, "diagnostic": {"enabled": true, "durationMinutes": 5}, "injectTitlesIntoSrs": false },
+    { "grade": 10, "label": "10級", "mark": "十", "schoolYear": 1, "dataRoot": "./data/grades/10", "masterFile": "kanji.json", "newKanjiCount": 80, "baseKanjiCount": 0, "scopeKanjiCount": 80, "dailyNewOptions": [2,4,6], "defaultDailyNewCount": 4, "diagnostic": {"enabled": false, "durationMinutes": 5}, "injectTitlesIntoSrs": false }
+  ]
+}
