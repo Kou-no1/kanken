@@ -1,0 +1,95 @@
+{
+  "metadata": {
+    "title": "漢検9級 練習検定の基準構成",
+    "source": "https://www.kanken.or.jp/kanken/grades/sample/data/outline_degree_example_9m_3.pdf",
+    "note": "2026年度第1回過去問の実測。筆順・画数は別分野に分割。自作教材は本番の問題文を複製しない。"
+  },
+  "grade": 9,
+  "gradeReadingScopeVerified": false,
+  "durationMinutes": 40,
+  "totalQuestions": 105,
+  "totalPoints": 150,
+  "passScore": 120,
+  "fields": [
+    {
+      "id": "yomi",
+      "number": 1,
+      "name": "漢字の読み",
+      "questionCount": 26,
+      "pointsPerQuestion": 1,
+      "maxPoints": 26,
+      "format": "writtenKana",
+      "answerUi": "kanapad"
+    },
+    {
+      "id": "hitsujun",
+      "number": 2,
+      "name": "筆順",
+      "questionCount": 10,
+      "pointsPerQuestion": 1,
+      "maxPoints": 10,
+      "format": "written",
+      "answerUi": "handwrite"
+    },
+    {
+      "id": "addYomi",
+      "number": 3,
+      "name": "読みがなの書き足し",
+      "questionCount": 8,
+      "pointsPerQuestion": 1,
+      "maxPoints": 8,
+      "format": "writtenKana",
+      "answerUi": "kanapad"
+    },
+    {
+      "id": "sameReading",
+      "number": 4,
+      "name": "同じ漢字の読み",
+      "questionCount": 10,
+      "pointsPerQuestion": 1,
+      "maxPoints": 10,
+      "format": "writtenKana",
+      "answerUi": "kanapad"
+    },
+    {
+      "id": "shikibetsu",
+      "number": 5,
+      "name": "形のよく似た漢字",
+      "questionCount": 6,
+      "pointsPerQuestion": 1,
+      "maxPoints": 6,
+      "format": "choice",
+      "answerUi": "choice"
+    },
+    {
+      "id": "sameBushu",
+      "number": 6,
+      "name": "同じ部首の漢字",
+      "questionCount": 10,
+      "pointsPerQuestion": 2,
+      "maxPoints": 20,
+      "format": "choice",
+      "answerUi": "choice"
+    },
+    {
+      "id": "taigi",
+      "number": 7,
+      "name": "反対・対応のことば",
+      "questionCount": 10,
+      "pointsPerQuestion": 2,
+      "maxPoints": 20,
+      "format": "written",
+      "answerUi": "handwrite"
+    },
+    {
+      "id": "kakitori",
+      "number": 8,
+      "name": "書き取り",
+      "questionCount": 25,
+      "pointsPerQuestion": 2,
+      "maxPoints": 50,
+      "format": "written",
+      "answerUi": "handwrite"
+    }
+  ]
+}

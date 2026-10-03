@@ -1,0 +1,451 @@
+{
+  "metadata": {
+    "grade": 9,
+    "totalSteps": 40,
+    "totalKanji": 160,
+    "stepSize": 4,
+    "note": "stepSizeは設定上の1日目安です。学習時は生成済みの固定step割当を優先します。"
+  },
+  "steps": [
+    {
+      "id": 1,
+      "label": "Step 1",
+      "capacity": 4,
+      "chars": [
+        "万",
+        "丸",
+        "京",
+        "交"
+      ]
+    },
+    {
+      "id": 2,
+      "label": "Step 2",
+      "capacity": 4,
+      "chars": [
+        "何",
+        "会",
+        "今",
+        "作"
+      ]
+    },
+    {
+      "id": 3,
+      "label": "Step 3",
+      "capacity": 4,
+      "chars": [
+        "体",
+        "兄",
+        "元",
+        "光"
+      ]
+    },
+    {
+      "id": 4,
+      "label": "Step 4",
+      "capacity": 4,
+      "chars": [
+        "公",
+        "内",
+        "冬",
+        "切"
+      ]
+    },
+    {
+      "id": 5,
+      "label": "Step 5",
+      "capacity": 4,
+      "chars": [
+        "前",
+        "刀",
+        "分",
+        "北"
+      ]
+    },
+    {
+      "id": 6,
+      "label": "Step 6",
+      "capacity": 4,
+      "chars": [
+        "午",
+        "南",
+        "半",
+        "原"
+      ]
+    },
+    {
+      "id": 7,
+      "label": "Step 7",
+      "capacity": 4,
+      "chars": [
+        "友",
+        "古",
+        "合",
+        "台"
+      ]
+    },
+    {
+      "id": 8,
+      "label": "Step 8",
+      "capacity": 4,
+      "chars": [
+        "同",
+        "園",
+        "回",
+        "国"
+      ]
+    },
+    {
+      "id": 9,
+      "label": "Step 9",
+      "capacity": 4,
+      "chars": [
+        "図",
+        "場",
+        "地",
+        "声"
+      ]
+    },
+    {
+      "id": 10,
+      "label": "Step 10",
+      "capacity": 4,
+      "chars": [
+        "売",
+        "夏",
+        "外",
+        "多"
+      ]
+    },
+    {
+      "id": 11,
+      "label": "Step 11",
+      "capacity": 4,
+      "chars": [
+        "夜",
+        "太",
+        "姉",
+        "妹"
+      ]
+    },
+    {
+      "id": 12,
+      "label": "Step 12",
+      "capacity": 4,
+      "chars": [
+        "家",
+        "室",
+        "寺",
+        "少"
+      ]
+    },
+    {
+      "id": 13,
+      "label": "Step 13",
+      "capacity": 4,
+      "chars": [
+        "岩",
+        "工",
+        "帰",
+        "市"
+      ]
+    },
+    {
+      "id": 14,
+      "label": "Step 14",
+      "capacity": 4,
+      "chars": [
+        "広",
+        "店",
+        "引",
+        "弓"
+      ]
+    },
+    {
+      "id": 15,
+      "label": "Step 15",
+      "capacity": 4,
+      "chars": [
+        "強",
+        "弱",
+        "弟",
+        "当"
+      ]
+    },
+    {
+      "id": 16,
+      "label": "Step 16",
+      "capacity": 4,
+      "chars": [
+        "形",
+        "後",
+        "思",
+        "心"
+      ]
+    },
+    {
+      "id": 17,
+      "label": "Step 17",
+      "capacity": 4,
+      "chars": [
+        "戸",
+        "才",
+        "教",
+        "数"
+      ]
+    },
+    {
+      "id": 18,
+      "label": "Step 18",
+      "capacity": 4,
+      "chars": [
+        "新",
+        "方",
+        "時",
+        "春"
+      ]
+    },
+    {
+      "id": 19,
+      "label": "Step 19",
+      "capacity": 4,
+      "chars": [
+        "星",
+        "晴",
+        "昼",
+        "明"
+      ]
+    },
+    {
+      "id": 20,
+      "label": "Step 20",
+      "capacity": 4,
+      "chars": [
+        "曜",
+        "書",
+        "朝",
+        "楽"
+      ]
+    },
+    {
+      "id": 21,
+      "label": "Step 21",
+      "capacity": 4,
+      "chars": [
+        "東",
+        "来",
+        "歌",
+        "止"
+      ]
+    },
+    {
+      "id": 22,
+      "label": "Step 22",
+      "capacity": 4,
+      "chars": [
+        "歩",
+        "母",
+        "毎",
+        "毛"
+      ]
+    },
+    {
+      "id": 23,
+      "label": "Step 23",
+      "capacity": 4,
+      "chars": [
+        "海",
+        "活",
+        "汽",
+        "池"
+      ]
+    },
+    {
+      "id": 24,
+      "label": "Step 24",
+      "capacity": 4,
+      "chars": [
+        "点",
+        "父",
+        "牛",
+        "理"
+      ]
+    },
+    {
+      "id": 25,
+      "label": "Step 25",
+      "capacity": 4,
+      "chars": [
+        "用",
+        "画",
+        "番",
+        "直"
+      ]
+    },
+    {
+      "id": 26,
+      "label": "Step 26",
+      "capacity": 4,
+      "chars": [
+        "知",
+        "矢",
+        "社",
+        "科"
+      ]
+    },
+    {
+      "id": 27,
+      "label": "Step 27",
+      "capacity": 4,
+      "chars": [
+        "秋",
+        "算",
+        "答",
+        "米"
+      ]
+    },
+    {
+      "id": 28,
+      "label": "Step 28",
+      "capacity": 4,
+      "chars": [
+        "絵",
+        "細",
+        "紙",
+        "線"
+      ]
+    },
+    {
+      "id": 29,
+      "label": "Step 29",
+      "capacity": 4,
+      "chars": [
+        "組",
+        "羽",
+        "考",
+        "聞"
+      ]
+    },
+    {
+      "id": 30,
+      "label": "Step 30",
+      "capacity": 4,
+      "chars": [
+        "肉",
+        "自",
+        "船",
+        "色"
+      ]
+    },
+    {
+      "id": 31,
+      "label": "Step 31",
+      "capacity": 4,
+      "chars": [
+        "茶",
+        "行",
+        "西",
+        "親"
+      ]
+    },
+    {
+      "id": 32,
+      "label": "Step 32",
+      "capacity": 4,
+      "chars": [
+        "角",
+        "記",
+        "計",
+        "言"
+      ]
+    },
+    {
+      "id": 33,
+      "label": "Step 33",
+      "capacity": 4,
+      "chars": [
+        "語",
+        "読",
+        "話",
+        "谷"
+      ]
+    },
+    {
+      "id": 34,
+      "label": "Step 34",
+      "capacity": 4,
+      "chars": [
+        "買",
+        "走",
+        "遠",
+        "近"
+      ]
+    },
+    {
+      "id": 35,
+      "label": "Step 35",
+      "capacity": 4,
+      "chars": [
+        "週",
+        "通",
+        "道",
+        "野"
+      ]
+    },
+    {
+      "id": 36,
+      "label": "Step 36",
+      "capacity": 4,
+      "chars": [
+        "里",
+        "長",
+        "間",
+        "門"
+      ]
+    },
+    {
+      "id": 37,
+      "label": "Step 37",
+      "capacity": 4,
+      "chars": [
+        "雲",
+        "雪",
+        "電",
+        "顔"
+      ]
+    },
+    {
+      "id": 38,
+      "label": "Step 38",
+      "capacity": 4,
+      "chars": [
+        "頭",
+        "風",
+        "食",
+        "首"
+      ]
+    },
+    {
+      "id": 39,
+      "label": "Step 39",
+      "capacity": 4,
+      "chars": [
+        "馬",
+        "高",
+        "魚",
+        "鳥"
+      ]
+    },
+    {
+      "id": 40,
+      "label": "Step 40",
+      "capacity": 4,
+      "chars": [
+        "鳴",
+        "麦",
+        "黄",
+        "黒"
+      ]
+    }
+  ]
+}

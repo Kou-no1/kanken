@@ -1,0 +1,162 @@
+{
+  "_comment": "漢検9級の称号。四字熟語は称号として表示し、範囲未確認のため復習へは追加しない。",
+  "titles": [
+    {
+      "rank": 1,
+      "word": "初志貫徹",
+      "reading": "しょしかんてつ",
+      "meaning": "初めに決めた志を、最後まで貫き通すこと。",
+      "example": "初志貫徹の決意で、毎日の漢字練習を続ける。",
+      "condition": {
+        "type": "firstLaunch",
+        "value": 1
+      }
+    },
+    {
+      "rank": 2,
+      "word": "一意専心",
+      "reading": "いちいせんしん",
+      "meaning": "ほかのことに心を動かされず、一つのことに集中すること。",
+      "example": "一意専心して、漢字の復習に取り組む。",
+      "condition": {
+        "type": "streak",
+        "value": 3
+      }
+    },
+    {
+      "rank": 3,
+      "word": "日進月歩",
+      "reading": "にっしんげっぽ",
+      "meaning": "日ごと月ごとに、絶えず進歩すること。",
+      "example": "毎日の練習で、書く力が日進月歩の勢いで伸びている。",
+      "condition": {
+        "type": "masteredKanji",
+        "value": 15
+      }
+    },
+    {
+      "rank": 4,
+      "word": "切磋琢磨",
+      "reading": "せっさたくま",
+      "meaning": "仲間同士が励まし合い、学問や人柄を高めること。",
+      "example": "友達と切磋琢磨しながら、合格を目指す。",
+      "condition": {
+        "type": "streak",
+        "value": 7
+      }
+    },
+    {
+      "rank": 5,
+      "word": "不撓不屈",
+      "reading": "ふとうふくつ",
+      "meaning": "どんな困難にもくじけず、立ち向かうこと。",
+      "example": "難しい書き取りにも、不撓不屈の精神で挑む。",
+      "condition": {
+        "type": "retryCount",
+        "value": 50
+      }
+    },
+    {
+      "rank": 6,
+      "word": "温故知新",
+      "reading": "おんこちしん",
+      "meaning": "昔学んだことを復習し、そこから新しい知識や道理を得ること。",
+      "example": "前に習った字を復習し、温故知新の学びにつなげる。",
+      "condition": {
+        "type": "masteredKanji",
+        "value": 51
+      }
+    },
+    {
+      "rank": 7,
+      "word": "有言実行",
+      "reading": "ゆうげんじっこう",
+      "meaning": "口にしたことを、責任をもって実行すること。",
+      "example": "毎日二十分学ぶと決め、有言実行を貫く。",
+      "condition": {
+        "type": "mockCompleted",
+        "value": 1
+      }
+    },
+    {
+      "rank": 8,
+      "word": "七転八起",
+      "reading": "しちてんはっき",
+      "meaning": "何度失敗しても、そのたびに立ち上がること。",
+      "example": "間違えても、七転八起の心でやり直す。",
+      "condition": {
+        "type": "streak",
+        "value": 14
+      }
+    },
+    {
+      "rank": 9,
+      "word": "粉骨砕身",
+      "reading": "ふんこつさいしん",
+      "meaning": "力の限り、懸命に努力すること。",
+      "example": "目標の達成に向けて、粉骨砕身の努力を続ける。",
+      "condition": {
+        "type": "masteredKanji",
+        "value": 102
+      }
+    },
+    {
+      "rank": 10,
+      "word": "臥薪嘗胆",
+      "reading": "がしんしょうたん",
+      "meaning": "目的を果たすため、苦労に耐えて努力すること。",
+      "example": "合格の日を思い、臥薪嘗胆して弱点を克服する。",
+      "condition": {
+        "type": "mockScore",
+        "value": 90
+      }
+    },
+    {
+      "rank": 11,
+      "word": "大器晩成",
+      "reading": "たいきばんせい",
+      "meaning": "大人物は時間をかけて力を伸ばし、のちに大成するということ。",
+      "example": "すぐ結果が出なくても、大器晩成を信じて学び続ける。",
+      "condition": {
+        "type": "masteredKanji",
+        "value": 153
+      }
+    },
+    {
+      "rank": 12,
+      "word": "完全無欠",
+      "reading": "かんぜんむけつ",
+      "meaning": "欠点がなく、すべてが申し分ないこと。",
+      "example": "完全無欠の答案を目指し、見直しまで丁寧に行う。",
+      "condition": {
+        "type": "mockScore",
+        "value": 105
+      }
+    },
+    {
+      "rank": 13,
+      "word": "電光石火",
+      "reading": "でんこうせっか",
+      "meaning": "行動が非常に素早いこと。",
+      "example": "電光石火の早さで解いても、字は丁寧に書く。",
+      "condition": {
+        "type": "mockTimeAndScore",
+        "value": {
+          "maxSeconds": 1800,
+          "minScore": 120
+        }
+      }
+    },
+    {
+      "rank": 14,
+      "word": "一騎当千",
+      "reading": "いっきとうせん",
+      "meaning": "一人で千人に匹敵するほど、並外れて強いこと。",
+      "example": "一騎当千の実力を目指して、最後まで鍛え続ける。",
+      "condition": {
+        "type": "mockScore",
+        "value": 128
+      }
+    }
+  ]
+}

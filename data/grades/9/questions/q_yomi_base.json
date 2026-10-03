@@ -1,0 +1,4138 @@
+{
+  "metadata": {
+    "grade": 9,
+    "field": "yomiBase",
+    "count": 271,
+    "generatedFromPrimaryData": true,
+    "gradeReadingScopeVerified": false,
+    "note": "既習字の補充読み診断。用例は手がかりで、答えは常用漢字表の音訓です。級別の読み範囲は未確認です。"
+  },
+  "questions": [
+    {
+      "id": "g9-yomi-base-0001",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "一",
+      "word": "一",
+      "prompt": "用例「一」を手がかりに、「一」の常用漢字表の音訓を答えなさい。",
+      "answer": "いち",
+      "reading": "いち",
+      "sourceReading": "イチ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「一」の音訓は「いち」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0002",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "一",
+      "word": "一",
+      "prompt": "用例「同一」を手がかりに、「一」の常用漢字表の音訓を答えなさい。",
+      "answer": "いつ",
+      "reading": "いつ",
+      "sourceReading": "イツ",
+      "examples": [
+        "同一"
+      ],
+      "explanation": "常用漢字表に載る「一」の音訓は「いつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0003",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "一",
+      "word": "一",
+      "prompt": "用例「一月目」を手がかりに、「一」の常用漢字表の音訓を答えなさい。",
+      "answer": "ひと",
+      "reading": "ひと",
+      "sourceReading": "ひと",
+      "examples": [
+        "一月目"
+      ],
+      "explanation": "常用漢字表に載る「一」の音訓は「ひと」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0004",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "一",
+      "word": "一",
+      "prompt": "用例「一つ」を手がかりに、「一」の常用漢字表の音訓を答えなさい。",
+      "answer": "ひとつ",
+      "reading": "ひとつ",
+      "sourceReading": "ひとつ",
+      "examples": [
+        "一つ"
+      ],
+      "explanation": "常用漢字表に載る「一」の音訓は「ひとつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0005",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "右",
+      "word": "右",
+      "prompt": "用例「右」を手がかりに、「右」の常用漢字表の音訓を答えなさい。",
+      "answer": "う",
+      "reading": "う",
+      "sourceReading": "ウ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「右」の音訓は「う」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0006",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "右",
+      "word": "右",
+      "prompt": "用例「左右」を手がかりに、「右」の常用漢字表の音訓を答えなさい。",
+      "answer": "ゆう",
+      "reading": "ゆう",
+      "sourceReading": "ユウ",
+      "examples": [
+        "左右"
+      ],
+      "explanation": "常用漢字表に載る「右」の音訓は「ゆう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0007",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "右",
+      "word": "右",
+      "prompt": "用例「右・右手」を手がかりに、「右」の常用漢字表の音訓を答えなさい。",
+      "answer": "みぎ",
+      "reading": "みぎ",
+      "sourceReading": "みぎ",
+      "examples": [
+        "右",
+        "右手"
+      ],
+      "explanation": "常用漢字表に載る「右」の音訓は「みぎ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0008",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "雨",
+      "word": "雨",
+      "prompt": "用例「雨」を手がかりに、「雨」の常用漢字表の音訓を答えなさい。",
+      "answer": "う",
+      "reading": "う",
+      "sourceReading": "ウ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「雨」の音訓は「う」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0009",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "雨",
+      "word": "雨",
+      "prompt": "用例「雨・大雨」を手がかりに、「雨」の常用漢字表の音訓を答えなさい。",
+      "answer": "あめ",
+      "reading": "あめ",
+      "sourceReading": "あめ",
+      "examples": [
+        "雨",
+        "大雨"
+      ],
+      "explanation": "常用漢字表に載る「雨」の音訓は「あめ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0010",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "雨",
+      "word": "雨",
+      "prompt": "用例「雨雲・雨戸」を手がかりに、「雨」の常用漢字表の音訓を答えなさい。",
+      "answer": "あま",
+      "reading": "あま",
+      "sourceReading": "あま",
+      "examples": [
+        "雨雲",
+        "雨戸"
+      ],
+      "explanation": "常用漢字表に載る「雨」の音訓は「あま」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0011",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "円",
+      "word": "円",
+      "prompt": "用例「一円」を手がかりに、「円」の常用漢字表の音訓を答えなさい。",
+      "answer": "えん",
+      "reading": "えん",
+      "sourceReading": "エン",
+      "examples": [
+        "一円"
+      ],
+      "explanation": "常用漢字表に載る「円」の音訓は「えん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0012",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "円",
+      "word": "円",
+      "prompt": "用例「円い・円さ・円み」を手がかりに、「円」の常用漢字表の音訓を答えなさい。",
+      "answer": "まるい",
+      "reading": "まるい",
+      "sourceReading": "まるい",
+      "examples": [
+        "円い",
+        "円さ",
+        "円み"
+      ],
+      "explanation": "常用漢字表に載る「円」の音訓は「まるい」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0013",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "王",
+      "word": "王",
+      "prompt": "用例「王子」を手がかりに、「王」の常用漢字表の音訓を答えなさい。",
+      "answer": "おう",
+      "reading": "おう",
+      "sourceReading": "オウ",
+      "examples": [
+        "王子"
+      ],
+      "explanation": "常用漢字表に載る「王」の音訓は「おう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0014",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "音",
+      "word": "音",
+      "prompt": "用例「音楽」を手がかりに、「音」の常用漢字表の音訓を答えなさい。",
+      "answer": "おん",
+      "reading": "おん",
+      "sourceReading": "オン",
+      "examples": [
+        "音楽"
+      ],
+      "explanation": "常用漢字表に載る「音」の音訓は「おん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0015",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "音",
+      "word": "音",
+      "prompt": "用例「母音」を手がかりに、「音」の常用漢字表の音訓を答えなさい。",
+      "answer": "いん",
+      "reading": "いん",
+      "sourceReading": "イン",
+      "examples": [
+        "母音"
+      ],
+      "explanation": "常用漢字表に載る「音」の音訓は「いん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0016",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "音",
+      "word": "音",
+      "prompt": "用例「音」を手がかりに、「音」の常用漢字表の音訓を答えなさい。",
+      "answer": "おと",
+      "reading": "おと",
+      "sourceReading": "おと",
+      "examples": [
+        "音"
+      ],
+      "explanation": "常用漢字表に載る「音」の音訓は「おと」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0017",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "音",
+      "word": "音",
+      "prompt": "用例「音・音色」を手がかりに、「音」の常用漢字表の音訓を答えなさい。",
+      "answer": "ね",
+      "reading": "ね",
+      "sourceReading": "ね",
+      "examples": [
+        "音",
+        "音色"
+      ],
+      "explanation": "常用漢字表に載る「音」の音訓は「ね」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0018",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "下",
+      "word": "下",
+      "prompt": "用例「下」を手がかりに、「下」の常用漢字表の音訓を答えなさい。",
+      "answer": "か",
+      "reading": "か",
+      "sourceReading": "カ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「下」の音訓は「か」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0019",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "下",
+      "word": "下",
+      "prompt": "用例「下水・下車・上下」を手がかりに、「下」の常用漢字表の音訓を答えなさい。",
+      "answer": "げ",
+      "reading": "げ",
+      "sourceReading": "ゲ",
+      "examples": [
+        "下水",
+        "下車",
+        "上下"
+      ],
+      "explanation": "常用漢字表に載る「下」の音訓は「げ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0020",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "下",
+      "word": "下",
+      "prompt": "用例「下・下見」を手がかりに、「下」の常用漢字表の音訓を答えなさい。",
+      "answer": "した",
+      "reading": "した",
+      "sourceReading": "した",
+      "examples": [
+        "下",
+        "下見"
+      ],
+      "explanation": "常用漢字表に載る「下」の音訓は「した」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0021",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "下",
+      "word": "下",
+      "prompt": "用例「下・川下」を手がかりに、「下」の常用漢字表の音訓を答えなさい。",
+      "answer": "しも",
+      "reading": "しも",
+      "sourceReading": "しも",
+      "examples": [
+        "下",
+        "川下"
+      ],
+      "explanation": "常用漢字表に載る「下」の音訓は「しも」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0022",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "下",
+      "word": "下",
+      "prompt": "用例「下・足下」を手がかりに、「下」の常用漢字表の音訓を答えなさい。",
+      "answer": "もと",
+      "reading": "もと",
+      "sourceReading": "もと",
+      "examples": [
+        "下",
+        "足下"
+      ],
+      "explanation": "常用漢字表に載る「下」の音訓は「もと」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0023",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "下",
+      "word": "下",
+      "prompt": "用例「下げる」を手がかりに、「下」の常用漢字表の音訓を答えなさい。",
+      "answer": "さげる",
+      "reading": "さげる",
+      "sourceReading": "さげる",
+      "examples": [
+        "下げる"
+      ],
+      "explanation": "常用漢字表に載る「下」の音訓は「さげる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0024",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "下",
+      "word": "下",
+      "prompt": "用例「下がる」を手がかりに、「下」の常用漢字表の音訓を答えなさい。",
+      "answer": "さがる",
+      "reading": "さがる",
+      "sourceReading": "さがる",
+      "examples": [
+        "下がる"
+      ],
+      "explanation": "常用漢字表に載る「下」の音訓は「さがる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0025",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "下",
+      "word": "下",
+      "prompt": "用例「下る・下り」を手がかりに、「下」の常用漢字表の音訓を答えなさい。",
+      "answer": "くだる",
+      "reading": "くだる",
+      "sourceReading": "くだる",
+      "examples": [
+        "下る",
+        "下り"
+      ],
+      "explanation": "常用漢字表に載る「下」の音訓は「くだる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0026",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "下",
+      "word": "下",
+      "prompt": "用例「下す」を手がかりに、「下」の常用漢字表の音訓を答えなさい。",
+      "answer": "くだす",
+      "reading": "くだす",
+      "sourceReading": "くだす",
+      "examples": [
+        "下す"
+      ],
+      "explanation": "常用漢字表に載る「下」の音訓は「くだす」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0027",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "下",
+      "word": "下",
+      "prompt": "用例「下さる」を手がかりに、「下」の常用漢字表の音訓を答えなさい。",
+      "answer": "くださる",
+      "reading": "くださる",
+      "sourceReading": "くださる",
+      "examples": [
+        "下さる"
+      ],
+      "explanation": "常用漢字表に載る「下」の音訓は「くださる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0028",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "下",
+      "word": "下",
+      "prompt": "用例「下ろす・書き下ろす」を手がかりに、「下」の常用漢字表の音訓を答えなさい。",
+      "answer": "おろす",
+      "reading": "おろす",
+      "sourceReading": "おろす",
+      "examples": [
+        "下ろす",
+        "書き下ろす"
+      ],
+      "explanation": "常用漢字表に載る「下」の音訓は「おろす」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0029",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "下",
+      "word": "下",
+      "prompt": "用例「下りる」を手がかりに、「下」の常用漢字表の音訓を答えなさい。",
+      "answer": "おりる",
+      "reading": "おりる",
+      "sourceReading": "おりる",
+      "examples": [
+        "下りる"
+      ],
+      "explanation": "常用漢字表に載る「下」の音訓は「おりる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0030",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "火",
+      "word": "火",
+      "prompt": "用例「火」を手がかりに、「火」の常用漢字表の音訓を答えなさい。",
+      "answer": "か",
+      "reading": "か",
+      "sourceReading": "カ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「火」の音訓は「か」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0031",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "火",
+      "word": "火",
+      "prompt": "用例「火・火花」を手がかりに、「火」の常用漢字表の音訓を答えなさい。",
+      "answer": "ひ",
+      "reading": "ひ",
+      "sourceReading": "ひ",
+      "examples": [
+        "火",
+        "火花"
+      ],
+      "explanation": "常用漢字表に載る「火」の音訓は「ひ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0032",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "火",
+      "word": "火",
+      "prompt": "用例「火」を手がかりに、「火」の常用漢字表の音訓を答えなさい。",
+      "answer": "ほ",
+      "reading": "ほ",
+      "sourceReading": "ほ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「火」の音訓は「ほ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0033",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "花",
+      "word": "花",
+      "prompt": "用例「花」を手がかりに、「花」の常用漢字表の音訓を答えなさい。",
+      "answer": "か",
+      "reading": "か",
+      "sourceReading": "カ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「花」の音訓は「か」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0034",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "花",
+      "word": "花",
+      "prompt": "用例「花・花火・草花」を手がかりに、「花」の常用漢字表の音訓を答えなさい。",
+      "answer": "はな",
+      "reading": "はな",
+      "sourceReading": "はな",
+      "examples": [
+        "花",
+        "花火",
+        "草花"
+      ],
+      "explanation": "常用漢字表に載る「花」の音訓は「はな」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0035",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "貝",
+      "word": "貝",
+      "prompt": "用例「貝・貝細工・ほら貝」を手がかりに、「貝」の常用漢字表の音訓を答えなさい。",
+      "answer": "かい",
+      "reading": "かい",
+      "sourceReading": "かい",
+      "examples": [
+        "貝",
+        "貝細工",
+        "ほら貝"
+      ],
+      "explanation": "常用漢字表に載る「貝」の音訓は「かい」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0036",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "学",
+      "word": "学",
+      "prompt": "用例「科学・大学」を手がかりに、「学」の常用漢字表の音訓を答えなさい。",
+      "answer": "がく",
+      "reading": "がく",
+      "sourceReading": "ガク",
+      "examples": [
+        "科学",
+        "大学"
+      ],
+      "explanation": "常用漢字表に載る「学」の音訓は「がく」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0037",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "学",
+      "word": "学",
+      "prompt": "用例「学ぶ」を手がかりに、「学」の常用漢字表の音訓を答えなさい。",
+      "answer": "まなぶ",
+      "reading": "まなぶ",
+      "sourceReading": "まなぶ",
+      "examples": [
+        "学ぶ"
+      ],
+      "explanation": "常用漢字表に載る「学」の音訓は「まなぶ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0038",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "気",
+      "word": "気",
+      "prompt": "用例「気体・元気」を手がかりに、「気」の常用漢字表の音訓を答えなさい。",
+      "answer": "き",
+      "reading": "き",
+      "sourceReading": "キ",
+      "examples": [
+        "気体",
+        "元気"
+      ],
+      "explanation": "常用漢字表に載る「気」の音訓は「き」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0039",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "気",
+      "word": "気",
+      "prompt": "用例「気色ばむ・火の気」を手がかりに、「気」の常用漢字表の音訓を答えなさい。",
+      "answer": "け",
+      "reading": "け",
+      "sourceReading": "ケ",
+      "examples": [
+        "気色ばむ",
+        "火の気"
+      ],
+      "explanation": "常用漢字表に載る「気」の音訓は「け」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0040",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "九",
+      "word": "九",
+      "prompt": "用例「九百」を手がかりに、「九」の常用漢字表の音訓を答えなさい。",
+      "answer": "きゅう",
+      "reading": "きゅう",
+      "sourceReading": "キュウ",
+      "examples": [
+        "九百"
+      ],
+      "explanation": "常用漢字表に載る「九」の音訓は「きゅう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0041",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "九",
+      "word": "九",
+      "prompt": "用例「九月」を手がかりに、「九」の常用漢字表の音訓を答えなさい。",
+      "answer": "く",
+      "reading": "く",
+      "sourceReading": "ク",
+      "examples": [
+        "九月"
+      ],
+      "explanation": "常用漢字表に載る「九」の音訓は「く」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0042",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "九",
+      "word": "九",
+      "prompt": "用例「九日」を手がかりに、「九」の常用漢字表の音訓を答えなさい。",
+      "answer": "ここの",
+      "reading": "ここの",
+      "sourceReading": "ここの",
+      "examples": [
+        "九日"
+      ],
+      "explanation": "常用漢字表に載る「九」の音訓は「ここの」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0043",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "九",
+      "word": "九",
+      "prompt": "用例「九つ」を手がかりに、「九」の常用漢字表の音訓を答えなさい。",
+      "answer": "ここのつ",
+      "reading": "ここのつ",
+      "sourceReading": "ここのつ",
+      "examples": [
+        "九つ"
+      ],
+      "explanation": "常用漢字表に載る「九」の音訓は「ここのつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0044",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "休",
+      "word": "休",
+      "prompt": "用例「休止」を手がかりに、「休」の常用漢字表の音訓を答えなさい。",
+      "answer": "きゅう",
+      "reading": "きゅう",
+      "sourceReading": "キュウ",
+      "examples": [
+        "休止"
+      ],
+      "explanation": "常用漢字表に載る「休」の音訓は「きゅう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0045",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "休",
+      "word": "休",
+      "prompt": "用例「休む・休み」を手がかりに、「休」の常用漢字表の音訓を答えなさい。",
+      "answer": "やすむ",
+      "reading": "やすむ",
+      "sourceReading": "やすむ",
+      "examples": [
+        "休む",
+        "休み"
+      ],
+      "explanation": "常用漢字表に載る「休」の音訓は「やすむ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0046",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "休",
+      "word": "休",
+      "prompt": "用例「休まる」を手がかりに、「休」の常用漢字表の音訓を答えなさい。",
+      "answer": "やすまる",
+      "reading": "やすまる",
+      "sourceReading": "やすまる",
+      "examples": [
+        "休まる"
+      ],
+      "explanation": "常用漢字表に載る「休」の音訓は「やすまる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0047",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "休",
+      "word": "休",
+      "prompt": "用例「休める・気休め」を手がかりに、「休」の常用漢字表の音訓を答えなさい。",
+      "answer": "やすめる",
+      "reading": "やすめる",
+      "sourceReading": "やすめる",
+      "examples": [
+        "休める",
+        "気休め"
+      ],
+      "explanation": "常用漢字表に載る「休」の音訓は「やすめる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0048",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "玉",
+      "word": "玉",
+      "prompt": "用例「玉石」を手がかりに、「玉」の常用漢字表の音訓を答えなさい。",
+      "answer": "ぎょく",
+      "reading": "ぎょく",
+      "sourceReading": "ギョク",
+      "examples": [
+        "玉石"
+      ],
+      "explanation": "常用漢字表に載る「玉」の音訓は「ぎょく」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0049",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "玉",
+      "word": "玉",
+      "prompt": "用例「玉・目玉」を手がかりに、「玉」の常用漢字表の音訓を答えなさい。",
+      "answer": "たま",
+      "reading": "たま",
+      "sourceReading": "たま",
+      "examples": [
+        "玉",
+        "目玉"
+      ],
+      "explanation": "常用漢字表に載る「玉」の音訓は「たま」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0050",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "金",
+      "word": "金",
+      "prompt": "用例「金」を手がかりに、「金」の常用漢字表の音訓を答えなさい。",
+      "answer": "きん",
+      "reading": "きん",
+      "sourceReading": "キン",
+      "examples": [],
+      "explanation": "常用漢字表に載る「金」の音訓は「きん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0051",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "金",
+      "word": "金",
+      "prompt": "用例「金色・黄金」を手がかりに、「金」の常用漢字表の音訓を答えなさい。",
+      "answer": "こん",
+      "reading": "こん",
+      "sourceReading": "コン",
+      "examples": [
+        "金色",
+        "黄金"
+      ],
+      "explanation": "常用漢字表に載る「金」の音訓は「こん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0052",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "金",
+      "word": "金",
+      "prompt": "用例「金」を手がかりに、「金」の常用漢字表の音訓を答えなさい。",
+      "answer": "かね",
+      "reading": "かね",
+      "sourceReading": "かね",
+      "examples": [
+        "金"
+      ],
+      "explanation": "常用漢字表に載る「金」の音訓は「かね」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0053",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "金",
+      "word": "金",
+      "prompt": "用例「金」を手がかりに、「金」の常用漢字表の音訓を答えなさい。",
+      "answer": "かな",
+      "reading": "かな",
+      "sourceReading": "かな",
+      "examples": [],
+      "explanation": "常用漢字表に載る「金」の音訓は「かな」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0054",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "空",
+      "word": "空",
+      "prompt": "用例「上空」を手がかりに、「空」の常用漢字表の音訓を答えなさい。",
+      "answer": "くう",
+      "reading": "くう",
+      "sourceReading": "クウ",
+      "examples": [
+        "上空"
+      ],
+      "explanation": "常用漢字表に載る「空」の音訓は「くう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0055",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "空",
+      "word": "空",
+      "prompt": "用例「空・空色・青空」を手がかりに、「空」の常用漢字表の音訓を答えなさい。",
+      "answer": "そら",
+      "reading": "そら",
+      "sourceReading": "そら",
+      "examples": [
+        "空",
+        "空色",
+        "青空"
+      ],
+      "explanation": "常用漢字表に載る「空」の音訓は「そら」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0056",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "空",
+      "word": "空",
+      "prompt": "用例「空く」を手がかりに、「空」の常用漢字表の音訓を答えなさい。",
+      "answer": "あく",
+      "reading": "あく",
+      "sourceReading": "あく",
+      "examples": [
+        "空く"
+      ],
+      "explanation": "常用漢字表に載る「空」の音訓は「あく」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0057",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "空",
+      "word": "空",
+      "prompt": "用例「空ける」を手がかりに、「空」の常用漢字表の音訓を答えなさい。",
+      "answer": "あける",
+      "reading": "あける",
+      "sourceReading": "あける",
+      "examples": [
+        "空ける"
+      ],
+      "explanation": "常用漢字表に載る「空」の音訓は「あける」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0058",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "空",
+      "word": "空",
+      "prompt": "用例「空・空手・空手形」を手がかりに、「空」の常用漢字表の音訓を答えなさい。",
+      "answer": "から",
+      "reading": "から",
+      "sourceReading": "から",
+      "examples": [
+        "空",
+        "空手",
+        "空手形"
+      ],
+      "explanation": "常用漢字表に載る「空」の音訓は「から」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0059",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "月",
+      "word": "月",
+      "prompt": "用例「月曜・明月」を手がかりに、「月」の常用漢字表の音訓を答えなさい。",
+      "answer": "げつ",
+      "reading": "げつ",
+      "sourceReading": "ゲツ",
+      "examples": [
+        "月曜",
+        "明月"
+      ],
+      "explanation": "常用漢字表に載る「月」の音訓は「げつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0060",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "月",
+      "word": "月",
+      "prompt": "用例「正月・九月」を手がかりに、「月」の常用漢字表の音訓を答えなさい。",
+      "answer": "がつ",
+      "reading": "がつ",
+      "sourceReading": "ガツ",
+      "examples": [
+        "正月",
+        "九月"
+      ],
+      "explanation": "常用漢字表に載る「月」の音訓は「がつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0061",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "月",
+      "word": "月",
+      "prompt": "用例「月・月見・三日月」を手がかりに、「月」の常用漢字表の音訓を答えなさい。",
+      "answer": "つき",
+      "reading": "つき",
+      "sourceReading": "つき",
+      "examples": [
+        "月",
+        "月見",
+        "三日月"
+      ],
+      "explanation": "常用漢字表に載る「月」の音訓は「つき」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0062",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "犬",
+      "word": "犬",
+      "prompt": "用例「野犬」を手がかりに、「犬」の常用漢字表の音訓を答えなさい。",
+      "answer": "けん",
+      "reading": "けん",
+      "sourceReading": "ケン",
+      "examples": [
+        "野犬"
+      ],
+      "explanation": "常用漢字表に載る「犬」の音訓は「けん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0063",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "犬",
+      "word": "犬",
+      "prompt": "用例「犬」を手がかりに、「犬」の常用漢字表の音訓を答えなさい。",
+      "answer": "いぬ",
+      "reading": "いぬ",
+      "sourceReading": "いぬ",
+      "examples": [
+        "犬"
+      ],
+      "explanation": "常用漢字表に載る「犬」の音訓は「いぬ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0064",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "見",
+      "word": "見",
+      "prompt": "用例「見学・見地」を手がかりに、「見」の常用漢字表の音訓を答えなさい。",
+      "answer": "けん",
+      "reading": "けん",
+      "sourceReading": "ケン",
+      "examples": [
+        "見学",
+        "見地"
+      ],
+      "explanation": "常用漢字表に載る「見」の音訓は「けん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0065",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "見",
+      "word": "見",
+      "prompt": "用例「見る・下見」を手がかりに、「見」の常用漢字表の音訓を答えなさい。",
+      "answer": "みる",
+      "reading": "みる",
+      "sourceReading": "みる",
+      "examples": [
+        "見る",
+        "下見"
+      ],
+      "explanation": "常用漢字表に載る「見」の音訓は「みる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0066",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "見",
+      "word": "見",
+      "prompt": "用例「見える」を手がかりに、「見」の常用漢字表の音訓を答えなさい。",
+      "answer": "みえる",
+      "reading": "みえる",
+      "sourceReading": "みえる",
+      "examples": [
+        "見える"
+      ],
+      "explanation": "常用漢字表に載る「見」の音訓は「みえる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0067",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "見",
+      "word": "見",
+      "prompt": "用例「見せる・顔見せ」を手がかりに、「見」の常用漢字表の音訓を答えなさい。",
+      "answer": "みせる",
+      "reading": "みせる",
+      "sourceReading": "みせる",
+      "examples": [
+        "見せる",
+        "顔見せ"
+      ],
+      "explanation": "常用漢字表に載る「見」の音訓は「みせる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0068",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "五",
+      "word": "五",
+      "prompt": "用例「五色」を手がかりに、「五」の常用漢字表の音訓を答えなさい。",
+      "answer": "ご",
+      "reading": "ご",
+      "sourceReading": "ゴ",
+      "examples": [
+        "五色"
+      ],
+      "explanation": "常用漢字表に載る「五」の音訓は「ご」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0069",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "五",
+      "word": "五",
+      "prompt": "用例「五日」を手がかりに、「五」の常用漢字表の音訓を答えなさい。",
+      "answer": "いつ",
+      "reading": "いつ",
+      "sourceReading": "いつ",
+      "examples": [
+        "五日"
+      ],
+      "explanation": "常用漢字表に載る「五」の音訓は「いつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0070",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "五",
+      "word": "五",
+      "prompt": "用例「五つ」を手がかりに、「五」の常用漢字表の音訓を答えなさい。",
+      "answer": "いつつ",
+      "reading": "いつつ",
+      "sourceReading": "いつつ",
+      "examples": [
+        "五つ"
+      ],
+      "explanation": "常用漢字表に載る「五」の音訓は「いつつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0071",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "口",
+      "word": "口",
+      "prompt": "用例「人口」を手がかりに、「口」の常用漢字表の音訓を答えなさい。",
+      "answer": "こう",
+      "reading": "こう",
+      "sourceReading": "コウ",
+      "examples": [
+        "人口"
+      ],
+      "explanation": "常用漢字表に載る「口」の音訓は「こう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0072",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "口",
+      "word": "口",
+      "prompt": "用例「口」を手がかりに、「口」の常用漢字表の音訓を答えなさい。",
+      "answer": "く",
+      "reading": "く",
+      "sourceReading": "ク",
+      "examples": [],
+      "explanation": "常用漢字表に載る「口」の音訓は「く」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0073",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "口",
+      "word": "口",
+      "prompt": "用例「口・口絵・出口」を手がかりに、「口」の常用漢字表の音訓を答えなさい。",
+      "answer": "くち",
+      "reading": "くち",
+      "sourceReading": "くち",
+      "examples": [
+        "口",
+        "口絵",
+        "出口"
+      ],
+      "explanation": "常用漢字表に載る「口」の音訓は「くち」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0074",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "校",
+      "word": "校",
+      "prompt": "用例「学校」を手がかりに、「校」の常用漢字表の音訓を答えなさい。",
+      "answer": "こう",
+      "reading": "こう",
+      "sourceReading": "コウ",
+      "examples": [
+        "学校"
+      ],
+      "explanation": "常用漢字表に載る「校」の音訓は「こう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0075",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "左",
+      "word": "左",
+      "prompt": "用例「左右」を手がかりに、「左」の常用漢字表の音訓を答えなさい。",
+      "answer": "さ",
+      "reading": "さ",
+      "sourceReading": "サ",
+      "examples": [
+        "左右"
+      ],
+      "explanation": "常用漢字表に載る「左」の音訓は「さ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0076",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "左",
+      "word": "左",
+      "prompt": "用例「左」を手がかりに、「左」の常用漢字表の音訓を答えなさい。",
+      "answer": "ひだり",
+      "reading": "ひだり",
+      "sourceReading": "ひだり",
+      "examples": [
+        "左"
+      ],
+      "explanation": "常用漢字表に載る「左」の音訓は「ひだり」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0077",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "三",
+      "word": "三",
+      "prompt": "用例「三角」を手がかりに、「三」の常用漢字表の音訓を答えなさい。",
+      "answer": "さん",
+      "reading": "さん",
+      "sourceReading": "サン",
+      "examples": [
+        "三角"
+      ],
+      "explanation": "常用漢字表に載る「三」の音訓は「さん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0078",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "三",
+      "word": "三",
+      "prompt": "用例「三日月・三日（みっか）」を手がかりに、「三」の常用漢字表の音訓を答えなさい。",
+      "answer": "み",
+      "reading": "み",
+      "sourceReading": "み",
+      "examples": [
+        "三日月",
+        "三日（みっか）"
+      ],
+      "explanation": "常用漢字表に載る「三」の音訓は「み」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0079",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "三",
+      "word": "三",
+      "prompt": "用例「三」を手がかりに、「三」の常用漢字表の音訓を答えなさい。",
+      "answer": "みつ",
+      "reading": "みつ",
+      "sourceReading": "みつ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「三」の音訓は「みつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0080",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "三",
+      "word": "三",
+      "prompt": "用例「三つ」を手がかりに、「三」の常用漢字表の音訓を答えなさい。",
+      "answer": "みっつ",
+      "reading": "みっつ",
+      "sourceReading": "みっつ",
+      "examples": [
+        "三つ"
+      ],
+      "explanation": "常用漢字表に載る「三」の音訓は「みっつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0081",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "山",
+      "word": "山",
+      "prompt": "用例「高山」を手がかりに、「山」の常用漢字表の音訓を答えなさい。",
+      "answer": "さん",
+      "reading": "さん",
+      "sourceReading": "サン",
+      "examples": [
+        "高山"
+      ],
+      "explanation": "常用漢字表に載る「山」の音訓は「さん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0082",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "山",
+      "word": "山",
+      "prompt": "用例「山」を手がかりに、「山」の常用漢字表の音訓を答えなさい。",
+      "answer": "やま",
+      "reading": "やま",
+      "sourceReading": "やま",
+      "examples": [
+        "山"
+      ],
+      "explanation": "常用漢字表に載る「山」の音訓は「やま」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0083",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "子",
+      "word": "子",
+      "prompt": "用例「女子」を手がかりに、「子」の常用漢字表の音訓を答えなさい。",
+      "answer": "し",
+      "reading": "し",
+      "sourceReading": "シ",
+      "examples": [
+        "女子"
+      ],
+      "explanation": "常用漢字表に載る「子」の音訓は「し」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0084",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "子",
+      "word": "子",
+      "prompt": "用例「金子」を手がかりに、「子」の常用漢字表の音訓を答えなさい。",
+      "answer": "す",
+      "reading": "す",
+      "sourceReading": "ス",
+      "examples": [
+        "金子"
+      ],
+      "explanation": "常用漢字表に載る「子」の音訓は「す」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0085",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "子",
+      "word": "子",
+      "prompt": "用例「子・親子・年子」を手がかりに、「子」の常用漢字表の音訓を答えなさい。",
+      "answer": "こ",
+      "reading": "こ",
+      "sourceReading": "こ",
+      "examples": [
+        "子",
+        "親子",
+        "年子"
+      ],
+      "explanation": "常用漢字表に載る「子」の音訓は「こ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0086",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "四",
+      "word": "四",
+      "prompt": "用例「四角」を手がかりに、「四」の常用漢字表の音訓を答えなさい。",
+      "answer": "し",
+      "reading": "し",
+      "sourceReading": "シ",
+      "examples": [
+        "四角"
+      ],
+      "explanation": "常用漢字表に載る「四」の音訓は「し」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0087",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "四",
+      "word": "四",
+      "prompt": "用例「四人・四日（よっか）・四月目」を手がかりに、「四」の常用漢字表の音訓を答えなさい。",
+      "answer": "よ",
+      "reading": "よ",
+      "sourceReading": "よ",
+      "examples": [
+        "四人",
+        "四日（よっか）",
+        "四月目"
+      ],
+      "explanation": "常用漢字表に載る「四」の音訓は「よ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0088",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "四",
+      "word": "四",
+      "prompt": "用例「四つ角」を手がかりに、「四」の常用漢字表の音訓を答えなさい。",
+      "answer": "よつ",
+      "reading": "よつ",
+      "sourceReading": "よつ",
+      "examples": [
+        "四つ角"
+      ],
+      "explanation": "常用漢字表に載る「四」の音訓は「よつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0089",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "四",
+      "word": "四",
+      "prompt": "用例「四つ」を手がかりに、「四」の常用漢字表の音訓を答えなさい。",
+      "answer": "よっつ",
+      "reading": "よっつ",
+      "sourceReading": "よっつ",
+      "examples": [
+        "四つ"
+      ],
+      "explanation": "常用漢字表に載る「四」の音訓は「よっつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0090",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "四",
+      "word": "四",
+      "prompt": "用例「四回」を手がかりに、「四」の常用漢字表の音訓を答えなさい。",
+      "answer": "よん",
+      "reading": "よん",
+      "sourceReading": "よん",
+      "examples": [
+        "四回"
+      ],
+      "explanation": "常用漢字表に載る「四」の音訓は「よん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0091",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "糸",
+      "word": "糸",
+      "prompt": "用例「糸」を手がかりに、「糸」の常用漢字表の音訓を答えなさい。",
+      "answer": "し",
+      "reading": "し",
+      "sourceReading": "シ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「糸」の音訓は「し」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0092",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "糸",
+      "word": "糸",
+      "prompt": "用例「糸・糸目・毛糸」を手がかりに、「糸」の常用漢字表の音訓を答えなさい。",
+      "answer": "いと",
+      "reading": "いと",
+      "sourceReading": "いと",
+      "examples": [
+        "糸",
+        "糸目",
+        "毛糸"
+      ],
+      "explanation": "常用漢字表に載る「糸」の音訓は「いと」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0093",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "字",
+      "word": "字",
+      "prompt": "用例「字画・文字・活字」を手がかりに、「字」の常用漢字表の音訓を答えなさい。",
+      "answer": "じ",
+      "reading": "じ",
+      "sourceReading": "ジ",
+      "examples": [
+        "字画",
+        "文字",
+        "活字"
+      ],
+      "explanation": "常用漢字表に載る「字」の音訓は「じ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0094",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "字",
+      "word": "字",
+      "prompt": "用例「字・大字」を手がかりに、「字」の常用漢字表の音訓を答えなさい。",
+      "answer": "あざ",
+      "reading": "あざ",
+      "sourceReading": "あざ",
+      "examples": [
+        "字",
+        "大字"
+      ],
+      "explanation": "常用漢字表に載る「字」の音訓は「あざ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0095",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "耳",
+      "word": "耳",
+      "prompt": "用例「耳」を手がかりに、「耳」の常用漢字表の音訓を答えなさい。",
+      "answer": "じ",
+      "reading": "じ",
+      "sourceReading": "ジ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「耳」の音訓は「じ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0096",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "耳",
+      "word": "耳",
+      "prompt": "用例「耳・早耳」を手がかりに、「耳」の常用漢字表の音訓を答えなさい。",
+      "answer": "みみ",
+      "reading": "みみ",
+      "sourceReading": "みみ",
+      "examples": [
+        "耳",
+        "早耳"
+      ],
+      "explanation": "常用漢字表に載る「耳」の音訓は「みみ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0097",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "七",
+      "word": "七",
+      "prompt": "用例「七五三」を手がかりに、「七」の常用漢字表の音訓を答えなさい。",
+      "answer": "しち",
+      "reading": "しち",
+      "sourceReading": "シチ",
+      "examples": [
+        "七五三"
+      ],
+      "explanation": "常用漢字表に載る「七」の音訓は「しち」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0098",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "七",
+      "word": "七",
+      "prompt": "用例「七月目」を手がかりに、「七」の常用漢字表の音訓を答えなさい。",
+      "answer": "なな",
+      "reading": "なな",
+      "sourceReading": "なな",
+      "examples": [
+        "七月目"
+      ],
+      "explanation": "常用漢字表に載る「七」の音訓は「なな」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0099",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "七",
+      "word": "七",
+      "prompt": "用例「七つ」を手がかりに、「七」の常用漢字表の音訓を答えなさい。",
+      "answer": "ななつ",
+      "reading": "ななつ",
+      "sourceReading": "ななつ",
+      "examples": [
+        "七つ"
+      ],
+      "explanation": "常用漢字表に載る「七」の音訓は「ななつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0100",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "七",
+      "word": "七",
+      "prompt": "用例「七日」を手がかりに、「七」の常用漢字表の音訓を答えなさい。",
+      "answer": "なの",
+      "reading": "なの",
+      "sourceReading": "なの",
+      "examples": [
+        "七日"
+      ],
+      "explanation": "常用漢字表に載る「七」の音訓は「なの」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0101",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "車",
+      "word": "車",
+      "prompt": "用例「電車」を手がかりに、「車」の常用漢字表の音訓を答えなさい。",
+      "answer": "しゃ",
+      "reading": "しゃ",
+      "sourceReading": "シャ",
+      "examples": [
+        "電車"
+      ],
+      "explanation": "常用漢字表に載る「車」の音訓は「しゃ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0102",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "車",
+      "word": "車",
+      "prompt": "用例「車」を手がかりに、「車」の常用漢字表の音訓を答えなさい。",
+      "answer": "くるま",
+      "reading": "くるま",
+      "sourceReading": "くるま",
+      "examples": [
+        "車"
+      ],
+      "explanation": "常用漢字表に載る「車」の音訓は「くるま」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0103",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "手",
+      "word": "手",
+      "prompt": "用例「手」を手がかりに、「手」の常用漢字表の音訓を答えなさい。",
+      "answer": "しゅ",
+      "reading": "しゅ",
+      "sourceReading": "シュ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「手」の音訓は「しゅ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0104",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "手",
+      "word": "手",
+      "prompt": "用例「手」を手がかりに、「手」の常用漢字表の音訓を答えなさい。",
+      "answer": "て",
+      "reading": "て",
+      "sourceReading": "て",
+      "examples": [
+        "手"
+      ],
+      "explanation": "常用漢字表に載る「手」の音訓は「て」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0105",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "手",
+      "word": "手",
+      "prompt": "用例「手」を手がかりに、「手」の常用漢字表の音訓を答えなさい。",
+      "answer": "た",
+      "reading": "た",
+      "sourceReading": "た",
+      "examples": [],
+      "explanation": "常用漢字表に載る「手」の音訓は「た」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0106",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "十",
+      "word": "十",
+      "prompt": "用例「十文字」を手がかりに、「十」の常用漢字表の音訓を答えなさい。",
+      "answer": "じゅう",
+      "reading": "じゅう",
+      "sourceReading": "ジュウ",
+      "examples": [
+        "十文字"
+      ],
+      "explanation": "常用漢字表に載る「十」の音訓は「じゅう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0107",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "十",
+      "word": "十",
+      "prompt": "用例「十回」を手がかりに、「十」の常用漢字表の音訓を答えなさい。",
+      "answer": "じっ",
+      "reading": "じっ",
+      "sourceReading": "ジッ",
+      "examples": [
+        "十回"
+      ],
+      "explanation": "常用漢字表に載る「十」の音訓は「じっ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0108",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "十",
+      "word": "十",
+      "prompt": "用例「十・十日」を手がかりに、「十」の常用漢字表の音訓を答えなさい。",
+      "answer": "とお",
+      "reading": "とお",
+      "sourceReading": "とお",
+      "examples": [
+        "十",
+        "十日"
+      ],
+      "explanation": "常用漢字表に載る「十」の音訓は「とお」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0109",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "十",
+      "word": "十",
+      "prompt": "用例「十色」を手がかりに、「十」の常用漢字表の音訓を答えなさい。",
+      "answer": "と",
+      "reading": "と",
+      "sourceReading": "と",
+      "examples": [
+        "十色"
+      ],
+      "explanation": "常用漢字表に載る「十」の音訓は「と」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0110",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "出",
+      "word": "出",
+      "prompt": "用例「出入」を手がかりに、「出」の常用漢字表の音訓を答えなさい。",
+      "answer": "しゅつ",
+      "reading": "しゅつ",
+      "sourceReading": "シュツ",
+      "examples": [
+        "出入"
+      ],
+      "explanation": "常用漢字表に載る「出」の音訓は「しゅつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0111",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "出",
+      "word": "出",
+      "prompt": "用例「出」を手がかりに、「出」の常用漢字表の音訓を答えなさい。",
+      "answer": "すい",
+      "reading": "すい",
+      "sourceReading": "スイ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「出」の音訓は「すい」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0112",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "出",
+      "word": "出",
+      "prompt": "用例「出る・遠出」を手がかりに、「出」の常用漢字表の音訓を答えなさい。",
+      "answer": "でる",
+      "reading": "でる",
+      "sourceReading": "でる",
+      "examples": [
+        "出る",
+        "遠出"
+      ],
+      "explanation": "常用漢字表に載る「出」の音訓は「でる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0113",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "出",
+      "word": "出",
+      "prompt": "用例「出す」を手がかりに、「出」の常用漢字表の音訓を答えなさい。",
+      "answer": "だす",
+      "reading": "だす",
+      "sourceReading": "だす",
+      "examples": [
+        "出す"
+      ],
+      "explanation": "常用漢字表に載る「出」の音訓は「だす」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0114",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "女",
+      "word": "女",
+      "prompt": "用例「女子・少女」を手がかりに、「女」の常用漢字表の音訓を答えなさい。",
+      "answer": "じょ",
+      "reading": "じょ",
+      "sourceReading": "ジョ",
+      "examples": [
+        "女子",
+        "少女"
+      ],
+      "explanation": "常用漢字表に載る「女」の音訓は「じょ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0115",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "女",
+      "word": "女",
+      "prompt": "用例「女人・天女」を手がかりに、「女」の常用漢字表の音訓を答えなさい。",
+      "answer": "にょ",
+      "reading": "にょ",
+      "sourceReading": "ニョ",
+      "examples": [
+        "女人",
+        "天女"
+      ],
+      "explanation": "常用漢字表に載る「女」の音訓は「にょ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0116",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "女",
+      "word": "女",
+      "prompt": "用例「女」を手がかりに、「女」の常用漢字表の音訓を答えなさい。",
+      "answer": "にょう",
+      "reading": "にょう",
+      "sourceReading": "ニョウ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「女」の音訓は「にょう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0117",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "女",
+      "word": "女",
+      "prompt": "用例「女・女心・女らしい」を手がかりに、「女」の常用漢字表の音訓を答えなさい。",
+      "answer": "おんな",
+      "reading": "おんな",
+      "sourceReading": "おんな",
+      "examples": [
+        "女",
+        "女心",
+        "女らしい"
+      ],
+      "explanation": "常用漢字表に載る「女」の音訓は「おんな」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0118",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "女",
+      "word": "女",
+      "prompt": "用例「女々しい」を手がかりに、「女」の常用漢字表の音訓を答えなさい。",
+      "answer": "め",
+      "reading": "め",
+      "sourceReading": "め",
+      "examples": [
+        "女々しい"
+      ],
+      "explanation": "常用漢字表に載る「女」の音訓は「め」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0119",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "小",
+      "word": "小",
+      "prompt": "用例「小心・大小」を手がかりに、「小」の常用漢字表の音訓を答えなさい。",
+      "answer": "しょう",
+      "reading": "しょう",
+      "sourceReading": "ショウ",
+      "examples": [
+        "小心",
+        "大小"
+      ],
+      "explanation": "常用漢字表に載る「小」の音訓は「しょう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0120",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "小",
+      "word": "小",
+      "prompt": "用例「小さい・小さな」を手がかりに、「小」の常用漢字表の音訓を答えなさい。",
+      "answer": "ちいさい",
+      "reading": "ちいさい",
+      "sourceReading": "ちいさい",
+      "examples": [
+        "小さい",
+        "小さな"
+      ],
+      "explanation": "常用漢字表に載る「小」の音訓は「ちいさい」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0121",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "小",
+      "word": "小",
+      "prompt": "用例「小鳥・小切手」を手がかりに、「小」の常用漢字表の音訓を答えなさい。",
+      "answer": "こ",
+      "reading": "こ",
+      "sourceReading": "こ",
+      "examples": [
+        "小鳥",
+        "小切手"
+      ],
+      "explanation": "常用漢字表に載る「小」の音訓は「こ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0122",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "小",
+      "word": "小",
+      "prompt": "用例「小川」を手がかりに、「小」の常用漢字表の音訓を答えなさい。",
+      "answer": "お",
+      "reading": "お",
+      "sourceReading": "お",
+      "examples": [
+        "小川"
+      ],
+      "explanation": "常用漢字表に載る「小」の音訓は「お」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0123",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "上",
+      "word": "上",
+      "prompt": "用例「地上」を手がかりに、「上」の常用漢字表の音訓を答えなさい。",
+      "answer": "じょう",
+      "reading": "じょう",
+      "sourceReading": "ジョウ",
+      "examples": [
+        "地上"
+      ],
+      "explanation": "常用漢字表に載る「上」の音訓は「じょう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0124",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "上",
+      "word": "上",
+      "prompt": "用例「上人」を手がかりに、「上」の常用漢字表の音訓を答えなさい。",
+      "answer": "しょう",
+      "reading": "しょう",
+      "sourceReading": "ショウ",
+      "examples": [
+        "上人"
+      ],
+      "explanation": "常用漢字表に載る「上」の音訓は「しょう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0125",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "上",
+      "word": "上",
+      "prompt": "用例「上」を手がかりに、「上」の常用漢字表の音訓を答えなさい。",
+      "answer": "うえ",
+      "reading": "うえ",
+      "sourceReading": "うえ",
+      "examples": [
+        "上"
+      ],
+      "explanation": "常用漢字表に載る「上」の音訓は「うえ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0126",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "上",
+      "word": "上",
+      "prompt": "用例「上」を手がかりに、「上」の常用漢字表の音訓を答えなさい。",
+      "answer": "うわ",
+      "reading": "うわ",
+      "sourceReading": "うわ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「上」の音訓は「うわ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0127",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "上",
+      "word": "上",
+      "prompt": "用例「上・川上」を手がかりに、「上」の常用漢字表の音訓を答えなさい。",
+      "answer": "かみ",
+      "reading": "かみ",
+      "sourceReading": "かみ",
+      "examples": [
+        "上",
+        "川上"
+      ],
+      "explanation": "常用漢字表に載る「上」の音訓は「かみ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0128",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "上",
+      "word": "上",
+      "prompt": "用例「上げる・売り上げ」を手がかりに、「上」の常用漢字表の音訓を答えなさい。",
+      "answer": "あげる",
+      "reading": "あげる",
+      "sourceReading": "あげる",
+      "examples": [
+        "上げる",
+        "売り上げ"
+      ],
+      "explanation": "常用漢字表に載る「上」の音訓は「あげる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0129",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "上",
+      "word": "上",
+      "prompt": "用例「上がる・上がり」を手がかりに、「上」の常用漢字表の音訓を答えなさい。",
+      "answer": "あがる",
+      "reading": "あがる",
+      "sourceReading": "あがる",
+      "examples": [
+        "上がる",
+        "上がり"
+      ],
+      "explanation": "常用漢字表に載る「上」の音訓は「あがる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0130",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "上",
+      "word": "上",
+      "prompt": "用例「上る・上り」を手がかりに、「上」の常用漢字表の音訓を答えなさい。",
+      "answer": "のぼる",
+      "reading": "のぼる",
+      "sourceReading": "のぼる",
+      "examples": [
+        "上る",
+        "上り"
+      ],
+      "explanation": "常用漢字表に載る「上」の音訓は「のぼる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0131",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "上",
+      "word": "上",
+      "prompt": "用例「上せる」を手がかりに、「上」の常用漢字表の音訓を答えなさい。",
+      "answer": "のぼせる",
+      "reading": "のぼせる",
+      "sourceReading": "のぼせる",
+      "examples": [
+        "上せる"
+      ],
+      "explanation": "常用漢字表に載る「上」の音訓は「のぼせる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0132",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "上",
+      "word": "上",
+      "prompt": "用例「上す」を手がかりに、「上」の常用漢字表の音訓を答えなさい。",
+      "answer": "のぼす",
+      "reading": "のぼす",
+      "sourceReading": "のぼす",
+      "examples": [
+        "上す"
+      ],
+      "explanation": "常用漢字表に載る「上」の音訓は「のぼす」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0133",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "森",
+      "word": "森",
+      "prompt": "用例「森林」を手がかりに、「森」の常用漢字表の音訓を答えなさい。",
+      "answer": "しん",
+      "reading": "しん",
+      "sourceReading": "シン",
+      "examples": [
+        "森林"
+      ],
+      "explanation": "常用漢字表に載る「森」の音訓は「しん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0134",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "森",
+      "word": "森",
+      "prompt": "用例「森」を手がかりに、「森」の常用漢字表の音訓を答えなさい。",
+      "answer": "もり",
+      "reading": "もり",
+      "sourceReading": "もり",
+      "examples": [
+        "森"
+      ],
+      "explanation": "常用漢字表に載る「森」の音訓は「もり」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0135",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "人",
+      "word": "人",
+      "prompt": "用例「人道」を手がかりに、「人」の常用漢字表の音訓を答えなさい。",
+      "answer": "じん",
+      "reading": "じん",
+      "sourceReading": "ジン",
+      "examples": [
+        "人道"
+      ],
+      "explanation": "常用漢字表に載る「人」の音訓は「じん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0136",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "人",
+      "word": "人",
+      "prompt": "用例「人間・人形」を手がかりに、「人」の常用漢字表の音訓を答えなさい。",
+      "answer": "にん",
+      "reading": "にん",
+      "sourceReading": "ニン",
+      "examples": [
+        "人間",
+        "人形"
+      ],
+      "explanation": "常用漢字表に載る「人」の音訓は「にん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0137",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "人",
+      "word": "人",
+      "prompt": "用例「人・人手」を手がかりに、「人」の常用漢字表の音訓を答えなさい。",
+      "answer": "ひと",
+      "reading": "ひと",
+      "sourceReading": "ひと",
+      "examples": [
+        "人",
+        "人手"
+      ],
+      "explanation": "常用漢字表に載る「人」の音訓は「ひと」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0138",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "水",
+      "word": "水",
+      "prompt": "用例「水分・海水」を手がかりに、「水」の常用漢字表の音訓を答えなさい。",
+      "answer": "すい",
+      "reading": "すい",
+      "sourceReading": "スイ",
+      "examples": [
+        "水分",
+        "海水"
+      ],
+      "explanation": "常用漢字表に載る「水」の音訓は「すい」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0139",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "水",
+      "word": "水",
+      "prompt": "用例「水・水色」を手がかりに、「水」の常用漢字表の音訓を答えなさい。",
+      "answer": "みず",
+      "reading": "みず",
+      "sourceReading": "みず",
+      "examples": [
+        "水",
+        "水色"
+      ],
+      "explanation": "常用漢字表に載る「水」の音訓は「みず」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0140",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "正",
+      "word": "正",
+      "prompt": "用例「正」を手がかりに、「正」の常用漢字表の音訓を答えなさい。",
+      "answer": "せい",
+      "reading": "せい",
+      "sourceReading": "セイ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「正」の音訓は「せい」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0141",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "正",
+      "word": "正",
+      "prompt": "用例「正直・正月」を手がかりに、「正」の常用漢字表の音訓を答えなさい。",
+      "answer": "しょう",
+      "reading": "しょう",
+      "sourceReading": "ショウ",
+      "examples": [
+        "正直",
+        "正月"
+      ],
+      "explanation": "常用漢字表に載る「正」の音訓は「しょう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0142",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "正",
+      "word": "正",
+      "prompt": "用例「正しい・正しさ」を手がかりに、「正」の常用漢字表の音訓を答えなさい。",
+      "answer": "ただしい",
+      "reading": "ただしい",
+      "sourceReading": "ただしい",
+      "examples": [
+        "正しい",
+        "正しさ"
+      ],
+      "explanation": "常用漢字表に載る「正」の音訓は「ただしい」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0143",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "正",
+      "word": "正",
+      "prompt": "用例「正す」を手がかりに、「正」の常用漢字表の音訓を答えなさい。",
+      "answer": "ただす",
+      "reading": "ただす",
+      "sourceReading": "ただす",
+      "examples": [
+        "正す"
+      ],
+      "explanation": "常用漢字表に載る「正」の音訓は「ただす」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0144",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "正",
+      "word": "正",
+      "prompt": "用例「正に」を手がかりに、「正」の常用漢字表の音訓を答えなさい。",
+      "answer": "まさ",
+      "reading": "まさ",
+      "sourceReading": "まさ",
+      "examples": [
+        "正に"
+      ],
+      "explanation": "常用漢字表に載る「正」の音訓は「まさ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0145",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "生",
+      "word": "生",
+      "prompt": "用例「生活・先生」を手がかりに、「生」の常用漢字表の音訓を答えなさい。",
+      "answer": "せい",
+      "reading": "せい",
+      "sourceReading": "セイ",
+      "examples": [
+        "生活",
+        "先生"
+      ],
+      "explanation": "常用漢字表に載る「生」の音訓は「せい」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0146",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "生",
+      "word": "生",
+      "prompt": "用例「一生」を手がかりに、「生」の常用漢字表の音訓を答えなさい。",
+      "answer": "しょう",
+      "reading": "しょう",
+      "sourceReading": "ショウ",
+      "examples": [
+        "一生"
+      ],
+      "explanation": "常用漢字表に載る「生」の音訓は「しょう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0147",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "生",
+      "word": "生",
+      "prompt": "用例「生きる・長生き」を手がかりに、「生」の常用漢字表の音訓を答えなさい。",
+      "answer": "いきる",
+      "reading": "いきる",
+      "sourceReading": "いきる",
+      "examples": [
+        "生きる",
+        "長生き"
+      ],
+      "explanation": "常用漢字表に載る「生」の音訓は「いきる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0148",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "生",
+      "word": "生",
+      "prompt": "用例「生かす」を手がかりに、「生」の常用漢字表の音訓を答えなさい。",
+      "answer": "いかす",
+      "reading": "いかす",
+      "sourceReading": "いかす",
+      "examples": [
+        "生かす"
+      ],
+      "explanation": "常用漢字表に載る「生」の音訓は「いかす」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0149",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "生",
+      "word": "生",
+      "prompt": "用例「生ける」を手がかりに、「生」の常用漢字表の音訓を答えなさい。",
+      "answer": "いける",
+      "reading": "いける",
+      "sourceReading": "いける",
+      "examples": [
+        "生ける"
+      ],
+      "explanation": "常用漢字表に載る「生」の音訓は「いける」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0150",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "生",
+      "word": "生",
+      "prompt": "用例「生まれる・生まれ」を手がかりに、「生」の常用漢字表の音訓を答えなさい。",
+      "answer": "うまれる",
+      "reading": "うまれる",
+      "sourceReading": "うまれる",
+      "examples": [
+        "生まれる",
+        "生まれ"
+      ],
+      "explanation": "常用漢字表に載る「生」の音訓は「うまれる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0151",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "生",
+      "word": "生",
+      "prompt": "用例「生む」を手がかりに、「生」の常用漢字表の音訓を答えなさい。",
+      "answer": "うむ",
+      "reading": "うむ",
+      "sourceReading": "うむ",
+      "examples": [
+        "生む"
+      ],
+      "explanation": "常用漢字表に載る「生」の音訓は「うむ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0152",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "生",
+      "word": "生",
+      "prompt": "用例「生い立ち」を手がかりに、「生」の常用漢字表の音訓を答えなさい。",
+      "answer": "おう",
+      "reading": "おう",
+      "sourceReading": "おう",
+      "examples": [
+        "生い立ち"
+      ],
+      "explanation": "常用漢字表に載る「生」の音訓は「おう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0153",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "生",
+      "word": "生",
+      "prompt": "用例「生える」を手がかりに、「生」の常用漢字表の音訓を答えなさい。",
+      "answer": "はえる",
+      "reading": "はえる",
+      "sourceReading": "はえる",
+      "examples": [
+        "生える"
+      ],
+      "explanation": "常用漢字表に載る「生」の音訓は「はえる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0154",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "生",
+      "word": "生",
+      "prompt": "用例「生やす」を手がかりに、「生」の常用漢字表の音訓を答えなさい。",
+      "answer": "はやす",
+      "reading": "はやす",
+      "sourceReading": "はやす",
+      "examples": [
+        "生やす"
+      ],
+      "explanation": "常用漢字表に載る「生」の音訓は「はやす」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0155",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "生",
+      "word": "生",
+      "prompt": "用例「生糸・生地・生一本」を手がかりに、「生」の常用漢字表の音訓を答えなさい。",
+      "answer": "き",
+      "reading": "き",
+      "sourceReading": "き",
+      "examples": [
+        "生糸",
+        "生地",
+        "生一本"
+      ],
+      "explanation": "常用漢字表に載る「生」の音訓は「き」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0156",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "生",
+      "word": "生",
+      "prompt": "用例「生水・生々しい」を手がかりに、「生」の常用漢字表の音訓を答えなさい。",
+      "answer": "なま",
+      "reading": "なま",
+      "sourceReading": "なま",
+      "examples": [
+        "生水",
+        "生々しい"
+      ],
+      "explanation": "常用漢字表に載る「生」の音訓は「なま」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0157",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "青",
+      "word": "青",
+      "prompt": "用例「青天・青年」を手がかりに、「青」の常用漢字表の音訓を答えなさい。",
+      "answer": "せい",
+      "reading": "せい",
+      "sourceReading": "セイ",
+      "examples": [
+        "青天",
+        "青年"
+      ],
+      "explanation": "常用漢字表に載る「青」の音訓は「せい」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0158",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "青",
+      "word": "青",
+      "prompt": "用例「青」を手がかりに、「青」の常用漢字表の音訓を答えなさい。",
+      "answer": "しょう",
+      "reading": "しょう",
+      "sourceReading": "ショウ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「青」の音訓は「しょう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0159",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "青",
+      "word": "青",
+      "prompt": "用例「青・青ざめる」を手がかりに、「青」の常用漢字表の音訓を答えなさい。",
+      "answer": "あお",
+      "reading": "あお",
+      "sourceReading": "あお",
+      "examples": [
+        "青",
+        "青ざめる"
+      ],
+      "explanation": "常用漢字表に載る「青」の音訓は「あお」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0160",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "青",
+      "word": "青",
+      "prompt": "用例「青い・青さ」を手がかりに、「青」の常用漢字表の音訓を答えなさい。",
+      "answer": "あおい",
+      "reading": "あおい",
+      "sourceReading": "あおい",
+      "examples": [
+        "青い",
+        "青さ"
+      ],
+      "explanation": "常用漢字表に載る「青」の音訓は「あおい」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0161",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "夕",
+      "word": "夕",
+      "prompt": "用例「今夕・一朝一夕」を手がかりに、「夕」の常用漢字表の音訓を答えなさい。",
+      "answer": "せき",
+      "reading": "せき",
+      "sourceReading": "セキ",
+      "examples": [
+        "今夕",
+        "一朝一夕"
+      ],
+      "explanation": "常用漢字表に載る「夕」の音訓は「せき」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0162",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "夕",
+      "word": "夕",
+      "prompt": "用例「夕方・夕日・夕べ」を手がかりに、「夕」の常用漢字表の音訓を答えなさい。",
+      "answer": "ゆう",
+      "reading": "ゆう",
+      "sourceReading": "ゆう",
+      "examples": [
+        "夕方",
+        "夕日",
+        "夕べ"
+      ],
+      "explanation": "常用漢字表に載る「夕」の音訓は「ゆう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0163",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "石",
+      "word": "石",
+      "prompt": "用例「岩石」を手がかりに、「石」の常用漢字表の音訓を答えなさい。",
+      "answer": "せき",
+      "reading": "せき",
+      "sourceReading": "セキ",
+      "examples": [
+        "岩石"
+      ],
+      "explanation": "常用漢字表に載る「石」の音訓は「せき」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0164",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "石",
+      "word": "石",
+      "prompt": "用例「石」を手がかりに、「石」の常用漢字表の音訓を答えなさい。",
+      "answer": "しゃく",
+      "reading": "しゃく",
+      "sourceReading": "シャク",
+      "examples": [],
+      "explanation": "常用漢字表に載る「石」の音訓は「しゃく」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0165",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "石",
+      "word": "石",
+      "prompt": "用例「石高・千石船」を手がかりに、「石」の常用漢字表の音訓を答えなさい。",
+      "answer": "こく",
+      "reading": "こく",
+      "sourceReading": "コク",
+      "examples": [
+        "石高",
+        "千石船"
+      ],
+      "explanation": "常用漢字表に載る「石」の音訓は「こく」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0166",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "石",
+      "word": "石",
+      "prompt": "用例「石・小石」を手がかりに、「石」の常用漢字表の音訓を答えなさい。",
+      "answer": "いし",
+      "reading": "いし",
+      "sourceReading": "いし",
+      "examples": [
+        "石",
+        "小石"
+      ],
+      "explanation": "常用漢字表に載る「石」の音訓は「いし」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0167",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "赤",
+      "word": "赤",
+      "prompt": "用例「赤道」を手がかりに、「赤」の常用漢字表の音訓を答えなさい。",
+      "answer": "せき",
+      "reading": "せき",
+      "sourceReading": "セキ",
+      "examples": [
+        "赤道"
+      ],
+      "explanation": "常用漢字表に載る「赤」の音訓は「せき」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0168",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "赤",
+      "word": "赤",
+      "prompt": "用例「赤」を手がかりに、「赤」の常用漢字表の音訓を答えなさい。",
+      "answer": "しゃく",
+      "reading": "しゃく",
+      "sourceReading": "シャク",
+      "examples": [],
+      "explanation": "常用漢字表に載る「赤」の音訓は「しゃく」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0169",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "赤",
+      "word": "赤",
+      "prompt": "用例「赤・赤字」を手がかりに、「赤」の常用漢字表の音訓を答えなさい。",
+      "answer": "あか",
+      "reading": "あか",
+      "sourceReading": "あか",
+      "examples": [
+        "赤",
+        "赤字"
+      ],
+      "explanation": "常用漢字表に載る「赤」の音訓は「あか」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0170",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "赤",
+      "word": "赤",
+      "prompt": "用例「赤い」を手がかりに、「赤」の常用漢字表の音訓を答えなさい。",
+      "answer": "あかい",
+      "reading": "あかい",
+      "sourceReading": "あかい",
+      "examples": [
+        "赤い"
+      ],
+      "explanation": "常用漢字表に載る「赤」の音訓は「あかい」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0171",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "赤",
+      "word": "赤",
+      "prompt": "用例「赤らむ」を手がかりに、「赤」の常用漢字表の音訓を答えなさい。",
+      "answer": "あからむ",
+      "reading": "あからむ",
+      "sourceReading": "あからむ",
+      "examples": [
+        "赤らむ"
+      ],
+      "explanation": "常用漢字表に載る「赤」の音訓は「あからむ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0172",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "赤",
+      "word": "赤",
+      "prompt": "用例「赤らめる」を手がかりに、「赤」の常用漢字表の音訓を答えなさい。",
+      "answer": "あからめる",
+      "reading": "あからめる",
+      "sourceReading": "あからめる",
+      "examples": [
+        "赤らめる"
+      ],
+      "explanation": "常用漢字表に載る「赤」の音訓は「あからめる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0173",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "千",
+      "word": "千",
+      "prompt": "用例「千円・千人力」を手がかりに、「千」の常用漢字表の音訓を答えなさい。",
+      "answer": "せん",
+      "reading": "せん",
+      "sourceReading": "セン",
+      "examples": [
+        "千円",
+        "千人力"
+      ],
+      "explanation": "常用漢字表に載る「千」の音訓は「せん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0174",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "千",
+      "word": "千",
+      "prompt": "用例「千草・千々に」を手がかりに、「千」の常用漢字表の音訓を答えなさい。",
+      "answer": "ち",
+      "reading": "ち",
+      "sourceReading": "ち",
+      "examples": [
+        "千草",
+        "千々に"
+      ],
+      "explanation": "常用漢字表に載る「千」の音訓は「ち」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0175",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "川",
+      "word": "川",
+      "prompt": "用例「川」を手がかりに、「川」の常用漢字表の音訓を答えなさい。",
+      "answer": "せん",
+      "reading": "せん",
+      "sourceReading": "セン",
+      "examples": [],
+      "explanation": "常用漢字表に載る「川」の音訓は「せん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0176",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "川",
+      "word": "川",
+      "prompt": "用例「川・小川」を手がかりに、「川」の常用漢字表の音訓を答えなさい。",
+      "answer": "かわ",
+      "reading": "かわ",
+      "sourceReading": "かわ",
+      "examples": [
+        "川",
+        "小川"
+      ],
+      "explanation": "常用漢字表に載る「川」の音訓は「かわ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0177",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "先",
+      "word": "先",
+      "prompt": "用例「先方・先生」を手がかりに、「先」の常用漢字表の音訓を答えなさい。",
+      "answer": "せん",
+      "reading": "せん",
+      "sourceReading": "セン",
+      "examples": [
+        "先方",
+        "先生"
+      ],
+      "explanation": "常用漢字表に載る「先」の音訓は「せん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0178",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "先",
+      "word": "先",
+      "prompt": "用例「先・先立つ」を手がかりに、「先」の常用漢字表の音訓を答えなさい。",
+      "answer": "さき",
+      "reading": "さき",
+      "sourceReading": "さき",
+      "examples": [
+        "先",
+        "先立つ"
+      ],
+      "explanation": "常用漢字表に載る「先」の音訓は「さき」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0179",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "早",
+      "word": "早",
+      "prompt": "用例「早朝・早々に」を手がかりに、「早」の常用漢字表の音訓を答えなさい。",
+      "answer": "そう",
+      "reading": "そう",
+      "sourceReading": "ソウ",
+      "examples": [
+        "早朝",
+        "早々に"
+      ],
+      "explanation": "常用漢字表に載る「早」の音訓は「そう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0180",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "早",
+      "word": "早",
+      "prompt": "用例「早」を手がかりに、「早」の常用漢字表の音訓を答えなさい。",
+      "answer": "さっ",
+      "reading": "さっ",
+      "sourceReading": "サッ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「早」の音訓は「さっ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0181",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "早",
+      "word": "早",
+      "prompt": "用例「早い・早口」を手がかりに、「早」の常用漢字表の音訓を答えなさい。",
+      "answer": "はやい",
+      "reading": "はやい",
+      "sourceReading": "はやい",
+      "examples": [
+        "早い",
+        "早口"
+      ],
+      "explanation": "常用漢字表に載る「早」の音訓は「はやい」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0182",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "早",
+      "word": "早",
+      "prompt": "用例「早まる」を手がかりに、「早」の常用漢字表の音訓を答えなさい。",
+      "answer": "はやまる",
+      "reading": "はやまる",
+      "sourceReading": "はやまる",
+      "examples": [
+        "早まる"
+      ],
+      "explanation": "常用漢字表に載る「早」の音訓は「はやまる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0183",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "早",
+      "word": "早",
+      "prompt": "用例「早める」を手がかりに、「早」の常用漢字表の音訓を答えなさい。",
+      "answer": "はやめる",
+      "reading": "はやめる",
+      "sourceReading": "はやめる",
+      "examples": [
+        "早める"
+      ],
+      "explanation": "常用漢字表に載る「早」の音訓は「はやめる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0184",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "草",
+      "word": "草",
+      "prompt": "用例「草」を手がかりに、「草」の常用漢字表の音訓を答えなさい。",
+      "answer": "そう",
+      "reading": "そう",
+      "sourceReading": "ソウ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「草」の音訓は「そう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0185",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "草",
+      "word": "草",
+      "prompt": "用例「草・草花・語り草」を手がかりに、「草」の常用漢字表の音訓を答えなさい。",
+      "answer": "くさ",
+      "reading": "くさ",
+      "sourceReading": "くさ",
+      "examples": [
+        "草",
+        "草花",
+        "語り草"
+      ],
+      "explanation": "常用漢字表に載る「草」の音訓は「くさ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0186",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "足",
+      "word": "足",
+      "prompt": "用例「遠足」を手がかりに、「足」の常用漢字表の音訓を答えなさい。",
+      "answer": "そく",
+      "reading": "そく",
+      "sourceReading": "ソク",
+      "examples": [
+        "遠足"
+      ],
+      "explanation": "常用漢字表に載る「足」の音訓は「そく」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0187",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "足",
+      "word": "足",
+      "prompt": "用例「足・足音」を手がかりに、「足」の常用漢字表の音訓を答えなさい。",
+      "answer": "あし",
+      "reading": "あし",
+      "sourceReading": "あし",
+      "examples": [
+        "足",
+        "足音"
+      ],
+      "explanation": "常用漢字表に載る「足」の音訓は「あし」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0188",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "足",
+      "word": "足",
+      "prompt": "用例「足りる」を手がかりに、「足」の常用漢字表の音訓を答えなさい。",
+      "answer": "たりる",
+      "reading": "たりる",
+      "sourceReading": "たりる",
+      "examples": [
+        "足りる"
+      ],
+      "explanation": "常用漢字表に載る「足」の音訓は「たりる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0189",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "足",
+      "word": "足",
+      "prompt": "用例「足」を手がかりに、「足」の常用漢字表の音訓を答えなさい。",
+      "answer": "たる",
+      "reading": "たる",
+      "sourceReading": "たる",
+      "examples": [],
+      "explanation": "常用漢字表に載る「足」の音訓は「たる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0190",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "足",
+      "word": "足",
+      "prompt": "用例「足す」を手がかりに、「足」の常用漢字表の音訓を答えなさい。",
+      "answer": "たす",
+      "reading": "たす",
+      "sourceReading": "たす",
+      "examples": [
+        "足す"
+      ],
+      "explanation": "常用漢字表に載る「足」の音訓は「たす」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0191",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "村",
+      "word": "村",
+      "prompt": "用例「村長」を手がかりに、「村」の常用漢字表の音訓を答えなさい。",
+      "answer": "そん",
+      "reading": "そん",
+      "sourceReading": "ソン",
+      "examples": [
+        "村長"
+      ],
+      "explanation": "常用漢字表に載る「村」の音訓は「そん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0192",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "村",
+      "word": "村",
+      "prompt": "用例「村・村里」を手がかりに、「村」の常用漢字表の音訓を答えなさい。",
+      "answer": "むら",
+      "reading": "むら",
+      "sourceReading": "むら",
+      "examples": [
+        "村",
+        "村里"
+      ],
+      "explanation": "常用漢字表に載る「村」の音訓は「むら」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0193",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "大",
+      "word": "大",
+      "prompt": "用例「大小」を手がかりに、「大」の常用漢字表の音訓を答えなさい。",
+      "answer": "だい",
+      "reading": "だい",
+      "sourceReading": "ダイ",
+      "examples": [
+        "大小"
+      ],
+      "explanation": "常用漢字表に載る「大」の音訓は「だい」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0194",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "大",
+      "word": "大",
+      "prompt": "用例「大した・大して」を手がかりに、「大」の常用漢字表の音訓を答えなさい。",
+      "answer": "たい",
+      "reading": "たい",
+      "sourceReading": "タイ",
+      "examples": [
+        "大した",
+        "大して"
+      ],
+      "explanation": "常用漢字表に載る「大」の音訓は「たい」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0195",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "大",
+      "word": "大",
+      "prompt": "用例「大通り・大水」を手がかりに、「大」の常用漢字表の音訓を答えなさい。",
+      "answer": "おお",
+      "reading": "おお",
+      "sourceReading": "おお",
+      "examples": [
+        "大通り",
+        "大水"
+      ],
+      "explanation": "常用漢字表に載る「大」の音訓は「おお」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0196",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "大",
+      "word": "大",
+      "prompt": "用例「大きい・大きさ・大きな」を手がかりに、「大」の常用漢字表の音訓を答えなさい。",
+      "answer": "おおきい",
+      "reading": "おおきい",
+      "sourceReading": "おおきい",
+      "examples": [
+        "大きい",
+        "大きさ",
+        "大きな"
+      ],
+      "explanation": "常用漢字表に載る「大」の音訓は「おおきい」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0197",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "大",
+      "word": "大",
+      "prompt": "用例「大いに」を手がかりに、「大」の常用漢字表の音訓を答えなさい。",
+      "answer": "おおいに",
+      "reading": "おおいに",
+      "sourceReading": "おおいに",
+      "examples": [
+        "大いに"
+      ],
+      "explanation": "常用漢字表に載る「大」の音訓は「おおいに」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0198",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "男",
+      "word": "男",
+      "prompt": "用例「男子・男女」を手がかりに、「男」の常用漢字表の音訓を答えなさい。",
+      "answer": "だん",
+      "reading": "だん",
+      "sourceReading": "ダン",
+      "examples": [
+        "男子",
+        "男女"
+      ],
+      "explanation": "常用漢字表に載る「男」の音訓は「だん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0199",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "男",
+      "word": "男",
+      "prompt": "用例「長男」を手がかりに、「男」の常用漢字表の音訓を答えなさい。",
+      "answer": "なん",
+      "reading": "なん",
+      "sourceReading": "ナン",
+      "examples": [
+        "長男"
+      ],
+      "explanation": "常用漢字表に載る「男」の音訓は「なん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0200",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "男",
+      "word": "男",
+      "prompt": "用例「男・男らしい」を手がかりに、「男」の常用漢字表の音訓を答えなさい。",
+      "answer": "おとこ",
+      "reading": "おとこ",
+      "sourceReading": "おとこ",
+      "examples": [
+        "男",
+        "男らしい"
+      ],
+      "explanation": "常用漢字表に載る「男」の音訓は「おとこ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0201",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "竹",
+      "word": "竹",
+      "prompt": "用例「竹林・竹馬の友」を手がかりに、「竹」の常用漢字表の音訓を答えなさい。",
+      "answer": "ちく",
+      "reading": "ちく",
+      "sourceReading": "チク",
+      "examples": [
+        "竹林",
+        "竹馬の友"
+      ],
+      "explanation": "常用漢字表に載る「竹」の音訓は「ちく」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0202",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "竹",
+      "word": "竹",
+      "prompt": "用例「竹・竹やぶ・さお竹」を手がかりに、「竹」の常用漢字表の音訓を答えなさい。",
+      "answer": "たけ",
+      "reading": "たけ",
+      "sourceReading": "たけ",
+      "examples": [
+        "竹",
+        "竹やぶ",
+        "さお竹"
+      ],
+      "explanation": "常用漢字表に載る「竹」の音訓は「たけ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0203",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "中",
+      "word": "中",
+      "prompt": "用例「中」を手がかりに、「中」の常用漢字表の音訓を答えなさい。",
+      "answer": "ちゅう",
+      "reading": "ちゅう",
+      "sourceReading": "チュウ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「中」の音訓は「ちゅう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0204",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "中",
+      "word": "中",
+      "prompt": "用例「○○中」を手がかりに、「中」の常用漢字表の音訓を答えなさい。",
+      "answer": "じゅう",
+      "reading": "じゅう",
+      "sourceReading": "ジュウ",
+      "examples": [
+        "○○中"
+      ],
+      "explanation": "常用漢字表に載る「中」の音訓は「じゅう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0205",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "中",
+      "word": "中",
+      "prompt": "用例「中」を手がかりに、「中」の常用漢字表の音訓を答えなさい。",
+      "answer": "なか",
+      "reading": "なか",
+      "sourceReading": "なか",
+      "examples": [
+        "中"
+      ],
+      "explanation": "常用漢字表に載る「中」の音訓は「なか」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0206",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "虫",
+      "word": "虫",
+      "prompt": "用例「虫」を手がかりに、「虫」の常用漢字表の音訓を答えなさい。",
+      "answer": "ちゅう",
+      "reading": "ちゅう",
+      "sourceReading": "チュウ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「虫」の音訓は「ちゅう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0207",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "虫",
+      "word": "虫",
+      "prompt": "用例「虫・毛虫」を手がかりに、「虫」の常用漢字表の音訓を答えなさい。",
+      "answer": "むし",
+      "reading": "むし",
+      "sourceReading": "むし",
+      "examples": [
+        "虫",
+        "毛虫"
+      ],
+      "explanation": "常用漢字表に載る「虫」の音訓は「むし」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0208",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "町",
+      "word": "町",
+      "prompt": "用例「町会・市町村」を手がかりに、「町」の常用漢字表の音訓を答えなさい。",
+      "answer": "ちょう",
+      "reading": "ちょう",
+      "sourceReading": "チョウ",
+      "examples": [
+        "町会",
+        "市町村"
+      ],
+      "explanation": "常用漢字表に載る「町」の音訓は「ちょう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0209",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "町",
+      "word": "町",
+      "prompt": "用例「町・町外れ」を手がかりに、「町」の常用漢字表の音訓を答えなさい。",
+      "answer": "まち",
+      "reading": "まち",
+      "sourceReading": "まち",
+      "examples": [
+        "町",
+        "町外れ"
+      ],
+      "explanation": "常用漢字表に載る「町」の音訓は「まち」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0210",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "天",
+      "word": "天",
+      "prompt": "用例「天地・雨天」を手がかりに、「天」の常用漢字表の音訓を答えなさい。",
+      "answer": "てん",
+      "reading": "てん",
+      "sourceReading": "テン",
+      "examples": [
+        "天地",
+        "雨天"
+      ],
+      "explanation": "常用漢字表に載る「天」の音訓は「てん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0211",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "天",
+      "word": "天",
+      "prompt": "用例「天」を手がかりに、「天」の常用漢字表の音訓を答えなさい。",
+      "answer": "あめ",
+      "reading": "あめ",
+      "sourceReading": "あめ",
+      "examples": [
+        "天"
+      ],
+      "explanation": "常用漢字表に載る「天」の音訓は「あめ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0212",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "天",
+      "word": "天",
+      "prompt": "用例「天の川・天下り」を手がかりに、「天」の常用漢字表の音訓を答えなさい。",
+      "answer": "あま",
+      "reading": "あま",
+      "sourceReading": "あま",
+      "examples": [
+        "天の川",
+        "天下り"
+      ],
+      "explanation": "常用漢字表に載る「天」の音訓は「あま」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0213",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "田",
+      "word": "田",
+      "prompt": "用例「田地・水田」を手がかりに、「田」の常用漢字表の音訓を答えなさい。",
+      "answer": "でん",
+      "reading": "でん",
+      "sourceReading": "デン",
+      "examples": [
+        "田地",
+        "水田"
+      ],
+      "explanation": "常用漢字表に載る「田」の音訓は「でん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0214",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "田",
+      "word": "田",
+      "prompt": "用例「田」を手がかりに、「田」の常用漢字表の音訓を答えなさい。",
+      "answer": "た",
+      "reading": "た",
+      "sourceReading": "た",
+      "examples": [
+        "田"
+      ],
+      "explanation": "常用漢字表に載る「田」の音訓は「た」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0215",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "土",
+      "word": "土",
+      "prompt": "用例「土木・国土」を手がかりに、「土」の常用漢字表の音訓を答えなさい。",
+      "answer": "ど",
+      "reading": "ど",
+      "sourceReading": "ド",
+      "examples": [
+        "土木",
+        "国土"
+      ],
+      "explanation": "常用漢字表に載る「土」の音訓は「ど」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0216",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "土",
+      "word": "土",
+      "prompt": "用例「土地」を手がかりに、「土」の常用漢字表の音訓を答えなさい。",
+      "answer": "と",
+      "reading": "と",
+      "sourceReading": "ト",
+      "examples": [
+        "土地"
+      ],
+      "explanation": "常用漢字表に載る「土」の音訓は「と」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0217",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "土",
+      "word": "土",
+      "prompt": "用例「土・赤土」を手がかりに、「土」の常用漢字表の音訓を答えなさい。",
+      "answer": "つち",
+      "reading": "つち",
+      "sourceReading": "つち",
+      "examples": [
+        "土",
+        "赤土"
+      ],
+      "explanation": "常用漢字表に載る「土」の音訓は「つち」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0218",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "二",
+      "word": "二",
+      "prompt": "用例「二番目・二分・十二月」を手がかりに、「二」の常用漢字表の音訓を答えなさい。",
+      "answer": "に",
+      "reading": "に",
+      "sourceReading": "ニ",
+      "examples": [
+        "二番目",
+        "二分",
+        "十二月"
+      ],
+      "explanation": "常用漢字表に載る「二」の音訓は「に」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0219",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "二",
+      "word": "二",
+      "prompt": "用例「二」を手がかりに、「二」の常用漢字表の音訓を答えなさい。",
+      "answer": "ふた",
+      "reading": "ふた",
+      "sourceReading": "ふた",
+      "examples": [],
+      "explanation": "常用漢字表に載る「二」の音訓は「ふた」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0220",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "二",
+      "word": "二",
+      "prompt": "用例「二つ」を手がかりに、「二」の常用漢字表の音訓を答えなさい。",
+      "answer": "ふたつ",
+      "reading": "ふたつ",
+      "sourceReading": "ふたつ",
+      "examples": [
+        "二つ"
+      ],
+      "explanation": "常用漢字表に載る「二」の音訓は「ふたつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0221",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "日",
+      "word": "日",
+      "prompt": "用例「日時・日光・毎日」を手がかりに、「日」の常用漢字表の音訓を答えなさい。",
+      "answer": "にち",
+      "reading": "にち",
+      "sourceReading": "ニチ",
+      "examples": [
+        "日時",
+        "日光",
+        "毎日"
+      ],
+      "explanation": "常用漢字表に載る「日」の音訓は「にち」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0222",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "日",
+      "word": "日",
+      "prompt": "用例「休日」を手がかりに、「日」の常用漢字表の音訓を答えなさい。",
+      "answer": "じつ",
+      "reading": "じつ",
+      "sourceReading": "ジツ",
+      "examples": [
+        "休日"
+      ],
+      "explanation": "常用漢字表に載る「日」の音訓は「じつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0223",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "日",
+      "word": "日",
+      "prompt": "用例「日・日帰り・月曜日」を手がかりに、「日」の常用漢字表の音訓を答えなさい。",
+      "answer": "ひ",
+      "reading": "ひ",
+      "sourceReading": "ひ",
+      "examples": [
+        "日",
+        "日帰り",
+        "月曜日"
+      ],
+      "explanation": "常用漢字表に載る「日」の音訓は「ひ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0224",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "日",
+      "word": "日",
+      "prompt": "用例「三日・十日」を手がかりに、「日」の常用漢字表の音訓を答えなさい。",
+      "answer": "か",
+      "reading": "か",
+      "sourceReading": "か",
+      "examples": [
+        "三日",
+        "十日"
+      ],
+      "explanation": "常用漢字表に載る「日」の音訓は「か」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0225",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "入",
+      "word": "入",
+      "prompt": "用例「入学」を手がかりに、「入」の常用漢字表の音訓を答えなさい。",
+      "answer": "にゅう",
+      "reading": "にゅう",
+      "sourceReading": "ニュウ",
+      "examples": [
+        "入学"
+      ],
+      "explanation": "常用漢字表に載る「入」の音訓は「にゅう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0226",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "入",
+      "word": "入",
+      "prompt": "用例「大入り・気に入る」を手がかりに、「入」の常用漢字表の音訓を答えなさい。",
+      "answer": "いる",
+      "reading": "いる",
+      "sourceReading": "いる",
+      "examples": [
+        "大入り",
+        "気に入る"
+      ],
+      "explanation": "常用漢字表に載る「入」の音訓は「いる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0227",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "入",
+      "word": "入",
+      "prompt": "用例「入れる」を手がかりに、「入」の常用漢字表の音訓を答えなさい。",
+      "answer": "いれる",
+      "reading": "いれる",
+      "sourceReading": "いれる",
+      "examples": [
+        "入れる"
+      ],
+      "explanation": "常用漢字表に載る「入」の音訓は「いれる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0228",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "入",
+      "word": "入",
+      "prompt": "用例「入る」を手がかりに、「入」の常用漢字表の音訓を答えなさい。",
+      "answer": "はいる",
+      "reading": "はいる",
+      "sourceReading": "はいる",
+      "examples": [
+        "入る"
+      ],
+      "explanation": "常用漢字表に載る「入」の音訓は「はいる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0229",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "年",
+      "word": "年",
+      "prompt": "用例「少年」を手がかりに、「年」の常用漢字表の音訓を答えなさい。",
+      "answer": "ねん",
+      "reading": "ねん",
+      "sourceReading": "ネン",
+      "examples": [
+        "少年"
+      ],
+      "explanation": "常用漢字表に載る「年」の音訓は「ねん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0230",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "年",
+      "word": "年",
+      "prompt": "用例「年・年子」を手がかりに、「年」の常用漢字表の音訓を答えなさい。",
+      "answer": "とし",
+      "reading": "とし",
+      "sourceReading": "とし",
+      "examples": [
+        "年",
+        "年子"
+      ],
+      "explanation": "常用漢字表に載る「年」の音訓は「とし」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0231",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "白",
+      "word": "白",
+      "prompt": "用例「明白」を手がかりに、「白」の常用漢字表の音訓を答えなさい。",
+      "answer": "はく",
+      "reading": "はく",
+      "sourceReading": "ハク",
+      "examples": [
+        "明白"
+      ],
+      "explanation": "常用漢字表に載る「白」の音訓は「はく」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0232",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "白",
+      "word": "白",
+      "prompt": "用例「黒白」を手がかりに、「白」の常用漢字表の音訓を答えなさい。",
+      "answer": "びゃく",
+      "reading": "びゃく",
+      "sourceReading": "ビャク",
+      "examples": [
+        "黒白"
+      ],
+      "explanation": "常用漢字表に載る「白」の音訓は「びゃく」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0233",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "白",
+      "word": "白",
+      "prompt": "用例「白・白黒」を手がかりに、「白」の常用漢字表の音訓を答えなさい。",
+      "answer": "しろ",
+      "reading": "しろ",
+      "sourceReading": "しろ",
+      "examples": [
+        "白",
+        "白黒"
+      ],
+      "explanation": "常用漢字表に載る「白」の音訓は「しろ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0234",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "白",
+      "word": "白",
+      "prompt": "用例「白む・白ける」を手がかりに、「白」の常用漢字表の音訓を答えなさい。",
+      "answer": "しら",
+      "reading": "しら",
+      "sourceReading": "しら",
+      "examples": [
+        "白む",
+        "白ける"
+      ],
+      "explanation": "常用漢字表に載る「白」の音訓は「しら」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0235",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "白",
+      "word": "白",
+      "prompt": "用例「白い」を手がかりに、「白」の常用漢字表の音訓を答えなさい。",
+      "answer": "しろい",
+      "reading": "しろい",
+      "sourceReading": "しろい",
+      "examples": [
+        "白い"
+      ],
+      "explanation": "常用漢字表に載る「白」の音訓は「しろい」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0236",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "八",
+      "word": "八",
+      "prompt": "用例「八月・八方」を手がかりに、「八」の常用漢字表の音訓を答えなさい。",
+      "answer": "はち",
+      "reading": "はち",
+      "sourceReading": "ハチ",
+      "examples": [
+        "八月",
+        "八方"
+      ],
+      "explanation": "常用漢字表に載る「八」の音訓は「はち」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0237",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "八",
+      "word": "八",
+      "prompt": "用例「八」を手がかりに、「八」の常用漢字表の音訓を答えなさい。",
+      "answer": "や",
+      "reading": "や",
+      "sourceReading": "や",
+      "examples": [],
+      "explanation": "常用漢字表に載る「八」の音訓は「や」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0238",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "八",
+      "word": "八",
+      "prompt": "用例「八つ当たり」を手がかりに、「八」の常用漢字表の音訓を答えなさい。",
+      "answer": "やつ",
+      "reading": "やつ",
+      "sourceReading": "やつ",
+      "examples": [
+        "八つ当たり"
+      ],
+      "explanation": "常用漢字表に載る「八」の音訓は「やつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0239",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "八",
+      "word": "八",
+      "prompt": "用例「八つ」を手がかりに、「八」の常用漢字表の音訓を答えなさい。",
+      "answer": "やっつ",
+      "reading": "やっつ",
+      "sourceReading": "やっつ",
+      "examples": [
+        "八つ"
+      ],
+      "explanation": "常用漢字表に載る「八」の音訓は「やっつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0240",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "八",
+      "word": "八",
+      "prompt": "用例「八日」を手がかりに、「八」の常用漢字表の音訓を答えなさい。",
+      "answer": "よう",
+      "reading": "よう",
+      "sourceReading": "よう",
+      "examples": [
+        "八日"
+      ],
+      "explanation": "常用漢字表に載る「八」の音訓は「よう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0241",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "百",
+      "word": "百",
+      "prompt": "用例「数百」を手がかりに、「百」の常用漢字表の音訓を答えなさい。",
+      "answer": "ひゃく",
+      "reading": "ひゃく",
+      "sourceReading": "ヒャク",
+      "examples": [
+        "数百"
+      ],
+      "explanation": "常用漢字表に載る「百」の音訓は「ひゃく」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0242",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "文",
+      "word": "文",
+      "prompt": "用例「文学・作文」を手がかりに、「文」の常用漢字表の音訓を答えなさい。",
+      "answer": "ぶん",
+      "reading": "ぶん",
+      "sourceReading": "ブン",
+      "examples": [
+        "文学",
+        "作文"
+      ],
+      "explanation": "常用漢字表に載る「文」の音訓は「ぶん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0243",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "文",
+      "word": "文",
+      "prompt": "用例「文字・天文学」を手がかりに、「文」の常用漢字表の音訓を答えなさい。",
+      "answer": "もん",
+      "reading": "もん",
+      "sourceReading": "モン",
+      "examples": [
+        "文字",
+        "天文学"
+      ],
+      "explanation": "常用漢字表に載る「文」の音訓は「もん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0244",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "文",
+      "word": "文",
+      "prompt": "用例「文」を手がかりに、「文」の常用漢字表の音訓を答えなさい。",
+      "answer": "ふみ",
+      "reading": "ふみ",
+      "sourceReading": "ふみ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「文」の音訓は「ふみ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0245",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "木",
+      "word": "木",
+      "prompt": "用例「木石・大木・土木」を手がかりに、「木」の常用漢字表の音訓を答えなさい。",
+      "answer": "ぼく",
+      "reading": "ぼく",
+      "sourceReading": "ボク",
+      "examples": [
+        "木石",
+        "大木",
+        "土木"
+      ],
+      "explanation": "常用漢字表に載る「木」の音訓は「ぼく」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0246",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "木",
+      "word": "木",
+      "prompt": "用例「木」を手がかりに、「木」の常用漢字表の音訓を答えなさい。",
+      "answer": "もく",
+      "reading": "もく",
+      "sourceReading": "モク",
+      "examples": [],
+      "explanation": "常用漢字表に載る「木」の音訓は「もく」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0247",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "木",
+      "word": "木",
+      "prompt": "用例「木」を手がかりに、「木」の常用漢字表の音訓を答えなさい。",
+      "answer": "き",
+      "reading": "き",
+      "sourceReading": "き",
+      "examples": [
+        "木"
+      ],
+      "explanation": "常用漢字表に載る「木」の音訓は「き」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0248",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "木",
+      "word": "木",
+      "prompt": "用例「木立」を手がかりに、「木」の常用漢字表の音訓を答えなさい。",
+      "answer": "こ",
+      "reading": "こ",
+      "sourceReading": "こ",
+      "examples": [
+        "木立"
+      ],
+      "explanation": "常用漢字表に載る「木」の音訓は「こ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0249",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "本",
+      "word": "本",
+      "prompt": "用例「本来」を手がかりに、「本」の常用漢字表の音訓を答えなさい。",
+      "answer": "ほん",
+      "reading": "ほん",
+      "sourceReading": "ホン",
+      "examples": [
+        "本来"
+      ],
+      "explanation": "常用漢字表に載る「本」の音訓は「ほん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0250",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "本",
+      "word": "本",
+      "prompt": "用例「本」を手がかりに、「本」の常用漢字表の音訓を答えなさい。",
+      "answer": "もと",
+      "reading": "もと",
+      "sourceReading": "もと",
+      "examples": [
+        "本"
+      ],
+      "explanation": "常用漢字表に載る「本」の音訓は「もと」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0251",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "名",
+      "word": "名",
+      "prompt": "用例「名」を手がかりに、「名」の常用漢字表の音訓を答えなさい。",
+      "answer": "めい",
+      "reading": "めい",
+      "sourceReading": "メイ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「名」の音訓は「めい」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0252",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "名",
+      "word": "名",
+      "prompt": "用例「名字・本名・大名」を手がかりに、「名」の常用漢字表の音訓を答えなさい。",
+      "answer": "みょう",
+      "reading": "みょう",
+      "sourceReading": "ミョウ",
+      "examples": [
+        "名字",
+        "本名",
+        "大名"
+      ],
+      "explanation": "常用漢字表に載る「名」の音訓は「みょう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0253",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "名",
+      "word": "名",
+      "prompt": "用例「名・名前」を手がかりに、「名」の常用漢字表の音訓を答えなさい。",
+      "answer": "な",
+      "reading": "な",
+      "sourceReading": "な",
+      "examples": [
+        "名",
+        "名前"
+      ],
+      "explanation": "常用漢字表に載る「名」の音訓は「な」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0254",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "目",
+      "word": "目",
+      "prompt": "用例「目前」を手がかりに、「目」の常用漢字表の音訓を答えなさい。",
+      "answer": "もく",
+      "reading": "もく",
+      "sourceReading": "モク",
+      "examples": [
+        "目前"
+      ],
+      "explanation": "常用漢字表に載る「目」の音訓は「もく」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0255",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "目",
+      "word": "目",
+      "prompt": "用例「目」を手がかりに、「目」の常用漢字表の音訓を答えなさい。",
+      "answer": "ぼく",
+      "reading": "ぼく",
+      "sourceReading": "ボク",
+      "examples": [],
+      "explanation": "常用漢字表に載る「目」の音訓は「ぼく」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0256",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "目",
+      "word": "目",
+      "prompt": "用例「目・目立つ」を手がかりに、「目」の常用漢字表の音訓を答えなさい。",
+      "answer": "め",
+      "reading": "め",
+      "sourceReading": "め",
+      "examples": [
+        "目",
+        "目立つ"
+      ],
+      "explanation": "常用漢字表に載る「目」の音訓は「め」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0257",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "目",
+      "word": "目",
+      "prompt": "用例「目の当たり」を手がかりに、「目」の常用漢字表の音訓を答えなさい。",
+      "answer": "ま",
+      "reading": "ま",
+      "sourceReading": "ま",
+      "examples": [
+        "目の当たり"
+      ],
+      "explanation": "常用漢字表に載る「目」の音訓は「ま」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0258",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "立",
+      "word": "立",
+      "prompt": "用例「立」を手がかりに、「立」の常用漢字表の音訓を答えなさい。",
+      "answer": "りつ",
+      "reading": "りつ",
+      "sourceReading": "リツ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「立」の音訓は「りつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0259",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "立",
+      "word": "立",
+      "prompt": "用例「立」を手がかりに、「立」の常用漢字表の音訓を答えなさい。",
+      "answer": "りゅう",
+      "reading": "りゅう",
+      "sourceReading": "リュウ",
+      "examples": [],
+      "explanation": "常用漢字表に載る「立」の音訓は「りゅう」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0260",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "立",
+      "word": "立",
+      "prompt": "用例「立つ・立場・夕立」を手がかりに、「立」の常用漢字表の音訓を答えなさい。",
+      "answer": "たつ",
+      "reading": "たつ",
+      "sourceReading": "たつ",
+      "examples": [
+        "立つ",
+        "立場",
+        "夕立"
+      ],
+      "explanation": "常用漢字表に載る「立」の音訓は「たつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0261",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "立",
+      "word": "立",
+      "prompt": "用例「立てる」を手がかりに、「立」の常用漢字表の音訓を答えなさい。",
+      "answer": "たてる",
+      "reading": "たてる",
+      "sourceReading": "たてる",
+      "examples": [
+        "立てる"
+      ],
+      "explanation": "常用漢字表に載る「立」の音訓は「たてる」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0262",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "力",
+      "word": "力",
+      "prompt": "用例「力」を手がかりに、「力」の常用漢字表の音訓を答えなさい。",
+      "answer": "りょく",
+      "reading": "りょく",
+      "sourceReading": "リョク",
+      "examples": [],
+      "explanation": "常用漢字表に載る「力」の音訓は「りょく」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0263",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "力",
+      "word": "力",
+      "prompt": "用例「力作・馬力」を手がかりに、「力」の常用漢字表の音訓を答えなさい。",
+      "answer": "りき",
+      "reading": "りき",
+      "sourceReading": "リキ",
+      "examples": [
+        "力作",
+        "馬力"
+      ],
+      "explanation": "常用漢字表に載る「力」の音訓は「りき」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0264",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "力",
+      "word": "力",
+      "prompt": "用例「力」を手がかりに、「力」の常用漢字表の音訓を答えなさい。",
+      "answer": "ちから",
+      "reading": "ちから",
+      "sourceReading": "ちから",
+      "examples": [
+        "力"
+      ],
+      "explanation": "常用漢字表に載る「力」の音訓は「ちから」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0265",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "林",
+      "word": "林",
+      "prompt": "用例「林立・山林」を手がかりに、「林」の常用漢字表の音訓を答えなさい。",
+      "answer": "りん",
+      "reading": "りん",
+      "sourceReading": "リン",
+      "examples": [
+        "林立",
+        "山林"
+      ],
+      "explanation": "常用漢字表に載る「林」の音訓は「りん」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0266",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "林",
+      "word": "林",
+      "prompt": "用例「林」を手がかりに、「林」の常用漢字表の音訓を答えなさい。",
+      "answer": "はやし",
+      "reading": "はやし",
+      "sourceReading": "はやし",
+      "examples": [
+        "林"
+      ],
+      "explanation": "常用漢字表に載る「林」の音訓は「はやし」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0267",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "六",
+      "word": "六",
+      "prompt": "用例「六月」を手がかりに、「六」の常用漢字表の音訓を答えなさい。",
+      "answer": "ろく",
+      "reading": "ろく",
+      "sourceReading": "ロク",
+      "examples": [
+        "六月"
+      ],
+      "explanation": "常用漢字表に載る「六」の音訓は「ろく」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0268",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "六",
+      "word": "六",
+      "prompt": "用例「六月目」を手がかりに、「六」の常用漢字表の音訓を答えなさい。",
+      "answer": "む",
+      "reading": "む",
+      "sourceReading": "む",
+      "examples": [
+        "六月目"
+      ],
+      "explanation": "常用漢字表に載る「六」の音訓は「む」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0269",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "六",
+      "word": "六",
+      "prompt": "用例「六つ切り」を手がかりに、「六」の常用漢字表の音訓を答えなさい。",
+      "answer": "むつ",
+      "reading": "むつ",
+      "sourceReading": "むつ",
+      "examples": [
+        "六つ切り"
+      ],
+      "explanation": "常用漢字表に載る「六」の音訓は「むつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0270",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "六",
+      "word": "六",
+      "prompt": "用例「六つ」を手がかりに、「六」の常用漢字表の音訓を答えなさい。",
+      "answer": "むっつ",
+      "reading": "むっつ",
+      "sourceReading": "むっつ",
+      "examples": [
+        "六つ"
+      ],
+      "explanation": "常用漢字表に載る「六」の音訓は「むっつ」です。用例中の表層音とは異なる場合があります。"
+    },
+    {
+      "id": "g9-yomi-base-0271",
+      "field": "yomi",
+      "mode": "kana",
+      "targetChar": "六",
+      "word": "六",
+      "prompt": "用例「六日」を手がかりに、「六」の常用漢字表の音訓を答えなさい。",
+      "answer": "むい",
+      "reading": "むい",
+      "sourceReading": "むい",
+      "examples": [
+        "六日"
+      ],
+      "explanation": "常用漢字表に載る「六」の音訓は「むい」です。用例中の表層音とは異なる場合があります。"
+    }
+  ]
+}

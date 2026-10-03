@@ -1,0 +1,2018 @@
+{
+  "metadata": {
+    "grade": 9,
+    "field": "sameBushu",
+    "count": 118,
+    "generatedFromPrimaryData": true,
+    "gradeReadingScopeVerified": false,
+    "note": "累計範囲から同部首字を選びます。"
+  },
+  "questions": [
+    {
+      "id": "g9-same-bushu-0001",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "万",
+      "prompt": "「万」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "円",
+        "王"
+      ],
+      "answer": "一",
+      "needsReview": false,
+      "explanation": "「万」と「一」の部首は「一」です。"
+    },
+    {
+      "id": "g9-same-bushu-0002",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "京",
+      "prompt": "「京」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "交",
+        "雨",
+        "円"
+      ],
+      "answer": "交",
+      "needsReview": false,
+      "explanation": "「京」と「交」の部首は「亠」です。"
+    },
+    {
+      "id": "g9-same-bushu-0003",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "交",
+      "prompt": "「交」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "京",
+        "円"
+      ],
+      "answer": "京",
+      "needsReview": false,
+      "explanation": "「交」と「京」の部首は「亠」です。"
+    },
+    {
+      "id": "g9-same-bushu-0004",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "何",
+      "prompt": "「何」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "円",
+        "作"
+      ],
+      "answer": "作",
+      "needsReview": false,
+      "explanation": "「何」と「作」の部首は「人」です。"
+    },
+    {
+      "id": "g9-same-bushu-0005",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "会",
+      "prompt": "「会」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "体",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "体",
+      "needsReview": false,
+      "explanation": "「会」と「体」の部首は「人」です。"
+    },
+    {
+      "id": "g9-same-bushu-0006",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "今",
+      "prompt": "「今」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "休",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "休",
+      "needsReview": false,
+      "explanation": "「今」と「休」の部首は「人」です。"
+    },
+    {
+      "id": "g9-same-bushu-0007",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "作",
+      "prompt": "「作」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "人",
+        "雨",
+        "円"
+      ],
+      "answer": "人",
+      "needsReview": false,
+      "explanation": "「作」と「人」の部首は「人」です。"
+    },
+    {
+      "id": "g9-same-bushu-0008",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "体",
+      "prompt": "「体」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "何",
+        "円"
+      ],
+      "answer": "何",
+      "needsReview": false,
+      "explanation": "「体」と「何」の部首は「人」です。"
+    },
+    {
+      "id": "g9-same-bushu-0009",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "兄",
+      "prompt": "「兄」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "円",
+        "先"
+      ],
+      "answer": "先",
+      "needsReview": true,
+      "explanation": "「兄」と「先」の部首は「儿」です。"
+    },
+    {
+      "id": "g9-same-bushu-0010",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "元",
+      "prompt": "「元」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "兄",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "兄",
+      "needsReview": true,
+      "explanation": "「元」と「兄」の部首は「儿」です。"
+    },
+    {
+      "id": "g9-same-bushu-0011",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "光",
+      "prompt": "「光」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "元",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "元",
+      "needsReview": true,
+      "explanation": "「光」と「元」の部首は「儿」です。"
+    },
+    {
+      "id": "g9-same-bushu-0012",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "公",
+      "prompt": "「公」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "八",
+        "雨",
+        "円"
+      ],
+      "answer": "八",
+      "needsReview": false,
+      "explanation": "「公」と「八」の部首は「八」です。"
+    },
+    {
+      "id": "g9-same-bushu-0013",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "内",
+      "prompt": "「内」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "円",
+        "王"
+      ],
+      "answer": "円",
+      "needsReview": true,
+      "explanation": "「内」と「円」の部首は「冂」です。"
+    },
+    {
+      "id": "g9-same-bushu-0014",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "切",
+      "prompt": "「切」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "前",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "前",
+      "needsReview": true,
+      "explanation": "「切」と「前」の部首は「刀」です。"
+    },
+    {
+      "id": "g9-same-bushu-0015",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "前",
+      "prompt": "「前」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "刀",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "刀",
+      "needsReview": true,
+      "explanation": "「前」と「刀」の部首は「刀」です。"
+    },
+    {
+      "id": "g9-same-bushu-0016",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "刀",
+      "prompt": "「刀」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "分",
+        "雨",
+        "円"
+      ],
+      "answer": "分",
+      "needsReview": true,
+      "explanation": "「刀」と「分」の部首は「刀」です。"
+    },
+    {
+      "id": "g9-same-bushu-0017",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "分",
+      "prompt": "「分」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "切",
+        "円"
+      ],
+      "answer": "切",
+      "needsReview": true,
+      "explanation": "「分」と「切」の部首は「刀」です。"
+    },
+    {
+      "id": "g9-same-bushu-0018",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "午",
+      "prompt": "「午」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "十",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "十",
+      "needsReview": true,
+      "explanation": "「午」と「十」の部首は「十」です。"
+    },
+    {
+      "id": "g9-same-bushu-0019",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "南",
+      "prompt": "「南」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "千",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "千",
+      "needsReview": true,
+      "explanation": "「南」と「千」の部首は「十」です。"
+    },
+    {
+      "id": "g9-same-bushu-0020",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "半",
+      "prompt": "「半」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "午",
+        "雨",
+        "円"
+      ],
+      "answer": "午",
+      "needsReview": true,
+      "explanation": "「半」と「午」の部首は「十」です。"
+    },
+    {
+      "id": "g9-same-bushu-0021",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "古",
+      "prompt": "「古」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "口",
+        "一",
+        "雨",
+        "円",
+        "王"
+      ],
+      "answer": "口",
+      "needsReview": true,
+      "explanation": "「古」と「口」の部首は「口」です。"
+    },
+    {
+      "id": "g9-same-bushu-0022",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "合",
+      "prompt": "「合」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "名",
+        "雨",
+        "円",
+        "王"
+      ],
+      "answer": "名",
+      "needsReview": true,
+      "explanation": "「合」と「名」の部首は「口」です。"
+    },
+    {
+      "id": "g9-same-bushu-0023",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "台",
+      "prompt": "「台」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "雨",
+        "古",
+        "円",
+        "王"
+      ],
+      "answer": "古",
+      "needsReview": true,
+      "explanation": "「台」と「古」の部首は「口」です。"
+    },
+    {
+      "id": "g9-same-bushu-0024",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "同",
+      "prompt": "「同」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "雨",
+        "円",
+        "合",
+        "王"
+      ],
+      "answer": "合",
+      "needsReview": true,
+      "explanation": "「同」と「合」の部首は「口」です。"
+    },
+    {
+      "id": "g9-same-bushu-0025",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "園",
+      "prompt": "「園」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "円",
+        "回"
+      ],
+      "answer": "回",
+      "needsReview": false,
+      "explanation": "「園」と「回」の部首は「囗」です。"
+    },
+    {
+      "id": "g9-same-bushu-0026",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "回",
+      "prompt": "「回」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "国",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "国",
+      "needsReview": false,
+      "explanation": "「回」と「国」の部首は「囗」です。"
+    },
+    {
+      "id": "g9-same-bushu-0027",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "国",
+      "prompt": "「国」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "図",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "図",
+      "needsReview": false,
+      "explanation": "「国」と「図」の部首は「囗」です。"
+    },
+    {
+      "id": "g9-same-bushu-0028",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "図",
+      "prompt": "「図」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "四",
+        "雨",
+        "円"
+      ],
+      "answer": "四",
+      "needsReview": false,
+      "explanation": "「図」と「四」の部首は「囗」です。"
+    },
+    {
+      "id": "g9-same-bushu-0029",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "場",
+      "prompt": "「場」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "地",
+        "円"
+      ],
+      "answer": "地",
+      "needsReview": false,
+      "explanation": "「場」と「地」の部首は「土」です。"
+    },
+    {
+      "id": "g9-same-bushu-0030",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "地",
+      "prompt": "「地」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "円",
+        "土"
+      ],
+      "answer": "土",
+      "needsReview": false,
+      "explanation": "「地」と「土」の部首は「土」です。"
+    },
+    {
+      "id": "g9-same-bushu-0031",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "声",
+      "prompt": "「声」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "売",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "売",
+      "needsReview": true,
+      "explanation": "「声」と「売」の部首は「士」です。"
+    },
+    {
+      "id": "g9-same-bushu-0032",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "売",
+      "prompt": "「売」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "声",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "声",
+      "needsReview": true,
+      "explanation": "「売」と「声」の部首は「士」です。"
+    },
+    {
+      "id": "g9-same-bushu-0033",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "外",
+      "prompt": "「外」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "夜",
+        "円"
+      ],
+      "answer": "夜",
+      "needsReview": true,
+      "explanation": "「外」と「夜」の部首は「夕」です。"
+    },
+    {
+      "id": "g9-same-bushu-0034",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "多",
+      "prompt": "「多」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "円",
+        "夕"
+      ],
+      "answer": "夕",
+      "needsReview": false,
+      "explanation": "「多」と「夕」の部首は「夕」です。"
+    },
+    {
+      "id": "g9-same-bushu-0035",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "夜",
+      "prompt": "「夜」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "外",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "外",
+      "needsReview": true,
+      "explanation": "「夜」と「外」の部首は「夕」です。"
+    },
+    {
+      "id": "g9-same-bushu-0036",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "太",
+      "prompt": "「太」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "天",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "天",
+      "needsReview": true,
+      "explanation": "「太」と「天」の部首は「大」です。"
+    },
+    {
+      "id": "g9-same-bushu-0037",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "姉",
+      "prompt": "「姉」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "女",
+        "雨",
+        "円"
+      ],
+      "answer": "女",
+      "needsReview": false,
+      "explanation": "「姉」と「女」の部首は「女」です。"
+    },
+    {
+      "id": "g9-same-bushu-0038",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "妹",
+      "prompt": "「妹」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "姉",
+        "円"
+      ],
+      "answer": "姉",
+      "needsReview": false,
+      "explanation": "「妹」と「姉」の部首は「女」です。"
+    },
+    {
+      "id": "g9-same-bushu-0039",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "家",
+      "prompt": "「家」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "円",
+        "室"
+      ],
+      "answer": "室",
+      "needsReview": false,
+      "explanation": "「家」と「室」の部首は「宀」です。"
+    },
+    {
+      "id": "g9-same-bushu-0040",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "室",
+      "prompt": "「室」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "家",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "家",
+      "needsReview": false,
+      "explanation": "「室」と「家」の部首は「宀」です。"
+    },
+    {
+      "id": "g9-same-bushu-0041",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "少",
+      "prompt": "「少」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "小",
+        "雨",
+        "円"
+      ],
+      "answer": "小",
+      "needsReview": true,
+      "explanation": "「少」と「小」の部首は「小」です。"
+    },
+    {
+      "id": "g9-same-bushu-0042",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "岩",
+      "prompt": "「岩」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "山",
+        "円"
+      ],
+      "answer": "山",
+      "needsReview": false,
+      "explanation": "「岩」と「山」の部首は「山」です。"
+    },
+    {
+      "id": "g9-same-bushu-0043",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "工",
+      "prompt": "「工」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "円",
+        "左"
+      ],
+      "answer": "左",
+      "needsReview": false,
+      "explanation": "「工」と「左」の部首は「工」です。"
+    },
+    {
+      "id": "g9-same-bushu-0044",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "帰",
+      "prompt": "「帰」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "市",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "市",
+      "needsReview": true,
+      "explanation": "「帰」と「市」の部首は「巾」です。"
+    },
+    {
+      "id": "g9-same-bushu-0045",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "市",
+      "prompt": "「市」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "帰",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "帰",
+      "needsReview": true,
+      "explanation": "「市」と「帰」の部首は「巾」です。"
+    },
+    {
+      "id": "g9-same-bushu-0046",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "広",
+      "prompt": "「広」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "店",
+        "雨",
+        "円"
+      ],
+      "answer": "店",
+      "needsReview": false,
+      "explanation": "「広」と「店」の部首は「广」です。"
+    },
+    {
+      "id": "g9-same-bushu-0047",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "店",
+      "prompt": "「店」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "広",
+        "円"
+      ],
+      "answer": "広",
+      "needsReview": false,
+      "explanation": "「店」と「広」の部首は「广」です。"
+    },
+    {
+      "id": "g9-same-bushu-0048",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "引",
+      "prompt": "「引」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "円",
+        "弱"
+      ],
+      "answer": "弱",
+      "needsReview": true,
+      "explanation": "「引」と「弱」の部首は「弓」です。"
+    },
+    {
+      "id": "g9-same-bushu-0049",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "弓",
+      "prompt": "「弓」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "弟",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "弟",
+      "needsReview": true,
+      "explanation": "「弓」と「弟」の部首は「弓」です。"
+    },
+    {
+      "id": "g9-same-bushu-0050",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "強",
+      "prompt": "「強」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "引",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "引",
+      "needsReview": false,
+      "explanation": "「強」と「引」の部首は「弓」です。"
+    },
+    {
+      "id": "g9-same-bushu-0051",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "弱",
+      "prompt": "「弱」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "弓",
+        "雨",
+        "円"
+      ],
+      "answer": "弓",
+      "needsReview": true,
+      "explanation": "「弱」と「弓」の部首は「弓」です。"
+    },
+    {
+      "id": "g9-same-bushu-0052",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "弟",
+      "prompt": "「弟」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "強",
+        "円"
+      ],
+      "answer": "強",
+      "needsReview": true,
+      "explanation": "「弟」と「強」の部首は「弓」です。"
+    },
+    {
+      "id": "g9-same-bushu-0053",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "思",
+      "prompt": "「思」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "心",
+        "雨",
+        "円"
+      ],
+      "answer": "心",
+      "needsReview": true,
+      "explanation": "「思」と「心」の部首は「心」です。"
+    },
+    {
+      "id": "g9-same-bushu-0054",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "心",
+      "prompt": "「心」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "思",
+        "円"
+      ],
+      "answer": "思",
+      "needsReview": true,
+      "explanation": "「心」と「思」の部首は「心」です。"
+    },
+    {
+      "id": "g9-same-bushu-0055",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "才",
+      "prompt": "「才」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "手",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "手",
+      "needsReview": true,
+      "explanation": "「才」と「手」の部首は「手」です。"
+    },
+    {
+      "id": "g9-same-bushu-0056",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "教",
+      "prompt": "「教」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "数",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "数",
+      "needsReview": false,
+      "explanation": "「教」と「数」の部首は「攴」です。"
+    },
+    {
+      "id": "g9-same-bushu-0057",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "数",
+      "prompt": "「数」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "教",
+        "雨",
+        "円"
+      ],
+      "answer": "教",
+      "needsReview": false,
+      "explanation": "「数」と「教」の部首は「攴」です。"
+    },
+    {
+      "id": "g9-same-bushu-0058",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "時",
+      "prompt": "「時」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "明",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "明",
+      "needsReview": false,
+      "explanation": "「時」と「明」の部首は「日」です。"
+    },
+    {
+      "id": "g9-same-bushu-0059",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "春",
+      "prompt": "「春」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "曜",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "曜",
+      "needsReview": false,
+      "explanation": "「春」と「曜」の部首は「日」です。"
+    },
+    {
+      "id": "g9-same-bushu-0060",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "星",
+      "prompt": "「星」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "早",
+        "雨",
+        "円"
+      ],
+      "answer": "早",
+      "needsReview": false,
+      "explanation": "「星」と「早」の部首は「日」です。"
+    },
+    {
+      "id": "g9-same-bushu-0061",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "晴",
+      "prompt": "「晴」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "日",
+        "円"
+      ],
+      "answer": "日",
+      "needsReview": false,
+      "explanation": "「晴」と「日」の部首は「日」です。"
+    },
+    {
+      "id": "g9-same-bushu-0062",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "昼",
+      "prompt": "「昼」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "円",
+        "時"
+      ],
+      "answer": "時",
+      "needsReview": true,
+      "explanation": "「昼」と「時」の部首は「日」です。"
+    },
+    {
+      "id": "g9-same-bushu-0063",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "明",
+      "prompt": "「明」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "春",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "春",
+      "needsReview": false,
+      "explanation": "「明」と「春」の部首は「日」です。"
+    },
+    {
+      "id": "g9-same-bushu-0064",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "曜",
+      "prompt": "「曜」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "星",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "星",
+      "needsReview": false,
+      "explanation": "「曜」と「星」の部首は「日」です。"
+    },
+    {
+      "id": "g9-same-bushu-0065",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "朝",
+      "prompt": "「朝」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "月",
+        "円"
+      ],
+      "answer": "月",
+      "needsReview": true,
+      "explanation": "「朝」と「月」の部首は「月」です。"
+    },
+    {
+      "id": "g9-same-bushu-0066",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "楽",
+      "prompt": "「楽」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "円",
+        "来"
+      ],
+      "answer": "来",
+      "needsReview": true,
+      "explanation": "「楽」と「来」の部首は「木」です。"
+    },
+    {
+      "id": "g9-same-bushu-0067",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "東",
+      "prompt": "「東」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "校",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "校",
+      "needsReview": true,
+      "explanation": "「東」と「校」の部首は「木」です。"
+    },
+    {
+      "id": "g9-same-bushu-0068",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "来",
+      "prompt": "「来」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "森",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "森",
+      "needsReview": true,
+      "explanation": "「来」と「森」の部首は「木」です。"
+    },
+    {
+      "id": "g9-same-bushu-0069",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "止",
+      "prompt": "「止」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "歩",
+        "円"
+      ],
+      "answer": "歩",
+      "needsReview": false,
+      "explanation": "「止」と「歩」の部首は「止」です。"
+    },
+    {
+      "id": "g9-same-bushu-0070",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "歩",
+      "prompt": "「歩」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "円",
+        "正"
+      ],
+      "answer": "正",
+      "needsReview": true,
+      "explanation": "「歩」と「正」の部首は「止」です。"
+    },
+    {
+      "id": "g9-same-bushu-0071",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "母",
+      "prompt": "「母」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "毎",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "毎",
+      "needsReview": false,
+      "explanation": "「母」と「毎」の部首は「毋」です。"
+    },
+    {
+      "id": "g9-same-bushu-0072",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "毎",
+      "prompt": "「毎」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "母",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "母",
+      "needsReview": false,
+      "explanation": "「毎」と「母」の部首は「毋」です。"
+    },
+    {
+      "id": "g9-same-bushu-0073",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "海",
+      "prompt": "「海」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "水",
+        "円"
+      ],
+      "answer": "水",
+      "needsReview": false,
+      "explanation": "「海」と「水」の部首は「水」です。"
+    },
+    {
+      "id": "g9-same-bushu-0074",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "活",
+      "prompt": "「活」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "円",
+        "海"
+      ],
+      "answer": "海",
+      "needsReview": false,
+      "explanation": "「活」と「海」の部首は「水」です。"
+    },
+    {
+      "id": "g9-same-bushu-0075",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "汽",
+      "prompt": "「汽」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "活",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "活",
+      "needsReview": false,
+      "explanation": "「汽」と「活」の部首は「水」です。"
+    },
+    {
+      "id": "g9-same-bushu-0076",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "池",
+      "prompt": "「池」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "汽",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "汽",
+      "needsReview": false,
+      "explanation": "「池」と「汽」の部首は「水」です。"
+    },
+    {
+      "id": "g9-same-bushu-0077",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "点",
+      "prompt": "「点」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "火",
+        "雨",
+        "円"
+      ],
+      "answer": "火",
+      "needsReview": true,
+      "explanation": "「点」と「火」の部首は「火」です。"
+    },
+    {
+      "id": "g9-same-bushu-0078",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "理",
+      "prompt": "「理」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "玉",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "玉",
+      "needsReview": false,
+      "explanation": "「理」と「玉」の部首は「玉」です。"
+    },
+    {
+      "id": "g9-same-bushu-0079",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "画",
+      "prompt": "「画」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "町",
+        "雨",
+        "円"
+      ],
+      "answer": "町",
+      "needsReview": true,
+      "explanation": "「画」と「町」の部首は「田」です。"
+    },
+    {
+      "id": "g9-same-bushu-0080",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "番",
+      "prompt": "「番」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "田",
+        "円"
+      ],
+      "answer": "田",
+      "needsReview": true,
+      "explanation": "「番」と「田」の部首は「田」です。"
+    },
+    {
+      "id": "g9-same-bushu-0081",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "直",
+      "prompt": "「直」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "円",
+        "目"
+      ],
+      "answer": "目",
+      "needsReview": true,
+      "explanation": "「直」と「目」の部首は「目」です。"
+    },
+    {
+      "id": "g9-same-bushu-0082",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "知",
+      "prompt": "「知」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "矢",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "矢",
+      "needsReview": false,
+      "explanation": "「知」と「矢」の部首は「矢」です。"
+    },
+    {
+      "id": "g9-same-bushu-0083",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "矢",
+      "prompt": "「矢」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "知",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "知",
+      "needsReview": false,
+      "explanation": "「矢」と「知」の部首は「矢」です。"
+    },
+    {
+      "id": "g9-same-bushu-0084",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "科",
+      "prompt": "「科」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "秋",
+        "円"
+      ],
+      "answer": "秋",
+      "needsReview": false,
+      "explanation": "「科」と「秋」の部首は「禾」です。"
+    },
+    {
+      "id": "g9-same-bushu-0085",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "秋",
+      "prompt": "「秋」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "円",
+        "科"
+      ],
+      "answer": "科",
+      "needsReview": false,
+      "explanation": "「秋」と「科」の部首は「禾」です。"
+    },
+    {
+      "id": "g9-same-bushu-0086",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "算",
+      "prompt": "「算」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "答",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "答",
+      "needsReview": false,
+      "explanation": "「算」と「答」の部首は「竹」です。"
+    },
+    {
+      "id": "g9-same-bushu-0087",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "答",
+      "prompt": "「答」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "竹",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "竹",
+      "needsReview": false,
+      "explanation": "「答」と「竹」の部首は「竹」です。"
+    },
+    {
+      "id": "g9-same-bushu-0088",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "絵",
+      "prompt": "「絵」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "線",
+        "円"
+      ],
+      "answer": "線",
+      "needsReview": false,
+      "explanation": "「絵」と「線」の部首は「糸」です。"
+    },
+    {
+      "id": "g9-same-bushu-0089",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "細",
+      "prompt": "「細」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "円",
+        "組"
+      ],
+      "answer": "組",
+      "needsReview": false,
+      "explanation": "「細」と「組」の部首は「糸」です。"
+    },
+    {
+      "id": "g9-same-bushu-0090",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "紙",
+      "prompt": "「紙」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "糸",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "糸",
+      "needsReview": false,
+      "explanation": "「紙」と「糸」の部首は「糸」です。"
+    },
+    {
+      "id": "g9-same-bushu-0091",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "線",
+      "prompt": "「線」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "絵",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "絵",
+      "needsReview": false,
+      "explanation": "「線」と「絵」の部首は「糸」です。"
+    },
+    {
+      "id": "g9-same-bushu-0092",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "組",
+      "prompt": "「組」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "細",
+        "雨",
+        "円"
+      ],
+      "answer": "細",
+      "needsReview": false,
+      "explanation": "「組」と「細」の部首は「糸」です。"
+    },
+    {
+      "id": "g9-same-bushu-0093",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "聞",
+      "prompt": "「聞」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "耳",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "耳",
+      "needsReview": true,
+      "explanation": "「聞」と「耳」の部首は「耳」です。"
+    },
+    {
+      "id": "g9-same-bushu-0094",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "茶",
+      "prompt": "「茶」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "花",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "花",
+      "needsReview": false,
+      "explanation": "「茶」と「花」の部首は「艸」です。"
+    },
+    {
+      "id": "g9-same-bushu-0095",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "親",
+      "prompt": "「親」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "見",
+        "円"
+      ],
+      "answer": "見",
+      "needsReview": false,
+      "explanation": "「親」と「見」の部首は「見」です。"
+    },
+    {
+      "id": "g9-same-bushu-0096",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "記",
+      "prompt": "「記」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "計",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "計",
+      "needsReview": false,
+      "explanation": "「記」と「計」の部首は「言」です。"
+    },
+    {
+      "id": "g9-same-bushu-0097",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "計",
+      "prompt": "「計」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "言",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "言",
+      "needsReview": false,
+      "explanation": "「計」と「言」の部首は「言」です。"
+    },
+    {
+      "id": "g9-same-bushu-0098",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "言",
+      "prompt": "「言」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "語",
+        "雨",
+        "円"
+      ],
+      "answer": "語",
+      "needsReview": false,
+      "explanation": "「言」と「語」の部首は「言」です。"
+    },
+    {
+      "id": "g9-same-bushu-0099",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "語",
+      "prompt": "「語」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "読",
+        "円"
+      ],
+      "answer": "読",
+      "needsReview": false,
+      "explanation": "「語」と「読」の部首は「言」です。"
+    },
+    {
+      "id": "g9-same-bushu-0100",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "読",
+      "prompt": "「読」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "円",
+        "話"
+      ],
+      "answer": "話",
+      "needsReview": false,
+      "explanation": "「読」と「話」の部首は「言」です。"
+    },
+    {
+      "id": "g9-same-bushu-0101",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "話",
+      "prompt": "「話」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "記",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "記",
+      "needsReview": false,
+      "explanation": "「話」と「記」の部首は「言」です。"
+    },
+    {
+      "id": "g9-same-bushu-0102",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "買",
+      "prompt": "「買」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "貝",
+        "雨",
+        "円"
+      ],
+      "answer": "貝",
+      "needsReview": true,
+      "explanation": "「買」と「貝」の部首は「貝」です。"
+    },
+    {
+      "id": "g9-same-bushu-0103",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "遠",
+      "prompt": "「遠」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "円",
+        "通"
+      ],
+      "answer": "通",
+      "needsReview": true,
+      "explanation": "「遠」と「通」の部首は「辵」です。"
+    },
+    {
+      "id": "g9-same-bushu-0104",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "近",
+      "prompt": "「近」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "道",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "道",
+      "needsReview": true,
+      "explanation": "「近」と「道」の部首は「辵」です。"
+    },
+    {
+      "id": "g9-same-bushu-0105",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "週",
+      "prompt": "「週」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "遠",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "遠",
+      "needsReview": true,
+      "explanation": "「週」と「遠」の部首は「辵」です。"
+    },
+    {
+      "id": "g9-same-bushu-0106",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "通",
+      "prompt": "「通」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "近",
+        "雨",
+        "円"
+      ],
+      "answer": "近",
+      "needsReview": true,
+      "explanation": "「通」と「近」の部首は「辵」です。"
+    },
+    {
+      "id": "g9-same-bushu-0107",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "道",
+      "prompt": "「道」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "週",
+        "円"
+      ],
+      "answer": "週",
+      "needsReview": true,
+      "explanation": "「道」と「週」の部首は「辵」です。"
+    },
+    {
+      "id": "g9-same-bushu-0108",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "野",
+      "prompt": "「野」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "円",
+        "里"
+      ],
+      "answer": "里",
+      "needsReview": false,
+      "explanation": "「野」と「里」の部首は「里」です。"
+    },
+    {
+      "id": "g9-same-bushu-0109",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "里",
+      "prompt": "「里」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "野",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "野",
+      "needsReview": false,
+      "explanation": "「里」と「野」の部首は「里」です。"
+    },
+    {
+      "id": "g9-same-bushu-0110",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "間",
+      "prompt": "「間」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "門",
+        "雨",
+        "円"
+      ],
+      "answer": "門",
+      "needsReview": false,
+      "explanation": "「間」と「門」の部首は「門」です。"
+    },
+    {
+      "id": "g9-same-bushu-0111",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "門",
+      "prompt": "「門」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "間",
+        "円"
+      ],
+      "answer": "間",
+      "needsReview": false,
+      "explanation": "「門」と「間」の部首は「門」です。"
+    },
+    {
+      "id": "g9-same-bushu-0112",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "雲",
+      "prompt": "「雲」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "円",
+        "王",
+        "雨"
+      ],
+      "answer": "雨",
+      "needsReview": false,
+      "explanation": "「雲」と「雨」の部首は「雨」です。"
+    },
+    {
+      "id": "g9-same-bushu-0113",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "雪",
+      "prompt": "「雪」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "雲",
+        "一",
+        "右",
+        "円",
+        "王"
+      ],
+      "answer": "雲",
+      "needsReview": false,
+      "explanation": "「雪」と「雲」の部首は「雨」です。"
+    },
+    {
+      "id": "g9-same-bushu-0114",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "電",
+      "prompt": "「電」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "雪",
+        "右",
+        "円",
+        "王"
+      ],
+      "answer": "雪",
+      "needsReview": false,
+      "explanation": "「電」と「雪」の部首は「雨」です。"
+    },
+    {
+      "id": "g9-same-bushu-0115",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "顔",
+      "prompt": "「顔」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "頭",
+        "雨",
+        "円"
+      ],
+      "answer": "頭",
+      "needsReview": true,
+      "explanation": "「顔」と「頭」の部首は「頁」です。"
+    },
+    {
+      "id": "g9-same-bushu-0116",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "頭",
+      "prompt": "「頭」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "右",
+        "雨",
+        "顔",
+        "円"
+      ],
+      "answer": "顔",
+      "needsReview": true,
+      "explanation": "「頭」と「顔」の部首は「頁」です。"
+    },
+    {
+      "id": "g9-same-bushu-0117",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "鳥",
+      "prompt": "「鳥」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "鳴",
+        "一",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "鳴",
+      "needsReview": true,
+      "explanation": "「鳥」と「鳴」の部首は「鳥」です。"
+    },
+    {
+      "id": "g9-same-bushu-0118",
+      "field": "sameBushu",
+      "mode": "choice",
+      "targetChar": "鳴",
+      "prompt": "「鳴」と同じ部首の漢字を選びなさい。",
+      "choices": [
+        "一",
+        "鳥",
+        "右",
+        "雨",
+        "円"
+      ],
+      "answer": "鳥",
+      "needsReview": true,
+      "explanation": "「鳴」と「鳥」の部首は「鳥」です。"
+    }
+  ]
+}
