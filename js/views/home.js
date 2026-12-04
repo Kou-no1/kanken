@@ -203,7 +203,7 @@ export async function renderHome({ outlet }) {
 
   outlet.innerHTML = `
     <section class="home-page" aria-labelledby="home-title">
-      <div class="page-heading"><div><p class="page-eyebrow">漢検${profile.label}・きょうの学び</p><h1 id="home-title">一歩ずつ、合格へ。</h1></div><div class="grade-heading-actions"><p class="date-label">${DATE_FORMAT.format(new Date())}</p><a class="grade-switch-link" href="#/grades">級を選ぶ</a></div></div>
+      <div class="page-heading"><div><p class="page-eyebrow">漢検${profile.label}・きょうの学び</p><h1 id="home-title">一歩ずつ、合格へ。</h1></div><div class="grade-heading-actions"><p class="date-label">${DATE_FORMAT.format(new Date())}</p><a class="grade-switch-link" href="#/grades">級を選ぶ</a><button type="button" class="mb-share" data-share-url="https://manabitane.jp/kanken/" data-share-title="漢検 まなび帖" data-share-kind="material" hidden>この教材を共有</button></div></div>
 
       ${profile.diagnostic.enabled && profile.baseKanjiCount > 0 ? `<article class="card diagnostic-home-card" aria-label="よみの診断">
         <div class="diagnostic-seal" aria-hidden="true">診</div>
