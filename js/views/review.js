@@ -1,5 +1,6 @@
 // 漢検4級アプリ — 24時間リトライを最優先する弱点復習
 import { createHandwriteCanvas } from '../handwrite.js';
+import { mountWritingGrid } from '../handwrite-grid.js';
 import { createKanaPad } from '../kanapad.js';
 import { loadExamConfig } from '../data.js';
 import { resolveLearningItems } from '../item-resolver.js';
@@ -120,7 +121,7 @@ export async function renderReview({ outlet }) {
 
   function renderWriting(question, area) {
     area.innerHTML = `<div class="writing-stage"><canvas class="handwrite-canvas drill-canvas" width="320" height="320" aria-label="手書き回答欄"></canvas><div class="canvas-tools"><button type="button" class="tool-button" data-undo>一画もどす</button><button type="button" class="tool-button" data-clear>全部消す</button></div></div><button type="button" class="primary-button answer-submit" data-reveal>答えを見る</button><div class="self-score" hidden><p>見本とくらべて採点しましょう</p><div class="score-buttons"><button type="button" data-score="good" class="score-good">○<span>完璧</span></button><button type="button" data-score="again" class="score-again">△<span>惜しい</span></button><button type="button" data-score="wrong" class="score-wrong">×<span>まだ</span></button></div></div>`;
-    const canvas = createHandwriteCanvas(area.querySelector('canvas'));
+    const canvas = mountWritingGrid(area, question.answerDisplay || answerText(question));
     area.querySelector('[data-undo]').addEventListener('click', () => canvas.undo());
     area.querySelector('[data-clear]').addEventListener('click', () => canvas.clear());
     area.querySelector('[data-reveal]').addEventListener('click', (event) => {

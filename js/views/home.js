@@ -251,7 +251,7 @@ export async function renderHome({ outlet }) {
       <article class="card home-section badge-card">
         <div class="section-heading"><div><p class="page-eyebrow">分野別バッジ</p><h2>金バッジ ${summary.goldBadges}<small> / ${DRILL_FIELD_DEFINITIONS.length}</small></h2></div>${latestMock ? `<span class="last-mock">直近の${latestMock.complete === false ? '練習検定' : '模試'} ${latestMock.total}点</span>` : ''}</div>
         <div class="badge-grid">${badgeHtml(gamify)}</div>
-        <div class="button-row"><a class="secondary-button" href="#/drill">弱点分野を練習</a><a class="secondary-button" href="#/stats">記録を見る</a></div>
+        <div class="button-row"><a class="secondary-button" href="#/drill">弱点分野を練習</a><a class="secondary-button" href="#/stats">記録を見る</a><a class="secondary-button" href="#/catalog">漢字・熟語図鑑</a><a class="secondary-button" href="#/quality">教材の整備状況</a></div>
       </article>
     </section>`;
 

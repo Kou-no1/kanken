@@ -2,6 +2,7 @@
 import { loadExamConfig, loadQuestions } from '../data.js';
 import { createKanaPad } from '../kanapad.js';
 import { createHandwriteCanvas } from '../handwrite.js';
+import { mountWritingGrid } from '../handwrite-grid.js';
 import { FIELD_DEFINITIONS, fieldDefinition, getExamDefinition, isAnswerCorrect, scoreMock } from '../scoring.js';
 import { getGradeProfile } from '../grade-runtime.js';
 import { loadState, updateState } from '../store.js';
@@ -283,7 +284,7 @@ export function renderMock({ outlet }) {
   function renderWritingAnswer(question, area) {
     const target = Array.isArray(question.answer) ? question.answer[0] : question.answer;
     area.innerHTML = `<div class="writing-stage"><canvas class="handwrite-canvas drill-canvas" width="320" height="320" aria-label="手書き回答欄"></canvas><div class="canvas-tools"><button type="button" class="tool-button" data-undo>一画もどす</button><button type="button" class="tool-button" data-clear>全部消す</button></div></div><button type="button" class="primary-button mock-confirm" data-reveal>答えを見る</button><div class="self-score" hidden><p>見本とくらべて採点しましょう</p><div class="score-buttons"><button type="button" data-score="good" class="score-good">○<span>完璧</span></button><button type="button" data-score="again" class="score-again">△<span>惜しい</span></button><button type="button" data-score="wrong" class="score-wrong">×<span>まだ</span></button></div></div>`;
-    const canvas = createHandwriteCanvas(area.querySelector('canvas'));
+    const canvas = mountWritingGrid(area, target);
     area.querySelector('[data-undo]').addEventListener('click', () => canvas.undo());
     area.querySelector('[data-clear]').addEventListener('click', () => canvas.clear());
     area.querySelector('[data-reveal]').addEventListener('click', (event) => {

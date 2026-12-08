@@ -2,6 +2,7 @@
 import { loadExamConfig, loadQuestions } from '../data.js';
 import { createKanaPad } from '../kanapad.js';
 import { createHandwriteCanvas } from '../handwrite.js';
+import { mountWritingGrid } from '../handwrite-grid.js';
 import { DRILL_FIELD_DEFINITIONS, fieldDefinition, isAnswerCorrect, scoreField } from '../scoring.js';
 import { updateState } from '../store.js';
 import { recordSrsResult } from '../srs.js';
@@ -199,7 +200,7 @@ export function renderDrill({ outlet }) {
           <button type="button" data-writing-score="wrong" class="score-wrong">×<span>まだ</span></button>
         </div>
       </div>`;
-    const canvasApi = createHandwriteCanvas(area.querySelector('canvas'));
+    const canvasApi = mountWritingGrid(area, answerText(question));
     const undo = area.querySelector('[data-undo]');
     const clear = area.querySelector('[data-clear]');
     const submit = area.querySelector('.answer-submit');
