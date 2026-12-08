@@ -1,6 +1,7 @@
+import {appendUsageDrafts} from './upper-usage.mjs';
 import {appendContextDrafts} from './upper-context.mjs';
 // 固定出典・未校閲の独自問題。生成IDは安定。
-export function buildUpper({registry,specs,kankenCsv,table,radicalCsv,kanjidic,schoolJmdict,jukugo,titles,curated={},referenceReadings=[],contextDrafts={idioms:[],pairs:[],structures:[]}}){
+export function buildUpper({registry,specs,kankenCsv,table,radicalCsv,kanjidic,schoolJmdict,jukugo,titles,curated={},referenceReadings=[],contextDrafts={idioms:[],pairs:[],structures:[]},usageDrafts={}}){
 const files={},summary=[];const put=(p,v)=>{files[p]=JSON.stringify(v)+"\n"};
 const hira=s=>[...String(s||"")].map(c=>c>="ァ"&&c<="ヶ"?String.fromCodePoint(c.codePointAt(0)-96):c).join(""),chars=s=>String(s).match(/[\u3400-\u9fff\uf900-\ufaff]/g)||[],unique=a=>[...new Set(a)];
 function csv(s){let rows=[],row=[],field="",quoted=false;for(let i=0;i<s.length;i++){const c=s[i];if(quoted){if(c==='"'&&s[i+1]==='"'){field+='"';i++}else if(c==='"')quoted=false;else field+=c}else if(c==='"')quoted=true;else if(c===","){row.push(field);field=""}else if(c==="\n"){row.push(field.replace(/\r$/,""));rows.push(row);row=[];field=""}else field+=c}if(field||row.length){row.push(field);rows.push(row)}const h=rows.shift().map(x=>x.replace(/^\uFEFF/,""));return rows.filter(r=>r.some(Boolean)).map(r=>Object.fromEntries(h.map((x,i)=>[x,r[i]||""])))}
@@ -57,6 +58,7 @@ for(const ref of referenceReadings.filter(x=>x.grade===p.grade)){
   q("kakitori","reference:"+ref.char+":"+ref.word,{...evidence,mode:"handwrite",targetChar:x.char,word:ref.word,reading:ref.reading,prompt:writingPrompt,answer:x.char,explanation:`正答は「${x.char}」です。参照：漢字ペディア。級別読み範囲は未確認です。`});
 }
 appendContextDrafts({grade:p.grade,scope,pool,drafts:contextDrafts});
+appendUsageDrafts({grade:p.grade,scope,pool,drafts:usageDrafts,items});
 const readingChars=new Set(pool.yomi.flatMap(q=>[...String(q.word||""),q.targetChar]).filter(c=>ts.has(c)));
 const writingChars=new Set(pool.kakitori.map(q=>q.targetChar).filter(c=>ts.has(c)));
 const dir=`data/grades/${p.grade}/`,metadata={grade:p.grade,gradeReadingScopeVerified:false,source:"常用漢字表・既存JMdict照合・KANJIDIC2・自作未校閲問題"};
