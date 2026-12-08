@@ -1,5 +1,5 @@
 // 固定出典・未校閲の独自問題。生成IDは安定。
-export function buildUpper({registry,specs,kankenCsv,table,radicalCsv,kanjidic,schoolJmdict,jukugo,titles,curated={}}){
+export function buildUpper({registry,specs,kankenCsv,table,radicalCsv,kanjidic,schoolJmdict,jukugo,titles,curated={},referenceReadings=[]}){
 const files={},summary=[];const put=(p,v)=>{files[p]=JSON.stringify(v)+"\n"};
 const hira=s=>[...String(s||"")].map(c=>c>="ァ"&&c<="ヶ"?String.fromCodePoint(c.codePointAt(0)-96):c).join(""),chars=s=>String(s).match(/[\u3400-\u9fff\uf900-\ufaff]/g)||[],unique=a=>[...new Set(a)];
 function csv(s){let rows=[],row=[],field="",quoted=false;for(let i=0;i<s.length;i++){const c=s[i];if(quoted){if(c==='"'&&s[i+1]==='"'){field+='"';i++}else if(c==='"')quoted=false;else field+=c}else if(c==='"')quoted=true;else if(c===","){row.push(field);field=""}else if(c==="\n"){row.push(field.replace(/\r$/,""));rows.push(row);row=[];field=""}else field+=c}if(field||row.length){row.push(field);rows.push(row)}const h=rows.shift().map(x=>x.replace(/^\uFEFF/,""));return rows.filter(r=>r.some(Boolean)).map(r=>Object.fromEntries(h.map((x,i)=>[x,r[i]||""])))}
@@ -38,12 +38,31 @@ for(const [s,a,b] of homophones)if(allowed(s+a+b))q("doon",s,{mode:p.grade===3?"
 for(const [s,a,b] of corrections)if(allowed(s+b))q("goji",s,{mode:"handwrite",targetChar:a,prompt:`「${s.replace(a,b)}」の誤字一字を正しい漢字に直しなさい。`,answer:a,explanation:`正しくは「${s}」です。`,sourceEvidence:author});
 for(const [s,a,w,...other] of shapes)if(allowed(s+a+w+other.join("")))q("shikibetsu",s,{mode:"choice",targetChar:a,word:w,prompt:`${s}。括弧の語に使う漢字を選びなさい。`,answer:a,choices:[a,...other],explanation:`正しい表記は「${w}」です。`,sourceEvidence:author});
 for(const qs of Object.values(pool))for(const q of qs)if(q.choices){const i=parseInt(hash(q.id),36)%q.choices.length;q.choices=[...q.choices.slice(i),...q.choices.slice(0,i)];check(new Set(q.choices).size===q.choices.length&&q.choices.filter(x=>x===q.answer).length===1,"選択肢 "+q.id)}
+// 個別の読みを照合した不足字専用問題を追加。既存ID・出題内容は変更しない。
+for(const ref of referenceReadings.filter(x=>x.grade===p.grade)){
+  const x=items.find(item=>item.char===ref.char);
+  check(x&&ref.word.includes(x.char)&&allowed(ref.word)&&/^[ぁ-ゖー]+$/.test(ref.reading),"参照読みの範囲 "+ref.char);
+  check([...x.on,...x.kun].some(r=>r.replace(/-/g,"")===ref.sourceReading),"常用漢字表の音訓 "+ref.char);
+  check(!pool.yomi.some(q=>q.word===ref.word),"既存読み問題との重複 "+ref.word);
+  check(!pool.kakitori.some(q=>q.targetChar===ref.char),"既存書き取り対象との重複 "+ref.char);
+  const evidence={sourceEvidence:"reference-reading",sourceConfidence:"high",sourceUrl:ref.sourceUrl,checkedAt:ref.checkedAt,gradeReadingScopeVerified:false,readingKind:ref.kind};
+  let w=x.words.find(w=>w.w===ref.word&&w.r===ref.sourceReading);
+  if(!w){w={w:ref.word,r:ref.sourceReading};x.words.push(w)}
+  Object.assign(w,{reading:ref.reading,confidence:"high",usableForQuestions:true,...evidence});
+  const single=ref.kind==="single-on"||ref.kind==="single-kun";
+  const prompt=single?`「${ref.word}」の常用漢字表の${ref.kind==="single-on"?"音":"訓"}読みをひらがなで答えなさい。`:`${ref.context}「${ref.word}」の読みをひらがなで答えなさい。`;
+  q("yomi","reference:"+ref.char+":"+ref.word,{...evidence,mode:"kana",targetChar:x.char,word:ref.word,reading:ref.reading,prompt,answer:ref.reading,explanation:`「${ref.word}」は、この練習では「${ref.reading}」と読みます。参照：漢字ペディア。級別読み範囲は未確認です。`});
+  const writingPrompt=single?`${ref.context}。読み「${ref.reading}」、部首：${x.bushu}、${x.strokes}画。この漢字を一字書きなさい。`:`「${ref.word.replace(x.char,"□")}」（${ref.reading}）の□に入る漢字を書きなさい。部首：${x.bushu}、${x.strokes}画。`;
+  q("kakitori","reference:"+ref.char+":"+ref.word,{...evidence,mode:"handwrite",targetChar:x.char,word:ref.word,reading:ref.reading,prompt:writingPrompt,answer:x.char,explanation:`正答は「${x.char}」です。参照：漢字ペディア。級別読み範囲は未確認です。`});
+}
+const readingChars=new Set(pool.yomi.flatMap(q=>[...String(q.word||""),q.targetChar]).filter(c=>ts.has(c)));
+const writingChars=new Set(pool.kakitori.map(q=>q.targetChar).filter(c=>ts.has(c)));
 const dir=`data/grades/${p.grade}/`,metadata={grade:p.grade,gradeReadingScopeVerified:false,source:"常用漢字表・既存JMdict照合・KANJIDIC2・自作未校閲問題"};
 put(dir+"kanji.json",{metadata:{...metadata,characterCount:items.length},items});put(dir+"base.json",{metadata:{grade:p.grade,count:base.length},items:base});put(dir+"steps.json",{metadata:{grade:p.grade,totalSteps:steps.length,totalKanji:items.length,stepSize:8},steps});
 const counts={};for(const [f,qs] of Object.entries(pool)){counts["q_"+f]=qs.length;put(dir+"questions/q_"+f+".json",{metadata:{...metadata,field:f,count:qs.length,manualReviewRequired:qs.some(q=>q.sourceEvidence===author||q.sourceEvidence==="original-reading-draft")},questions:qs})}
 const exam={metadata:{title:`漢検${p.label} 練習検定`,source:spec.source,note:"2026年度第1回標準解答の問数・配点のみ参照。独自問題は未校閲。"},grade:p.grade,gradeReadingScopeVerified:false,durationMinutes:60,totalQuestions:spec.totalQuestions,totalPoints:200,passScore:spec.passScore,fields,supplementalFields};check(fields.reduce((s,f)=>s+f.maxPoints,0)===200&&fields.reduce((s,f)=>s+f.questionCount,0)===exam.totalQuestions,"配点");
 put(dir+"exam_config.json",exam);put(dir+"config.json",{examDate:"2027-02-14",gasUrl:"",syncToken:"",dailyNewCount:8,reviewLimit:60,totalKanji:p.newKanjiCount});put(dir+"titles.json",{titles:titles.titles.map(t=>{const c=JSON.parse(JSON.stringify(t.condition));if(c.type==="masteredKanji")c.value=Math.max(1,Math.floor(c.value*p.newKanjiCount/313));if(c.type==="mockTimeAndScore")c.value={maxSeconds:3000,minScore:spec.passScore};return{...t,condition:c}})});
-const coverage={metadata:{grade:p.grade,gradeReadingScopeVerified:false,manualReviewRequired:true},characterCoverage:{expectedNew:p.newKanjiCount,generatedNew:items.length,base:base.length,cumulative:scope.size},questionCounts:counts,readingCoverage:{newCharactersWithWordQuestion:new Set(pool.yomi.map(q=>q.targetChar)).size},radicalCoverage:{needsReviewCharacters:items.filter(x=>x.bushuConfidence==="check").map(x=>x.char)},shortFields:fields.filter(f=>pool[f.id].length<f.questionCount).map(f=>f.id),warnings:["個別の級別読み範囲は未確認。","自作問題は未校閲。","不足分野を問題の複製で補わない。"]};put(dir+"coverage.json",coverage);check(new Set(steps.flatMap(s=>s.chars)).size===target.length,"ステップ");summary.push({grade:p.label,characters:items.length,steps:steps.length,counts,shortFields:coverage.shortFields,wordCoverage:coverage.readingCoverage.newCharactersWithWordQuestion,exam:[exam.totalQuestions,200,exam.passScore]});
+const coverage={metadata:{grade:p.grade,gradeReadingScopeVerified:false,manualReviewRequired:true},characterCoverage:{expectedNew:p.newKanjiCount,generatedNew:items.length,base:base.length,cumulative:scope.size},questionCounts:counts,readingCoverage:{newCharactersWithWordQuestion:new Set(pool.yomi.map(q=>q.targetChar)).size,newCharactersWithReadingQuestion:readingChars.size,newCharactersWithWritingQuestion:writingChars.size,readingMissing:target.filter(c=>!readingChars.has(c)),writingMissing:target.filter(c=>!writingChars.has(c)),note:'読みは熟語に含まれる新出字を数える。単字読みも含む。書き取りは正答対象字を数える。個別の級別読み範囲・全教材の校閲は未確認。'},radicalCoverage:{needsReviewCharacters:items.filter(x=>x.bushuConfidence==="check").map(x=>x.char)},shortFields:fields.filter(f=>pool[f.id].length<f.questionCount).map(f=>f.id),warnings:["個別の級別読み範囲は未確認。","自作問題は未校閲。","不足分野を問題の複製で補わない。"]};put(dir+"coverage.json",coverage);check(new Set(steps.flatMap(s=>s.chars)).size===target.length,"ステップ");summary.push({grade:p.label,characters:items.length,steps:steps.length,counts,shortFields:coverage.shortFields,wordCoverage:coverage.readingCoverage.newCharactersWithReadingQuestion,writingCoverage:coverage.readingCoverage.newCharactersWithWritingQuestion,exam:[exam.totalQuestions,200,exam.passScore]});
 }
 return{files,summary}
 }

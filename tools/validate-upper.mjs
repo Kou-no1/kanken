@@ -6,6 +6,8 @@ export async function validateUpperData(){
  for(const [p,c] of Object.entries(result.files))assert.deepEqual(JSON.parse(await readFile(new URL('../'+p,import.meta.url),'utf8')),JSON.parse(c),p);
  for (const entry of result.summary) {
   assert.deepEqual(entry.shortFields, [], entry.grade+'の分野別問題数');
+  assert.equal(entry.wordCoverage,entry.characters,entry.grade+'の新出字の読み網羅');
+  assert.equal(entry.writingCoverage,entry.characters,entry.grade+'の書き取り網羅');
   const g = entry.grade==='準2級' ? 2.5 : Number(entry.grade.replace('級',''));
   const prefix = 'data/grades/'+g+'/';
   const master = JSON.parse(result.files[prefix+'kanji.json']).items;

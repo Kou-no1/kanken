@@ -31,3 +31,7 @@ CC BY-SA 4.0 / https://www.edrdg.org/
 ## 上位級の字形・部首・画数
 
 KANJIDIC2 (Electronic Dictionary Research and Development Group) を scriptin/jmdict-simplified および jkindrix/japanese-language-data の固定リビジョンから取得したデータに基づきます。CC BY-SA 4.0。抽出元: https://github.com/jkindrix/japanese-language-data/blob/04014e06019fc9d4af76e6dbb64ec709fe863c4d/data/core/kanji-joyo.json 。出典・ライセンス情報: https://www.edrdg.org/edrdg/licence.html 。自作問題は公式過去問の本文を転載せず、未校閲の練習教材として区別します。
+
+## 上位級の不足字用の読み参照（2026-12-08）
+
+日本漢字能力検定協会「漢字ペディア」 https://www.kanjipedia.jp/ の個別項目で13字の読みを照合しました。項目URL、確認日、読みの種類は `data/source/upper-reference-readings.json` に記録。用語の読みという事実のみ参照し、辞書本文・図版・検定問題は転載せず問題文は独自作成。個別の級別読み範囲・商用利用条件・全教材の校閲は未確認です。
