@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 import { validatePhase9Data } from "./validate-phase9.mjs";
 import { fieldByFile, generatedTargetCounts, knownTitles } from "./lib/validation-config.mjs";
 import { validateSchoolData } from "./validate-school.mjs";
+import { validateUpperData } from "./validate-upper.mjs";
 const rootDir = fileURLToPath(new URL("..", import.meta.url));
 const errors = [];
 const warnings = [];
@@ -477,6 +478,8 @@ validateHeaderComments();
 validateServiceWorkerAssets();
 try { const school = await validateSchoolData(); process.stdout.write(`学校級検証: ${school.summary.join(" / ")}\n`); }
 catch (error) { errors.push(`data/grades:1:1 ${error.message}`); }
+try { const upper = await validateUpperData(); process.stdout.write(`上位級検証: ${upper.map(x => x.grade).join(" / ")}\n`); }
+catch (error) { errors.push(`data/grades/upper:1:1 ${error.message}`); }
 
 process.stdout.write(`範囲基準: ${baseCount}字 / 熟語読み: ${master.readingStats.fullReadings}件 / 問題利用可: ${master.readingStats.usable}件 / 範囲外除外: ${master.readingStats.outOfRange}件\n`);
 process.stdout.write(`読みconfidence: high ${jukugoCounts.high} / check ${jukugoCounts.check} / none ${jukugoCounts.none} / exclude ${jukugoCounts.exclude}\n`);

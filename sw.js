@@ -1,6 +1,6 @@
 // 漢検4級アプリ — オフライン利用のためのService Worker
 const CACHE_PREFIX = `kanken-manabicho-${new URL(self.registration.scope).pathname}-`;
-const CACHE_NAME = `${CACHE_PREFIX}v8`;
+const CACHE_NAME = `${CACHE_PREFIX}v9`;
 const APP_SHELL = [
   './',
   './index.html',
@@ -69,7 +69,7 @@ async function schoolAssets() {
     const root = profile.dataRoot;
     assets.push(`${root}/${profile.masterFile}`, `${root}/base.json`, `${root}/steps.json`, `${root}/config.json`, `${root}/titles.json`, `${root}/coverage.json`, `${root}/exam_config.json`);
     const config = await fetch(`${root}/exam_config.json`).then((response) => response.json());
-    config.fields.forEach((field) => assets.push(`${root}/questions/q_${field.id}.json`));
+    [...config.fields, ...(config.supplementalFields || [])].forEach((field) => assets.push(`${root}/questions/q_${field.id}.json`));
     if (profile.diagnostic.enabled) assets.push(`${root}/questions/q_yomi_base.json`);
   }
   return [...new Set(assets)];

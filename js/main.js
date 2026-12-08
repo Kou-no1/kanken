@@ -16,7 +16,7 @@ import { configureSyncForGrade } from './sync.js';
 import { configureStoreForGrade } from './store.js';
 import { initializeGrade } from './grade-runtime.js';
 import { loadExamConfig } from './data.js';
-import { configureScoring, FIELD_DEFINITIONS } from './scoring.js';
+import { configureScoring, DRILL_FIELD_DEFINITIONS } from './scoring.js';
 import { configureGamify } from './gamify.js';
 import { renderGrades } from './views/grades.js';
 import { configureSrsLimit } from './srs.js';
@@ -65,7 +65,7 @@ async function startApp() {
     configureStoreForGrade(profile);
     configureSyncForGrade(profile.grade);
     configureScoring(await loadExamConfig());
-    configureGamify(profile, FIELD_DEFINITIONS.map((field) => field.id));
+    configureGamify(profile, DRILL_FIELD_DEFINITIONS.map((field) => field.id));
     document.title = `漢検${profile.label} まなび帖`;
     document.querySelectorAll('[data-grade-label]').forEach((element) => { element.textContent = `漢検${profile.label}`; });
     document.querySelectorAll('[data-grade-mark]').forEach((element) => { element.textContent = profile.mark; });

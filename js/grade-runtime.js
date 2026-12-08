@@ -7,6 +7,8 @@ const DEFAULT_PROFILE = Object.freeze({
 });
 let profile = DEFAULT_PROFILE;
 let profiles = [DEFAULT_PROFILE];
+let plannedProfiles = [];
+export function getPlannedGradeProfiles() { return plannedProfiles; }
 
 export function getGradeProfile() { return profile; }
 export function getGradeProfiles() { return profiles; }
@@ -17,6 +19,7 @@ export async function initializeGrade() {
   if (!response.ok) throw new Error('級の一覧を取得できません');
   const registry = await response.json();
   profiles = registry.grades;
+  plannedProfiles = registry.plannedGrades || [];
   let selected = 4;
   try { selected = Number(localStorage.getItem('kanken_selected_grade')) || 4; } catch (_error) { /* 保存不可でも起動する */ }
   const requested = Number(new URLSearchParams(window.location.search).get('grade'));

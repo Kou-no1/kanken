@@ -11,16 +11,19 @@ export let FIELD_DEFINITIONS = Object.freeze([
   { id: 'goji', number: '九', label: '誤字訂正', count: 5, pointsEach: 2, mode: 'correction' },
   { id: 'kakitori', number: '十', label: '書き取り', count: 20, pointsEach: 2, mode: 'writing' }
 ]);
+export let DRILL_FIELD_DEFINITIONS = FIELD_DEFINITIONS;
 let examDefinition = { grade: 4, durationMinutes: 60, passScore: 140, totalPoints: 200 };
 
 export function configureScoring(config) {
   examDefinition = config;
   const numerals = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十', '十一', '十二'];
-  FIELD_DEFINITIONS = Object.freeze(config.fields.map((field, index) => ({
+  const toDefinition = (field, index) => ({
     id: field.id, number: numerals[index] || String(index + 1), label: field.name,
     count: field.questionCount, pointsEach: field.pointsPerQuestion,
     mode: field.answerUi === 'kanapad' ? 'kana' : field.format === 'choice' ? 'choice' : 'writing'
-  })));
+  });
+  FIELD_DEFINITIONS = Object.freeze(config.fields.map(toDefinition));
+  DRILL_FIELD_DEFINITIONS = Object.freeze([...FIELD_DEFINITIONS, ...(config.supplementalFields || []).map((field, index) => toDefinition(field, config.fields.length + index))]);
 }
 
 export function getExamDefinition() { return examDefinition; }
@@ -46,7 +49,7 @@ export function isAnswerCorrect(given, expected) {
 }
 
 export function fieldDefinition(fieldId) {
-  return FIELD_DEFINITIONS.find((field) => field.id === fieldId);
+  return DRILL_FIELD_DEFINITIONS.find((field) => field.id === fieldId);
 }
 
 export function scoreField(fieldId, results) {

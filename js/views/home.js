@@ -1,6 +1,6 @@
 // 漢検まなび帖 — カウントダウンと継続の仕組みを集めたホーム画面
 import { loadConfig, loadCoverage, loadKanji, loadTitles } from '../data.js';
-import { FIELD_DEFINITIONS, getExamDefinition } from '../scoring.js';
+import { DRILL_FIELD_DEFINITIONS, getExamDefinition } from '../scoring.js';
 import { getGradeProfile } from '../grade-runtime.js';
 import { getDueItems } from '../srs.js';
 import { getDueRetries, getRequireRelearnItems } from '../retry24.js';
@@ -87,7 +87,7 @@ function calendarHtml(gamify, now = new Date()) {
 }
 
 function badgeHtml(gamify) {
-  return FIELD_DEFINITIONS.map((field) => {
+  return DRILL_FIELD_DEFINITIONS.map((field) => {
     const badge = gamify.badges[field.id] || { level: 'none' };
     const level = badge.level || 'none';
     return `<div class="mini-badge badge-${level}"><span aria-hidden="true">${level === 'none' ? '・' : level === 'bronze' ? '銅' : level === 'silver' ? '銀' : '金'}</span><small>${field.label}</small></div>`;
@@ -106,7 +106,7 @@ function celebrationContent(event, profile) {
     return `<p class="celebration-kicker">今日のミッション達成</p><div class="big-stamp stamp-${event.stamp.tier?.id || event.stamp.tier || 'bronze'} stamp-pop">${event.stamp.recovery ? '復帰' : '達成'}</div><h2>${event.stamp.recovery ? 'おかえりなさい！' : '今日も積み重ねました'}</h2><p>${event.stamp.count > 1 ? '復帰ボーナスでスタンプ2個です。' : 'カレンダーにスタンプを押しました。'}</p>`;
   }
   if (event.type === 'badge') {
-    const field = FIELD_DEFINITIONS.find((item) => item.id === event.data.field);
+    const field = DRILL_FIELD_DEFINITIONS.find((item) => item.id === event.data.field);
     return `<p class="celebration-kicker">分野別バッジ</p><div class="big-stamp stamp-${event.data.badge.id}">${event.data.badge.label}</div><h2>${escapeHtml(field?.label || event.data.field)}が昇格</h2><p>得意分野がまたひとつ育ちました。</p>`;
   }
   if (event.type === 'weekly') return '<p class="celebration-kicker">週間達成</p><div class="big-stamp stamp-gold">七日</div><h2>7日分の積み重ね</h2><p>大きな週間スタンプを獲得しました。</p>';
@@ -249,7 +249,7 @@ export async function renderHome({ outlet }) {
       </article>
 
       <article class="card home-section badge-card">
-        <div class="section-heading"><div><p class="page-eyebrow">分野別バッジ</p><h2>金バッジ ${summary.goldBadges}<small> / ${FIELD_DEFINITIONS.length}</small></h2></div>${latestMock ? `<span class="last-mock">直近の${latestMock.complete === false ? '練習検定' : '模試'} ${latestMock.total}点</span>` : ''}</div>
+        <div class="section-heading"><div><p class="page-eyebrow">分野別バッジ</p><h2>金バッジ ${summary.goldBadges}<small> / ${DRILL_FIELD_DEFINITIONS.length}</small></h2></div>${latestMock ? `<span class="last-mock">直近の${latestMock.complete === false ? '練習検定' : '模試'} ${latestMock.total}点</span>` : ''}</div>
         <div class="badge-grid">${badgeHtml(gamify)}</div>
         <div class="button-row"><a class="secondary-button" href="#/drill">弱点分野を練習</a><a class="secondary-button" href="#/stats">記録を見る</a></div>
       </article>

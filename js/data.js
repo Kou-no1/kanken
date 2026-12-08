@@ -60,7 +60,9 @@ export async function loadQuestions(field) {
     meaning: 'q_meaning.json',
     sameBushu: 'q_sameBushu.json',
     readChoice: 'q_readChoice.json',
-    addYomi: 'q_addYomi.json'
+    addYomi: 'q_addYomi.json',
+    yojiMeaning: 'q_yojiMeaning.json', jukujikun: 'q_jukujikun.json', ateji: 'q_ateji.json',
+    kokuji: 'q_kokuji.json', variant: 'q_variant.json', kotowaza: 'q_kotowaza.json', classical: 'q_classical.json'
   };
   if (!files[field]) throw new Error('不明な分野です');
   const data = await loadJson(`${getDataRoot()}/questions/${files[field]}`);

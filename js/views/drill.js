@@ -2,7 +2,7 @@
 import { loadExamConfig, loadQuestions } from '../data.js';
 import { createKanaPad } from '../kanapad.js';
 import { createHandwriteCanvas } from '../handwrite.js';
-import { FIELD_DEFINITIONS, fieldDefinition, isAnswerCorrect, scoreField } from '../scoring.js';
+import { DRILL_FIELD_DEFINITIONS, fieldDefinition, isAnswerCorrect, scoreField } from '../scoring.js';
 import { updateState } from '../store.js';
 import { recordSrsResult } from '../srs.js';
 import { registerRetry } from '../retry24.js';
@@ -37,7 +37,7 @@ function answerText(question) {
 }
 
 function fieldCards() {
-  return FIELD_DEFINITIONS.map((field) => `
+  return DRILL_FIELD_DEFINITIONS.map((field) => `
     <button type="button" class="field-card" data-field="${field.id}">
       <span class="field-number">${field.number}</span>
       <span><strong>${field.label}</strong><small>10問・約3〜5分</small></span>

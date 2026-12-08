@@ -1,6 +1,6 @@
 // 漢検まなび帖 — 模試推移と分野別到達度の記録画面
 import { loadState } from '../store.js';
-import { FIELD_DEFINITIONS, getExamDefinition } from '../scoring.js';
+import { DRILL_FIELD_DEFINITIONS, getExamDefinition } from '../scoring.js';
 import { getGradeProfile } from '../grade-runtime.js';
 import { drawRadar, drawScoreLine, observeChart } from '../charts.js';
 import { isMastered } from '../srs.js';
@@ -67,8 +67,8 @@ export function renderStats({ outlet }) {
 
   const scoreCanvas = outlet.querySelector('[data-score-chart]');
   const radarCanvas = outlet.querySelector('[data-radar-chart]');
-  const labels = FIELD_DEFINITIONS.map((field) => field.label.replace('漢字と', '').replace('・部首名', ''));
-  const values = FIELD_DEFINITIONS.map((field) => fieldAccuracy(sessions, field.id));
+  const labels = DRILL_FIELD_DEFINITIONS.map((field) => field.label.replace('漢字と', '').replace('・部首名', ''));
+  const values = DRILL_FIELD_DEFINITIONS.map((field) => fieldAccuracy(sessions, field.id));
   const stopScore = observeChart(scoreCanvas, () => drawScoreLine(scoreCanvas, formalScores.slice(-8), {
     maxScore: exam.totalPoints,
     passScore: exam.passScore

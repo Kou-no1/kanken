@@ -19,7 +19,7 @@ export async function validateSchoolData() {
     .map((line) => { const [char, year] = line.split(','); return { char, year: Number(year) }; });
   let questionCount = 0;
   const summary = [];
-  for (const profile of registry.grades.filter((item) => item.grade !== 4)) {
+  for (const profile of registry.grades.filter((item) => item.grade >= 5 && item.grade <= 10)) {
     const directory = `data/grades/${profile.grade}/`;
     const [masterData, baseData, stepsData, exam, config, titlesData, coverage] = await Promise.all(
       ['kanji.json', 'base.json', 'steps.json', 'exam_config.json', 'config.json', 'titles.json', 'coverage.json'].map((file) => json(directory + file)));
