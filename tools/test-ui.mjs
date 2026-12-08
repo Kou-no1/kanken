@@ -69,6 +69,8 @@ try {
     await page.locator('[data-reserve="14"]').click();assert.equal(await page.locator('[data-reserve="14"]').getAttribute('aria-pressed'),'true');
     await navigate(3,'plan');assert.equal(await page.locator('[data-reserve="14"]').getAttribute('aria-pressed'),'true');
     await navigate(3,'focus');await checkWidth(3,'focus');
+    await navigate(2,'quality');await checkWidth(2,'quality');
+    assert.equal(await page.locator('.quality-character-grid [role="progressbar"][aria-valuenow="185"]').count(),2);
     await navigate(10,'home');assert.equal(await page.locator('[data-study-action]').count(),5);assert.equal(await page.locator('[data-study-action="diagnostic"]').count(),0);
   }
   await page.setViewportSize({width:768,height:1024});

@@ -226,7 +226,7 @@ export async function renderReview({ outlet, signal, focusQuestions=null }) {
     const retryPracticed = results.filter((_item, resultIndex) => questions[resultIndex]?.queueType === 'retry24').length;
     if (retryPracticed) recordRetryPractice(retryPracticed).catch(() => undefined);
     else refreshGamification({ checkMission: true }).catch(() => undefined);
-    outlet.innerHTML = `<section class="review-empty card"><p class="review-empty-mark" aria-hidden="true">済</p><p class="page-eyebrow">${focusMode?'特訓完了':'復習完了'}</p><h1>${results.length}問、おつかれさまでした</h1><p>${results.filter(r=>r.correct).length}問 思い出せました。誤答した問題は学び直しに登録されます。</p><div class="button-row"><a class="primary-button" href="#/home">ホームへ</a><a class="secondary-button" href="#/${focusMode?'review':'focus'}">${focusMode?'今日の復習へ':'苦手集中特訓へ'}</a></div></section>`;
+    outlet.innerHTML = `<section class="review-empty card"><p class="review-empty-mark" aria-hidden="true">済</p><p class="page-eyebrow">${focusMode?'特訓完了':'復習完了'}</p><h1>${results.length}問、おつかれさまでした</h1><p>${results.filter(r=>r.correct).length}問 思い出せました。誤答した問題は、必要に応じて学び直しに登録されます。</p><div class="button-row"><a class="primary-button" href="#/home">ホームへ</a><a class="secondary-button" href="#/${focusMode?'review':'focus'}">${focusMode?'今日の復習へ':'苦手集中特訓へ'}</a></div></section>`;
   }
 
   renderQuestion();
