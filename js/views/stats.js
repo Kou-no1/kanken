@@ -59,7 +59,7 @@ export function renderStats({ outlet }) {
           <canvas class="stats-canvas" data-score-chart aria-label="模試スコア推移グラフ"></canvas>
         </article>
         <article class="card chart-card">
-          <div class="chart-heading"><div><h2>分野別の到達度</h2><p>外側に近いほど正答率が高い分野</p></div></div>
+          <div class="chart-heading"><div><h2>分野別の到達度</h2><p>外側に近いほど正答率が高い分野。未練習の分野も0として表示します。</p></div><a href="#/drill" class="secondary-button">おすすめの特訓へ</a></div>
           <canvas class="stats-canvas" data-radar-chart aria-label="分野別到達度レーダーチャート"></canvas>
         </article>
       </div>
