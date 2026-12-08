@@ -68,3 +68,6 @@
 @media (prefers-color-scheme: dark) {
   .retry-priority-label { color: #f4dcd8; background: #4b2e2d; }
 }
+
+/* 検定開始前の教材確認と、終了後の振り返り */
+.mock-audit{border:1px solid var(--line);border-radius:12px;padding:14px;margin:14px 0;min-width:0}.mock-audit h2{font-size:1.1rem;margin:0 0 8px}.mock-audit summary,.mock-review-list summary{min-height:48px;padding:12px 4px;font-weight:700;cursor:pointer;overflow-wrap:anywhere}.mock-audit .mock-score-table{margin:8px 0}.mock-review-list{display:grid;gap:8px}.mock-review-list details{border:1px solid var(--line);border-radius:10px;padding:4px 12px;min-width:0}.mock-review-list details p{line-height:1.65;overflow-wrap:anywhere}.mock-review-list summary:focus-visible,.mock-audit summary:focus-visible{outline:3px solid var(--action-focus);outline-offset:2px}
