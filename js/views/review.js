@@ -37,7 +37,7 @@ export async function renderFocus({outlet,signal}) {
     <p>24時間リトライ・要注意の学び直しは通常の復習で扱い、期限を守ります。${blocked?' 現在'+blocked+'件のリトライ・学び直しが登録されています。':''}</p>
     ${questions.length?`<h3>何問に取り組む？</h3><div class="focus-options">${[5,10,20].filter((n,i,a)=>i===0||questions.length>a[i-1]).map(n=>`<button type="button" class="focus-size" data-focus-size="${n}"><strong>${Math.min(n,questions.length)}問</strong><span>苦手問題を解く ›</span></button>`).join('')}</div>`:'<p class="plan-status">まだ特訓対象の問題はありません。学習やドリルで間違えた問題がここに集まります。</p>'}
     ${entries.length!==questions.length?`<p class="source-note">教材から解決できた${questions.length}問だけを表示しています。未取得・削除済みの問題は出題しません。</p>`:''}
-    <div class="button-row"><a class="secondary-button" href="#/review">今日の復習へ</a><a class="secondary-button" href="#/drill">分野別ドリルへ</a></div></article></section>`;
+    <div class="button-row"><a class="secondary-button" href="#/review">今日の復習へ</a><a class="secondary-button" href="#/worksheet">苦手プリントを作る</a><a class="secondary-button" href="#/drill">分野別ドリルへ</a></div></article></section>`;
   outlet.querySelectorAll('[data-focus-size]').forEach(button=>button.addEventListener('click',async()=>{
     if(starting||signal?.aborted)return;starting=true;
     outlet.querySelectorAll('[data-focus-size]').forEach(b=>b.disabled=true);

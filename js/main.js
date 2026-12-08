@@ -10,6 +10,7 @@ import { renderStats } from './views/stats.js';
 import { renderSettings } from './views/settings.js';
 import { renderReview, renderFocus } from './views/review.js';
 import { renderPlan } from './views/plan.js';
+import { renderWorksheet } from './views/worksheet.js';
 import { renderDiagnostic } from './views/diagnostic.js';
 import { initializeGamification } from './gamify-runtime.js';
 import { startNotificationWatcher } from './notifications.js';
@@ -59,6 +60,7 @@ const router = createRouter({
     review: renderReview,
     focus: renderFocus,
     plan: renderPlan,
+    worksheet: renderWorksheet,
     mock: renderMock,
     stats: renderStats,
     settings: renderSettings
