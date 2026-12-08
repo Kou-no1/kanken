@@ -22,6 +22,13 @@ export async function validateUpperData(){
     assert.ok(q.prompt && q.answer && q.explanation, q.id+'の必須項目');
     if(q.choices) assert.equal(q.choices.filter(x=>x===q.answer).length,1,q.id+'の正答選択肢');
     if(q.targetChar) assert.ok(scope.has(q.targetChar),q.id+'の配当範囲');
+    if(q.id.includes('-context-')) {
+      assert.equal(q.sourceEvidence,'original-draft');
+      assert.ok(['yoji','yojiMeaning','taigi','kousei'].includes(q.field));
+      assert.ok([...String(q.word||'')].filter(c=>/[\u3400-\u9fff\uf900-\ufaff]/.test(c)).every(c=>scope.has(c)),q.id+'の語彙範囲');
+      if(q.field==='taigi')assert.ok([...q.answer].every(c=>scope.has(c)),q.id+'の正答範囲');
+      assert.ok(q.explanation.length>12);
+    }
    }
   }
  }
