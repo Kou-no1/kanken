@@ -1,8 +1,8 @@
 {
-  "_comment": "漢検4級アプリ — PWA設定",
-  "name": "漢検 まなび帖（4〜10級）",
+  "_comment": "漢検まなび帖 — PWA設定",
+  "name": "漢検 まなび帖（10級〜2級・準2級）",
   "short_name": "漢検まなび帖",
-  "description": "級を選んで、毎日少しずつ漢字を学ぶタブレット学習アプリ",
+  "description": "級を選んで、読み・書き取り・復習・練習検定に取り組む漢字学習アプリ",
   "lang": "ja",
   "start_url": "./#/home",
   "scope": "./",
@@ -10,5 +10,7 @@
   "orientation": "any",
   "background_color": "#f7f3e8",
   "theme_color": "#173f5f",
-  "categories": ["education"]
+  "categories": [
+    "education"
+  ]
 }

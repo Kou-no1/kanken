@@ -1,6 +1,6 @@
 // 漢検4級アプリ — オフライン利用のためのService Worker
 const CACHE_PREFIX = `kanken-manabicho-${new URL(self.registration.scope).pathname}-`;
-const CACHE_NAME = `${CACHE_PREFIX}v10`;
+const CACHE_NAME = `${CACHE_PREFIX}v11`;
 const APP_SHELL = [
   './',
   './index.html',
@@ -15,6 +15,8 @@ const APP_SHELL = [
   './css/diagnostic.css',
   './css/grades.css',
   './css/catalog.css',
+  './css/actions.css',
+  './js/action-cards.js',
   './js/catalog.js',
   './js/handwrite-grid.js',
   './js/views/catalog.js',

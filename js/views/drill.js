@@ -1,5 +1,6 @@
 // 漢検4級アプリ — 10分野を10問ずつ練習するドリル
-import { loadExamConfig, loadQuestions } from '../data.js';
+import { fieldPreview, fieldAvailability } from '../action-cards.js';
+import { loadCoverage, loadExamConfig, loadQuestions } from '../data.js';
 import { createKanaPad } from '../kanapad.js';
 import { createHandwriteCanvas } from '../handwrite.js';
 import { mountWritingGrid } from '../handwrite-grid.js';
@@ -38,16 +39,19 @@ function answerText(question) {
 }
 
 function fieldCards() {
-  return DRILL_FIELD_DEFINITIONS.map((field) => `
-    <button type="button" class="field-card" data-field="${field.id}">
-      <span class="field-number">${field.number}</span>
-      <span><strong>${field.label}</strong><small>10問・約3〜5分</small></span>
+  return DRILL_FIELD_DEFINITIONS.map(field=>{
+    const preview=fieldPreview(field);
+    return `<button type="button" class="field-card study-field" data-field="${escapeHtml(field.id)}">
+      <span class="field-preview" aria-hidden="true"><small>例</small><b>${escapeHtml(preview.example)}</b></span>
+      <span><strong>${escapeHtml(field.label)}</strong><span class="field-verb">${escapeHtml(preview.verb)}</span><small data-field-count>最大10問・教材数確認中</small></span>
       <span class="field-arrow" aria-hidden="true">›</span>
-    </button>`).join('');
+    </button>`;
+  }).join('');
 }
 
-export function renderDrill({ outlet }) {
+export function renderDrill({ outlet, signal }) {
   let cleanupCurrent = null;
+  let generation = 0;
 
   function cleanup() {
     if (typeof cleanupCurrent === 'function') cleanupCurrent();
@@ -56,23 +60,48 @@ export function renderDrill({ outlet }) {
 
   function renderFieldPicker() {
     cleanup();
+    const current=++generation;
     outlet.innerHTML = `
       <section aria-labelledby="drill-title">
         <div class="page-heading">
           <div><p class="page-eyebrow">分野を選ぶ</p><h1 id="drill-title">10問ドリル</h1></div>
-          <p class="date-label">3〜5分でひと区切り</p>
+          <p class="date-label">1セット最大10問</p>
         </div>
         <div class="field-grid">${fieldCards()}</div>
       </section>`;
     outlet.querySelectorAll('[data-field]').forEach((button) => {
       button.addEventListener('click', () => startSession(button.dataset.field));
     });
+    // 収録数が確定した分野のみ表示を更新。空の分野は理由付きで選択不可にする。
+    loadCoverage().catch(()=>null).then(async coverage=>{
+      if(current!==generation||signal?.aborted)return;
+      const counts=coverage?.questionCounts||Object.fromEntries(await Promise.all(DRILL_FIELD_DEFINITIONS.map(async f=>{
+        const list=await loadQuestions(f.id).catch(()=>null);
+        return ['q_'+f.id,list===null?undefined:list.length];
+      })));
+      if(current!==generation||signal?.aborted)return;
+      outlet.querySelectorAll('[data-field]').forEach(button=>{
+        const state=fieldAvailability(counts['q_'+button.dataset.field]);
+        button.disabled=state.disabled;
+        button.querySelector('[data-field-count]').textContent=state.label;
+        if(state.disabled)button.classList.add('is-unavailable');
+      });
+    }).catch(()=>undefined);
   }
 
   async function startSession(fieldId) {
     cleanup();
+    const current=++generation;
     outlet.innerHTML = '<section class="loading-card" role="status">問題を選んでいます</section>';
-    const [pool, examConfig] = await Promise.all([loadQuestions(fieldId), loadExamConfig()]);
+    let pool,examConfig;
+    try { [pool,examConfig]=await Promise.all([loadQuestions(fieldId),loadExamConfig()]); }
+    catch (_error) {
+      if(current!==generation||signal?.aborted)return;
+      outlet.innerHTML='<section class="empty-state" role="alert"><div><h1>教材を開けませんでした</h1><p>通信状況を確認して、もう一度お試しください。</p><button class="primary-button" type="button" data-back>分野を選び直す</button></div></section>';
+      outlet.querySelector('[data-back]').addEventListener('click',renderFieldPicker);
+      return;
+    }
+    if(current!==generation||signal?.aborted)return;
     const questions = shuffled(pool).slice(0, 10).map((question) => ({ ...question, immediateAttempt: 0 }));
     if (!questions.length) {
       const rules = rulesPanel(fieldId);
@@ -332,5 +361,5 @@ export function renderDrill({ outlet }) {
   }
 
   renderFieldPicker();
-  return cleanup;
+  return ()=>{generation+=1;cleanup();};
 }

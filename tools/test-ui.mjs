@@ -31,7 +31,7 @@ try {
   for (const viewport of [{ width: 1024, height: 768 }, { width: 768, height: 1024 }]) {
     await page.setViewportSize(viewport);
     for (const grade of [4, 5, 6, 7, 8, 9, 10, 3, 2.5, 2]) {
-      for (const route of ['home', 'grades', 'step', 'drill', 'mock', 'stats', 'settings']) {
+      for (const route of ['home', 'grades', 'step', 'drill', 'mock', 'catalog', 'quality', 'stats', 'settings']) {
         await navigate(grade, route);
         await checkWidth(grade, route);
       }
@@ -47,6 +47,18 @@ try {
     }
     process.stdout.write(`${viewport.width}×${viewport.height}: 7級種×全画面・かな入力に成功\n`);
   }
+  // v2.3：代表幅でトップの目的別カード・重複・主要タッチ領域を検査。
+  for (const width of [320,375,390,768,1024,1440]) {
+    await page.setViewportSize({width,height:width<600?740:900});
+    await navigate(3,'home');await checkWidth(3,'home CTA');
+    const cards=page.locator('[data-study-action]');assert.equal(await cards.count(),6);assert.equal(await page.locator('.study-action.is-primary').count(),1);
+    const targets=await cards.evaluateAll(nodes=>nodes.map(n=>({href:n.getAttribute('href'),width:n.getBoundingClientRect().width,height:n.getBoundingClientRect().height})));
+    assert.equal(new Set(targets.map(t=>t.href)).size,6);assert.ok(targets.every(t=>t.width>=48&&t.height>=48));
+    await page.locator('[data-study-action="mock"]').focus();assert.ok(await page.locator('[data-study-action="mock"]').evaluate(n=>n===document.activeElement));
+    await page.locator('[data-study-action="mock"]').click();await page.locator('[data-new], [data-resume]').first().waitFor();
+    await navigate(10,'home');assert.equal(await page.locator('[data-study-action]').count(),5);assert.equal(await page.locator('[data-study-action="diagnostic"]').count(),0);
+  }
+  await page.setViewportSize({width:768,height:1024});
   // 手書きは実際に一画入力し、提出後にも採点・次へが独立していることを確認。
   await navigate(5, 'step');
   const canvas = page.locator('.handwrite-canvas').first();
