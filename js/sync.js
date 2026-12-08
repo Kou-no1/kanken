@@ -73,7 +73,7 @@ function dailySummary(state, date) {
     date,
     studyMinutes: Math.round(sessions.reduce((sum, session) => sum + (Number(session.seconds) || 0), 0) / 60),
     newKanji: sessions.filter((session) => session.type === 'step').reduce((sum, session) => sum + (Number(session.count) || 0), 0),
-    reviewCount: sessions.filter((session) => ['review', 'retry24'].includes(session.type)).reduce((sum, session) => sum + (Number(session.count) || 0), 0),
+    reviewCount: sessions.filter((session) => ['review', 'retry24', 'focus'].includes(session.type)).reduce((sum, session) => sum + (Number(session.count) || 0), 0),
     correct: sessions.reduce((sum, session) => sum + (Number(session.correct) || 0), 0),
     wrong: sessions.reduce((sum, session) => sum + (Number(session.wrong) || 0), 0)
   };

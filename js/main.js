@@ -8,7 +8,8 @@ import { renderDrill } from './views/drill.js';
 import { renderMock } from './views/mock.js';
 import { renderStats } from './views/stats.js';
 import { renderSettings } from './views/settings.js';
-import { renderReview } from './views/review.js';
+import { renderReview, renderFocus } from './views/review.js';
+import { renderPlan } from './views/plan.js';
 import { renderDiagnostic } from './views/diagnostic.js';
 import { initializeGamification } from './gamify-runtime.js';
 import { startNotificationWatcher } from './notifications.js';
@@ -56,6 +57,8 @@ const router = createRouter({
     step: renderStep,
     drill: renderDrill,
     review: renderReview,
+    focus: renderFocus,
+    plan: renderPlan,
     mock: renderMock,
     stats: renderStats,
     settings: renderSettings

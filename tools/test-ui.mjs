@@ -31,7 +31,7 @@ try {
   for (const viewport of [{ width: 1024, height: 768 }, { width: 768, height: 1024 }]) {
     await page.setViewportSize(viewport);
     for (const grade of [4, 5, 6, 7, 8, 9, 10, 3, 2.5, 2]) {
-      for (const route of ['home', 'grades', 'step', 'drill', 'mock', 'catalog', 'quality', 'stats', 'settings']) {
+      for (const route of ['home', 'grades', 'step', 'drill', 'mock', 'catalog', 'quality', 'focus', 'plan', 'stats', 'settings']) {
         await navigate(grade, route);
         await checkWidth(grade, route);
       }
@@ -63,6 +63,12 @@ try {
     await checkWidth(10,'kana CTA');
     const keys=await page.locator('.kana-grid button').evaluateAll(nodes=>nodes.map(n=>({w:n.getBoundingClientRect().width,h:n.getBoundingClientRect().height})));
     assert.ok(keys.every(k=>k.w>=47.9&&k.h>=47.9),'かな入力キーの寸法');
+    await navigate(3,'plan');await checkWidth(3,'plan');
+    await page.locator('[data-pattern="weekdays"]').click();
+    assert.equal(await page.locator('[data-pattern="weekdays"]').getAttribute('aria-pressed'),'true');
+    await page.locator('[data-reserve="14"]').click();assert.equal(await page.locator('[data-reserve="14"]').getAttribute('aria-pressed'),'true');
+    await navigate(3,'plan');assert.equal(await page.locator('[data-reserve="14"]').getAttribute('aria-pressed'),'true');
+    await navigate(3,'focus');await checkWidth(3,'focus');
     await navigate(10,'home');assert.equal(await page.locator('[data-study-action]').count(),5);assert.equal(await page.locator('[data-study-action="diagnostic"]').count(),0);
   }
   await page.setViewportSize({width:768,height:1024});

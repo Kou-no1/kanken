@@ -1,4 +1,5 @@
 // 漢検まなび帖 — カウントダウンと継続の仕組みを集めたホーム画面
+import { getFocusCandidates } from '../focus-training.js';
 import { renderHomeActions } from '../action-cards.js';
 import { loadConfig, loadCoverage, loadKanji, loadTitles } from '../data.js';
 import { DRILL_FIELD_DEFINITIONS, getExamDefinition } from '../scoring.js';
@@ -186,6 +187,7 @@ export async function renderHome({ outlet, signal }) {
   const dueRegular = getDueItems(new Date(), state).filter((item) => !retryIds.has(item.itemId));
   const relearnCount = getRequireRelearnItems(state).length;
   const dueCount = dueRetries.length + dueRegular.length + relearnCount;
+  const focusCount=getFocusCandidates(state).length;
   const today = dateKey();
   const stepDone = state.learning?.today?.date === today && state.learning.today.newStepDone === true;
   const nextStep = chooseStepItems(kanji, state.dailyNewCount, Number(state.learning?.completedSteps) || 0);
@@ -213,6 +215,10 @@ export async function renderHome({ outlet, signal }) {
         <div class="study-action-grid">${renderHomeActions(profile,{nextStepCount,stepNumber:nextStep.step,stepDone,dueCount,urgentCount:dueRetries.length+relearnCount,diagnosticDone,diagnosedCount,mockInProgress:Boolean(state.mockInProgress),durationMinutes:exam.durationMinutes,totalPoints:exam.totalPoints})}</div>
       </section>
 
+      <section class="study-tools" aria-label="苦手克服と学習計画">
+        <a class="study-tool" href="#/focus"><span class="study-tool-mark" aria-hidden="true">△→○</span><span><strong>苦手だけを特訓する</strong><small>${focusCount?focusCount+'問の特訓候補':'誤答が集まる復習帳'}</small></span><b aria-hidden="true">›</b></a>
+        <a class="study-tool" href="#/plan"><span class="study-tool-mark" aria-hidden="true">計画</span><span><strong>受検までの計画を見る</strong><small>残りSTEPから学習ペースを計算</small></span><b aria-hidden="true">›</b></a>
+      </section>
       ${coverage?.metadata?.gradeReadingScopeVerified === false ? '<p class="reading-scope-note">級ごとの読みの出題範囲は確認中です。独自練習問題は校閲状況を表示します。</p>' : ''}
 
       <article class="card countdown-card final-countdown" aria-label="受検日まであと${remaining}日">

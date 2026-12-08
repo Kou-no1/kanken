@@ -1,0 +1,20 @@
+/* 学習計画と苦手特訓 — 和紙の学習手帳の補助導線 */
+.study-tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.study-tool{display:grid;grid-template-columns:68px minmax(0,1fr) 16px;align-items:center;gap:10px;min-height:72px;padding:10px;border:1px solid var(--action-outline);border-radius:12px;background:var(--action-paper);color:var(--action-text);text-decoration:none;min-width:0}
+.study-tool-mark{display:grid;place-items:center;min-height:46px;color:#183d54;background:#f6f1e5;border:1px solid #526b75;border-radius:7px;font-weight:800;font-size:.9rem}
+.study-tool strong,.study-tool small{display:block;overflow-wrap:anywhere}.study-tool small{font-size:.82rem;color:var(--action-muted);margin-top:3px}.study-tool b{font-size:1.5rem}
+.study-tool:focus-visible,.plan-options button:focus-visible,.focus-size:focus-visible{outline:3px solid var(--action-focus);outline-offset:3px}
+.plan-page{display:grid;gap:14px;min-width:0}.plan-page>p{margin:0;line-height:1.65}
+.plan-controls,.plan-overview{padding:clamp(14px,3vw,28px);min-width:0}.plan-controls h2{margin:0 0 10px;font-size:1.1rem}.plan-controls h2:not(:first-child){margin-top:20px}
+.plan-options,.focus-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.plan-options button,.focus-size{font:inherit;color:var(--action-text);background:var(--action-paper);border:2px solid var(--action-outline);border-radius:10px;padding:10px 8px;min-height:56px;min-width:0;overflow-wrap:anywhere;cursor:pointer}
+.plan-options button[aria-pressed=true]{background:#173f5f;color:white;border-color:#6fa2bb;font-weight:800;box-shadow:inset 0 -3px 0 #9ac8d8}
+.plan-options button[aria-pressed=true]::before{content:"✓ ";font-weight:800}
+.plan-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}.plan-metrics>div{display:grid;gap:6px;background:var(--paper);padding:12px 8px;border-radius:10px;text-align:center;min-width:0}.plan-metrics span{font-size:.85rem}.plan-metrics strong{font-size:clamp(1.3rem,4vw,2.15rem);overflow-wrap:anywhere}.plan-metrics small{font-size:.8rem;margin-left:2px}
+.plan-progress{height:12px;border-radius:8px;overflow:hidden;background:var(--line)}.plan-progress>span{display:block;height:100%;background:var(--green)}
+.plan-status{padding:12px;border-left:4px solid var(--action-outline);background:var(--paper);line-height:1.55}
+.plan-phases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}.plan-phases>div{padding:12px;border:1px solid var(--action-outline);border-radius:10px}.plan-phases h3{font-size:1rem;margin:0}.plan-phases strong{font-size:1.2rem}.plan-overview .section-heading{flex-wrap:wrap}
+.focus-preview{display:flex;align-items:center;gap:12px;width:max-content;max-width:100%;padding:10px 16px;background:#f6f1e5;color:#183d54;border:1px solid #526b75;border-radius:8px}.focus-preview span{font-size:1.7rem}.focus-size{display:grid;gap:8px;text-align:center;min-height:88px}.focus-size strong{font-size:1.6rem}.focus-size span{font-size:.86rem}.focus-size:disabled{opacity:.7;cursor:wait}
+@media(max-width:600px){.study-tools,.plan-phases{grid-template-columns:1fr}.study-tool{min-height:64px}.plan-options,.focus-options{grid-template-columns:repeat(3,minmax(0,1fr))}.plan-options button{font-size:.88rem;padding:8px 4px}}
+@media(max-width:350px){.plan-options{grid-template-columns:1fr}.plan-options button{font-size:1rem}.plan-metrics>div{padding:10px 3px}.focus-size span{font-size:.78rem}}
+@media(prefers-reduced-motion:reduce){.study-tool,.plan-options button,.focus-size{transition:none}}
