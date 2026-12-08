@@ -202,3 +202,7 @@ node tools/test-service-worker.mjs
 - OSの変換候補を出さない自作50音パッド
 - `prefers-color-scheme` によるダークモード
 - `prefers-reduced-motion` による動きの抑制
+
+## 上位級拡張（開発ブランチ）
+
+3級・準2級・2級の新出797字、分野別練習、級別120問・200点設定、級別保存に対応。準2級の内部IDは `2.5`。準1級・1級は準備中として表示し、教材未整備のまま有効化しない。生成: `node tools/build-upper-data.mjs`、検証: `node tools/validate.mjs`。上位級の語の読み・独自問題の校閲は未完了のため、練習検定扱いで合否表示はしない。GAS利用者は更新後のGrades.gs/Code.gsをデプロイしてから対象級IDを設定すること。

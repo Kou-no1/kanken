@@ -1,5 +1,121 @@
 // 漢検まなび帖 — 級別レポート仕様。tools/build-grade-config.mjsで生成。
 const GRADE_INFO = Object.freeze({
+  "2": {
+    "label": "2級",
+    "totalKanji": 185,
+    "totalPoints": 200,
+    "passScore": 160,
+    "fields": [
+      [
+        "yomi",
+        "漢字の読み",
+        30
+      ],
+      [
+        "onkun",
+        "音訓読み",
+        10
+      ],
+      [
+        "kousei",
+        "熟語の構成",
+        20
+      ],
+      [
+        "yoji",
+        "四字熟語（書き取り）",
+        20
+      ],
+      [
+        "yojiMeaning",
+        "四字熟語（意味）",
+        10
+      ],
+      [
+        "taigi",
+        "対義語・類義語",
+        20
+      ],
+      [
+        "doon",
+        "同音・同訓異字",
+        20
+      ],
+      [
+        "goji",
+        "誤字訂正",
+        10
+      ],
+      [
+        "okurigana",
+        "漢字と送り仮名",
+        10
+      ],
+      [
+        "kakitori",
+        "書き取り",
+        50
+      ]
+    ]
+  },
+  "3": {
+    "label": "3級",
+    "totalKanji": 284,
+    "totalPoints": 200,
+    "passScore": 140,
+    "fields": [
+      [
+        "yomi",
+        "漢字の読み",
+        30
+      ],
+      [
+        "doon",
+        "同音・同訓異字",
+        30
+      ],
+      [
+        "shikibetsu",
+        "漢字識別",
+        10
+      ],
+      [
+        "kousei",
+        "熟語の構成",
+        20
+      ],
+      [
+        "bushu",
+        "部首・部首名",
+        10
+      ],
+      [
+        "taigi",
+        "対義語・類義語",
+        20
+      ],
+      [
+        "okurigana",
+        "漢字と送り仮名",
+        10
+      ],
+      [
+        "yoji",
+        "四字熟語",
+        20
+      ],
+      [
+        "goji",
+        "誤字訂正",
+        10
+      ],
+      [
+        "kakitori",
+        "書き取り",
+        40
+      ]
+    ]
+  },
   "4": {
     "label": "4級",
     "totalKanji": 313,
@@ -400,6 +516,64 @@ const GRADE_INFO = Object.freeze({
         40
       ]
     ]
+  },
+  "2.5": {
+    "label": "準2級",
+    "totalKanji": 328,
+    "totalPoints": 200,
+    "passScore": 140,
+    "fields": [
+      [
+        "yomi",
+        "漢字の読み",
+        30
+      ],
+      [
+        "onkun",
+        "音訓読み",
+        10
+      ],
+      [
+        "kousei",
+        "熟語の構成",
+        20
+      ],
+      [
+        "yoji",
+        "四字熟語（書き取り）",
+        20
+      ],
+      [
+        "yojiMeaning",
+        "四字熟語（意味）",
+        10
+      ],
+      [
+        "taigi",
+        "対義語・類義語",
+        20
+      ],
+      [
+        "doon",
+        "同音・同訓異字",
+        20
+      ],
+      [
+        "goji",
+        "誤字訂正",
+        10
+      ],
+      [
+        "okurigana",
+        "漢字と送り仮名",
+        10
+      ],
+      [
+        "kakitori",
+        "書き取り",
+        50
+      ]
+    ]
   }
 });
-function gradeInfo_() { const info = GRADE_INFO[CONFIG.GRADE]; if (!info) throw new Error("CONFIG.GRADEを4〜10に設定してください。"); return info; }
+function gradeInfo_() { const info = GRADE_INFO[CONFIG.GRADE]; if (!info) throw new Error("CONFIG.GRADEを対応級（準2級は2.5）に設定してください。"); return info; }

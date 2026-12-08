@@ -105,7 +105,7 @@ function test_sendDaily() { sendDailyReport(); }
 
 function normalizePayload_(payload) {
   const grade = payload.grade == null ? 4 : Number(payload.grade);
-  if (!Number.isInteger(grade) || grade < 4 || grade > 10) throw new Error('gradeは4〜10の整数で指定してください。');
+  if (!Object.prototype.hasOwnProperty.call(GRADE_INFO, String(grade))) throw new Error('gradeは対応する級IDで指定してください（準2級は2.5）。');
   if (grade !== Number(CONFIG.GRADE)) {
     throw new Error('送信データの級がこのGASの設定級と一致しません。');
   }

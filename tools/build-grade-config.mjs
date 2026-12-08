@@ -10,6 +10,11 @@ const generatedGas = {};
 for (const profile of registry.grades.filter((item) => item.grade !== 4)) {
   const spec = specs.grades[profile.grade];
   const directory = `data/grades/${profile.grade}/`;
+  if (profile.contentTrack === 'upper') {
+    const exam = await read(directory + 'exam_config.json');
+    generatedGas[profile.grade] = { label: profile.label, totalKanji: profile.newKanjiCount, totalPoints: exam.totalPoints, passScore: exam.passScore, fields: exam.fields.map(field => [field.id, field.name, field.maxPoints]) };
+    continue;
+  }
   await mkdir(new URL(directory, root), { recursive: true });
   const fields = spec.fields.map(([id, name, count, points, mode], index) => ({
     id, number: index + 1, name, questionCount: count, pointsPerQuestion: points,
@@ -49,4 +54,4 @@ generatedGas[4] = { label: '4級', totalKanji: 313, totalPoints: 200, passScore:
   fields: exam4.fields.map((field) => [field.id, field.name, field.maxPoints]) };
 await writeFile(new URL('gas/Grades.gs', root), '// 漢検まなび帖 — 級別レポート仕様。tools/build-grade-config.mjsで生成。\n'
   + `const GRADE_INFO = Object.freeze(${JSON.stringify(generatedGas, null, 2)});\n`
-  + 'function gradeInfo_() { const info = GRADE_INFO[CONFIG.GRADE]; if (!info) throw new Error("CONFIG.GRADEを4〜10に設定してください。"); return info; }\n');
+  + 'function gradeInfo_() { const info = GRADE_INFO[CONFIG.GRADE]; if (!info) throw new Error("CONFIG.GRADEを対応級（準2級は2.5）に設定してください。"); return info; }\n');

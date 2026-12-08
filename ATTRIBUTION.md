@@ -27,3 +27,7 @@ CC BY-SA 4.0 / https://www.edrdg.org/
 日本漢字能力検定協会 — [各級の概要](https://www.kanken.or.jp/kanken/grades/overview/)・[問題例](https://www.kanken.or.jp/kanken/grades/sample/)
 
 対象字数、制限時間、満点、合格目安と2026年度第1回の分野別配点を設定値に用いています。問題文や図版の転載は行っていません。将来の出題構成を保証するものではありません。
+
+## 上位級の字形・部首・画数
+
+KANJIDIC2 (Electronic Dictionary Research and Development Group) を scriptin/jmdict-simplified および jkindrix/japanese-language-data の固定リビジョンから取得したデータに基づきます。CC BY-SA 4.0。抽出元: https://github.com/jkindrix/japanese-language-data/blob/04014e06019fc9d4af76e6dbb64ec709fe863c4d/data/core/kanji-joyo.json 。出典・ライセンス情報: https://www.edrdg.org/edrdg/licence.html 。自作問題は公式過去問の本文を転載せず、未校閲の練習教材として区別します。
