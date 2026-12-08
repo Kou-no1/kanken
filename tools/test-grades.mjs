@@ -21,7 +21,7 @@ for (const profile of grades) {
   assert.equal(store.loadState().grade, profile.grade);
   assert.equal(store.getStorageKey(), `kanken${profile.grade}_progress_v2`);
   if (profile.grade !== 4) assert.equal(store.loadState().learning.completedSteps, 0, `${profile.label}へ4級の進捗が混ざらない`);
-  store.updateState((state) => { state.learning.completedSteps = profile.grade; return state; });
+  store.updateState((state) => { state.learning.completedSteps = Math.ceil(profile.grade); return state; });
   enqueuePayload({ grade: profile.grade, sessions: [] }, false);
   assert.equal(getPendingCount(), 1, `${profile.label}の送信キュー`);
   const exam = await json(profile.grade === 4 ? 'data/exam_config.json' : `data/grades/${profile.grade}/exam_config.json`);
@@ -53,7 +53,7 @@ for (const profile of grades) {
 for (const profile of grades) {
   store.configureStoreForGrade(profile);
   configureSyncForGrade(profile.grade);
-  assert.equal(store.loadState().learning.completedSteps, profile.grade, `${profile.label}の記録を再取得`);
+  assert.equal(store.loadState().learning.completedSteps, Math.ceil(profile.grade), `${profile.label}の記録を再取得`);
   assert.equal(getPendingCount(), 1, `${profile.label}の保留を維持`);
   clearSyncQueue();
 }

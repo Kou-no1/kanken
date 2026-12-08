@@ -19,7 +19,7 @@ async function navigate(grade, route) {
   await page.locator('#app-main[aria-busy]').waitFor({ state: 'hidden' });
   await page.waitForFunction(() => !document.querySelector('.loading-card'));
   await closeCelebrations();
-  assert.equal(await page.locator('[data-grade-label]').first().textContent(), `漢検${grade}級`);
+  assert.equal(await page.locator('[data-grade-label]').first().textContent(), (grade === 2.5 ? '漢検準2級' : `漢検${grade}級`));
   assert.equal(await page.locator('#app-main').getAttribute('aria-busy'), null);
   assert.equal(await page.locator('#app-main [role="alert"]').count(), 0, `${grade}級/${route}の画面取得`);
 }
@@ -30,7 +30,7 @@ async function checkWidth(grade, route) {
 try {
   for (const viewport of [{ width: 1024, height: 768 }, { width: 768, height: 1024 }]) {
     await page.setViewportSize(viewport);
-    for (const grade of [4, 5, 6, 7, 8, 9, 10]) {
+    for (const grade of [4, 5, 6, 7, 8, 9, 10, 3, 2.5, 2]) {
       for (const route of ['home', 'grades', 'step', 'drill', 'mock', 'stats', 'settings']) {
         await navigate(grade, route);
         await checkWidth(grade, route);
@@ -102,7 +102,7 @@ try {
   // 他アプリのキャッシュを作ってからSWを更新し、削除されないことを確認。
   await page.evaluate(async () => { await caches.open('unrelated-app-test'); await navigator.serviceWorker.ready; });
   await context.setOffline(true);
-  for (const grade of [4, 5, 6, 7, 8, 9, 10]) {
+  for (const grade of [4, 5, 6, 7, 8, 9, 10, 3, 2.5, 2]) {
     await navigate(grade, 'home');
     await navigate(grade, 'step');
   }

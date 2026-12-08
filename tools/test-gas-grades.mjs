@@ -33,7 +33,7 @@ function formatDate(date, timeZone, pattern) {
 }
 
 function createRuntime(grade) {
-  assert.ok(Number.isInteger(grade) && grade >= 4 && grade <= 10, 'テスト級は4〜10で指定します。');
+  assert.ok([2, 2.5, 3, 4, 5, 6, 7, 8, 9, 10].includes(grade), '対応級IDを指定します。');
   const mails = [];
   const configuredCode = codeSource
     .replace(GRADE_MARKER, `GRADE: ${grade},`)
@@ -91,9 +91,9 @@ function assertGradeRuntime(grade) {
   const runtime = createRuntime(grade);
   const { api, mails } = runtime;
   const info = api.gradeInfo_();
-  assert.equal(info.label, `${grade}級`, `${grade}級設定を取得できる`);
+  assert.equal(info.label, grade === 2.5 ? '準2級' : `${grade}級`, `${grade}級設定を取得できる`);
 
-  const otherGrade = grade === 10 ? 9 : grade + 1;
+  const otherGrade = grade === 4 ? 5 : 4;
   assert.throws(
     () => api.normalizePayload_({ grade: otherGrade, daily: '不正でも先に級を拒否する' }),
     /設定級と一致しません/,
@@ -190,10 +190,10 @@ const legacy = grade4.api.normalizePayload_({
 assert.equal(legacy.grade, 4, 'grade省略の旧クライアントは4級として受け入れる');
 
 const runtimes = [];
-for (let grade = 4; grade <= 10; grade += 1) runtimes.push(assertGradeRuntime(grade));
+for (const grade of [4,5,6,7,8,9,10,3,2.5,2]) runtimes.push(assertGradeRuntime(grade));
 const session = { at: '2026-10-03 12:00:00', type: 'drill', field: 'yomi', count: 1, correct: 1, wrong: 0, seconds: 3 };
 const grade4Id = runtimes[0].api.normalizeSession_(session, 4).id;
 const grade5Id = runtimes[1].api.normalizeSession_(session, 5).id;
 assert.notEqual(grade4Id, grade5Id, '安定IDに級を含めて級間の衝突を防ぐ');
 
-console.log('GAS級別テスト成功: 4〜10級・旧4級互換・級混線拒否・練習検定・メール・進捗ペース');
+console.log('GAS級別テスト成功: 2〜10級・準2級・旧4級互換・級混線拒否・練習検定・メール・進捗ペース');
