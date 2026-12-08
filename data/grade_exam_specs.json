@@ -2,39 +2,731 @@
   "_comment": "漢検公式2026年度第1回過去問を実測した構成。将来の出題構成・問題数を保証しない。各行は分野ID,名称,問数,1問の配点,回答方式。",
   "source": "https://www.kanken.or.jp/kanken/grades/sample/",
   "grades": {
-    "5": {"durationMinutes":60,"totalPoints":200,"passScore":140,"totalQuestions":120,"sections":11,"fields":[
-      ["yomi","漢字の読み",20,1,"kana"],["bushu","部首・部首名",10,1,"choice"],
-      ["hitsujun","筆順",5,1,"writing"],["strokes","総画数",5,1,"choice"],
-      ["okurigana","漢字と送り仮名",5,2,"writing"],["onkun","音読み・訓読み",10,2,"choice"],
-      ["yoji","四字熟語",10,2,"writing"],["taigi","対義語・類義語",10,2,"writing"],
-      ["meaning","熟語作り",5,2,"writing"],["kousei","熟語の構成",10,2,"choice"],
-      ["doon","同音・同訓異字",10,2,"choice"],["kakitori","書き取り",20,2,"writing"]]},
-    "6": {"durationMinutes":60,"totalPoints":200,"passScore":140,"totalQuestions":120,"sections":11,"fields":[
-      ["yomi","漢字の読み",20,1,"kana"],["okurigana","漢字と送り仮名",5,2,"writing"],
-      ["bushu","部首・部首名",10,1,"choice"],["hitsujun","筆順",5,1,"writing"],["strokes","総画数",5,1,"choice"],
-      ["kousei","熟語の構成",10,2,"choice"],["sanji","三字熟語",10,2,"writing"],
-      ["taigi","対義語・類義語",10,2,"writing"],["meaning","熟語作り",6,2,"writing"],
-      ["onkun","音読み・訓読み",10,2,"choice"],["doon","同音・同訓異字",9,2,"choice"],["kakitori","書き取り",20,2,"writing"]]},
-    "7": {"durationMinutes":60,"totalPoints":200,"passScore":140,"totalQuestions":120,"sections":11,"fields":[
-      ["yomi","漢字の読み",20,1,"kana"],["sameReading","同じ漢字の読み",10,1,"kana"],
-      ["shikibetsu","漢字選び",10,2,"choice"],["hitsujun","筆順",5,1,"writing"],["strokes","総画数",5,1,"choice"],
-      ["onkun","音読み・訓読み",10,2,"choice"],["taigi","対義語",5,2,"writing"],
-      ["okurigana","漢字と送り仮名",7,2,"writing"],["sameBushu","同じ部首の漢字",10,2,"choice"],
-      ["doon","同音異字",8,2,"choice"],["meaning","熟語作り",10,2,"writing"],["kakitori","書き取り",20,2,"writing"]]},
-    "8": {"durationMinutes":40,"totalPoints":150,"passScore":120,"totalQuestions":100,"sections":8,"fields":[
-      ["yomi","漢字の読み",30,1,"kana"],["hitsujun","筆順",10,1,"writing"],
-      ["taigi","反対の意味のことば",5,2,"writing"],["sameBushu","同じ部首の漢字",10,2,"choice"],
-      ["doon","同じ読みの漢字",10,2,"choice"],["okurigana","送り仮名",5,2,"writing"],
-      ["onkun","音読み・訓読み",10,1,"choice"],["kakitori","書き取り",20,2,"writing"]]},
-    "9": {"durationMinutes":40,"totalPoints":150,"passScore":120,"totalQuestions":105,"sections":8,"fields":[
-      ["yomi","漢字の読み",26,1,"kana"],["hitsujun","筆順",10,1,"writing"],
-      ["addYomi","読みがなの書き足し",8,1,"kana"],["sameReading","同じ漢字の読み",10,1,"kana"],
-      ["shikibetsu","形のよく似た漢字",6,1,"choice"],["sameBushu","同じ部首の漢字",10,2,"choice"],
-      ["taigi","反対・対応のことば",10,2,"writing"],["kakitori","書き取り",25,2,"writing"]]},
-    "10": {"durationMinutes":40,"totalPoints":150,"passScore":120,"totalQuestions":81,"sections":7,"fields":[
-      ["yomi","かんじのよみ",20,2,"kana"],["hitsujun","かきじゅん",12,1,"writing"],
-      ["sameReading","いろいろなよみかた",8,2,"kana"],["readChoice","ただしいよみかた",5,2,"choice"],
-      ["addYomi","よみがなをたす",6,2,"kana"],["taigi","はんたい・たいおうのことば",10,2,"writing"],
-      ["kakitori","かんじをかく",20,2,"writing"]]}
+    "2": {
+      "durationMinutes": 60,
+      "totalPoints": 200,
+      "passScore": 160,
+      "totalQuestions": 120,
+      "sections": 9,
+      "source": "https://www.kanken.or.jp/kanken/grades/sample/data/outline_degree_example_2k_3.pdf",
+      "fields": [
+        [
+          "yomi",
+          "漢字の読み",
+          30,
+          1,
+          "kana"
+        ],
+        [
+          "onkun",
+          "音訓読み",
+          10,
+          1,
+          "kana"
+        ],
+        [
+          "kousei",
+          "熟語の構成",
+          10,
+          2,
+          "choice"
+        ],
+        [
+          "yoji",
+          "四字熟語（書き取り）",
+          10,
+          2,
+          "writing"
+        ],
+        [
+          "yojiMeaning",
+          "四字熟語（意味）",
+          5,
+          2,
+          "choice"
+        ],
+        [
+          "taigi",
+          "対義語・類義語",
+          10,
+          2,
+          "writing"
+        ],
+        [
+          "doon",
+          "同音・同訓異字",
+          10,
+          2,
+          "writing"
+        ],
+        [
+          "goji",
+          "誤字訂正",
+          5,
+          2,
+          "writing"
+        ],
+        [
+          "okurigana",
+          "漢字と送り仮名",
+          5,
+          2,
+          "writing"
+        ],
+        [
+          "kakitori",
+          "書き取り",
+          25,
+          2,
+          "writing"
+        ]
+      ],
+      "supplementalFields": [
+        [
+          "bushu",
+          "部首・部首名",
+          10,
+          1,
+          "choice"
+        ]
+      ]
+    },
+    "3": {
+      "durationMinutes": 60,
+      "totalPoints": 200,
+      "passScore": 140,
+      "totalQuestions": 120,
+      "sections": 10,
+      "source": "https://www.kanken.or.jp/kanken/grades/sample/data/outline_degree_example_3k_3.pdf",
+      "fields": [
+        [
+          "yomi",
+          "漢字の読み",
+          30,
+          1,
+          "kana"
+        ],
+        [
+          "doon",
+          "同音・同訓異字",
+          15,
+          2,
+          "choice"
+        ],
+        [
+          "shikibetsu",
+          "漢字識別",
+          5,
+          2,
+          "choice"
+        ],
+        [
+          "kousei",
+          "熟語の構成",
+          10,
+          2,
+          "choice"
+        ],
+        [
+          "bushu",
+          "部首・部首名",
+          10,
+          1,
+          "choice"
+        ],
+        [
+          "taigi",
+          "対義語・類義語",
+          10,
+          2,
+          "writing"
+        ],
+        [
+          "okurigana",
+          "漢字と送り仮名",
+          5,
+          2,
+          "writing"
+        ],
+        [
+          "yoji",
+          "四字熟語",
+          10,
+          2,
+          "writing"
+        ],
+        [
+          "goji",
+          "誤字訂正",
+          5,
+          2,
+          "writing"
+        ],
+        [
+          "kakitori",
+          "書き取り",
+          20,
+          2,
+          "writing"
+        ]
+      ],
+      "supplementalFields": []
+    },
+    "5": {
+      "durationMinutes": 60,
+      "totalPoints": 200,
+      "passScore": 140,
+      "totalQuestions": 120,
+      "sections": 11,
+      "fields": [
+        [
+          "yomi",
+          "漢字の読み",
+          20,
+          1,
+          "kana"
+        ],
+        [
+          "bushu",
+          "部首・部首名",
+          10,
+          1,
+          "choice"
+        ],
+        [
+          "hitsujun",
+          "筆順",
+          5,
+          1,
+          "writing"
+        ],
+        [
+          "strokes",
+          "総画数",
+          5,
+          1,
+          "choice"
+        ],
+        [
+          "okurigana",
+          "漢字と送り仮名",
+          5,
+          2,
+          "writing"
+        ],
+        [
+          "onkun",
+          "音読み・訓読み",
+          10,
+          2,
+          "choice"
+        ],
+        [
+          "yoji",
+          "四字熟語",
+          10,
+          2,
+          "writing"
+        ],
+        [
+          "taigi",
+          "対義語・類義語",
+          10,
+          2,
+          "writing"
+        ],
+        [
+          "meaning",
+          "熟語作り",
+          5,
+          2,
+          "writing"
+        ],
+        [
+          "kousei",
+          "熟語の構成",
+          10,
+          2,
+          "choice"
+        ],
+        [
+          "doon",
+          "同音・同訓異字",
+          10,
+          2,
+          "choice"
+        ],
+        [
+          "kakitori",
+          "書き取り",
+          20,
+          2,
+          "writing"
+        ]
+      ]
+    },
+    "6": {
+      "durationMinutes": 60,
+      "totalPoints": 200,
+      "passScore": 140,
+      "totalQuestions": 120,
+      "sections": 11,
+      "fields": [
+        [
+          "yomi",
+          "漢字の読み",
+          20,
+          1,
+          "kana"
+        ],
+        [
+          "okurigana",
+          "漢字と送り仮名",
+          5,
+          2,
+          "writing"
+        ],
+        [
+          "bushu",
+          "部首・部首名",
+          10,
+          1,
+          "choice"
+        ],
+        [
+          "hitsujun",
+          "筆順",
+          5,
+          1,
+          "writing"
+        ],
+        [
+          "strokes",
+          "総画数",
+          5,
+          1,
+          "choice"
+        ],
+        [
+          "kousei",
+          "熟語の構成",
+          10,
+          2,
+          "choice"
+        ],
+        [
+          "sanji",
+          "三字熟語",
+          10,
+          2,
+          "writing"
+        ],
+        [
+          "taigi",
+          "対義語・類義語",
+          10,
+          2,
+          "writing"
+        ],
+        [
+          "meaning",
+          "熟語作り",
+          6,
+          2,
+          "writing"
+        ],
+        [
+          "onkun",
+          "音読み・訓読み",
+          10,
+          2,
+          "choice"
+        ],
+        [
+          "doon",
+          "同音・同訓異字",
+          9,
+          2,
+          "choice"
+        ],
+        [
+          "kakitori",
+          "書き取り",
+          20,
+          2,
+          "writing"
+        ]
+      ]
+    },
+    "7": {
+      "durationMinutes": 60,
+      "totalPoints": 200,
+      "passScore": 140,
+      "totalQuestions": 120,
+      "sections": 11,
+      "fields": [
+        [
+          "yomi",
+          "漢字の読み",
+          20,
+          1,
+          "kana"
+        ],
+        [
+          "sameReading",
+          "同じ漢字の読み",
+          10,
+          1,
+          "kana"
+        ],
+        [
+          "shikibetsu",
+          "漢字選び",
+          10,
+          2,
+          "choice"
+        ],
+        [
+          "hitsujun",
+          "筆順",
+          5,
+          1,
+          "writing"
+        ],
+        [
+          "strokes",
+          "総画数",
+          5,
+          1,
+          "choice"
+        ],
+        [
+          "onkun",
+          "音読み・訓読み",
+          10,
+          2,
+          "choice"
+        ],
+        [
+          "taigi",
+          "対義語",
+          5,
+          2,
+          "writing"
+        ],
+        [
+          "okurigana",
+          "漢字と送り仮名",
+          7,
+          2,
+          "writing"
+        ],
+        [
+          "sameBushu",
+          "同じ部首の漢字",
+          10,
+          2,
+          "choice"
+        ],
+        [
+          "doon",
+          "同音異字",
+          8,
+          2,
+          "choice"
+        ],
+        [
+          "meaning",
+          "熟語作り",
+          10,
+          2,
+          "writing"
+        ],
+        [
+          "kakitori",
+          "書き取り",
+          20,
+          2,
+          "writing"
+        ]
+      ]
+    },
+    "8": {
+      "durationMinutes": 40,
+      "totalPoints": 150,
+      "passScore": 120,
+      "totalQuestions": 100,
+      "sections": 8,
+      "fields": [
+        [
+          "yomi",
+          "漢字の読み",
+          30,
+          1,
+          "kana"
+        ],
+        [
+          "hitsujun",
+          "筆順",
+          10,
+          1,
+          "writing"
+        ],
+        [
+          "taigi",
+          "反対の意味のことば",
+          5,
+          2,
+          "writing"
+        ],
+        [
+          "sameBushu",
+          "同じ部首の漢字",
+          10,
+          2,
+          "choice"
+        ],
+        [
+          "doon",
+          "同じ読みの漢字",
+          10,
+          2,
+          "choice"
+        ],
+        [
+          "okurigana",
+          "送り仮名",
+          5,
+          2,
+          "writing"
+        ],
+        [
+          "onkun",
+          "音読み・訓読み",
+          10,
+          1,
+          "choice"
+        ],
+        [
+          "kakitori",
+          "書き取り",
+          20,
+          2,
+          "writing"
+        ]
+      ]
+    },
+    "9": {
+      "durationMinutes": 40,
+      "totalPoints": 150,
+      "passScore": 120,
+      "totalQuestions": 105,
+      "sections": 8,
+      "fields": [
+        [
+          "yomi",
+          "漢字の読み",
+          26,
+          1,
+          "kana"
+        ],
+        [
+          "hitsujun",
+          "筆順",
+          10,
+          1,
+          "writing"
+        ],
+        [
+          "addYomi",
+          "読みがなの書き足し",
+          8,
+          1,
+          "kana"
+        ],
+        [
+          "sameReading",
+          "同じ漢字の読み",
+          10,
+          1,
+          "kana"
+        ],
+        [
+          "shikibetsu",
+          "形のよく似た漢字",
+          6,
+          1,
+          "choice"
+        ],
+        [
+          "sameBushu",
+          "同じ部首の漢字",
+          10,
+          2,
+          "choice"
+        ],
+        [
+          "taigi",
+          "反対・対応のことば",
+          10,
+          2,
+          "writing"
+        ],
+        [
+          "kakitori",
+          "書き取り",
+          25,
+          2,
+          "writing"
+        ]
+      ]
+    },
+    "10": {
+      "durationMinutes": 40,
+      "totalPoints": 150,
+      "passScore": 120,
+      "totalQuestions": 81,
+      "sections": 7,
+      "fields": [
+        [
+          "yomi",
+          "かんじのよみ",
+          20,
+          2,
+          "kana"
+        ],
+        [
+          "hitsujun",
+          "かきじゅん",
+          12,
+          1,
+          "writing"
+        ],
+        [
+          "sameReading",
+          "いろいろなよみかた",
+          8,
+          2,
+          "kana"
+        ],
+        [
+          "readChoice",
+          "ただしいよみかた",
+          5,
+          2,
+          "choice"
+        ],
+        [
+          "addYomi",
+          "よみがなをたす",
+          6,
+          2,
+          "kana"
+        ],
+        [
+          "taigi",
+          "はんたい・たいおうのことば",
+          10,
+          2,
+          "writing"
+        ],
+        [
+          "kakitori",
+          "かんじをかく",
+          20,
+          2,
+          "writing"
+        ]
+      ]
+    },
+    "2.5": {
+      "durationMinutes": 60,
+      "totalPoints": 200,
+      "passScore": 140,
+      "totalQuestions": 120,
+      "sections": 9,
+      "source": "https://www.kanken.or.jp/kanken/grades/sample/data/outline_degree_example_j2k_3.pdf",
+      "fields": [
+        [
+          "yomi",
+          "漢字の読み",
+          30,
+          1,
+          "kana"
+        ],
+        [
+          "onkun",
+          "音訓読み",
+          10,
+          1,
+          "kana"
+        ],
+        [
+          "kousei",
+          "熟語の構成",
+          10,
+          2,
+          "choice"
+        ],
+        [
+          "yoji",
+          "四字熟語（書き取り）",
+          10,
+          2,
+          "writing"
+        ],
+        [
+          "yojiMeaning",
+          "四字熟語（意味）",
+          5,
+          2,
+          "choice"
+        ],
+        [
+          "taigi",
+          "対義語・類義語",
+          10,
+          2,
+          "writing"
+        ],
+        [
+          "doon",
+          "同音・同訓異字",
+          10,
+          2,
+          "writing"
+        ],
+        [
+          "goji",
+          "誤字訂正",
+          5,
+          2,
+          "writing"
+        ],
+        [
+          "okurigana",
+          "漢字と送り仮名",
+          5,
+          2,
+          "writing"
+        ],
+        [
+          "kakitori",
+          "書き取り",
+          25,
+          2,
+          "writing"
+        ]
+      ],
+      "supplementalFields": [
+        [
+          "bushu",
+          "部首・部首名",
+          10,
+          1,
+          "choice"
+        ]
+      ]
+    }
   }
 }
