@@ -71,7 +71,8 @@ export async function renderReview({ outlet }) {
           ${question.queueType === 'relearn' ? '<span class="retry-priority-label">3回むずかしかった要注意問題</span>' : question.queueType === 'retry24' ? '<span class="retry-priority-label">昨日までにまちがえた問題</span>' : ''}
           <h2 id="review-question">${escapeHtml(question.prompt)}</h2>
           ${question.context ? `<p class="question-context">${escapeHtml(question.context)}</p>` : ''}
-          ${question.needsReview ? '<p class="reading-scope-note">辞書の部首分類を使っています。漢検での分類は確認中です。</p>' : ''}
+          ${['original-draft', 'original-reading-draft'].includes(question.sourceEvidence) ? '<p class="reading-scope-note">独自練習問題・校閲前</p>' : ''}
+            ${question.needsReview ? '<p class="reading-scope-note">辞書の部首分類を使っています。漢検での分類は確認中です。</p>' : ''}
           ${readingScopeUnverified && READING_SCOPE_FIELDS.has(question.field) ? '<p class="source-note">この級で扱う読みの範囲は確認中です。この問題は常用漢字表と辞書に基づく練習教材です。</p>' : ''}
           <div data-review-answer></div>
           <div class="feedback" hidden aria-live="polite"></div>

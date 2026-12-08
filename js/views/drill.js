@@ -118,6 +118,7 @@ export function renderDrill({ outlet }) {
           ${rulesPanel(session.fieldId)}
           <article class="card question-card">
             <p class="question-instruction">${escapeHtml(question.instruction || '問題に答えましょう')}</p>
+            ${['original-draft', 'original-reading-draft'].includes(question.sourceEvidence) ? '<p class="reading-scope-note">独自練習問題・校閲前</p>' : ''}
             ${question.needsReview ? '<p class="reading-scope-note">辞書の部首分類を使っています。漢検での分類は確認中です。</p>' : ''}
             <h1 id="question-title">${escapeHtml(question.prompt)}</h1>
             ${question.context ? `<p class="question-context">${escapeHtml(question.context)}</p>` : ''}

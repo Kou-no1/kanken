@@ -211,7 +211,7 @@ export async function renderHome({ outlet }) {
         <a class="primary-button" href="#/diagnostic">${diagnosticDone ? '結果を見る' : diagnosedCount ? '診断を続ける' : '診断を始める'}</a>
       </article>` : ''}
 
-      ${coverage?.metadata?.gradeReadingScopeVerified === false ? '<p class="reading-scope-note">読みは辞書資料で確認しています。級ごとの読みの出題範囲は、現在確認中です。</p>' : ''}
+      ${coverage?.metadata?.gradeReadingScopeVerified === false ? '<p class="reading-scope-note">級ごとの読みの出題範囲は確認中です。独自練習問題は校閲状況を表示します。</p>' : ''}
 
       <article class="card countdown-card final-countdown" aria-label="受検日まであと${remaining}日">
         <div><p class="countdown-kicker">受検日まで</p><p class="countdown-number">${remaining}<small>日</small></p><p class="countdown-date">${examDate.split('-').join('.')}</p></div>

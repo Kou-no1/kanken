@@ -194,7 +194,8 @@ export function renderMock({ outlet }) {
         <p class="mock-question-count">${activeSession.index + 1} / ${activeSession.questions.length}問</p>
         <article class="card mock-question">
           <p class="question-instruction">${escapeHtml(question.instruction || '答えを選ぶか、書いて答えましょう')}</p>
-          ${question.needsReview ? '<p class="reading-scope-note">辞書の部首分類を使っています。漢検での分類は確認中です。</p>' : ''}
+          ${['original-draft', 'original-reading-draft'].includes(question.sourceEvidence) ? '<p class="reading-scope-note">独自練習問題・校閲前</p>' : ''}
+            ${question.needsReview ? '<p class="reading-scope-note">辞書の部首分類を使っています。漢検での分類は確認中です。</p>' : ''}
           <h1>${escapeHtml(question.prompt)}</h1>
           ${question.context ? `<p class="question-context">${escapeHtml(question.context)}</p>` : ''}
           <div data-mock-answer></div>
