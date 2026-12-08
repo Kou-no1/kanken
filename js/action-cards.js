@@ -8,7 +8,7 @@ export function getHomeActions(profile, options={}) {
  const urgent=nonnegative(options.urgentCount);
  const diag=Boolean(profile.diagnostic?.enabled&&profile.baseKanjiCount>0);
  const actions=[
-  {id:'step',title:low?'あたらしい かんじを おぼえる':'新しい漢字を覚える',detail:next?(low?'つぎの '+next+'字を かいてみよう':'次のSTEP '+nonnegative(options.stepNumber)+'・新出'+next+'字を練習'):(low?'おぼえた かんじを たしかめよう':'新出ステップ完了。復習・図鑑で定着させよう'),note:next?'手書き学習':'新出学習完了'},
+  {id:'step',title:next?(low?'あたらしい かんじを おぼえる':'新しい漢字を覚える'):(low?'おぼえた かんじを たしかめる':'新出漢字の学習状況を見る'),detail:next?(low?'つぎの '+next+'字を かいてみよう':'次のSTEP '+nonnegative(options.stepNumber)+'・新出'+next+'字を練習'):(low?'おぼえた かんじを たしかめよう':'新出ステップ完了。復習・図鑑で定着させよう'),note:next?'手書き学習':'新出学習完了'},
   {id:'drill',title:low?'10もんに チャレンジ':'10問に挑戦する',detail:low?'よむ・かく などを れんしゅう':'読み・書き取り・熟語など、分野を選んで練習',note:'分野別・最大10問'},
   {id:'review',title:low?'まちがいを ふくしゅう':'苦手な問題を復習する',detail:due?(due+'問'+(urgent?'（うち学び直し '+urgent+'問）':'')):(low?'きょうの ふくしゅうは おわり':'今日の復習は完了。記録を確認できます'),note:due?'復習する問題あり':'今日の復習 0問'},
   {id:'catalog',title:low?'かんじを しらべる':'漢字・熟語を調べる',detail:low?'よみかた・ぶしゅを さがそう':'新出'+nonnegative(profile.newKanjiCount)+'字を読み・部首・熟語から検索',note:'漢字図鑑'},
@@ -37,8 +37,8 @@ const fieldExamples={
  kousei:['熟語の組み立て','上下 → 対義'],taigi:['意味が反対・近い語','増加 ↔ 減少'],okurigana:['送り仮名を書く','走 → 走る'],
  yoji:['四字熟語を完成','一石□鳥'],yojiMeaning:['熟語の意味を選ぶ','一石二鳥 → 意味'],doon:['文に合う漢字','公園／講演'],
  goji:['誤った字を直す','回複 → 回復'],shikibetsu:['形の似た字を選ぶ','木／本'],strokes:['画数を数える','木 → 4画'],
- hitsujun:['書く順番を確認','一 → 1画'],sanji:['三字熟語を完成','□記号'],sameReading:['同じ字の読み','山 → やま'],
- onkun:['音読み・訓読み','山：サン／やま'],meaning:['熟語を作る','木＋林'],sameBushu:['同じ部首を探す','池・海'],
+ hitsujun:['書く順番を確認','一 → 1画'],sanji:['三字熟語を完成','□日記'],sameReading:['同じ字の読み','山 → やま'],
+ onkun:['音読み・訓読み','山：サン／やま'],meaning:['熟語を作る','学＋校'],sameBushu:['同じ部首を探す','池・海'],
  readChoice:['正しい読みを選ぶ','山：やま／かわ'],addYomi:['読み仮名を補う','山 → や□'],
  jukujikun:['熟字訓を読む','今日 → きょう'],ateji:['当て字を読む','寿司 → すし'],kokuji:['国字を学ぶ','峠 → とうげ'],
  variant:['字体の違いを学ぶ','字体を比較'],kotowaza:['ことわざを学ぶ','文脈と意味'],classical:['古典の読みを学ぶ','語の読みを確認']

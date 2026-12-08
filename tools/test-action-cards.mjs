@@ -9,6 +9,7 @@ const cases=[
 ];
 for(const [opts,id] of cases){const a=getHomeActions(p,opts);assert.equal(a[0].id,id);assert.equal(a.filter(x=>x.primary).length,1);assert.equal(new Set(a.map(x=>x.id)).size,a.length);assert.ok(a.length<=6);}
 const low=getHomeActions({...p,grade:10,baseKanjiCount:0,diagnostic:{enabled:false}},base);assert.equal(low.length,5);assert.ok(!low.some(x=>x.id==='diagnostic'));assert.ok(low[0].title.includes('かんじ'));
+assert.ok(getHomeActions(p,{...base,nextStepCount:0}).find(a=>a.id==='step').title.includes('学習状況'));
 assert.match(renderHomeActions(p,base),/href="#\/mock"/);
 assert.equal(fieldAvailability(0).disabled,true);assert.equal(fieldAvailability(4).label,'4問ずつ・全4問');assert.equal(fieldAvailability(undefined).disabled,false);assert.equal(fieldPreview({id:'yojiMeaning'}).example,'一石二鳥 → 意味');
 process.stdout.write('CTA logic checks passed\n');

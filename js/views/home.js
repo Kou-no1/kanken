@@ -161,8 +161,9 @@ function showCelebrations(events, soundEnabled, profile) {
   return close;
 }
 
-export async function renderHome({ outlet }) {
+export async function renderHome({ outlet, signal }) {
   await refreshGamification({ checkMission: true });
+  if(signal?.aborted)return;
   const profile = getGradeProfile();
   const [titles, config, coverage, kanji] = await Promise.all([
     loadTitles(),
@@ -170,6 +171,7 @@ export async function renderHome({ outlet }) {
     profile.grade === 4 ? Promise.resolve(null) : loadCoverage().catch(() => null),
     loadKanji()
   ]);
+  if(signal?.aborted)return;
   const exam = getExamDefinition();
   const state = loadState();
   const diagnostic = state.diagnostic || {};
@@ -256,7 +258,7 @@ export async function renderHome({ outlet }) {
   const ticketButton = outlet.querySelector('[data-use-ticket]');
   if (ticketButton) ticketButton.addEventListener('click', () => {
     useYesterdayRestTicket();
-    renderHome({ outlet });
+    renderHome({ outlet, signal });
   });
   // 初回の学習入口をダイアログで遮らない。獲得記録は従来通り保持。
   let closeCelebration = null;

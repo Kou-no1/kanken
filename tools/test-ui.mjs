@@ -56,6 +56,13 @@ try {
     assert.equal(new Set(targets.map(t=>t.href)).size,6);assert.ok(targets.every(t=>t.width>=48&&t.height>=48));
     await page.locator('[data-study-action="mock"]').focus();assert.ok(await page.locator('[data-study-action="mock"]').evaluate(n=>n===document.activeElement));
     await page.locator('[data-study-action="mock"]').click();await page.locator('[data-new], [data-resume]').first().waitFor();
+    // 画面幅ごとに実際の読み問題へ進み、キーと横はみ出しを検査する。
+    await navigate(10,'drill');
+    await page.locator('[data-field="yomi"]').click();
+    await page.locator('.kana-grid button').first().waitFor();
+    await checkWidth(10,'kana CTA');
+    const keys=await page.locator('.kana-grid button').evaluateAll(nodes=>nodes.map(n=>({w:n.getBoundingClientRect().width,h:n.getBoundingClientRect().height})));
+    assert.ok(keys.every(k=>k.w>=47.9&&k.h>=47.9),'かな入力キーの寸法');
     await navigate(10,'home');assert.equal(await page.locator('[data-study-action]').count(),5);assert.equal(await page.locator('[data-study-action="diagnostic"]').count(),0);
   }
   await page.setViewportSize({width:768,height:1024});

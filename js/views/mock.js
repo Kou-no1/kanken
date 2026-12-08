@@ -91,7 +91,7 @@ export function renderMock({ outlet }) {
           <dl class="mock-facts"><div><dt>制限時間</dt><dd>${exam.durationMinutes}分</dd></div><div><dt>合格ライン</dt><dd>${exam.passScore}点</dd></div><div><dt>出題</dt><dd>${exam.fields.length}分野</dd></div></dl>
           <p class="sample-notice">準備済みの問題プールから出題し、直近3回との重複を避けます。教材の確認中や未完答の分野がある場合は練習検定として記録し、合否判定は行いません。</p>
           <div class="button-row">
-            ${saved ? '<button type="button" class="primary-button" data-resume>途中から再開</button><button type="button" class="secondary-button" data-new>新しく始める</button>' : '<button type="button" class="primary-button" data-new>模擬検定を始める</button>'}
+            ${saved ? '<button type="button" class="primary-button" data-resume>保存した続きから再開</button><button type="button" class="secondary-button" data-new>新しい検定練習を始める</button>' : '<button type="button" class="primary-button" data-new>時間を計って練習する</button>'}
           </div>
         </div>
       </section>`;
