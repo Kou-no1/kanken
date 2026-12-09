@@ -26,11 +26,12 @@ jobs:
           set -euo pipefail
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           node --version
-          node --experimental-default-type=module tools/build-stroke-packs.mjs --fetch --grades=8,7,6,5
-          node --experimental-default-type=module tools/build-stroke-packs.mjs --check
-          node --experimental-default-type=module tools/test-stroke-school.mjs
-          node --experimental-default-type=module tools/test-stroke-reference.mjs
-          node --experimental-default-type=module tools/validate.mjs
+          node tools/build-stroke-packs.mjs --fetch --grades=8,7,6,5
+          node tools/build-stroke-packs.mjs --check
+          node tools/test-stroke-school.mjs
+          node tools/test-stroke-reference.mjs
+          rm -rf tools/.cache/kanjivg
+          node tools/validate.mjs
           node --input-type=module -e "import {readFileSync} from 'node:fs'; const m=JSON.parse(readFileSync('data/strokes/manifest.json')); if(m.grades.length!==6||m.grades.reduce((n,g)=>n+g.characters,0)!==1026)process.exit(1)"
       - name: Advance development cache and commit verified packs
         shell: bash
@@ -38,8 +39,15 @@ jobs:
           set -euo pipefail
           git add data/strokes/manifest.json data/strokes/grade[5-8]-*.json
           if git diff --cached --quiet; then echo 'No new stroke data'; exit 0; fi
-          node --input-type=module -e "import {readFileSync,writeFileSync} from 'node:fs'; for(const [p,old,next] of [['sw.js','v24`','v25`'],['tools/test-service-worker.mjs','-v24\'','-v25\'']]){const s=readFileSync(p,'utf8');if(!s.includes(old))throw Error(p);writeFileSync(p,s.replace(old,next));}"
-          node --experimental-default-type=module tools/test-service-worker.mjs
+          node --input-type=module <<'JS'
+          import {readFileSync,writeFileSync} from 'node:fs';
+          for(const [p,old,next] of [['sw.js','v24`','v25`'],['tools/test-service-worker.mjs','-v24','-v25']]){
+            const s=readFileSync(p,'utf8');
+            if(!s.includes(old))throw Error(p);
+            writeFileSync(p,s.replace(old,next));
+          }
+          JS
+          node tools/test-service-worker.mjs
           git add sw.js tools/test-service-worker.mjs
           git diff --cached --name-only | while IFS= read -r path; do
             case "$path" in
