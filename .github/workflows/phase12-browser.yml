@@ -1,4 +1,4 @@
-name: Phase 12B browser QA
+name: Phase 12B browser QA (responsive and pointer fixes)
 on:
   push:
     branches: [feature/upper-grades]

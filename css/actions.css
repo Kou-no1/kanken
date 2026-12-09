@@ -45,3 +45,19 @@
 }
 
 .study-next{display:grid;gap:.55rem;margin-bottom:1.2rem}.study-next h2{font-size:1.3rem;margin:0}.study-next-reason{margin:0;color:var(--ink);line-height:1.5}.study-next>.study-action{grid-template-columns:100px minmax(0,1fr) 24px;min-height:146px;padding:1rem;gap:1rem}.study-next>.study-action .study-preview{width:100px;min-height:100px}.study-next>.study-action .study-action-copy strong{font-size:clamp(1.15rem,3vw,1.6rem)}.study-next>.study-action .study-detail{font-size:1.05rem}.study-choices h2{margin:.15rem 0 .65rem}@media(max-width:520px){.study-next>.study-action{grid-template-columns:72px minmax(0,1fr) 16px;min-height:120px;padding:.75rem;gap:.7rem}.study-next>.study-action .study-preview{width:72px;min-height:80px}}
+
+/* 小型端末の実表示幅で、問題のヘッダーと48pxの入力キーを収める。 */
+@media(max-width:360px){
+ .drill-header{grid-template-columns:minmax(0,1fr) auto;gap:6px}
+ .drill-header>div:nth-child(2){grid-column:1/-1;grid-row:2;min-width:0;overflow-wrap:anywhere}
+ .drill-header .question-progress{grid-column:2;grid-row:1;min-width:0;padding:8px 10px}
+ .drill-header .tool-button{justify-self:start;min-width:0}
+ .drill-layout,.drill-layout.has-rules{grid-template-columns:minmax(0,1fr)}
+ .question-card,.mock-question,.review-question-card,.diagnostic-question-card,.answer-area,.kana-pad{min-width:0}
+ .kana-grid{grid-template-columns:repeat(5,minmax(48px,1fr));gap:4px}
+ .kana-tools{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+ .question-card>h1,.question-context,.feedback{overflow-wrap:anywhere}
+ .learn-layout{grid-template-columns:minmax(0,1fr)}
+ .kanji-facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .kanji-facts dd,.word-list li span{overflow-wrap:anywhere}
+}

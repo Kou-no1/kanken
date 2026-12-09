@@ -16,8 +16,14 @@ async function routeReady(r){await wait(`document.readyState==='complete'&&!docu
 async function navigate(g,r,extra=''){
  grade=g;const url=base+'?grade='+g+'#/'+r+extra;
  const prev=await ev('performance.timeOrigin').catch(()=>null);
- const result=await send('Page.navigate',{url});if(result.errorText)throw Error(result.errorText);
- if(result.loaderId&&prev!==null)await wait('performance.timeOrigin!=='+prev);
+ const current=await ev('location.href').catch(()=>null);
+ if(current===url){
+  await send('Page.reload');
+  if(prev!==null)await wait('performance.timeOrigin!=='+prev);
+ }else{
+  const result=await send('Page.navigate',{url});if(result.errorText)throw Error(result.errorText);
+  if(result.loaderId&&prev!==null)await wait('performance.timeOrigin!=='+prev);
+ }
  await wait('location.href==='+JSON.stringify(url));
  await routeReady(r);
  // 称号の演出はテスト用に閉じる。学習データは隔離プロファイルのみ。
@@ -29,6 +35,7 @@ async function noOverflow(){
  assert.ok(result.full<=result.w+1,'横幅 '+JSON.stringify(result));
 }
 try{
+ await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
  await viewport(390,844);
  await check('first launch: selection before any progress write',async()=>{
   await send('Page.navigate',{url:base});
@@ -60,6 +67,7 @@ try{
    await navigate(10,'drill');await click('[data-field="yomi"]');await wait(visible('.kana-grid button'));await click('.kana-grid button');
    assert.ok(await ev("document.querySelector('.kana-answer input').value"));
    await noOverflow();
+   assert.ok(await ev("Array.from(document.querySelectorAll('.kana-grid button')).every(b=>{const r=b.getBoundingClientRect();return r.width>=47.9&&r.height>=47.9})"),'48pxのかなキー');
    await click('.answer-submit');await wait(visible('.feedback'));
   });
  }
@@ -95,15 +103,30 @@ try{
   await ev("Array.from(document.querySelectorAll('.stroke-buttons button')).find(b=>b.textContent==='一画すすむ').click()");
   assert.ok((await text('.stroke-status')).startsWith('1 / 12'));
   assert.notEqual(await ev("document.querySelector('.stroke-model').toDataURL()"),old);
+  await ev("document.querySelector('.stroke-ink').scrollIntoView({block:'center',behavior:'instant'})");
+  await wait("(()=>{const c=document.querySelector('.stroke-ink'),r=c.getBoundingClientRect();return document.elementFromPoint(r.x+r.width*.25,r.y+r.height*.35)===c})()");
+  const box=await ev("(()=>{const r=document.querySelector('.stroke-ink').getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height}})()");
   const before=await ev("document.querySelector('.stroke-ink').toDataURL()");
-  const box=await ev("(()=>{const c=document.querySelector('.stroke-ink');c.scrollIntoView({block:'center'});const r=c.getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height}})()");
   const x=box.x+box.w*.25,y=box.y+box.h*.35;
   await send('Input.dispatchMouseEvent',{type:'mousePressed',x,y,button:'left',buttons:1,clickCount:1});
   await send('Input.dispatchMouseEvent',{type:'mouseMoved',x:x+55,y:y+30,button:'left',buttons:1});
   await send('Input.dispatchMouseEvent',{type:'mouseReleased',x:x+55,y:y+30,button:'left',buttons:0,clickCount:1});
-  assert.notEqual(await ev("document.querySelector('.stroke-ink').toDataURL()"),before);
+  assert.ok(await ev("document.querySelector('.stroke-ink').toDataURL()")!==before,'マウスで筆跡を描画');
   await ev("Array.from(document.querySelectorAll('.stroke-card')).find(c=>c.querySelector('.stroke-ink')).querySelector('.stroke-buttons button').click()");
-  assert.equal(await ev("document.querySelector('.stroke-ink').toDataURL()"),before);
+  assert.ok(await ev("document.querySelector('.stroke-ink').toDataURL()")===before,'一画取り消し');
+  // 実機ではなくCDPのタッチ・ペン入力を使ったイベント経路の確認。
+  await send('Emulation.setTouchEmulationEnabled',{enabled:true,maxTouchPoints:2});
+  await send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x,y,id:1}]});
+  await send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:x+45,y:y+20,id:1}]});
+  await send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+  assert.ok(await ev("document.querySelector('.stroke-ink').toDataURL()")!==before,'タッチで筆跡を描画');
+  await ev("Array.from(document.querySelectorAll('.stroke-card')).find(c=>c.querySelector('.stroke-ink')).querySelector('.stroke-buttons button').click()");
+  assert.ok(await ev("document.querySelector('.stroke-ink').toDataURL()")===before,'タッチの取り消し');
+  await send('Emulation.setTouchEmulationEnabled',{enabled:false});
+  await send('Input.dispatchMouseEvent',{type:'mousePressed',x,y,button:'left',buttons:1,clickCount:1,pointerType:'pen',force:.5});
+  await send('Input.dispatchMouseEvent',{type:'mouseMoved',x:x+35,y:y+20,button:'left',buttons:1,pointerType:'pen',force:.5});
+  await send('Input.dispatchMouseEvent',{type:'mouseReleased',x:x+35,y:y+20,button:'left',buttons:0,clickCount:1,pointerType:'pen'});
+  assert.ok(await ev("document.querySelector('.stroke-ink').toDataURL()")!==before,'ペンイベントで筆跡を描画');
   await ev("Array.from(document.querySelectorAll('.stroke-card button')).find(b=>b.textContent==='見本を隠して書く').click()");
   assert.ok(await ev("Array.from(document.querySelectorAll('.stroke-card button')).some(b=>b.textContent==='なぞり書きに戻す')"));
  });

@@ -109,3 +109,14 @@
   .mastery-grid span { background: #344246; }
 }
 
+
+/* 七曜の並びは狭い画面でも一列を維持し、印がセルを突き抜けないようにする。 */
+@media(max-width:400px){
+ .calendar-weekdays,.calendar-grid{grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+ .calendar-day{min-width:0;border-radius:8px}
+ .calendar-day small{left:3px;top:3px}
+ .calendar-stamp,.ticket-mark{width:min(28px,100%);height:auto;aspect-ratio:1;margin-top:8px;font-size:.68rem}
+ .badge-grid{grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;gap:6px}
+ .mini-badge{min-width:0;min-height:80px}
+ .mini-badge small{overflow-wrap:anywhere}
+}
