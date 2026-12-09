@@ -1,0 +1,61 @@
+// 準1級・1級の出典付き自己確認。通常級の記録・採点とは独立。
+import {dictionaryCards} from './dictionary-cards.js';
+export const VERSION='2026-12-09-fixed-1';
+export const DAY=86400000;
+export const GRADE_LABELS={pre1:'準1級',one:'1級'};
+export const FIELD_LABELS={'dict-on':'音読み','dict-kun':'訓読み','dict-strokes':'基本画数','dict-radical':'古典部首',yomi:'難読語',kakitori:'書き取り',jukujikun:'付表・熟字訓候補',ateji:'当て字候補',kokuji:'国字候補',variant:'字体',kotowaza:'故事成語・諺',classical:'文語・文章語',yoji:'四字熟語'};
+const obj=v=>!!v&&typeof v==='object'&&!Array.isArray(v);
+const owns=(v,k)=>Object.prototype.hasOwnProperty.call(v,k);
+export function storageKey(grade){if(!owns(GRADE_LABELS,grade))throw Error('級不正');return 'kanken_extended_'+grade+'_selfcheck_v1';}
+export function buildStudyPool(grade,{index,dict,practice,summary,dictSummary}){
+ storageKey(grade);
+ const id=grade==='pre1'?1.5:1,expected=summary?.grades?.[id],coverage=dictSummary?.coverage?.[grade];
+ if(index?.metadata?.grade!==id||practice?.metadata?.grade!==id||practice.metadata.gradeScopeVerified!==false||index.metadata.sourceStatus!=='candidate-not-official-scope'||summary?.metadata?.officialScopeVerified!==false||dictSummary?.metadata?.gradeScopeVerified!==false||dictSummary?.metadata?.exactMatchOnly!==true||!expected||!coverage)throw Error('資料の版・級・確認状態が不正');
+ if(index.metadata.source?.revision!=='0be3577f7939ec85d2b4e373a7a94262e7449e13'||dictSummary.metadata.source?.revision!=='04014e06019fc9d4af76e6dbb64ec709fe863c4d')throw Error('固定資料の版不一致');
+ if(!Array.isArray(index.items)||index.items.length!==expected.parentRows||!Array.isArray(practice.questions)||practice.questions.length!==expected.questionCount||!obj(dict))throw Error('教材件数が不一致');
+ const matched=index.items.filter(r=>r.char&&dict[r.char]?.char===r.char);
+ if(matched.length!==coverage.matched)throw Error('辞書照合件数が不一致');
+ const dictionary=dictionaryCards(matched,dict,grade);
+ if(dictionary.length!==dictSummary.coverage.cards[grade].total)throw Error('辞書カード件数が不一致');
+ const reference=[],drafts=[],ids=new Set();
+ for(const q of [...dictionary,...practice.questions]){
+  if(typeof q.id!=='string'||!q.id.startsWith('extended-'+(q.reviewStatus==='dictionary-matched'?grade:id)+'-')||ids.has(q.id)||!owns(FIELD_LABELS,q.field)||typeof q.prompt!=='string'||!q.prompt.trim()||typeof q.answer!=='string'||!q.answer.trim()||q.gradeScopeVerified!==false)throw Error('カードの構造・IDが不正: '+q.id);
+  ids.add(q.id);
+  if(q.reviewStatus==='dictionary-matched'&&q.sourceEvidence==='kanjidic2'||q.reviewStatus==='source-matched'&&q.sourceEvidence==='joyo-appendix')reference.push(q);
+  else if(q.reviewStatus==='unreviewed')drafts.push(q);
+  else throw Error('根拠区分が不正: '+q.id);
+ }
+ return {reference,drafts,byId:new Map(reference.map(q=>[q.id,q])),parentRows:expected.parentRows,matched:coverage.matched,unresolved:expected.unresolvedGlyphs};
+}
+export function newState(grade){storageKey(grade);return {version:1,revision:VERSION,grade,ratings:{}};}
+export function parseState(raw,grade,byId){
+ if(raw===null||raw===undefined)return newState(grade);
+ const data=JSON.parse(raw);
+ if(!obj(data)||data.version!==1||data.revision!==VERSION||data.grade!==grade||!obj(data.ratings))throw Error('記録の版・級が不一致');
+ for(const [id,r] of Object.entries(data.ratings)){
+  if(!byId.has(id)||!obj(r)||!['good','again'].includes(r.rating)||!Number.isSafeInteger(r.seen)||r.seen<1||!Number.isInteger(r.streak)||r.streak<0||r.streak>5||!Number.isSafeInteger(r.lastAt)||r.lastAt<0||!Number.isSafeInteger(r.dueAt)||r.dueAt<r.lastAt)throw Error('記録の形式不正');
+ }
+ return data;
+}
+export function studyMetrics(pool,state,now){
+ let seen=0,due=0,again=0;
+ for(const q of pool){const r=state.ratings[q.id];if(r){seen++;if(r.dueAt<=now)due++;if(r.rating==='again')again++;}}
+ return {total:pool.length,seen,newCount:pool.length-seen,due,again};
+}
+export function selectStudyCards(pool,state,{field='all',mode='recommended',limit=10,now=Date.now(),exclude=[]}={}){
+ if(!['recommended','review','new','free'].includes(mode)||![5,10,20,30].includes(limit)||field!=='all'&&!owns(FIELD_LABELS,field))throw Error('学習条件が不正');
+ const excluded=new Set(exclude),items=pool.filter(q=>(field==='all'||q.field===field)&&!excluded.has(q.id)),due=[],fresh=[],later=[];
+ for(const q of items){const r=state.ratings[q.id];if(!r)fresh.push(q);else if(r.dueAt<=now)due.push(q);else later.push(q);}
+ due.sort((a,b)=>state.ratings[a.id].dueAt-state.ratings[b.id].dueAt||a.id.localeCompare(b.id));
+ later.sort((a,b)=>state.ratings[a.id].dueAt-state.ratings[b.id].dueAt||a.id.localeCompare(b.id));
+ const list=mode==='review'?due:mode==='new'?fresh:mode==='free'?[...due,...fresh,...later]:[...due,...fresh];
+ return list.slice(0,limit);
+}
+export function rateStudyCard(state,byId,id,rating,now){
+ if(!byId.has(id)||!['again','good'].includes(rating)||!Number.isSafeInteger(now)||now<0)throw Error('対象外の自己評価');
+ const prev=state.ratings[id],last=Math.max(now,prev?.lastAt||0);
+ const streak=rating==='again'?0:Math.min(5,(prev?.streak||0)+1);
+ const days=[0,1,3,7,14,30][streak];
+ const record={rating,seen:Math.min(Number.MAX_SAFE_INTEGER,(prev?.seen||0)+1),streak,lastAt:last,dueAt:last+days*DAY};
+ return {...state,ratings:{...state.ratings,[id]:record}};
+}
