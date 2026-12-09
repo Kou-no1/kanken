@@ -1,4 +1,4 @@
-name: Phase 12C release candidate QA
+name: Phase 12C final full browser regression
 on:
   push:
     branches: [feature/upper-grades]
@@ -31,3 +31,4 @@ jobs:
           CHROME="$(command -v google-chrome || command -v chromium || command -v chromium-browser || command -v microsoft-edge)"
           "$CHROME" --version
           node tools/qa-release.mjs "$CHROME"
+          node tools/qa-browser.mjs "$CHROME"
