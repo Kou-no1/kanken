@@ -1,0 +1,32 @@
+name: Advanced grade study room QA
+on:
+  push:
+    branches: [feature/upper-grades]
+    paths:
+      - '.github/workflows/extended-study-check.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.repository == 'Kou-no1/kanken' && github.ref == 'refs/heads/feature/upper-grades'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate and run regressions
+        shell: bash
+        run: |
+          set -e
+          node tools/validate.mjs
+          passed=0
+          for file in tools/test-*.mjs; do
+            if test "$file" = tools/test-ui.mjs; then continue; fi
+            node "$file"
+            passed=$((passed+1))
+          done
+          echo "NODE SUITES PASS=$passed FAIL=0"
+          node tools/build-release.mjs --check
+          CHROME="$(command -v google-chrome || command -v chromium || command -v chromium-browser || command -v microsoft-edge)"
+          node tools/qa-extended-study.mjs "$CHROME"
