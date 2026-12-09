@@ -1,3 +1,4 @@
+// 教材の収録状況と確認範囲を表示する。
 import {loadQuestions,loadExamConfig,loadKanji} from '../data.js';
 import {DRILL_FIELD_DEFINITIONS} from '../scoring.js';
 import {getGradeProfile} from '../grade-runtime.js';

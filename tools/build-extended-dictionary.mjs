@@ -1,3 +1,4 @@
+// 固定辞書の照合と開発用カードの生成。
 import {createHash} from 'node:crypto';
 import {readFile,writeFile} from 'node:fs/promises';
 import {parseRadicalNames,buildDictionarySnapshots} from './lib/extended-dictionary.mjs';

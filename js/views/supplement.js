@@ -1,3 +1,4 @@
+// 独立参考練習の問題選択と自己確認。
 import {loadKanjiForProfile,loadSupplementDrafts,loadContextSources,loadContextSupplementDrafts} from '../data.js';
 import {getGradeProfile,getGradeProfiles} from '../grade-runtime.js';
 import {makeAtlas} from '../atlas.js';

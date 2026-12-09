@@ -1,3 +1,4 @@
+// 受検日と残りの固定STEPから学習計画を表示する。
 import {loadKanji} from '../data.js';
 import {loadState,updateState} from '../store.js';
 import {getGradeProfile} from '../grade-runtime.js';
@@ -23,7 +24,7 @@ export async function renderPlan({outlet,signal}){
     outlet.querySelectorAll('[data-pattern]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.pattern===pattern)));
     outlet.querySelectorAll('[data-reserve]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.reserve)===reserve)));
     const dateLabel=p.examDate?esc(p.examDate):'未設定';
-    const dateNote=p.examDateCustomized?'設定した受検日':'初期設定の日付・実際の受検日を確認してください';
+    const dateNote=!p.examDate?'受検日が決まったら設定してください。':p.examDateCustomized?'設定した受検日':'初期設定の日付・実際の受検日を確認してください';
     const status={unset:'受検日を設定すると、学習計画を計算できます。',past:'設定した受検日が過ぎています。次の受検日を設定してください。',today:'今日は設定した受検日です。無理な詰め込みはせず、必要な確認をしましょう。',unassigned:'STEPの割り当てが未整備のため、正確な学習ペースは計算できません。', 'review-only':'新出STEPはすべて学習済みです。読み・書き取り・苦手復習で定着を確認しましょう。','no-study-days':'新出学習に使える日がありません。仕上げ期間や曜日、受検日を調整してください。',ready:p.paceSteps>1?'1日1STEPでは間に合わない計算です。余裕を見て予定を調整してください。':'1学習日あたり1STEPを目安に進められます。'}[p.status];
     const canStudy=p.remainingSteps>0&&!p.unassigned;
     outlet.querySelector('[data-plan-output]').innerHTML=`<article class="card plan-overview"><div class="section-heading"><div><p class="page-eyebrow">受検日</p><h2>${dateLabel}</h2><p>${dateNote}</p></div><a class="secondary-button" href="#/settings">受検日を変更する</a></div>

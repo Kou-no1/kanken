@@ -1,3 +1,4 @@
+// 拡張級の候補資料と再生成の検査。
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {buildExtendedIndex,parseGradeCsv} from './lib/extended-index.mjs';

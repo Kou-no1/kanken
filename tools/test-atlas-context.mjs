@@ -1,3 +1,4 @@
+// 意味・文脈図鑑の検査。
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {compileContext,searchContext,contextForWord,homophoneGroup,labels} from '../js/atlas-context.js';

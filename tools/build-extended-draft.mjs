@@ -1,3 +1,4 @@
+// 準1級・1級候補教材の再生成。
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {buildExtendedIndex} from './lib/extended-index.mjs';
 const root=new URL('../',import.meta.url);

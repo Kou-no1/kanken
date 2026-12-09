@@ -1,3 +1,4 @@
+// 学習記録を利用した出題選択の回帰検査。
 import assert from 'node:assert/strict';
 import {getFocusCandidates,chooseFocusSet,focusAnswerPolicy,markFocusPractice} from '../js/focus-training.js';
 import {dateOrdinal,countStudyDays,buildExamPlan} from '../js/exam-plan.js';

@@ -1,3 +1,4 @@
+// 校閲候補の検索と出力の検査。
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {buildQueue,filterQueue,pageOf,gradeLabel,safeReference,csvCell,reviewCsv} from './extended-preview/review-queue.js';

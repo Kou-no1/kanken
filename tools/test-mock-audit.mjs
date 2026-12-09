@@ -1,3 +1,4 @@
+// 練習検定の出題範囲と採点の検査。
 import assert from 'node:assert/strict';
 import {inspectMockPools,checkSavedMock,buildMockReview,remainingAt} from '../js/mock-audit.js';
 const q=[{"id":"a","field":"yomi","prompt":"読み","answer":"あ"},{"id":"b","field":"yomi","prompt":"読み2","answer":["い","ひ"],"sourceEvidence":"original-draft"}];

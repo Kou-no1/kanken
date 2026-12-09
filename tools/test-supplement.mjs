@@ -1,3 +1,4 @@
+// 独立追加練習の出題候補検査。
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {makeAtlas} from '../js/atlas.js';

@@ -1,3 +1,4 @@
+// 校閲作業の検索・メモ・引継ぎ。
 import {glyphInfo,hasRecord,cleanRecord,makeHandoff,mergeHandoff,qualitySummary} from './review-handoff.js';
 import {categories,decisions,buildQueue,filterQueue,pageOf,gradeLabel,safeReference,reviewCsv} from './review-queue.js';
 function startReview(){

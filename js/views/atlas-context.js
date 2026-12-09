@@ -1,3 +1,4 @@
+// 意味・文脈付き参考教材の図鑑表示。
 import {loadContextSources} from '../data.js';
 import {compileContext,searchContext,contextForWord,homophoneGroup,labels} from '../atlas-context.js';
 

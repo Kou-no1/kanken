@@ -1,3 +1,4 @@
+// 参考用四字熟語・文脈表記の検査。
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {makeAtlas} from '../js/atlas.js';

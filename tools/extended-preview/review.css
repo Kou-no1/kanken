@@ -1,3 +1,4 @@
+/* 校閲作業画面の表示。 */
 [hidden]{display:none!important}
 .review-back{display:inline-block;min-height:48px;padding:10px 0;font-weight:700}
 .review-card{display:flex;flex-direction:column;gap:5px;min-width:0}

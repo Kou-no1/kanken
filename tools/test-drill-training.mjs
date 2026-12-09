@@ -1,3 +1,4 @@
+// 分野別ドリルと再練習の検査。
 import assert from 'node:assert/strict';
 import {questionBuckets,selectDrillQuestions,summarizeDrillField,recommendDrillField,drillAnswerPolicy,badgeEligible} from '../js/drill-training.js';
 const day=new Date(2026,11,8,12);

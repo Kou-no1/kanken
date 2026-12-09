@@ -1,3 +1,4 @@
+// 級横断の漢字・熟語検索と参考練習。
 import { loadKanjiForProfile } from '../data.js';
 import { mountContext } from './atlas-context.js';
 import { getGradeProfile, getGradeProfiles, gradeUrl } from '../grade-runtime.js';

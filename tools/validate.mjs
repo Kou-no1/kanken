@@ -6,6 +6,8 @@ import { validatePhase9Data } from "./validate-phase9.mjs";
 import { fieldByFile, generatedTargetCounts, knownTitles } from "./lib/validation-config.mjs";
 import { validateSchoolData } from "./validate-school.mjs";
 import { validateUpperData } from "./validate-upper.mjs";
+import { dateOrdinal } from "../js/exam-plan.js";
+import { validateRawSourceShape } from "./lib/raw-source-shapes.mjs";
 const rootDir = fileURLToPath(new URL("..", import.meta.url));
 const errors = [];
 const warnings = [];
@@ -407,11 +409,13 @@ function validateAppConfig(record) {
   if (!record) return;
   const config = record.data;
   if (!isObject(config)) { report(errors, record.filePath, record.text, "config.jsonはオブジェクトにしてください"); return; }
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(config.examDate || "")) report(errors, record.filePath, record.text, "examDateはYYYY-MM-DD形式にしてください", "\"examDate\"");
-  else {
-    const exam = new Date(`${config.examDate}T00:00:00`);
-    const today = new Date(); today.setHours(0, 0, 0, 0);
-    if (Number.isNaN(exam.getTime()) || exam <= today) report(errors, record.filePath, record.text, "examDateは未来日にしてください", "\"examDate\"");
+  if (config.examDate !== "") {
+    if (dateOrdinal(config.examDate)===null) report(errors, record.filePath, record.text, "examDateは未設定（空文字）または実在するYYYY-MM-DDの日付にしてください", "\"examDate\"");
+    else {
+      const today = new Date(); today.setHours(0, 0, 0, 0);
+      const exam = new Date(config.examDate+"T00:00:00");
+      if (exam < today) report(errors, record.filePath, record.text, "既定のexamDateが過ぎています。未設定にしてください", "\"examDate\"");
+    }
   }
   for (const key of ["gasUrl", "syncToken"]) if (typeof config[key] !== "string") report(errors, record.filePath, record.text, `${key}は文字列にしてください`, `"${key}"`);
   if (Number(config.totalKanji) !== 313) report(errors, record.filePath, record.text, "totalKanjiは313にしてください", "\"totalKanji\"");
@@ -423,7 +427,7 @@ function validateHeaderComments() {
   function collect(directory) {
     for (const entry of fs.readdirSync(path.join(rootDir, directory), { withFileTypes: true })) {
       const name = path.join(directory, entry.name);
-      if (entry.isDirectory()) collect(name); else files.push(name);
+      if (entry.isDirectory()) { if (entry.name!=='.cache' && entry.name!=='out') collect(name); } else files.push(name);
     }
   }
   roots.forEach((directory) => { if (fs.existsSync(path.join(rootDir, directory))) collect(directory); });
@@ -436,7 +440,10 @@ function validateHeaderComments() {
     if ([".js", ".mjs", ".css", ".gs"].includes(extension)) valid = /^\s*\/[/\*]/.test(text);
     else if (extension === ".html") valid = text.slice(0, 200).includes("<!--");
     else if (extension === ".json") {
-      try { const data = JSON.parse(text); valid = isObject(data) && (typeof data._comment === "string" || isObject(data.metadata)); } catch { valid = false; }
+      try {
+        const data = JSON.parse(text),raw=validateRawSourceShape(file.split("\\").join("/"),data);
+        valid = raw===null ? isObject(data) && (typeof data._comment === "string" || isObject(data.metadata)) : raw;
+      } catch { valid = false; }
     } else valid = /^\s*#/.test(text);
     if (!valid) errors.push(`${file}:1:1 簡潔な日本語のヘッダーコメントまたはメタデータがありません`);
   }

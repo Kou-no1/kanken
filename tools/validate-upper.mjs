@@ -1,3 +1,4 @@
+// 上位級教材の再生成・字数・出題範囲の検査。
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {generateUpper} from './build-upper-data.mjs';

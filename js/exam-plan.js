@@ -47,3 +47,16 @@ export function buildExamPlan(items,state={},options={}){
   if(!newStudyDays)return {...info,status:'no-study-days'};
   return {...info,status:'ready',paceSteps:Math.ceil(remainingSteps/newStudyDays),paceChars:Math.ceil(remainingChars/newStudyDays)};
 }
+
+// 受検日は任意。本人が保存した日付は過去日でも表示し、期限切れの既定値だけを外す。
+export function examDateStatus(value, now = new Date()){
+ const exam=dateOrdinal(value),today=todayOrdinal(now);
+ if(exam===null||today===null)return {status:'unset',days:null,date:''};
+ const days=exam-today;
+ return {status:days<0?'past':days===0?'today':'future',days,date:value};
+}
+export function chooseExamDate(state,defaultDate,now=new Date()){
+ if(state?.settings?.examDateCustomized===true)return state.examDate||'';
+ const planned=examDateStatus(defaultDate,now);
+ return planned.status==='future'||planned.status==='today'?planned.date:'';
+}

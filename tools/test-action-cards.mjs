@@ -1,3 +1,4 @@
+// 目的別学習カードの回帰検査。
 import assert from 'node:assert/strict';
 import {getHomeActions,renderHomeActions,fieldAvailability,fieldPreview} from '../js/action-cards.js';
 const p={grade:3,newKanjiCount:284,baseKanjiCount:1339,diagnostic:{enabled:true,durationMinutes:15}};

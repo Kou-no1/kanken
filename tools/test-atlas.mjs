@@ -1,3 +1,4 @@
+// 級横断図鑑の検査。
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {confirmedWord,norm,makeAtlas,visibleGrades,filterChars,filterWords,relatedCards} from '../js/atlas.js';

@@ -1,3 +1,4 @@
+// 復習プリントと出題選択の検査。
 import assert from 'node:assert/strict';
 import {eligibleQuestion,prepareWorksheet,splitWorksheet,dailyPracticeOrder} from '../js/worksheet.js';
 const q=(id,field='yomi',extra={})=>({id,field,prompt:'問題 '+id,answer:'こたえ',sourceConfidence:'high',...extra});

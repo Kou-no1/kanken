@@ -4,6 +4,7 @@ import { getGradeProfile } from '../grade-runtime.js';
 import { notificationSupport, requestNotificationPermission } from '../notifications.js';
 import { clearSyncQueue, getPendingCount, getSyncSettings, initSync, syncAllNow, testConnection } from '../sync.js';
 import { initializeConfiguration } from '../config-runtime.js';
+import { dateOrdinal } from '../exam-plan.js';
 
 function escapeAttribute(value) {
   return String(value ?? '').replace(/[&<>"']/g, (character) => ({
@@ -65,7 +66,7 @@ export async function renderSettings({ outlet }) {
       <p class="settings-message" data-settings-message role="status" hidden></p>
       <form class="card settings-card" data-study-settings>
         <div class="settings-heading"><span class="settings-index">一</span><div><h2>学習プラン</h2><p>受検日と1日の学習量の目安を変更できます。ステップの区切りは、教材ごとの覚えやすいまとまりで固定されています。</p></div></div>
-        <label class="form-field"><span>受検日</span><input type="date" name="examDate" value="${state.examDate}" required></label>
+        <label class="form-field"><span>受検日（任意）</span><input type="date" name="examDate" value="${escapeAttribute(state.examDate)}"><small>受検日が決まっていないときは空欄で保存できます。</small></label>
         <fieldset class="choice-field"><legend>1日の新出漢字の目安</legend><div>
           ${profile.dailyNewOptions.map((count) => `<label><input type="radio" name="dailyNewCount" value="${count}" ${state.dailyNewCount === count ? 'checked' : ''}><span>${count}字</span></label>`).join('')}
         </div></fieldset>
@@ -133,7 +134,7 @@ export async function renderSettings({ outlet }) {
     const data = new FormData(form);
     const examDate = String(data.get('examDate') || '');
     const dailyNewCount = Number(data.get('dailyNewCount'));
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(examDate)) {
+    if (examDate !== '' && dateOrdinal(examDate)===null) {
       showMessage(outlet, '受検日を確認してください。', 'error');
       return;
     }

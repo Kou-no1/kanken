@@ -1,3 +1,4 @@
+// 上位級の教材を固定資料から再生成する。
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {dirname,resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';

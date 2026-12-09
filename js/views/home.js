@@ -1,7 +1,8 @@
 // 漢検まなび帖 — カウントダウンと継続の仕組みを集めたホーム画面
 import { getFocusCandidates } from '../focus-training.js';
+import { examDateStatus } from '../exam-plan.js';
 import { renderHomeGuide } from '../action-cards.js';
-import { loadConfig, loadCoverage, loadKanji, loadTitles } from '../data.js';
+import { loadCoverage, loadKanji, loadTitles } from '../data.js';
 import { DRILL_FIELD_DEFINITIONS, getExamDefinition } from '../scoring.js';
 import { getGradeProfile } from '../grade-runtime.js';
 import { getDueItems } from '../srs.js';
@@ -23,16 +24,6 @@ function dateKey(date = new Date()) {
   const month = String(date.getMonth() + 1).padStart(2, '0');
   const day = String(date.getDate()).padStart(2, '0');
   return `${year}-${month}-${day}`;
-}
-
-function parseLocalDate(value) {
-  const [year, month, day] = value.split('-').map(Number);
-  return new Date(year, month - 1, day);
-}
-
-function daysUntil(dateText, now = new Date()) {
-  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  return Math.max(0, Math.ceil((parseLocalDate(dateText).getTime() - today.getTime()) / 86400000));
 }
 
 function bestMockScore(scores) {
@@ -166,9 +157,8 @@ export async function renderHome({ outlet, signal }) {
   await refreshGamification({ checkMission: true });
   if(signal?.aborted)return;
   const profile = getGradeProfile();
-  const [titles, config, coverage, kanji] = await Promise.all([
+  const [titles, coverage, kanji] = await Promise.all([
     loadTitles(),
-    loadConfig(),
     profile.grade === 4 ? Promise.resolve(null) : loadCoverage().catch(() => null),
     loadKanji()
   ]);
@@ -178,10 +168,11 @@ export async function renderHome({ outlet, signal }) {
   const diagnostic = state.diagnostic || {};
   const diagnosedCount = new Set([...(diagnostic.known || []), ...(diagnostic.holes || [])]).size;
   const diagnosticDone = diagnostic.completed === true;
-  const examDate = state.examDate || config.examDate;
+  const examDate = state.examDate || '';
   const summary = getGamifySummary(state);
   const gamify = summary.gamify;
-  const remaining = daysUntil(examDate);
+  const examTiming = examDateStatus(examDate);
+  const countdownLabel = examTiming.status==='future'?'受検日まであと'+examTiming.days+'日':examTiming.status==='today'?'今日は設定した受検日':examTiming.status==='past'?'設定した受検日が過ぎています':'受検日は未設定';
   const dueRetries = getDueRetries(Date.now(), state);
   const retryIds = new Set((state.retryQueue || []).map((item) => item.itemId));
   const dueRegular = getDueItems(new Date(), state).filter((item) => !retryIds.has(item.itemId));
@@ -222,8 +213,11 @@ export async function renderHome({ outlet, signal }) {
       </section>
       ${coverage?.metadata?.gradeReadingScopeVerified === false ? '<p class="reading-scope-note">級ごとの読みの出題範囲は確認中です。独自練習問題は校閲状況を表示します。</p>' : ''}
 
-      <article class="card countdown-card final-countdown" aria-label="受検日まであと${remaining}日">
-        <div><p class="countdown-kicker">受検日まで</p><p class="countdown-number">${remaining}<small>日</small></p><p class="countdown-date">${examDate.split('-').join('.')}</p></div>
+      <article class="card countdown-card final-countdown" aria-label="${escapeHtml(countdownLabel)}">
+        <div><p class="countdown-kicker">${examTiming.status==='future'?'受検日まで':escapeHtml(countdownLabel)}</p>
+        ${examTiming.status==='future'?`<p class="countdown-number">${examTiming.days}<small>日</small></p>`:''}
+        ${examTiming.date?`<p class="countdown-date">${escapeHtml(examTiming.date.split('-').join('.'))}</p>`:''}
+        ${examTiming.status!=='future'?'<a class="secondary-button" href="#/settings">受検日を設定する</a>':''}</div>
         <div class="daily-word"><span>今日のひとこと</span><strong>${escapeHtml(dailyWord.word)}</strong><small>${escapeHtml(dailyWord.reading)}</small><p>${escapeHtml(dailyWord.meaning)}</p></div>
       </article>
 
