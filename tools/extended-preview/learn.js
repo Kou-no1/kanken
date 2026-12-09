@@ -29,6 +29,7 @@ function draw(){
  if(pool.yoji)meta.append(el('p','四字熟語：'+number(pool.yoji.words)+'語／一字書き取り '+number(pool.yoji.writing)+'枚。辞書参照・語義と出題級は未確認。','learn-note'));
  else meta.append(el('p','四字熟語の辞書参照教材は生成・検証中です。','learn-note'));
  if(pool.yojiContext)meta.append(el('p','意味・逆引き・用例：'+number(pool.yojiContext.words)+'語、'+number(pool.yojiContext.cards)+'枚（独自編集・校閲前）。','learn-note'));
+ if(pool.yojiDeep)meta.append(el('p','使い分け '+number(pool.yojiDeep.pairs)+'組、構成 '+number(pool.yojiDeep.structures)+'語、故事 '+number(pool.yojiDeep.stories)+'語（校閲前）。','learn-note'));
  if(error)meta.append(el('p',error,'error'));
  if(state){const p=el('progress',undefined,'learn-progress');p.max=metrics.total;p.value=metrics.seen;p.setAttribute('aria-label','自己確認したカード');meta.append(p);}
  host.append(meta);
@@ -67,7 +68,10 @@ function question(){
  if(q.field.startsWith('dict-'))s.append(el('p',q.word,'learn-glyph'));
  s.append(el('p',q.prompt));
  if(q.mode==='writing')s.append(el('p','紙に書いてから見本を見ましょう。','hint'));
+ const choiceGroup=el('div',undefined,'learn-grid');let selectedChoice=null;const feedback=el('p',undefined,'learn-note');
  const answer=el('div',undefined,'learn-answer');answer.hidden=!revealed;answer.append(el('h3','見本'),el('strong',q.answer),el('p',q.explanation||''));
+ if(q.referenceUrl){const link=el('a','故事の参照先（漢字ペディア）');link.href=q.referenceUrl;link.target='_blank';link.rel='noopener noreferrer';answer.append(link);}
+ if(q.mode==='choice')answer.prepend(feedback);
  const ratings=el('div',undefined,'learn-ratings');ratings.hidden=!revealed;
  function advance(rating){
   if(!revealed)return;
@@ -84,6 +88,10 @@ function question(){
  if(draft||!saved)ratings.append(btn('見本を確認した',()=>advance('again'),'learn-action'));
  else ratings.append(btn('もう一度（復習へ）',()=>advance('again')),btn('思い出せた',()=>advance('good')));
  const reveal=btn(revealed?'見本を隠す':'見本と説明を見る',()=>{revealed=!revealed;answer.hidden=!revealed;ratings.hidden=!revealed;reveal.textContent=revealed?'見本を隠す':'見本と説明を見る';reveal.setAttribute('aria-expanded',String(revealed));},'learn-action');reveal.dataset.reveal='';reveal.setAttribute('aria-expanded',String(revealed));
+ if(q.mode==='choice'){
+  for(const option of q.options){const b=chooseButton(option,'この語を選ぶ',false,()=>{selectedChoice=option;for(const other of choiceGroup.children)other.setAttribute('aria-pressed',String(other===b));feedback.textContent='選択：'+selectedChoice+' ／ 編集案の想定例：'+q.answer;reveal.disabled=false;});choiceGroup.append(b);}
+  reveal.disabled=true;s.append(choiceGroup,el('p','どちらかを選んでから見本を確認できます。正誤や成績は保存しません。','hint'));
+ }
  s.append(reveal,answer,ratings,btn('学習内容を選び直す',draw));
  if(error)s.append(el('p',error,'error'));
  host.append(s);focusHeading();
@@ -91,9 +99,9 @@ function question(){
 async function load(key){
  const token=++serial;grade=key;pool=null;state=null;error='';field='all';mode='recommended';draft=false;sessionSeen.clear();draw();
  try{
-  const [index,dict,practice,summary,dictSummary,vocabulary,yoji,yojiContext]=await Promise.all([get(key+'.json'),get('dictionary-'+key+'.json'),get(key+'-practice.json'),get('summary.json'),get('dictionary-summary.json'),get('vocab-'+key+'.json'),optionalYoji(key),get('yoji-context-drafts.json')]);
+  const [index,dict,practice,summary,dictSummary,vocabulary,yoji,yojiContext,yojiDeep]=await Promise.all([get(key+'.json'),get('dictionary-'+key+'.json'),get(key+'-practice.json'),get('summary.json'),get('dictionary-summary.json'),get('vocab-'+key+'.json'),optionalYoji(key),get('yoji-context-drafts.json'),get('yoji-deep-drafts.json')]);
   if(token!==serial)return;
-  pool=buildStudyPool(key,{index,dict,practice,summary,dictSummary,vocabulary,yoji,yojiContext:yoji?yojiContext:null});
+  pool=buildStudyPool(key,{index,dict,practice,summary,dictSummary,vocabulary,yoji,yojiContext:yoji?yojiContext:null,yojiDeep:yoji?yojiDeep:null});
   try{state=parseState(localStorage.getItem(storageKey(key)),key,pool.byId);}catch(e){error='保存済み記録の版または構造を確認できません。記録を変更せず、確認のみ利用できます。';mode='free';}
  }catch(e){if(token!==serial)return;pool=null;error='教材を確認できませんでした。再読み込みしてください。';}
  if(token===serial)draw();

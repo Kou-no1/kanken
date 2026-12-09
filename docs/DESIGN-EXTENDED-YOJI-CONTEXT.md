@@ -10,3 +10,5 @@
 - tools/test-extended-yoji-context.mjs: 語の一致、件数、空欄、重複、解答漏えい、旧記録・保存分離のテスト
 
 検証: node tools/test-extended-yoji-context.mjs、node tools/validate.mjs、既存Node回帰、node tools/build-release.mjs --check。人的校閲・端末実機は別工程。四字熟語の構成・故事由来については根拠を別途確認して次段階で追加する。
+
+Phase 13Fで各級32語を追加し、合計128語・384枚とした。既存64語・192枚は内容とIDを維持。詳細は DESIGN-EXTENDED-YOJI-DEEP.md。
