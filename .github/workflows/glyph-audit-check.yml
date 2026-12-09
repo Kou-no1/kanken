@@ -1,0 +1,40 @@
+name: Build and verify advanced glyph evidence
+on:
+  push:
+    branches: [feature/upper-grades]
+    paths:
+      - '.github/workflows/glyph-audit-check.yml'
+permissions:
+  contents: write
+concurrency:
+  group: kanken-glyph-evidence
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.repository == 'Kou-no1/kanken' && github.ref == 'refs/heads/feature/upper-grades'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Generate and validate evidence without altering existing materials
+        shell: bash
+        run: |
+          set -euo pipefail
+          node tools/build-glyph-audit.mjs --build
+          node tools/build-glyph-audit.mjs --check
+          node tools/validate.mjs
+          passed=0
+          for file in tools/test-*.mjs; do
+            if test "$file" = tools/test-ui.mjs; then continue; fi
+            node "$file"
+            passed=$((passed+1))
+          done
+          echo "NODE SUITES PASS=$passed FAIL=0"
+          node tools/build-release.mjs --check
+          git add tools/extended-preview/data/glyph-audit.json
+          test "$(git diff --cached --name-only)" = 'tools/extended-preview/data/glyph-audit.json'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'data: generate verified glyph evidence index without promoting answer variants'
+          test "$(git ls-remote origin refs/heads/feature/upper-grades | cut -f1)" = "$GITHUB_SHA"
+          git push origin HEAD:refs/heads/feature/upper-grades
