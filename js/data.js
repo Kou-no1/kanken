@@ -100,3 +100,5 @@ export async function loadContextSources() {
 }
 
 export async function loadSupplementDrafts(){ return loadJson('./data/source/supplemental-vocab-drafts.json'); }
+
+export async function loadContextSupplementDrafts(){ return loadJson('./data/source/supplemental-context-drafts.json'); }

@@ -1,11 +1,12 @@
-import {loadKanjiForProfile,loadSupplementDrafts} from '../data.js';
+import {loadKanjiForProfile,loadSupplementDrafts,loadContextSources,loadContextSupplementDrafts} from '../data.js';
 import {getGradeProfile,getGradeProfiles} from '../grade-runtime.js';
 import {makeAtlas} from '../atlas.js';
 import {buildSupplement,pickQuestions} from '../supplement.js';
+import {buildContextSupplement} from '../supplement-context.js';
 
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 const btn=(text,handler,primary=false)=>{const n=el('button',text,primary?'primary-button':'secondary-button');n.type='button';n.addEventListener('click',handler);return n;};
-const modes={addYomi:['読みを完成させる','ひらがなの □ を考える'],pair:['対になることば','反対・対応する意味を考える'],structure:['熟語の組み立て','二字の意味の関係を考える']};
+const modes={addYomi:['読みを完成させる','ひらがなの □ を考える'],pair:['対になることば','反対・対応する意味を考える'],structure:['熟語の組み立て','二字の意味の関係を考える'],yojiBlank:['四字熟語・四字のことば','□ に入る漢字を考える'],yojiMeaning:['四字熟語の意味','意味と使う場面を確かめる'],goji:['文の漢字を直す','文に合う正しい一字を考える']};
 export async function renderSupplement({outlet,signal}){
  const profile=getGradeProfile(),root=el('section',undefined,'supplement-page'),seen=new Set();
  outlet.replaceChildren(root);
@@ -23,7 +24,7 @@ export async function renderSupplement({outlet,signal}){
   root.append(el('p','漢字の配当を目安にした参考練習です。正式な級別出題範囲や読みの習得学年は未確認です。','source-note'));
   const settings=el('article',undefined,'card supplement-settings');
   const toggle=btn(showDraft?'校閲前の問題を隠す':'校閲前の参考問題も練習する',()=>{showDraft=!showDraft;if(!showDraft&&field!=='addYomi')field='addYomi';picker();root.querySelector('[data-toggle]')?.focus();});toggle.dataset.toggle='';toggle.setAttribute('aria-pressed',String(showDraft));
-  settings.append(el('h2','1. 練習する内容'),el('p','読みは高信頼度の既存用例を使用。対語・構成は独自の未校閲問題です。','source-note'),toggle);
+  settings.append(el('h2','1. 練習する内容'),el('p','読みは高信頼度の既存用例を使用。対語・構成・四字熟語・一字訂正は校閲前の参考練習です。','source-note'),toggle);
   const grid=el('div',undefined,'supplement-grid');
   for(const [key,[title,desc]] of Object.entries(modes)){
    if(key!=='addYomi'&&!showDraft)continue;
@@ -47,11 +48,24 @@ export async function renderSupplement({outlet,signal}){
    card.append(h,el('p',session.length+'問の見本を確認しました。正誤・得点・記録は保存しません。'),btn('別の問題を練習する',()=>{session=pickQuestions(pool[field],limit,seen);index=0;revealed=false;question();},true),btn('練習内容を選び直す',picker));root.append(card);h.focus();return;
   }
   card.append(el('p',(index+1)+' / '+session.length+'問｜'+(q.review==='unreviewed'?'校閲前・参考':'辞書参照'),'page-eyebrow'));
-  const title=el('h2',field==='addYomi'?'よみの □ に入る ひらがなは？':field==='pair'?'対になることばを考えよう':'熟語の組み立てを考えよう');title.tabIndex=-1;card.append(title,el('p',q.word,'supplement-word'));
+  const titles={addYomi:'よみの □ に入る ひらがなは？',pair:'対になることばを考えよう',structure:'熟語の組み立てを考えよう',yojiBlank:'□ に入る漢字を一字考えよう',yojiMeaning:'このことばはどんな意味？',goji:'文に合う漢字に一字直そう'};
+  const title=el('h2',titles[field]);title.tabIndex=-1;card.append(title);
+  card.append(el('p',q.display||q.word,field==='goji'?'supplement-sentence':'supplement-word'));
   if(field==='addYomi')card.append(el('p',q.shown,'supplement-word'));
-  else {card.append(el('p',q.reading));if(field==='pair')card.append(el('p','関係：'+q.relation+'。ほかの言い方もあるため、見本で確かめます。'));}
+  else if(field!=='goji'&&q.reading)card.append(el('p',q.reading));
+  if(field==='pair')card.append(el('p','関係：'+q.relation+'。ほかの言い方もあるため、見本で確かめます。'));
+  if(field==='goji')card.append(el('p','この文の意味に合う表記を考えてください。'));
   const answer=el('div',undefined,'supplement-answer');answer.hidden=!revealed;
-  answer.append(el('h3','見本'),el('p',q.answer+(q.answerReading?'（'+q.answerReading+'）':''),'supplement-word'),el('p',q.explanation));
+  answer.append(el('h3','見本'),el('p',q.answer+(q.answerReading?'（'+q.answerReading+'）':''),field==='yojiMeaning'?'supplement-sentence':'supplement-word'));
+  if(q.answerWord)answer.append(el('p','正しいことば：'+q.answerWord+(q.reading?'（'+q.reading+'）':'')));
+  if(q.corrected)answer.append(el('p',q.corrected,'supplement-sentence'));
+  if(field==='yojiMeaning'){
+   answer.append(el('p',(q.sceneKind||'場面')+'：'+q.scene));
+  }else{
+   answer.append(el('p',q.explanation));
+   if(q.scene)answer.append(el('p',(q.sceneKind||'場面')+'：'+q.scene));
+  }
+  if(q.source)answer.append(el('p',q.source+'｜校閲前・参考','source-note'));
   const next=btn(index===session.length-1?'確認を終える':'次の問題',()=>{seen.add(q.id);index++;revealed=false;question();},true);next.hidden=!revealed;
   const reveal=btn(revealed?'見本を隠す':'見本と説明を見る',()=>{revealed=!revealed;answer.hidden=!revealed;next.hidden=!revealed;reveal.textContent=revealed?'見本を隠す':'見本と説明を見る';reveal.setAttribute('aria-expanded',String(revealed));},true);reveal.setAttribute('aria-expanded',String(revealed));
   card.append(reveal,answer,next,btn('練習内容を選び直す',picker));root.append(card);title.focus();
@@ -59,9 +73,10 @@ export async function renderSupplement({outlet,signal}){
  async function load(){
   root.replaceChildren();header('もっと練習する');root.append(el('p','教材を読み込んでいます。'));
   try{
-   const [draft,sets]=await Promise.all([loadSupplementDrafts(),Promise.all(getGradeProfiles().map(async profile=>({profile,items:await loadKanjiForProfile(profile)})))]);
+   const [draft,contextDraft,sources,sets]=await Promise.all([loadSupplementDrafts(),loadContextSupplementDrafts(),loadContextSources(),Promise.all(getGradeProfiles().map(async profile=>({profile,items:await loadKanjiForProfile(profile)})))]);
    if(!active())return;
-   pool=buildSupplement(draft,makeAtlas(sets),profile.grade);picker();
+   const atlas=makeAtlas(sets);
+   pool={...buildSupplement(draft,atlas,profile.grade),...buildContextSupplement(contextDraft,sources,atlas,profile.grade)};picker();
   }catch(e){if(!active())return;root.replaceChildren();header('教材を開けませんでした');root.append(el('p','全級のマスターを確認できないため、練習を開始しません。オンラインで再読み込みしてください。'),btn('もう一度読み込む',load,true));}
  }
  await load();
