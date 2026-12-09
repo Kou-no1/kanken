@@ -1,0 +1,1329 @@
+{
+  "metadata": {
+    "version": 1,
+    "status": "original-draft",
+    "note": "独自参考練習の下書き。正式な級別範囲・全件校閲は未確認。既存の検定・SRSとは接続しない。"
+  },
+  "pairs": [
+    {
+      "id": "p001",
+      "left": "上",
+      "leftReading": "うえ",
+      "right": "下",
+      "rightReading": "した",
+      "reason": "たかい ほうと ひくい ほう。",
+      "relation": "対義"
+    },
+    {
+      "id": "p002",
+      "left": "右",
+      "leftReading": "みぎ",
+      "right": "左",
+      "rightReading": "ひだり",
+      "reason": "からだや ものの むき。",
+      "relation": "対義"
+    },
+    {
+      "id": "p003",
+      "left": "大きい",
+      "leftReading": "おおきい",
+      "right": "小さい",
+      "rightReading": "ちいさい",
+      "reason": "ものの おおきさ。",
+      "relation": "対義"
+    },
+    {
+      "id": "p004",
+      "left": "男",
+      "leftReading": "おとこ",
+      "right": "女",
+      "rightReading": "おんな",
+      "reason": "たいになる ことば。",
+      "relation": "対応"
+    },
+    {
+      "id": "p005",
+      "left": "入口",
+      "leftReading": "いりぐち",
+      "right": "出口",
+      "rightReading": "でぐち",
+      "reason": "はいる ところと でる ところ。",
+      "relation": "対義"
+    },
+    {
+      "id": "p006",
+      "left": "入る",
+      "leftReading": "はいる",
+      "right": "出る",
+      "rightReading": "でる",
+      "reason": "なかへ いくことと そとへ いくこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p007",
+      "left": "立つ",
+      "leftReading": "たつ",
+      "right": "すわる",
+      "rightReading": "すわる",
+      "reason": "からだを おこすことと こしを おろすこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p008",
+      "left": "多い",
+      "leftReading": "おおい",
+      "right": "少ない",
+      "rightReading": "すくない",
+      "reason": "かずや りょう。",
+      "relation": "対義"
+    },
+    {
+      "id": "p009",
+      "left": "高い",
+      "leftReading": "たかい",
+      "right": "低い",
+      "rightReading": "ひくい",
+      "reason": "たかさ。",
+      "relation": "対義"
+    },
+    {
+      "id": "p010",
+      "left": "長い",
+      "leftReading": "ながい",
+      "right": "短い",
+      "rightReading": "みじかい",
+      "reason": "ながさ。",
+      "relation": "対義"
+    },
+    {
+      "id": "p011",
+      "left": "早い",
+      "leftReading": "はやい",
+      "right": "おそい",
+      "rightReading": "おそい",
+      "reason": "じこくが さきか あとか。",
+      "relation": "対義"
+    },
+    {
+      "id": "p012",
+      "left": "先",
+      "leftReading": "さき",
+      "right": "後",
+      "rightReading": "あと",
+      "reason": "じゅんばん。",
+      "relation": "対義"
+    },
+    {
+      "id": "p013",
+      "left": "白",
+      "leftReading": "しろ",
+      "right": "黒",
+      "rightReading": "くろ",
+      "reason": "いろの たいひ。",
+      "relation": "対応"
+    },
+    {
+      "id": "p014",
+      "left": "前",
+      "leftReading": "まえ",
+      "right": "後ろ",
+      "rightReading": "うしろ",
+      "reason": "ばしょの むき。",
+      "relation": "対義"
+    },
+    {
+      "id": "p015",
+      "left": "内",
+      "leftReading": "うち",
+      "right": "外",
+      "rightReading": "そと",
+      "reason": "なかに あるか そとに あるか。",
+      "relation": "対義"
+    },
+    {
+      "id": "p016",
+      "left": "広い",
+      "leftReading": "ひろい",
+      "right": "せまい",
+      "rightReading": "せまい",
+      "reason": "ばしょの ひろさ。",
+      "relation": "対義"
+    },
+    {
+      "id": "p017",
+      "left": "明るい",
+      "leftReading": "あかるい",
+      "right": "暗い",
+      "rightReading": "くらい",
+      "reason": "ひかりの おおさ。",
+      "relation": "対義"
+    },
+    {
+      "id": "p018",
+      "left": "新しい",
+      "leftReading": "あたらしい",
+      "right": "古い",
+      "rightReading": "ふるい",
+      "reason": "できてからの じかん。",
+      "relation": "対義"
+    },
+    {
+      "id": "p019",
+      "left": "強い",
+      "leftReading": "つよい",
+      "right": "弱い",
+      "rightReading": "よわい",
+      "reason": "ちから。",
+      "relation": "対義"
+    },
+    {
+      "id": "p020",
+      "left": "太い",
+      "leftReading": "ふとい",
+      "right": "細い",
+      "rightReading": "ほそい",
+      "reason": "ふとさ。",
+      "relation": "対義"
+    },
+    {
+      "id": "p021",
+      "left": "重い",
+      "leftReading": "おもい",
+      "right": "軽い",
+      "rightReading": "かるい",
+      "reason": "おもさ。",
+      "relation": "対義"
+    },
+    {
+      "id": "p022",
+      "left": "遠い",
+      "leftReading": "とおい",
+      "right": "近い",
+      "rightReading": "ちかい",
+      "reason": "きょり。",
+      "relation": "対義"
+    },
+    {
+      "id": "p023",
+      "left": "開く",
+      "leftReading": "ひらく",
+      "right": "閉じる",
+      "rightReading": "とじる",
+      "reason": "ほんや とびらを あけることと とじること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p024",
+      "left": "始まる",
+      "leftReading": "はじまる",
+      "right": "終わる",
+      "rightReading": "おわる",
+      "reason": "ものごとの はじめと おわり。",
+      "relation": "対義"
+    },
+    {
+      "id": "p025",
+      "left": "勝つ",
+      "leftReading": "かつ",
+      "right": "負ける",
+      "rightReading": "まける",
+      "reason": "しあいの けっか。",
+      "relation": "対義"
+    },
+    {
+      "id": "p026",
+      "left": "売る",
+      "leftReading": "うる",
+      "right": "買う",
+      "rightReading": "かう",
+      "reason": "しょうひんを こうかんする りょうほうの たちば。",
+      "relation": "対応"
+    },
+    {
+      "id": "p027",
+      "left": "行く",
+      "leftReading": "いく",
+      "right": "帰る",
+      "rightReading": "かえる",
+      "reason": "でかけることと もどること。",
+      "relation": "対応"
+    },
+    {
+      "id": "p028",
+      "left": "朝",
+      "leftReading": "あさ",
+      "right": "夜",
+      "rightReading": "よる",
+      "reason": "いちにちの じかんたい。",
+      "relation": "対応"
+    },
+    {
+      "id": "p029",
+      "left": "東",
+      "leftReading": "ひがし",
+      "right": "西",
+      "rightReading": "にし",
+      "reason": "はんたいの ほうい。",
+      "relation": "対義"
+    },
+    {
+      "id": "p030",
+      "left": "南",
+      "leftReading": "みなみ",
+      "right": "北",
+      "rightReading": "きた",
+      "reason": "はんたいの ほうい。",
+      "relation": "対義"
+    },
+    {
+      "id": "p031",
+      "left": "表",
+      "leftReading": "おもて",
+      "right": "裏",
+      "rightReading": "うら",
+      "reason": "ものの おもてと うらがわ。",
+      "relation": "対義"
+    },
+    {
+      "id": "p032",
+      "left": "横",
+      "leftReading": "よこ",
+      "right": "縦",
+      "rightReading": "たて",
+      "reason": "むき。",
+      "relation": "対応"
+    },
+    {
+      "id": "p033",
+      "left": "晴れ",
+      "leftReading": "はれ",
+      "right": "雨",
+      "rightReading": "あめ",
+      "reason": "てんきの たいひ。",
+      "relation": "対応"
+    },
+    {
+      "id": "p034",
+      "left": "地上",
+      "leftReading": "ちじょう",
+      "right": "地下",
+      "rightReading": "ちか",
+      "reason": "じめんより うえと した。",
+      "relation": "対義"
+    },
+    {
+      "id": "p035",
+      "left": "今",
+      "leftReading": "いま",
+      "right": "昔",
+      "rightReading": "むかし",
+      "reason": "げんざいと まえの じだい。",
+      "relation": "対応"
+    },
+    {
+      "id": "p036",
+      "left": "良い",
+      "leftReading": "よい",
+      "right": "悪い",
+      "rightReading": "わるい",
+      "reason": "せいしつや ひょうか。",
+      "relation": "対義"
+    },
+    {
+      "id": "p037",
+      "left": "温かい",
+      "leftReading": "あたたかい",
+      "right": "冷たい",
+      "rightReading": "つめたい",
+      "reason": "ものに ふれた ときの おんど。",
+      "relation": "対義"
+    },
+    {
+      "id": "p038",
+      "left": "暑い",
+      "leftReading": "あつい",
+      "right": "寒い",
+      "rightReading": "さむい",
+      "reason": "きおん。",
+      "relation": "対義"
+    },
+    {
+      "id": "p039",
+      "left": "速い",
+      "leftReading": "はやい",
+      "right": "遅い",
+      "rightReading": "おそい",
+      "reason": "うごく はやさ。",
+      "relation": "対義"
+    },
+    {
+      "id": "p040",
+      "left": "深い",
+      "leftReading": "ふかい",
+      "right": "浅い",
+      "rightReading": "あさい",
+      "reason": "そこまでの きょり。",
+      "relation": "対義"
+    },
+    {
+      "id": "p041",
+      "left": "楽しい",
+      "leftReading": "たのしい",
+      "right": "悲しい",
+      "rightReading": "かなしい",
+      "reason": "きもちの たいひ。",
+      "relation": "対応"
+    },
+    {
+      "id": "p042",
+      "left": "喜ぶ",
+      "leftReading": "よろこぶ",
+      "right": "悲しむ",
+      "rightReading": "かなしむ",
+      "reason": "うれしい きもちと かなしい きもち。",
+      "relation": "対応"
+    },
+    {
+      "id": "p043",
+      "left": "集める",
+      "leftReading": "あつめる",
+      "right": "散らす",
+      "rightReading": "ちらす",
+      "reason": "まとめることと ばらばらにすること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p044",
+      "left": "進む",
+      "leftReading": "すすむ",
+      "right": "戻る",
+      "rightReading": "もどる",
+      "reason": "さきへ いくことと もとの ところへ いくこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p045",
+      "left": "足す",
+      "leftReading": "たす",
+      "right": "引く",
+      "rightReading": "ひく",
+      "reason": "けいさんで ふやすことと へらすこと。",
+      "relation": "対応"
+    },
+    {
+      "id": "p046",
+      "left": "固い",
+      "leftReading": "かたい",
+      "right": "柔らかい",
+      "rightReading": "やわらかい",
+      "reason": "ものの かたさ。",
+      "relation": "対義"
+    },
+    {
+      "id": "p047",
+      "left": "曲げる",
+      "leftReading": "まげる",
+      "right": "伸ばす",
+      "rightReading": "のばす",
+      "reason": "まっすぐでない かたちと まっすぐな かたち。",
+      "relation": "対応"
+    },
+    {
+      "id": "p048",
+      "left": "安全",
+      "leftReading": "あんぜん",
+      "right": "危険",
+      "rightReading": "きけん",
+      "reason": "あぶなくないことと あぶないこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p049",
+      "left": "成功",
+      "leftReading": "せいこう",
+      "right": "失敗",
+      "rightReading": "しっぱい",
+      "reason": "うまく いくことと いかないこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p050",
+      "left": "開始",
+      "leftReading": "かいし",
+      "right": "終了",
+      "rightReading": "しゅうりょう",
+      "reason": "はじめることと おえること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p051",
+      "left": "増加",
+      "leftReading": "ぞうか",
+      "right": "減少",
+      "rightReading": "げんしょう",
+      "reason": "かずや りょうが ふえることと へること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p052",
+      "left": "出発",
+      "leftReading": "しゅっぱつ",
+      "right": "到着",
+      "rightReading": "とうちゃく",
+      "reason": "ある ばしょを でることと もくてきちに つくこと。",
+      "relation": "対応"
+    },
+    {
+      "id": "p053",
+      "left": "往路",
+      "leftReading": "おうろ",
+      "right": "復路",
+      "rightReading": "ふくろ",
+      "reason": "ゆきの みちと かえりの みち。",
+      "relation": "対応"
+    },
+    {
+      "id": "p054",
+      "left": "往復",
+      "leftReading": "おうふく",
+      "right": "片道",
+      "rightReading": "かたみち",
+      "reason": "いって かえることと いちほうこうだけの みちのり。",
+      "relation": "対応"
+    },
+    {
+      "id": "p055",
+      "left": "運動",
+      "leftReading": "うんどう",
+      "right": "休息",
+      "rightReading": "きゅうそく",
+      "reason": "からだを うごかすことと やすませること。",
+      "relation": "対応"
+    },
+    {
+      "id": "p056",
+      "left": "入学",
+      "leftReading": "にゅうがく",
+      "right": "卒業",
+      "rightReading": "そつぎょう",
+      "reason": "がっこうに はいることと かていを おえること。",
+      "relation": "対応"
+    },
+    {
+      "id": "p057",
+      "left": "入場",
+      "leftReading": "にゅうじょう",
+      "right": "退場",
+      "rightReading": "たいじょう",
+      "reason": "かいじょうに はいることと でること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p058",
+      "left": "入国",
+      "leftReading": "にゅうこく",
+      "right": "出国",
+      "rightReading": "しゅっこく",
+      "reason": "くにの なかへ はいることと そとへ でること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p059",
+      "left": "輸入",
+      "leftReading": "ゆにゅう",
+      "right": "輸出",
+      "rightReading": "ゆしゅつ",
+      "reason": "こくがいから いれることと こくがいへ だすこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p060",
+      "left": "上り",
+      "leftReading": "のぼり",
+      "right": "下り",
+      "rightReading": "くだり",
+      "reason": "うえへ むかうことと したへ むかうこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p061",
+      "left": "増える",
+      "leftReading": "ふえる",
+      "right": "減る",
+      "rightReading": "へる",
+      "reason": "かずや りょうの へんか。",
+      "relation": "対義"
+    },
+    {
+      "id": "p062",
+      "left": "増やす",
+      "leftReading": "ふやす",
+      "right": "減らす",
+      "rightReading": "へらす",
+      "reason": "かずや りょうを おおくすることと すくなくすること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p063",
+      "left": "同じ",
+      "leftReading": "おなじ",
+      "right": "異なる",
+      "rightReading": "ことなる",
+      "reason": "ちがいが ないことと あること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p064",
+      "left": "賛成",
+      "leftReading": "さんせい",
+      "right": "反対",
+      "rightReading": "はんたい",
+      "reason": "いけんへの たちば。",
+      "relation": "対義"
+    },
+    {
+      "id": "p065",
+      "left": "希望",
+      "leftReading": "きぼう",
+      "right": "絶望",
+      "rightReading": "ぜつぼう",
+      "reason": "のぞみを もつことと うしなうこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p066",
+      "left": "自由",
+      "leftReading": "じゆう",
+      "right": "束縛",
+      "rightReading": "そくばく",
+      "reason": "おもいどおりに できることと しばられること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p067",
+      "left": "公開",
+      "leftReading": "こうかい",
+      "right": "非公開",
+      "rightReading": "ひこうかい",
+      "reason": "ひろく みせることと みせないこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p068",
+      "left": "有料",
+      "leftReading": "ゆうりょう",
+      "right": "無料",
+      "rightReading": "むりょう",
+      "reason": "りょうきんが かかることと かからないこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p069",
+      "left": "有名",
+      "leftReading": "ゆうめい",
+      "right": "無名",
+      "rightReading": "むめい",
+      "reason": "なまえが しられていることと いないこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p070",
+      "left": "有効",
+      "leftReading": "ゆうこう",
+      "right": "無効",
+      "rightReading": "むこう",
+      "reason": "こうりょくが あることと ないこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p071",
+      "left": "有利",
+      "leftReading": "ゆうり",
+      "right": "不利",
+      "rightReading": "ふり",
+      "reason": "よい じょうけんと わるい じょうけん。",
+      "relation": "対義"
+    },
+    {
+      "id": "p072",
+      "left": "必要",
+      "leftReading": "ひつよう",
+      "right": "不要",
+      "rightReading": "ふよう",
+      "reason": "いることと いらないこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p073",
+      "left": "可能",
+      "leftReading": "かのう",
+      "right": "不可能",
+      "rightReading": "ふかのう",
+      "reason": "できることと できないこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p074",
+      "left": "完全",
+      "leftReading": "かんぜん",
+      "right": "不完全",
+      "rightReading": "ふかんぜん",
+      "reason": "たりない ところが ないことと あること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p075",
+      "left": "正確",
+      "leftReading": "せいかく",
+      "right": "不正確",
+      "rightReading": "ふせいかく",
+      "reason": "まちがいが ないことと そうでないこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p076",
+      "left": "安定",
+      "leftReading": "あんてい",
+      "right": "不安定",
+      "rightReading": "ふあんてい",
+      "reason": "じょうたいが おちついていることと いないこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p077",
+      "left": "平等",
+      "leftReading": "びょうどう",
+      "right": "不平等",
+      "rightReading": "ふびょうどう",
+      "reason": "あつかいが ひとしいことと ひとしくないこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p078",
+      "left": "平和",
+      "leftReading": "へいわ",
+      "right": "戦争",
+      "rightReading": "せんそう",
+      "reason": "せんそうの ない じょうたいと くになどが たたかうこと。",
+      "relation": "対応"
+    },
+    {
+      "id": "p079",
+      "left": "出勤",
+      "leftReading": "しゅっきん",
+      "right": "退勤",
+      "rightReading": "たいきん",
+      "reason": "しごとに でることと おえて かえること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p080",
+      "left": "就職",
+      "leftReading": "しゅうしょく",
+      "right": "退職",
+      "rightReading": "たいしょく",
+      "reason": "しょくにつくことと やめること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p081",
+      "left": "採用",
+      "leftReading": "さいよう",
+      "right": "不採用",
+      "rightReading": "ふさいよう",
+      "reason": "えらんで とりいれることと とりいれないこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p082",
+      "left": "順調",
+      "leftReading": "じゅんちょう",
+      "right": "不調",
+      "rightReading": "ふちょう",
+      "reason": "うまく すすむことと ちょうしが わるいこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p083",
+      "left": "肯定",
+      "leftReading": "こうてい",
+      "right": "否定",
+      "rightReading": "ひてい",
+      "reason": "そうだと みとめることと うちけすこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p084",
+      "left": "肯定的",
+      "leftReading": "こうていてき",
+      "right": "否定的",
+      "rightReading": "ひていてき",
+      "reason": "みとめる たちばと うちけす たちば。",
+      "relation": "対義"
+    },
+    {
+      "id": "p085",
+      "left": "具体",
+      "leftReading": "ぐたい",
+      "right": "抽象",
+      "rightReading": "ちゅうしょう",
+      "reason": "ここの ものに そくすことと きょうつうする せいしつを とりだすこと。",
+      "relation": "対応"
+    },
+    {
+      "id": "p086",
+      "left": "拡大",
+      "leftReading": "かくだい",
+      "right": "縮小",
+      "rightReading": "しゅくしょう",
+      "reason": "おおきく することと ちいさく すること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p087",
+      "left": "膨張",
+      "leftReading": "ぼうちょう",
+      "right": "収縮",
+      "rightReading": "しゅうしゅく",
+      "reason": "ふくらむことと ちぢむこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p088",
+      "left": "進歩",
+      "leftReading": "しんぽ",
+      "right": "退歩",
+      "rightReading": "たいほ",
+      "reason": "より よく なることと おとろえること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p089",
+      "left": "攻撃",
+      "leftReading": "こうげき",
+      "right": "防御",
+      "rightReading": "ぼうぎょ",
+      "reason": "せめることと まもること。",
+      "relation": "対応"
+    },
+    {
+      "id": "p090",
+      "left": "需要",
+      "leftReading": "じゅよう",
+      "right": "供給",
+      "rightReading": "きょうきゅう",
+      "reason": "もとめられる りょうと ていきょうすること。",
+      "relation": "対応"
+    },
+    {
+      "id": "p091",
+      "left": "消費",
+      "leftReading": "しょうひ",
+      "right": "生産",
+      "rightReading": "せいさん",
+      "reason": "つかうことと つくりだすこと。",
+      "relation": "対応"
+    },
+    {
+      "id": "p092",
+      "left": "収入",
+      "leftReading": "しゅうにゅう",
+      "right": "支出",
+      "rightReading": "ししゅつ",
+      "reason": "はいってくる おかねと でていく おかね。",
+      "relation": "対応"
+    },
+    {
+      "id": "p093",
+      "left": "赤字",
+      "leftReading": "あかじ",
+      "right": "黒字",
+      "rightReading": "くろじ",
+      "reason": "ししゅつが しゅうにゅうを うわまわることと その ぎゃく。",
+      "relation": "対義"
+    },
+    {
+      "id": "p094",
+      "left": "加熱",
+      "leftReading": "かねつ",
+      "right": "冷却",
+      "rightReading": "れいきゃく",
+      "reason": "あたためることと ひやすこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p095",
+      "left": "吸収",
+      "leftReading": "きゅうしゅう",
+      "right": "放出",
+      "rightReading": "ほうしゅつ",
+      "reason": "とりこむことと そとへ だすこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p096",
+      "left": "結合",
+      "leftReading": "けつごう",
+      "right": "分離",
+      "rightReading": "ぶんり",
+      "reason": "むすびつけることと はなすこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p097",
+      "left": "集中",
+      "leftReading": "しゅうちゅう",
+      "right": "分散",
+      "rightReading": "ぶんさん",
+      "reason": "ひとつに あつまることと ばらけること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p098",
+      "left": "優勢",
+      "leftReading": "ゆうせい",
+      "right": "劣勢",
+      "rightReading": "れっせい",
+      "reason": "いきおいが まさることと おとること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p099",
+      "left": "豊か",
+      "leftReading": "ゆたか",
+      "right": "貧しい",
+      "rightReading": "まずしい",
+      "reason": "ものや せいかつに めぐまれることと そうでないこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p100",
+      "left": "豊作",
+      "leftReading": "ほうさく",
+      "right": "凶作",
+      "rightReading": "きょうさく",
+      "reason": "さくもつの しゅうかくが おおいことと すくないこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p101",
+      "left": "明確",
+      "leftReading": "めいかく",
+      "right": "あいまい",
+      "rightReading": "あいまい",
+      "reason": "はっきりしていることと いないこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p102",
+      "left": "楽観",
+      "leftReading": "らっかん",
+      "right": "悲観",
+      "rightReading": "ひかん",
+      "reason": "よい ほうに かんがえることと わるい ほうに かんがえること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p103",
+      "left": "寛大",
+      "leftReading": "かんだい",
+      "right": "厳格",
+      "rightReading": "げんかく",
+      "reason": "おおらかに ゆるす たいどと きびしい たいど。",
+      "relation": "対応"
+    },
+    {
+      "id": "p104",
+      "left": "継続",
+      "leftReading": "けいぞく",
+      "right": "中断",
+      "rightReading": "ちゅうだん",
+      "reason": "つづけることと とちゅうで やめること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p105",
+      "left": "勤勉",
+      "leftReading": "きんべん",
+      "right": "怠惰",
+      "rightReading": "たいだ",
+      "reason": "よく つとめ はげむことと なまけること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p106",
+      "left": "慎重",
+      "leftReading": "しんちょう",
+      "right": "軽率",
+      "rightReading": "けいそつ",
+      "reason": "よく かんがえて こうどうすることと ふかく かんがえず こうどうすること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p107",
+      "left": "穏やか",
+      "leftReading": "おだやか",
+      "right": "激しい",
+      "rightReading": "はげしい",
+      "reason": "ようすや いきおいが おちつくことと つよいこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p108",
+      "left": "承諾",
+      "leftReading": "しょうだく",
+      "right": "拒絶",
+      "rightReading": "きょぜつ",
+      "reason": "もうしでを うけいれることと ことわること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p109",
+      "left": "依存",
+      "leftReading": "いぞん",
+      "right": "自立",
+      "rightReading": "じりつ",
+      "reason": "ほかに たよることと じぶんの ちからで たつこと。",
+      "relation": "対義"
+    },
+    {
+      "id": "p110",
+      "left": "尊重",
+      "leftReading": "そんちょう",
+      "right": "軽視",
+      "rightReading": "けいし",
+      "reason": "だいじに あつかうことと かるく みること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p111",
+      "left": "保守",
+      "leftReading": "ほしゅ",
+      "right": "革新",
+      "rightReading": "かくしん",
+      "reason": "これまでの しくみを まもることと あたらしく かえること。",
+      "relation": "対応"
+    },
+    {
+      "id": "p112",
+      "left": "平凡",
+      "leftReading": "へいぼん",
+      "right": "非凡",
+      "rightReading": "ひぼん",
+      "reason": "ふつうであることと すぐれていること。",
+      "relation": "対義"
+    },
+    {
+      "id": "p113",
+      "left": "簡潔",
+      "leftReading": "かんけつ",
+      "right": "冗長",
+      "rightReading": "じょうちょう",
+      "reason": "むだが なく みじかいことと むだに ながいこと。",
+      "relation": "対義"
+    }
+  ],
+  "structures": [
+    {
+      "id": "s001",
+      "word": "山林",
+      "reading": "さんりん",
+      "type": 0,
+      "reason": "山と林。近い意味を並べる。"
+    },
+    {
+      "id": "s002",
+      "word": "河川",
+      "reading": "かせん",
+      "type": 0,
+      "reason": "河と川。水の流れるみちを表す近い意味を並べる。"
+    },
+    {
+      "id": "s003",
+      "word": "岩石",
+      "reading": "がんせき",
+      "type": 0,
+      "reason": "岩と石。近い意味を並べる。"
+    },
+    {
+      "id": "s004",
+      "word": "衣服",
+      "reading": "いふく",
+      "type": 0,
+      "reason": "衣と服。身につけるものを表す近い意味を並べる。"
+    },
+    {
+      "id": "s005",
+      "word": "身体",
+      "reading": "しんたい",
+      "type": 0,
+      "reason": "身と体。からだを表す近い意味を並べる。"
+    },
+    {
+      "id": "s006",
+      "word": "温暖",
+      "reading": "おんだん",
+      "type": 0,
+      "reason": "温かいと暖かい。近い意味を並べる。"
+    },
+    {
+      "id": "s007",
+      "word": "上下",
+      "reading": "じょうげ",
+      "type": 1,
+      "reason": "上と下。反対の位置を並べる。"
+    },
+    {
+      "id": "s008",
+      "word": "左右",
+      "reading": "さゆう",
+      "type": 1,
+      "reason": "左と右。反対の向きを並べる。"
+    },
+    {
+      "id": "s009",
+      "word": "大小",
+      "reading": "だいしょう",
+      "type": 1,
+      "reason": "大きいと小さい。反対の意味を並べる。"
+    },
+    {
+      "id": "s010",
+      "word": "多少",
+      "reading": "たしょう",
+      "type": 1,
+      "reason": "多いと少ない。反対の意味を並べる。"
+    },
+    {
+      "id": "s011",
+      "word": "高低",
+      "reading": "こうてい",
+      "type": 1,
+      "reason": "高いと低い。反対の意味を並べる。"
+    },
+    {
+      "id": "s012",
+      "word": "強弱",
+      "reading": "きょうじゃく",
+      "type": 1,
+      "reason": "強いと弱い。反対の意味を並べる。"
+    },
+    {
+      "id": "s013",
+      "word": "前後",
+      "reading": "ぜんご",
+      "type": 1,
+      "reason": "前と後。反対の位置を並べる。"
+    },
+    {
+      "id": "s014",
+      "word": "内外",
+      "reading": "ないがい",
+      "type": 1,
+      "reason": "内と外。反対の位置を並べる。"
+    },
+    {
+      "id": "s015",
+      "word": "明暗",
+      "reading": "めいあん",
+      "type": 1,
+      "reason": "明るいと暗い。反対の意味を並べる。"
+    },
+    {
+      "id": "s016",
+      "word": "勝敗",
+      "reading": "しょうはい",
+      "type": 1,
+      "reason": "勝ちと負け。反対の結果を並べる。"
+    },
+    {
+      "id": "s017",
+      "word": "売買",
+      "reading": "ばいばい",
+      "type": 1,
+      "reason": "売ることと買うこと。対応する行動を並べる。"
+    },
+    {
+      "id": "s018",
+      "word": "新年",
+      "reading": "しんねん",
+      "type": 2,
+      "reason": "新しい年。新が年を詳しくする。"
+    },
+    {
+      "id": "s019",
+      "word": "大雨",
+      "reading": "おおあめ",
+      "type": 2,
+      "reason": "大きな雨。大が雨を詳しくする。"
+    },
+    {
+      "id": "s020",
+      "word": "白紙",
+      "reading": "はくし",
+      "type": 2,
+      "reason": "白い紙。白が紙を詳しくする。"
+    },
+    {
+      "id": "s021",
+      "word": "青空",
+      "reading": "あおぞら",
+      "type": 2,
+      "reason": "青い空。青が空を詳しくする。"
+    },
+    {
+      "id": "s022",
+      "word": "小川",
+      "reading": "おがわ",
+      "type": 2,
+      "reason": "小さな川。小が川を詳しくする。"
+    },
+    {
+      "id": "s023",
+      "word": "夜空",
+      "reading": "よぞら",
+      "type": 2,
+      "reason": "夜の空。夜が空を詳しくする。"
+    },
+    {
+      "id": "s024",
+      "word": "山道",
+      "reading": "やまみち",
+      "type": 2,
+      "reason": "山の道。山が道を詳しくする。"
+    },
+    {
+      "id": "s025",
+      "word": "木刀",
+      "reading": "ぼくとう",
+      "type": 2,
+      "reason": "木でできた刀。木が刀を詳しくする。"
+    },
+    {
+      "id": "s026",
+      "word": "登山",
+      "reading": "とざん",
+      "type": 3,
+      "reason": "山に登る。山が登る先になる。"
+    },
+    {
+      "id": "s027",
+      "word": "読書",
+      "reading": "どくしょ",
+      "type": 3,
+      "reason": "書を読む。書が読む対象になる。"
+    },
+    {
+      "id": "s028",
+      "word": "着席",
+      "reading": "ちゃくせき",
+      "type": 3,
+      "reason": "席に着く。席が着く先になる。"
+    },
+    {
+      "id": "s029",
+      "word": "帰国",
+      "reading": "きこく",
+      "type": 3,
+      "reason": "国に帰る。国が帰る先になる。"
+    },
+    {
+      "id": "s030",
+      "word": "乗車",
+      "reading": "じょうしゃ",
+      "type": 3,
+      "reason": "車に乗る。車が乗る先になる。"
+    },
+    {
+      "id": "s031",
+      "word": "送信",
+      "reading": "そうしん",
+      "type": 3,
+      "reason": "信号や知らせを送る。信が送る対象になる。"
+    },
+    {
+      "id": "s032",
+      "word": "開店",
+      "reading": "かいてん",
+      "type": 3,
+      "reason": "店を開く。店が開く対象になる。"
+    },
+    {
+      "id": "s033",
+      "word": "閉店",
+      "reading": "へいてん",
+      "type": 3,
+      "reason": "店を閉める。店が閉める対象になる。"
+    },
+    {
+      "id": "s034",
+      "word": "入室",
+      "reading": "にゅうしつ",
+      "type": 3,
+      "reason": "室に入る。室が入る先になる。"
+    },
+    {
+      "id": "s035",
+      "word": "出港",
+      "reading": "しゅっこう",
+      "type": 3,
+      "reason": "港を出る。港が出る場所になる。"
+    },
+    {
+      "id": "s036",
+      "word": "不明",
+      "reading": "ふめい",
+      "type": 4,
+      "reason": "明らかではない。不が明を打ち消す。"
+    },
+    {
+      "id": "s037",
+      "word": "不安",
+      "reading": "ふあん",
+      "type": 4,
+      "reason": "安心できない。不が安を打ち消す。"
+    },
+    {
+      "id": "s038",
+      "word": "未定",
+      "reading": "みてい",
+      "type": 4,
+      "reason": "まだ定まっていない。未が定を打ち消す。"
+    },
+    {
+      "id": "s039",
+      "word": "無人",
+      "reading": "むじん",
+      "type": 4,
+      "reason": "人がいない。無が人の存在を打ち消す。"
+    },
+    {
+      "id": "s040",
+      "word": "非常",
+      "reading": "ひじょう",
+      "type": 4,
+      "reason": "通常ではない。非が常を打ち消す。"
+    },
+    {
+      "id": "s041",
+      "word": "不在",
+      "reading": "ふざい",
+      "type": 4,
+      "reason": "その場にいない。不が在を打ち消す。"
+    },
+    {
+      "id": "s042",
+      "word": "未完",
+      "reading": "みかん",
+      "type": 4,
+      "reason": "まだ完成していない。未が完を打ち消す。"
+    },
+    {
+      "id": "s043",
+      "word": "無害",
+      "reading": "むがい",
+      "type": 4,
+      "reason": "害がない。無が害を打ち消す。"
+    }
+  ]
+}

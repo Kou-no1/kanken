@@ -4,6 +4,8 @@ import { getGradeProfile } from '../grade-runtime.js';
 import { notificationSupport, requestNotificationPermission } from '../notifications.js';
 import { clearSyncQueue, getPendingCount, getSyncSettings, initSync, syncAllNow, testConnection } from '../sync.js';
 import { initializeConfiguration } from '../config-runtime.js';
+import { dateOrdinal } from '../exam-plan.js';
+import { stateFromBackup, BACKUP_LIMIT } from '../backup.js';
 
 function escapeAttribute(value) {
   return String(value ?? '').replace(/[&<>"']/g, (character) => ({
@@ -37,23 +39,12 @@ function downloadState(state, profile) {
   setTimeout(() => URL.revokeObjectURL(url), 0);
 }
 
-function stateFromBackup(value, profile) {
-  if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error('invalid');
-  if (value.format === 'kanken-grade-backup') {
-    if (Number(value.grade) !== Number(profile.grade)) throw new Error(`grade:${value.grade}`);
-    if (!value.state || typeof value.state !== 'object' || Array.isArray(value.state)) throw new Error('invalid');
-    return value.state;
-  }
-  if (value.grade !== undefined && Number(value.grade) !== Number(profile.grade)) throw new Error(`grade:${value.grade}`);
-  // 旧形式には級情報がないため、既存の4級だけ後方互換で受け付ける。
-  if (Number(profile.grade) === 4) return value;
-  throw new Error('grade:unknown');
-}
-
-export async function renderSettings({ outlet }) {
+export async function renderSettings({ outlet, signal }) {
+  const live=()=>!signal?.aborted;
   const profile = getGradeProfile();
   const state = loadState();
   const effectiveSync = await getSyncSettings();
+  if(!live())return;
   const notification = notificationSupport();
   const pendingCount = getPendingCount();
   const lastSyncLabel = state.sync?.lastSyncAt
@@ -65,7 +56,7 @@ export async function renderSettings({ outlet }) {
       <p class="settings-message" data-settings-message role="status" hidden></p>
       <form class="card settings-card" data-study-settings>
         <div class="settings-heading"><span class="settings-index">一</span><div><h2>学習プラン</h2><p>受検日と1日の学習量の目安を変更できます。ステップの区切りは、教材ごとの覚えやすいまとまりで固定されています。</p></div></div>
-        <label class="form-field"><span>受検日</span><input type="date" name="examDate" value="${state.examDate}" required></label>
+        <label class="form-field"><span>受検日（任意）</span><input type="date" name="examDate" value="${escapeAttribute(state.examDate)}"><small>受検日が決まっていないときは空欄で保存できます。</small></label>
         <fieldset class="choice-field"><legend>1日の新出漢字の目安</legend><div>
           ${profile.dailyNewOptions.map((count) => `<label><input type="radio" name="dailyNewCount" value="${count}" ${state.dailyNewCount === count ? 'checked' : ''}><span>${count}字</span></label>`).join('')}
         </div></fieldset>
@@ -100,7 +91,7 @@ export async function renderSettings({ outlet }) {
       <section class="card settings-card" aria-labelledby="backup-title">
         <div class="settings-heading"><span class="settings-index">四</span><div><h2 id="backup-title">バックアップ</h2><p>端末の移行や、もしものときに備えます。</p></div></div>
         <div class="settings-action-row">
-          <div><strong>進捗を書き出す</strong><p>学習記録をJSONファイルに保存します。</p></div>
+          <div><strong>進捗を書き出す</strong><p>学習記録をJSONファイルに保存します。同期URLや共有トークンも含まれるため、第三者に渡さず保管してください。</p></div>
           <button type="button" class="secondary-button" data-export>書き出す</button>
         </div>
         <div class="settings-action-row">
@@ -118,10 +109,10 @@ export async function renderSettings({ outlet }) {
       </section>
 
       <section class="card settings-card danger-zone" aria-labelledby="reset-title">
-        <div class="settings-heading"><span class="settings-index">六</span><div><h2 id="reset-title">はじめからやり直す</h2><p>端末内の学習記録をすべて消去します。</p></div></div>
+        <div class="settings-heading"><span class="settings-index">六</span><div><h2 id="reset-title">はじめからやり直す</h2><p>現在の漢検${profile.label}の学習記録と送信待ちだけを消去します。ほかの級は残ります。</p></div></div>
         <button type="button" class="secondary-button" data-reset-first>リセットを確認</button>
         <div class="reset-confirm" data-reset-confirm hidden>
-          <p><strong>本当にすべて消しますか？</strong><br>先にバックアップを書き出すことをおすすめします。</p>
+          <p><strong>本当に漢検${profile.label}の記録を消しますか？</strong><br>先にバックアップを書き出すことをおすすめします。</p>
           <div class="button-row"><button type="button" class="danger-button" data-reset-final>すべて消去</button><button type="button" class="secondary-button" data-reset-cancel>やめる</button></div>
         </div>
       </section>
@@ -133,7 +124,7 @@ export async function renderSettings({ outlet }) {
     const data = new FormData(form);
     const examDate = String(data.get('examDate') || '');
     const dailyNewCount = Number(data.get('dailyNewCount'));
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(examDate)) {
+    if (examDate !== '' && dateOrdinal(examDate)===null) {
       showMessage(outlet, '受検日を確認してください。', 'error');
       return;
     }
@@ -167,7 +158,8 @@ export async function renderSettings({ outlet }) {
   if (notificationButton && !notificationButton.disabled) notificationButton.addEventListener('click', async () => {
     notificationButton.disabled = true;
     const result = await requestNotificationPermission();
-    await renderSettings({ outlet });
+    await renderSettings({ outlet, signal });
+    if(!live())return;
     showMessage(outlet, result.granted ? '学び直し通知を有効にしました。' : '通知は有効になりませんでした。ブラウザの設定を確認できます。', result.granted ? 'success' : 'error');
   });
 
@@ -230,14 +222,18 @@ export async function renderSettings({ outlet }) {
     const [file] = event.target.files;
     if (!file) return;
     try {
+      if(file.size>BACKUP_LIMIT)throw Error('file-size');
       const imported = JSON.parse(await file.text());
+      if(!live())return;
       const importedState = stateFromBackup(imported, profile);
       const confirmed = window.confirm('現在の進捗を、選んだバックアップで置き換えますか？');
-      if (!confirmed) return;
+      if (!confirmed || !live()) return;
       if (!saveState({ ...getDefaultState(), ...importedState })) throw new Error('save');
-      await renderSettings({ outlet });
+      await renderSettings({ outlet, signal });
+    if(!live())return;
       showMessage(outlet, 'バックアップを読み込みました。');
     } catch (error) {
+      if(!live())return;
       const gradeMismatch = String(error?.message || '').startsWith('grade:');
       showMessage(outlet, gradeMismatch
         ? `このバックアップは漢検${profile.label}用ではありません。同じ級のファイルを選んでください。`
@@ -255,10 +251,11 @@ export async function renderSettings({ outlet }) {
     outlet.querySelector('[data-reset-first]').hidden = false;
   });
   outlet.querySelector('[data-reset-final]').addEventListener('click', async () => {
-    resetState();
+    if(!resetState()){showMessage(outlet,'記録を消去できませんでした。','error');return;}
     clearSyncQueue();
     await initializeConfiguration();
-    await renderSettings({ outlet });
+    await renderSettings({ outlet, signal });
+    if(!live())return;
     showMessage(outlet, '学習記録を消去しました。新しい一歩を始められます。');
   });
 }

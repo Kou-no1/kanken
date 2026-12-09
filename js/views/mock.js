@@ -1,12 +1,14 @@
 // 漢検まなび帖 — 級別構成に対応する模擬検定
 import { loadExamConfig, loadQuestions } from '../data.js';
 import { createKanaPad } from '../kanapad.js';
-import { createHandwriteCanvas } from '../handwrite.js';
+import { mountWritingGrid } from '../handwrite-grid.js';
 import { FIELD_DEFINITIONS, fieldDefinition, getExamDefinition, isAnswerCorrect, scoreMock } from '../scoring.js';
 import { getGradeProfile } from '../grade-runtime.js';
 import { loadState, updateState } from '../store.js';
 import { recordSrsResult } from '../srs.js';
 import { registerRetry } from '../retry24.js';
+import { drillAnswerPolicy } from '../drill-training.js';
+import { inspectMockPools,checkSavedMock,buildMockReview,remainingAt } from '../mock-audit.js';
 import {
   buildMockQuestionSet,
   questionIdsForHistory,
@@ -35,12 +37,12 @@ function localDateText(date = new Date()) {
 async function loadPools() {
   const entries = await Promise.all(FIELD_DEFINITIONS.map(async (field) => [
     field.id,
-    await loadQuestions(field.id).catch(() => [])
+    await loadQuestions(field.id).catch(() => null)
   ]));
   return Object.fromEntries(entries);
 }
 
-export function renderMock({ outlet }) {
+export function renderMock({ outlet, signal }) {
   const profile = getGradeProfile();
   const exam = getExamDefinition();
   const examSeconds = Math.max(60, Number(exam.durationMinutes || 60) * 60);
@@ -48,6 +50,8 @@ export function renderMock({ outlet }) {
   let answerCleanup = null;
   let activeSession = null;
   let completing = false;
+  let generation = 0, disposed=false;
+  const live = n=>!disposed&&!signal?.aborted&&n===generation;
 
   function stopAnswerUi() {
     if (typeof answerCleanup === 'function') answerCleanup();
@@ -80,17 +84,19 @@ export function renderMock({ outlet }) {
   function renderIntro() {
     clearTimer();
     stopAnswerUi();
+    const current=++generation;
     const saved = loadState().mockInProgress;
     outlet.innerHTML = `
       <section class="mock-intro" aria-labelledby="mock-title">
         <div class="mock-hero card">
           <p class="page-eyebrow">漢検${profile.label}・本番と同じ${exam.durationMinutes}分</p>
-          <h1 id="mock-title">模擬検定</h1>
+          <h1 id="mock-title">${exam.gradeReadingScopeVerified===false?'練習検定':'模擬検定'}</h1>
           <p class="mock-lead">練習する分野は${exam.fields.length}分野。本番の基準は${exam.totalPoints}点満点です。静かな場所で、時間を計って取り組みましょう。</p>
           <dl class="mock-facts"><div><dt>制限時間</dt><dd>${exam.durationMinutes}分</dd></div><div><dt>合格ライン</dt><dd>${exam.passScore}点</dd></div><div><dt>出題</dt><dd>${exam.fields.length}分野</dd></div></dl>
           <p class="sample-notice">準備済みの問題プールから出題し、直近3回との重複を避けます。教材の確認中や未完答の分野がある場合は練習検定として記録し、合否判定は行いません。</p>
+          <div data-mock-audit role="status"><p>教材の収録状況を確認しています。</p></div>
           <div class="button-row">
-            ${saved ? '<button type="button" class="primary-button" data-resume>途中から再開</button><button type="button" class="secondary-button" data-new>新しく始める</button>' : '<button type="button" class="primary-button" data-new>模擬検定を始める</button>'}
+            ${saved ? '<button type="button" class="primary-button" data-resume>保存した続きから再開</button><button type="button" class="secondary-button" data-new>新しい検定練習を始める</button>' : '<button type="button" class="primary-button" data-new>時間を計って練習する</button>'}
           </div>
         </div>
       </section>`;
@@ -101,13 +107,27 @@ export function renderMock({ outlet }) {
     });
     const resumeButton = outlet.querySelector('[data-resume]');
     if (resumeButton) resumeButton.addEventListener('click', resumeSession);
+    loadPools().then(pools=>{
+      if(!live(current))return;
+      const info=inspectMockPools(exam,pools),host=outlet.querySelector('[data-mock-audit]');
+      host.innerHTML=`<section class="mock-audit"><h2>出題できる教材</h2><p><strong>${info.planned} / ${info.required}問</strong>・${info.plannedPoints} / ${exam.totalPoints}点分</p>${info.missing?'<p role="status">一部の教材を取得できていません。未取得の分野は0問と区別します。</p>':''}<details><summary>分野ごとの問題数を見る</summary><div class="mock-score-table">${info.fields.map(f=>`<div><span>${escapeHtml(f.label)}</span><strong>${f.available===null?'未取得':f.planned+' / '+f.required+'問'}</strong><small>${f.available===null?'通信状況を確認':('収録 '+f.available+'問・校閲前等 '+f.flags+'問')}</small></div>`).join('')}</div></details><p class="source-note">校閲前・要確認の教材を含む場合があります。フラグのない問題も全件校閲済みとは限りません。</p></section>`;
+    }).catch(()=>{if(live(current))outlet.querySelector('[data-mock-audit]').textContent='教材の状況を確認できませんでした。';});
+  }
+
+  function showLoadError(message, retry) {
+    outlet.innerHTML='<section class="empty-state" role="alert"><div><h1>検定練習を開けませんでした</h1><p>'+escapeHtml(message)+'</p><p>保存済みの中断記録は削除していません。</p><div class="button-row"><button class="primary-button" type="button" data-mock-retry>もう一度試す</button><button class="secondary-button" type="button" data-mock-intro>検定トップへ</button></div></div></section>';
+    outlet.querySelector('[data-mock-retry]').addEventListener('click',retry);
+    outlet.querySelector('[data-mock-intro]').addEventListener('click',renderIntro);
   }
 
   async function startNewSession() {
+    const current=++generation;
     outlet.innerHTML = '<section class="loading-card" role="status">模擬検定を準備しています</section>';
-    const [config, pools] = await Promise.all([loadExamConfig(), loadPools()]);
+    let config,pools;
+    try{[config,pools]=await Promise.all([loadExamConfig(),loadPools()]);}catch(_error){if(live(current))showLoadError('教材の読み込みに失敗しました。',startNewSession);return;}
+    if(!live(current))return;
     const questions = buildMockQuestionSet(config, pools, loadState().mockScores);
-    if (!questions.length) throw new Error('模試問題がありません');
+    if (!questions.length){showLoadError('出題できる教材がありません。',startNewSession);return;}
     activeSession = {
       id: `mock-${Date.now()}`,
       remainingSeconds: Number(config.durationMinutes || 60) * 60,
@@ -124,6 +144,7 @@ export function renderMock({ outlet }) {
   }
 
   async function resumeSession() {
+    const current=++generation;
     outlet.innerHTML = '<section class="loading-card" role="status">続きの問題を準備しています</section>';
     const saved = loadState().mockInProgress;
     if (!saved) {
@@ -131,31 +152,20 @@ export function renderMock({ outlet }) {
       return;
     }
     const refs = Array.isArray(saved.questionRefs) ? saved.questionRefs : [];
-    if (!refs.length) {
-      updateState((state) => { delete state.mockInProgress; return state; });
-      renderIntro();
+    if(!refs.length){showLoadError('この旧形式の中断記録には問題参照がありません。',resumeSession);return;}
+    let pools;
+    try{pools=await loadPools();}catch(_error){if(live(current))showLoadError('教材の読み込みに失敗しました。',resumeSession);return;}
+    if(!live(current))return;
+    const questions=restoreQuestionsFromRefs(refs,pools);
+    const status=checkSavedMock(saved,questions);
+    if(status!=='ready'){
+      showLoadError(status==='unavailable'?'保存時の問題をすべて取得できません。通信状況や教材の版を確認してください。':'中断記録の構造を確認できません。設定から記録のバックアップを保存できます。',resumeSession);
       return;
     }
-    const pools = await loadPools();
-    const questions = restoreQuestionsFromRefs(refs, pools);
-    if (questions.length !== refs.length) {
-      updateState((state) => { delete state.mockInProgress; return state; });
-      renderIntro();
-      return;
-    }
-    const savedIndex = Number.isInteger(Number(saved.index)) ? Number(saved.index) : 0;
-    const savedSeconds = Number(saved.remainingSeconds);
-    const index = Math.max(0, Math.min(savedIndex, questions.length - 1));
-    const results = Array.isArray(saved.results) ? saved.results : [];
-    activeSession = {
-      ...saved,
-      index,
-      answered: Boolean(saved.answered) || results.length > index,
-      questions,
-      results,
-      remainingSeconds: Number.isFinite(savedSeconds) && savedSeconds > 0 ? savedSeconds : examSeconds,
-      durationSeconds: Math.max(60, Number(saved.durationSeconds) || examSeconds)
-    };
+    // 読み込み中に他の操作で記録が変わった場合は古い内容で上書きしない。
+    if(JSON.stringify(loadState().mockInProgress)!==JSON.stringify(saved)){showLoadError('読み込み中に中断記録が変更されました。',resumeSession);return;}
+    activeSession={...saved,index:Number(saved.index),answered:Boolean(saved.answered)||saved.results?.length>Number(saved.index),questions,results:Array.isArray(saved.results)?saved.results:[],remainingSeconds:saved.remainingSeconds,durationSeconds:Math.max(60,Number(saved.durationSeconds)||examSeconds)};
+    if(activeSession.remainingSeconds===0){finishExam();return;}
     renderCurrent();
     startTimer();
   }
@@ -163,11 +173,13 @@ export function renderMock({ outlet }) {
   function startTimer() {
     clearTimer();
     updateTimerDisplay();
+    const deadline=performance.now()+activeSession.remainingSeconds*1000;
     timer = window.setInterval(() => {
-      if (!activeSession) return;
-      activeSession.remainingSeconds -= 1;
+      if (!activeSession||disposed||signal?.aborted) return;
+      const previous=activeSession.remainingSeconds;
+      activeSession.remainingSeconds=remainingAt(deadline,performance.now());
       updateTimerDisplay();
-      if (activeSession.remainingSeconds % 15 === 0) persistSession();
+      if (Math.floor(previous/15)!==Math.floor(activeSession.remainingSeconds/15)) persistSession();
       if (activeSession.remainingSeconds <= 0) finishExam();
     }, 1000);
   }
@@ -194,7 +206,8 @@ export function renderMock({ outlet }) {
         <p class="mock-question-count">${activeSession.index + 1} / ${activeSession.questions.length}問</p>
         <article class="card mock-question">
           <p class="question-instruction">${escapeHtml(question.instruction || '答えを選ぶか、書いて答えましょう')}</p>
-          ${question.needsReview ? '<p class="reading-scope-note">辞書の部首分類を使っています。漢検での分類は確認中です。</p>' : ''}
+          ${['original-draft', 'original-reading-draft'].includes(question.sourceEvidence) ? '<p class="reading-scope-note">独自練習問題・校閲前</p>' : ''}
+            ${question.needsReview ? '<p class="reading-scope-note">辞書の部首分類を使っています。漢検での分類は確認中です。</p>' : ''}
           <h1>${escapeHtml(question.prompt)}</h1>
           ${question.context ? `<p class="question-context">${escapeHtml(question.context)}</p>` : ''}
           <div data-mock-answer></div>
@@ -220,8 +233,11 @@ export function renderMock({ outlet }) {
     const stored = { field: question.field, itemId: question.id, ...result };
     activeSession.results.push(stored);
     if (!result.correct) {
-      recordSrsResult(`question:${question.id}`, result.rating || 'wrong');
-      if (result.rating !== 'again') registerRetry(`question:${question.id}`, question.field);
+      const id=`question:${question.id}`,rating=result.rating||'wrong';
+      if(drillAnswerPolicy(loadState(),id,rating)==='record'){
+        recordSrsResult(id,rating);
+        if(rating!=='again')registerRetry(id,question.field);
+      }
     }
     activeSession.answered = true;
     persistSession();
@@ -275,14 +291,14 @@ export function renderMock({ outlet }) {
       pad.setDisabled(true);
       confirm.disabled = true;
       nextWithResult(question, { given: input.value, correct: isAnswerCorrect(input.value, question.answer) });
-    }, { once: true });
+    });
     return () => pad.destroy();
   }
 
   function renderWritingAnswer(question, area) {
     const target = Array.isArray(question.answer) ? question.answer[0] : question.answer;
     area.innerHTML = `<div class="writing-stage"><canvas class="handwrite-canvas drill-canvas" width="320" height="320" aria-label="手書き回答欄"></canvas><div class="canvas-tools"><button type="button" class="tool-button" data-undo>一画もどす</button><button type="button" class="tool-button" data-clear>全部消す</button></div></div><button type="button" class="primary-button mock-confirm" data-reveal>答えを見る</button><div class="self-score" hidden><p>見本とくらべて採点しましょう</p><div class="score-buttons"><button type="button" data-score="good" class="score-good">○<span>完璧</span></button><button type="button" data-score="again" class="score-again">△<span>惜しい</span></button><button type="button" data-score="wrong" class="score-wrong">×<span>まだ</span></button></div></div>`;
-    const canvas = createHandwriteCanvas(area.querySelector('canvas'));
+    const canvas = mountWritingGrid(area, target);
     area.querySelector('[data-undo]').addEventListener('click', () => canvas.undo());
     area.querySelector('[data-clear]').addEventListener('click', () => canvas.clear());
     area.querySelector('[data-reveal]').addEventListener('click', (event) => {
@@ -325,11 +341,11 @@ export function renderMock({ outlet }) {
       return state;
     });
     window.dispatchEvent(new CustomEvent('k4:mock-complete', { detail: { score, date: localDateText(completedAt) } }));
-    renderResult(score, resultsByField);
+    renderResult(score, resultsByField,buildMockReview(activeSession.questions,activeSession.results));
     activeSession = null;
   }
 
-  function renderResult(score, resultsByField) {
+  function renderResult(score, resultsByField,review) {
     const displayPossible = score.complete ? score.possible : score.availablePoints;
     const resultMessage = score.complete
       ? score.passed ? '合格圏です' : `合格まであと${Math.max(0, exam.passScore - score.total)}点`
@@ -345,6 +361,9 @@ export function renderMock({ outlet }) {
         <article class="card mock-table-card"><h2>分野別スコア</h2><div class="mock-score-table">
           ${FIELD_DEFINITIONS.map((field) => { const possible = field.count * field.pointsEach; const answered = resultsByField[field.id].length; return `<div class="${answered < field.count ? 'is-unavailable' : ''}"><span>${field.number} ${field.label}</span><strong>${score.byField[field.id]} / ${possible}</strong><small>${answered < field.count ? `${answered} / ${field.count}問を実施` : `${resultsByField[field.id].filter((item) => item.correct).length}問正解`}</small></div>`; }).join('')}
         </div><div class="button-row"><a class="primary-button" href="#/review">まちがいを復習</a><button type="button" class="secondary-button" data-back-mock>模試トップへ</button></div></article>
+        <article class="card mock-table-card"><h2>今回の振り返り</h2><p>誤答 ${review.filter(x=>x.status==='wrong').length}問・未解答 ${review.filter(x=>x.status==='unanswered').length}問</p><p class="source-note">この一覧は結果画面を開いている間だけ確認できます。記録には従来の得点・問題IDを保存し、未解答は誤答キューに追加しません。</p>
+          ${review.length?`<div class="mock-review-list">${review.map(q=>`<details><summary>第${q.number}問・${q.status==='unanswered'?'未解答':'誤答'}｜${escapeHtml(fieldDefinition(q.field)?.label||q.field)}</summary><p>${escapeHtml(q.prompt)}</p><p><strong>答え：${q.answer.map(escapeHtml).join('／')}</strong></p>${q.status==='wrong'&&q.given!=null?`<p>自分の解答：${escapeHtml(({good:'○',again:'△',wrong:'×'})[q.given]||q.given)}</p>`:''}<p>${escapeHtml(q.explanation)}</p>${q.draft?'<p class="reading-scope-note">独自問題・校閲前または要確認</p>':''}</details>`).join('')}</div>`:'<p>今回の問題はすべて正解しました。</p>'}
+        </article>
       </section>`;
     outlet.querySelector('[data-back-mock]').addEventListener('click', () => { completing = false; renderIntro(); });
   }
@@ -354,5 +373,6 @@ export function renderMock({ outlet }) {
     clearTimer();
     stopAnswerUi();
     persistSession('paused');
+    disposed=true;generation+=1;activeSession=null;
   };
 }

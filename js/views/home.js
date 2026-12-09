@@ -1,6 +1,9 @@
 // 漢検まなび帖 — カウントダウンと継続の仕組みを集めたホーム画面
-import { loadConfig, loadCoverage, loadKanji, loadTitles } from '../data.js';
-import { FIELD_DEFINITIONS, getExamDefinition } from '../scoring.js';
+import { getFocusCandidates } from '../focus-training.js';
+import { examDateStatus } from '../exam-plan.js';
+import { renderHomeGuide } from '../action-cards.js';
+import { loadCoverage, loadKanji, loadTitles } from '../data.js';
+import { DRILL_FIELD_DEFINITIONS, getExamDefinition } from '../scoring.js';
 import { getGradeProfile } from '../grade-runtime.js';
 import { getDueItems } from '../srs.js';
 import { getDueRetries, getRequireRelearnItems } from '../retry24.js';
@@ -21,16 +24,6 @@ function dateKey(date = new Date()) {
   const month = String(date.getMonth() + 1).padStart(2, '0');
   const day = String(date.getDate()).padStart(2, '0');
   return `${year}-${month}-${day}`;
-}
-
-function parseLocalDate(value) {
-  const [year, month, day] = value.split('-').map(Number);
-  return new Date(year, month - 1, day);
-}
-
-function daysUntil(dateText, now = new Date()) {
-  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  return Math.max(0, Math.ceil((parseLocalDate(dateText).getTime() - today.getTime()) / 86400000));
 }
 
 function bestMockScore(scores) {
@@ -87,7 +80,7 @@ function calendarHtml(gamify, now = new Date()) {
 }
 
 function badgeHtml(gamify) {
-  return FIELD_DEFINITIONS.map((field) => {
+  return DRILL_FIELD_DEFINITIONS.map((field) => {
     const badge = gamify.badges[field.id] || { level: 'none' };
     const level = badge.level || 'none';
     return `<div class="mini-badge badge-${level}"><span aria-hidden="true">${level === 'none' ? '・' : level === 'bronze' ? '銅' : level === 'silver' ? '銀' : '金'}</span><small>${field.label}</small></div>`;
@@ -106,7 +99,7 @@ function celebrationContent(event, profile) {
     return `<p class="celebration-kicker">今日のミッション達成</p><div class="big-stamp stamp-${event.stamp.tier?.id || event.stamp.tier || 'bronze'} stamp-pop">${event.stamp.recovery ? '復帰' : '達成'}</div><h2>${event.stamp.recovery ? 'おかえりなさい！' : '今日も積み重ねました'}</h2><p>${event.stamp.count > 1 ? '復帰ボーナスでスタンプ2個です。' : 'カレンダーにスタンプを押しました。'}</p>`;
   }
   if (event.type === 'badge') {
-    const field = FIELD_DEFINITIONS.find((item) => item.id === event.data.field);
+    const field = DRILL_FIELD_DEFINITIONS.find((item) => item.id === event.data.field);
     return `<p class="celebration-kicker">分野別バッジ</p><div class="big-stamp stamp-${event.data.badge.id}">${event.data.badge.label}</div><h2>${escapeHtml(field?.label || event.data.field)}が昇格</h2><p>得意分野がまたひとつ育ちました。</p>`;
   }
   if (event.type === 'weekly') return '<p class="celebration-kicker">週間達成</p><div class="big-stamp stamp-gold">七日</div><h2>7日分の積み重ね</h2><p>大きな週間スタンプを獲得しました。</p>';
@@ -160,29 +153,32 @@ function showCelebrations(events, soundEnabled, profile) {
   return close;
 }
 
-export async function renderHome({ outlet }) {
+export async function renderHome({ outlet, signal }) {
   await refreshGamification({ checkMission: true });
+  if(signal?.aborted)return;
   const profile = getGradeProfile();
-  const [titles, config, coverage, kanji] = await Promise.all([
+  const [titles, coverage, kanji] = await Promise.all([
     loadTitles(),
-    loadConfig(),
     profile.grade === 4 ? Promise.resolve(null) : loadCoverage().catch(() => null),
     loadKanji()
   ]);
+  if(signal?.aborted)return;
   const exam = getExamDefinition();
   const state = loadState();
   const diagnostic = state.diagnostic || {};
   const diagnosedCount = new Set([...(diagnostic.known || []), ...(diagnostic.holes || [])]).size;
   const diagnosticDone = diagnostic.completed === true;
-  const examDate = state.examDate || config.examDate;
+  const examDate = state.examDate || '';
   const summary = getGamifySummary(state);
   const gamify = summary.gamify;
-  const remaining = daysUntil(examDate);
+  const examTiming = examDateStatus(examDate);
+  const countdownLabel = examTiming.status==='future'?'受検日まであと'+examTiming.days+'日':examTiming.status==='today'?'今日は設定した受検日':examTiming.status==='past'?'設定した受検日が過ぎています':'受検日は未設定';
   const dueRetries = getDueRetries(Date.now(), state);
   const retryIds = new Set((state.retryQueue || []).map((item) => item.itemId));
   const dueRegular = getDueItems(new Date(), state).filter((item) => !retryIds.has(item.itemId));
   const relearnCount = getRequireRelearnItems(state).length;
   const dueCount = dueRetries.length + dueRegular.length + relearnCount;
+  const focusCount=getFocusCandidates(state).length;
   const today = dateKey();
   const stepDone = state.learning?.today?.date === today && state.learning.today.newStepDone === true;
   const nextStep = chooseStepItems(kanji, state.dailyNewCount, Number(state.learning?.completedSteps) || 0);
@@ -203,22 +199,27 @@ export async function renderHome({ outlet }) {
 
   outlet.innerHTML = `
     <section class="home-page" aria-labelledby="home-title">
-      <div class="page-heading"><div><p class="page-eyebrow">漢検${profile.label}・きょうの学び</p><h1 id="home-title">一歩ずつ、合格へ。</h1></div><div class="grade-heading-actions"><p class="date-label">${DATE_FORMAT.format(new Date())}</p><a class="grade-switch-link" href="#/grades">級を選ぶ</a></div></div>
+      <div class="page-heading"><div><p class="page-eyebrow">${profile.schoolYear?'小学'+profile.schoolYear+'年生・':''}漢検${profile.label}・きょうの学び</p><h1 id="home-title">一歩ずつ、合格へ。</h1></div><div class="grade-heading-actions"><p class="date-label">${DATE_FORMAT.format(new Date())}</p><a class="grade-switch-link" href="#/grades">学年・級を選ぶ</a></div></div>
 
-      ${profile.diagnostic.enabled && profile.baseKanjiCount > 0 ? `<article class="card diagnostic-home-card" aria-label="よみの診断">
-        <div class="diagnostic-seal" aria-hidden="true">診</div>
-        <div><p class="page-eyebrow">${diagnosticDone ? '診断完了' : '最初にやること'}</p><h2>よみの診断</h2><p>${diagnosticDone ? `全問の診断が完了しました。見つかった穴は${(diagnostic.holes || []).length}問です。` : diagnosedCount ? `${diagnosedCount}問診断済み。続きから読みの穴を探せます。` : `${profile.diagnostic.durationMinutes}分の速射診断で、既習${profile.baseKanjiCount}字の読みの穴だけを見つけます。`}</p></div>
-        <a class="primary-button" href="#/diagnostic">${diagnosticDone ? '結果を見る' : diagnosedCount ? '診断を続ける' : '診断を始める'}</a>
-      </article>` : ''}
+      <section class="study-launcher" aria-label="学習を選ぶ">
+        ${renderHomeGuide(profile,{nextStepCount,stepNumber:nextStep.step,stepDone,dueCount,urgentCount:dueRetries.length+relearnCount,diagnosticDone,diagnosedCount,mockInProgress:Boolean(state.mockInProgress),durationMinutes:exam.durationMinutes,totalPoints:exam.totalPoints})}
+      </section>
 
-      ${coverage?.metadata?.gradeReadingScopeVerified === false ? '<p class="reading-scope-note">読みは辞書資料で確認しています。級ごとの読みの出題範囲は、現在確認中です。</p>' : ''}
+      <section class="study-tools" aria-label="苦手克服と学習計画">
+        <a class="study-tool" href="#/strokes"><span class="study-tool-mark" aria-hidden="true">一→二</span><span><strong>書きじゅん・なぞり書き</strong><small>小学校1〜6年生の漢字1,026字</small></span><b aria-hidden="true">›</b></a>
+        <a class="study-tool" href="#/focus"><span class="study-tool-mark" aria-hidden="true">△→○</span><span><strong>苦手だけを特訓する</strong><small>${focusCount?focusCount+'問の特訓候補':'誤答が集まる復習帳'}</small></span><b aria-hidden="true">›</b></a>
+        <a class="study-tool" href="#/worksheet"><span class="study-tool-mark" aria-hidden="true">紙・✎</span><span><strong>復習プリントを作る</strong><small>間違えた問題を紙で練習</small></span><b aria-hidden="true">›</b></a>
+        <a class="study-tool" href="#/plan"><span class="study-tool-mark" aria-hidden="true">計画</span><span><strong>受検までの計画を見る</strong><small>残りSTEPから学習ペースを計算</small></span><b aria-hidden="true">›</b></a>
+      </section>
+      ${coverage?.metadata?.gradeReadingScopeVerified === false ? '<p class="reading-scope-note">級ごとの読みの出題範囲は確認中です。独自練習問題は校閲状況を表示します。</p>' : ''}
 
-      <article class="card countdown-card final-countdown" aria-label="受検日まであと${remaining}日">
-        <div><p class="countdown-kicker">受検日まで</p><p class="countdown-number">${remaining}<small>日</small></p><p class="countdown-date">${examDate.split('-').join('.')}</p></div>
+      <article class="card countdown-card final-countdown" aria-label="${escapeHtml(countdownLabel)}">
+        <div><p class="countdown-kicker">${examTiming.status==='future'?'受検日まで':escapeHtml(countdownLabel)}</p>
+        ${examTiming.status==='future'?`<p class="countdown-number">${examTiming.days}<small>日</small></p>`:''}
+        ${examTiming.date?`<p class="countdown-date">${escapeHtml(examTiming.date.split('-').join('.'))}</p>`:''}
+        ${examTiming.status!=='future'?'<a class="secondary-button" href="#/settings">受検日を設定する</a>':''}</div>
         <div class="daily-word"><span>今日のひとこと</span><strong>${escapeHtml(dailyWord.word)}</strong><small>${escapeHtml(dailyWord.reading)}</small><p>${escapeHtml(dailyWord.meaning)}</p></div>
       </article>
-
-      ${dueRetries.length ? `<a class="retry-card" href="#/review"><span class="retry-badge">${dueRetries.length}</span><span><strong>昨日までにまちがえた ${dueRetries.length}問</strong><small>24時間たったので、先に学び直せます</small></span><b aria-hidden="true">›</b></a>` : ''}
 
       <article class="card home-section mission-card-final">
         <div class="section-heading"><div><p class="page-eyebrow">今日のミッション</p><h2>${stamped ? '今日のスタンプを獲得済み' : 'あと少しでスタンプ'}</h2></div><span class="streak-pill">連続 ${summary.streak}日</span></div>
@@ -226,7 +227,6 @@ export async function renderHome({ outlet }) {
           <div class="mission-item ${stepDone ? 'is-done' : ''}"><span class="mission-check">✓</span><span><strong>新出ステップ1本</strong><small>${stepDone ? '完了しました' : nextStepText}</small></span></div>
           <div class="mission-item ${dueCount === 0 ? 'is-done' : ''}"><span class="mission-check">✓</span><span><strong>復習キューを空に</strong><small>${dueCount === 0 ? '完了しました' : `あと${dueCount}問`}</small></span></div>
         </div>
-        <div class="button-row"><a class="primary-button" href="${dueRetries.length || relearnCount ? '#/review' : stepDone ? '#/review' : '#/step'}">${dueRetries.length || relearnCount ? '学び直しを先にする' : stepDone ? '復習へ進む' : '今日の学習を始める'}</a></div>
       </article>
 
       <div class="home-two-column">
@@ -249,17 +249,25 @@ export async function renderHome({ outlet }) {
       </article>
 
       <article class="card home-section badge-card">
-        <div class="section-heading"><div><p class="page-eyebrow">分野別バッジ</p><h2>金バッジ ${summary.goldBadges}<small> / ${FIELD_DEFINITIONS.length}</small></h2></div>${latestMock ? `<span class="last-mock">直近の${latestMock.complete === false ? '練習検定' : '模試'} ${latestMock.total}点</span>` : ''}</div>
+        <div class="section-heading"><div><p class="page-eyebrow">分野別バッジ</p><h2>金バッジ ${summary.goldBadges}<small> / ${DRILL_FIELD_DEFINITIONS.length}</small></h2></div>${latestMock ? `<span class="last-mock">直近の${latestMock.complete === false ? '練習検定' : '模試'} ${latestMock.total}点</span>` : ''}</div>
         <div class="badge-grid">${badgeHtml(gamify)}</div>
-        <div class="button-row"><a class="secondary-button" href="#/drill">弱点分野を練習</a><a class="secondary-button" href="#/stats">記録を見る</a></div>
+        <div class="button-row"><a class="secondary-button" href="#/stats">学習記録を見る</a><a class="secondary-button" href="#/quality">教材の整備状況を見る</a></div>
       </article>
+      ${gamify.pendingCelebrations?.length?'<div class="study-notice"><button class="secondary-button" type="button" data-open-celebrations>獲得した称号・スタンプのお知らせを見る</button></div>':''}
     </section>`;
 
   const ticketButton = outlet.querySelector('[data-use-ticket]');
   if (ticketButton) ticketButton.addEventListener('click', () => {
     useYesterdayRestTicket();
-    renderHome({ outlet });
+    renderHome({ outlet, signal });
   });
-  const celebrations = takePendingCelebrations();
-  return showCelebrations(celebrations, state.settings?.soundEnabled !== false, profile);
+  // 初回の学習入口をダイアログで遮らない。獲得記録は従来通り保持。
+  let closeCelebration = null;
+  const notice = outlet.querySelector('[data-open-celebrations]');
+  if(notice) notice.addEventListener('click',()=>{
+    const events=takePendingCelebrations();
+    closeCelebration=showCelebrations(events,state.settings?.soundEnabled!==false,profile);
+    notice.hidden=true;
+  },{once:true});
+  return ()=>{if(closeCelebration)closeCelebration();};
 }

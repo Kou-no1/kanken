@@ -1,6 +1,8 @@
 // 漢検4級アプリ — 24時間リトライを最優先する弱点復習
 import { createHandwriteCanvas } from '../handwrite.js';
+import { mountWritingGrid } from '../handwrite-grid.js';
 import { createKanaPad } from '../kanapad.js';
+import { getFocusCandidates, chooseFocusSet, focusAnswerPolicy, markFocusPractice } from '../focus-training.js';
 import { loadExamConfig } from '../data.js';
 import { resolveLearningItems } from '../item-resolver.js';
 import { isAnswerCorrect } from '../scoring.js';
@@ -21,8 +23,40 @@ function answerText(question) {
   return Array.isArray(question.answer) ? question.answer[0] : question.answer;
 }
 
-export async function renderReview({ outlet }) {
+export async function renderFocus({outlet,signal}) {
+  outlet.innerHTML='<section class="loading-card" role="status">苦手な問題を探しています</section>';
+  const state=loadState(),entries=getFocusCandidates(state),questions=await resolveLearningItems(entries);
+  if(signal?.aborted)return;
+  let sessionCleanup=null,starting=false;
+  const blocked=(state.retryQueue||[]).length+(state.requireRelearn||[]).length;
+  outlet.innerHTML=`<section class="plan-page" aria-labelledby="focus-title">
+    <div class="page-heading"><div><p class="page-eyebrow">間違いから学ぶ</p><h1 id="focus-title">苦手集中特訓</h1></div><a class="secondary-button" href="#/home">ホームへ</a></div>
+    <article class="card plan-overview"><div class="focus-preview" aria-hidden="true"><span>△</span><b>思い出す</b><span>○</span></div>
+    <h2>特訓できる問題 ${questions.length}問</h2>
+    <p>過去の誤答や「惜しい」の記録から、未習得の問題を優先します。今日まだ特訓していない問題が先に出ます。</p>
+    <p>24時間リトライ・要注意の学び直しは通常の復習で扱い、期限を守ります。${blocked?' 現在'+blocked+'件のリトライ・学び直しが登録されています。':''}</p>
+    ${questions.length?`<h3>何問に取り組む？</h3><div class="focus-options">${[5,10,20].filter((n,i,a)=>i===0||questions.length>a[i-1]).map(n=>`<button type="button" class="focus-size" data-focus-size="${n}"><strong>${Math.min(n,questions.length)}問</strong><span>苦手問題を解く ›</span></button>`).join('')}</div>`:'<p class="plan-status">まだ特訓対象の問題はありません。学習やドリルで間違えた問題がここに集まります。</p>'}
+    ${entries.length!==questions.length?`<p class="source-note">教材から解決できた${questions.length}問だけを表示しています。未取得・削除済みの問題は出題しません。</p>`:''}
+    <div class="button-row"><a class="secondary-button" href="#/review">今日の復習へ</a><a class="secondary-button" href="#/worksheet">苦手プリントを作る</a><a class="secondary-button" href="#/drill">分野別ドリルへ</a></div></article></section>`;
+  outlet.querySelectorAll('[data-focus-size]').forEach(button=>button.addEventListener('click',async()=>{
+    if(starting||signal?.aborted)return;starting=true;
+    outlet.querySelectorAll('[data-focus-size]').forEach(b=>b.disabled=true);
+    try {
+      const latest=loadState(),allowed=new Set(getFocusCandidates(latest).map(x=>x.itemId));
+      const set=chooseFocusSet(questions.filter(q=>allowed.has(q.itemId)),Number(button.dataset.focusSize));
+      sessionCleanup=await renderReview({outlet,signal,focusQuestions:set});
+      if(signal?.aborted&&typeof sessionCleanup==='function')sessionCleanup();
+    }catch(_error){
+      if(signal?.aborted)return;
+      outlet.innerHTML='<section class="empty-state" role="alert"><div><h1>特訓を開けませんでした</h1><p>記録と教材の読み込みを確認してください。</p><a class="primary-button" href="#/home">ホームへ戻る</a></div></section>';
+    }
+  }));
+  return ()=>{if(typeof sessionCleanup==='function')sessionCleanup();};
+}
+
+export async function renderReview({ outlet, signal, focusQuestions=null }) {
   outlet.innerHTML = '<section class="loading-card" role="status">復習する問題を集めています</section>';
+  const focusMode=Array.isArray(focusQuestions);
   const state = loadState();
   const attention = getRequireRelearnItems(state);
   const retryDue = getDueRetries(Date.now(), state);
@@ -33,21 +67,23 @@ export async function renderReview({ outlet }) {
     ...retryDue.map((item) => ({ ...item, queueType: 'retry24' })),
     ...regularDue.map((item) => ({ ...item, queueType: 'srs' }))
   ].slice(0, DAILY_REVIEW_LIMIT);
-  const [questions, examConfig] = await Promise.all([resolveLearningItems(entries), loadExamConfig()]);
+  const [questions, examConfig] = await Promise.all([focusMode?Promise.resolve(focusQuestions):resolveLearningItems(entries), loadExamConfig()]);
+  if(signal?.aborted)return;
   const readingScopeUnverified = examConfig.gradeReadingScopeVerified === false;
 
   if (!questions.length) {
     outlet.innerHTML = `
       <section class="review-empty card">
         <p class="review-empty-mark" aria-hidden="true">済</p>
-        <p class="page-eyebrow">今日の復習</p><h1>復習キューは空です</h1>
+        <p class="page-eyebrow">${focusMode?'苦手集中特訓':'今日の復習'}</p><h1>${focusMode?'特訓する問題がありません':'復習キューは空です'}</h1>
         <p>いま覚え直す問題はありません。新しい漢字のステップへ進めます。</p>
-        <div class="button-row"><a class="primary-button" href="#/step">新出漢字へ</a><a class="secondary-button" href="#/home">ホームへ</a></div>
+        <div class="button-row"><a class="primary-button" href="#/${focusMode?'drill':'step'}">${focusMode?'分野別ドリルへ':'新出漢字へ'}</a>${focusMode?'':'<a class="secondary-button" href="#/focus">苦手集中特訓へ</a>'}<a class="secondary-button" href="#/home">ホームへ</a></div>
       </section>`;
     return undefined;
   }
 
   let index = 0;
+  let answered=false;
   let answerCleanup = null;
   const results = [];
   const startedAt = Date.now();
@@ -60,18 +96,21 @@ export async function renderReview({ outlet }) {
   function renderQuestion() {
     cleanupAnswer();
     const question = questions[index];
+    answered=false;
     outlet.innerHTML = `
       <section class="review-session" aria-labelledby="review-question">
         <header class="review-header">
-          <div><p class="page-eyebrow">${question.queueType === 'relearn' ? '要注意の再導入' : question.queueType === 'retry24' ? '24時間後の学び直し' : 'いつもの復習'}</p><h1>弱点復習</h1></div>
+          <div><p class="page-eyebrow">${question.queueType === 'relearn' ? '要注意の再導入' : question.queueType === 'retry24' ? '24時間後の学び直し' : focusMode?'過去の誤答を集中練習':'いつもの復習'}</p><h1>${focusMode?'苦手集中特訓':'弱点復習'}</h1></div>
           <div class="question-progress"><span>${index + 1}</span> / ${questions.length}</div>
         </header>
         <div class="progress-track"><span style="width:${((index + 1) / questions.length) * 100}%"></span></div>
         <article class="card review-question-card">
           ${question.queueType === 'relearn' ? '<span class="retry-priority-label">3回むずかしかった要注意問題</span>' : question.queueType === 'retry24' ? '<span class="retry-priority-label">昨日までにまちがえた問題</span>' : ''}
+          ${focusMode?`<p class="source-note">選ばれた理由：${escapeHtml(question.queueMeta?.reason||'苦手な問題')}</p>`:''}
           <h2 id="review-question">${escapeHtml(question.prompt)}</h2>
           ${question.context ? `<p class="question-context">${escapeHtml(question.context)}</p>` : ''}
-          ${question.needsReview ? '<p class="reading-scope-note">辞書の部首分類を使っています。漢検での分類は確認中です。</p>' : ''}
+          ${['original-draft', 'original-reading-draft'].includes(question.sourceEvidence) ? '<p class="reading-scope-note">独自練習問題・校閲前</p>' : ''}
+            ${question.needsReview ? '<p class="reading-scope-note">辞書の部首分類を使っています。漢検での分類は確認中です。</p>' : ''}
           ${readingScopeUnverified && READING_SCOPE_FIELDS.has(question.field) ? '<p class="source-note">この級で扱う読みの範囲は確認中です。この問題は常用漢字表と辞書に基づく練習教材です。</p>' : ''}
           <div data-review-answer></div>
           <div class="feedback" hidden aria-live="polite"></div>
@@ -119,7 +158,7 @@ export async function renderReview({ outlet }) {
 
   function renderWriting(question, area) {
     area.innerHTML = `<div class="writing-stage"><canvas class="handwrite-canvas drill-canvas" width="320" height="320" aria-label="手書き回答欄"></canvas><div class="canvas-tools"><button type="button" class="tool-button" data-undo>一画もどす</button><button type="button" class="tool-button" data-clear>全部消す</button></div></div><button type="button" class="primary-button answer-submit" data-reveal>答えを見る</button><div class="self-score" hidden><p>見本とくらべて採点しましょう</p><div class="score-buttons"><button type="button" data-score="good" class="score-good">○<span>完璧</span></button><button type="button" data-score="again" class="score-again">△<span>惜しい</span></button><button type="button" data-score="wrong" class="score-wrong">×<span>まだ</span></button></div></div>`;
-    const canvas = createHandwriteCanvas(area.querySelector('canvas'));
+    const canvas = mountWritingGrid(area, question.answerDisplay || answerText(question));
     area.querySelector('[data-undo]').addEventListener('click', () => canvas.undo());
     area.querySelector('[data-clear]').addEventListener('click', () => canvas.clear());
     area.querySelector('[data-reveal]').addEventListener('click', (event) => {
@@ -138,9 +177,18 @@ export async function renderReview({ outlet }) {
   }
 
   function completeAnswer(question, result) {
+    if(answered||signal?.aborted)return;
+    answered=true;
     results.push({ itemId: question.itemId, ...result });
     let retryStatus = '';
-    if (question.queueType === 'relearn') {
+    if (focusMode) {
+      const now=new Date(),policy=focusAnswerPolicy(loadState(),question.itemId,result.rating,now);
+      if(policy==='record'){
+        recordSrsResult(question.itemId,result.rating,now);
+        if(result.rating==='wrong')registerRetry(question.itemId,question.field,now.getTime());
+      }
+      if(policy!=='blocked')updateState(current=>markFocusPractice(current,question.itemId,result.rating,now));
+    } else if (question.queueType === 'relearn') {
       markRelearnIntroduced(question.itemId);
       if (result.correct) recordSrsResult(question.itemId, 'good');
       else registerRetry(question.itemId, question.field);
@@ -168,7 +216,7 @@ export async function renderReview({ outlet }) {
   function finishReview() {
     cleanupAnswer();
     const endedAt = Date.now();
-    const session = { at: new Date(endedAt).toISOString(), type: retryDue.length ? 'retry24' : 'review', field: 'mixed', count: results.length, correct: results.filter((item) => item.correct).length, wrong: results.filter((item) => !item.correct).length, seconds: Math.max(1, Math.round((endedAt - startedAt) / 1000)) };
+    const session = { at: new Date(endedAt).toISOString(), type: focusMode?'focus':retryDue.length ? 'retry24' : 'review', field: 'mixed', count: results.length, correct: results.filter((item) => item.correct).length, wrong: results.filter((item) => !item.correct).length, seconds: Math.max(1, Math.round((endedAt - startedAt) / 1000)) };
     updateState((current) => {
       current.stats.sessions.push(session);
       current.stats.totalStudySeconds = (Number(current.stats.totalStudySeconds) || 0) + session.seconds;
@@ -178,7 +226,7 @@ export async function renderReview({ outlet }) {
     const retryPracticed = results.filter((_item, resultIndex) => questions[resultIndex]?.queueType === 'retry24').length;
     if (retryPracticed) recordRetryPractice(retryPracticed).catch(() => undefined);
     else refreshGamification({ checkMission: true }).catch(() => undefined);
-    outlet.innerHTML = `<section class="review-empty card"><p class="review-empty-mark" aria-hidden="true">済</p><p class="page-eyebrow">復習完了</p><h1>${results.length}問、おつかれさまでした</h1><p>思い出せなかった問題は、またちょうどよい時に出てきます。</p><div class="button-row"><a class="primary-button" href="#/home">ホームへ</a></div></section>`;
+    outlet.innerHTML = `<section class="review-empty card"><p class="review-empty-mark" aria-hidden="true">済</p><p class="page-eyebrow">${focusMode?'特訓完了':'復習完了'}</p><h1>${results.length}問、おつかれさまでした</h1><p>${results.filter(r=>r.correct).length}問 思い出せました。誤答した問題は、必要に応じて学び直しに登録されます。</p><div class="button-row"><a class="primary-button" href="#/home">ホームへ</a><a class="secondary-button" href="#/${focusMode?'review':'focus'}">${focusMode?'今日の復習へ':'苦手集中特訓へ'}</a></div></section>`;
   }
 
   renderQuestion();

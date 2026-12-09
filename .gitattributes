@@ -1,3 +1,0 @@
-# 一次データは取得元のバイト列とSHA-256を保つ。
-data/source/*.csv -text
-data/source/*.json -text

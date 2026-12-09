@@ -3,6 +3,7 @@ export function createHandwriteCanvas(canvas, options = {}) {
   const context = canvas.getContext('2d');
   const strokes = [];
   let currentStroke = null;
+  let activePointerId = null;
   let answer = '';
   let cssWidth = 0;
   let cssHeight = 0;
@@ -71,7 +72,8 @@ export function createHandwriteCanvas(canvas, options = {}) {
     const nextHeight = Math.max(1, bounds.height);
     const scaleX = cssWidth ? nextWidth / cssWidth : 1;
     const scaleY = cssHeight ? nextHeight / cssHeight : 1;
-    strokes.forEach((stroke) => stroke.forEach((point) => {
+    const pending = currentStroke ? [...strokes, currentStroke] : strokes;
+    pending.forEach((stroke) => stroke.forEach((point) => {
       point.x *= scaleX;
       point.y *= scaleY;
     }));
@@ -90,34 +92,51 @@ export function createHandwriteCanvas(canvas, options = {}) {
     return { x: event.clientX - bounds.left, y: event.clientY - bounds.top };
   }
 
+  // 1本の指・ペンを追跡し、別の指やパームタッチで途中の線を上書きしない。
   function beginStroke(event) {
-    if (event.button !== undefined && event.button !== 0) return;
+    if (activePointerId !== null || event.isPrimary === false || (event.button !== undefined && event.button !== 0)) return;
     event.preventDefault();
-    canvas.setPointerCapture(event.pointerId);
+    activePointerId = event.pointerId;
     currentStroke = [eventPoint(event)];
+    try { canvas.setPointerCapture(event.pointerId); } catch (_error) { /* キャプチャ未対応でも描画を試みる */ }
     redraw();
   }
 
   function continueStroke(event) {
-    if (!currentStroke) return;
+    if (!currentStroke || event.pointerId !== activePointerId) return;
     event.preventDefault();
-    const events = typeof event.getCoalescedEvents === 'function' ? event.getCoalescedEvents() : [event];
-    events.forEach((item) => currentStroke.push(eventPoint(item)));
+    const coalesced = typeof event.getCoalescedEvents === 'function' ? event.getCoalescedEvents() : [];
+    (coalesced.length ? coalesced : [event]).forEach((item) => currentStroke.push(eventPoint(item)));
     redraw();
   }
 
-  function endStroke(event) {
-    if (!currentStroke) return;
+  function finishStroke(event, keep) {
+    if (!currentStroke || event.pointerId !== activePointerId) return;
     event.preventDefault();
-    strokes.push(currentStroke);
+    if (keep) {
+      currentStroke.push(eventPoint(event));
+      strokes.push(currentStroke);
+    }
     currentStroke = null;
+    activePointerId = null;
     redraw();
+  }
+  function endStroke(event) { finishStroke(event, true); }
+  function cancelStroke(event) { finishStroke(event, false); }
+  function abandonStroke() {
+    const id = activePointerId;
+    currentStroke = null;
+    activePointerId = null;
+    if (id !== null && canvas.hasPointerCapture?.(id)) {
+      try { canvas.releasePointerCapture(id); } catch (_error) { /* 既に解放された場合 */ }
+    }
   }
 
   canvas.addEventListener('pointerdown', beginStroke);
   canvas.addEventListener('pointermove', continueStroke);
   canvas.addEventListener('pointerup', endStroke);
-  canvas.addEventListener('pointercancel', endStroke);
+  canvas.addEventListener('pointercancel', cancelStroke);
+  canvas.addEventListener('lostpointercapture', cancelStroke);
   const resizeObserver = typeof ResizeObserver === 'function' ? new ResizeObserver(resize) : null;
   if (resizeObserver) resizeObserver.observe(canvas);
   else window.addEventListener('resize', resize);
@@ -130,7 +149,7 @@ export function createHandwriteCanvas(canvas, options = {}) {
     },
     clear() {
       strokes.length = 0;
-      currentStroke = null;
+      abandonStroke();
       answer = '';
       redraw();
     },
@@ -145,7 +164,9 @@ export function createHandwriteCanvas(canvas, options = {}) {
       canvas.removeEventListener('pointerdown', beginStroke);
       canvas.removeEventListener('pointermove', continueStroke);
       canvas.removeEventListener('pointerup', endStroke);
-      canvas.removeEventListener('pointercancel', endStroke);
+      canvas.removeEventListener('pointercancel', cancelStroke);
+      canvas.removeEventListener('lostpointercapture', cancelStroke);
+      abandonStroke();
       if (resizeObserver) resizeObserver.disconnect();
       else window.removeEventListener('resize', resize);
     }

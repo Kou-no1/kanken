@@ -31,7 +31,7 @@ html {
 }
 
 body {
-  min-width: 320px;
+  min-width: 0; /* 縦スクロールバーを除いた実表示幅でも収める */
   min-height: 100vh;
   margin: 0;
   color: var(--ink);

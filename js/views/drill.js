@@ -1,17 +1,20 @@
 // 漢検4級アプリ — 10分野を10問ずつ練習するドリル
+import { fieldPreview } from '../action-cards.js';
 import { loadExamConfig, loadQuestions } from '../data.js';
 import { createKanaPad } from '../kanapad.js';
-import { createHandwriteCanvas } from '../handwrite.js';
-import { FIELD_DEFINITIONS, fieldDefinition, isAnswerCorrect, scoreField } from '../scoring.js';
-import { updateState } from '../store.js';
+import { mountWritingGrid } from '../handwrite-grid.js';
+import { DRILL_FIELD_DEFINITIONS, fieldDefinition, isAnswerCorrect, scoreField } from '../scoring.js';
+import { loadState, updateState } from '../store.js';
+import { questionBuckets, selectDrillQuestions, summarizeDrillField, recommendDrillField, drillAnswerPolicy, badgeEligible } from '../drill-training.js';
 import { recordSrsResult } from '../srs.js';
 import { registerRetry } from '../retry24.js';
 import { recordDrillAchievement } from '../gamify-runtime.js';
 
+const TRAINING_MODES = { mixed:['おすすめ','苦手・未練習・復習を組み合わせる'], fresh:['はじめて','まだ解いていない問題を練習'], weak:['苦手特訓','前に間違えた問題を練習'] };
 const KOUSEI_RULES = [
   ['同義', '似た意味を重ねる', '道路・永久'],
   ['対義', '反対の意味を組み合わせる', '上下・増減'],
-  ['修飾', '上の字が下の字を詳しくする', '清流・再会'],
+  ['修飾', '上の字が下の字を詳しくする', '清流・古城'],
   ['目的語・補語', '下→上に「を・に」を入れる', '登山・着席'],
   ['打消し', '上の字が下の意味を打ち消す', '不明・未定']
 ];
@@ -37,16 +40,20 @@ function answerText(question) {
 }
 
 function fieldCards() {
-  return FIELD_DEFINITIONS.map((field) => `
-    <button type="button" class="field-card" data-field="${field.id}">
-      <span class="field-number">${field.number}</span>
-      <span><strong>${field.label}</strong><small>10問・約3〜5分</small></span>
+  return DRILL_FIELD_DEFINITIONS.map(field=>{
+    const preview=fieldPreview(field);
+    return `<button type="button" class="field-card study-field" data-field="${escapeHtml(field.id)}">
+      <span class="field-preview" aria-hidden="true"><small>例</small><b>${escapeHtml(preview.example)}</b></span>
+      <span><strong>${escapeHtml(field.label)}</strong><span class="field-verb">${escapeHtml(preview.verb)}</span><small data-field-count>教材数確認中</small></span>
       <span class="field-arrow" aria-hidden="true">›</span>
-    </button>`).join('');
+    </button>`;
+  }).join('');
 }
 
-export function renderDrill({ outlet }) {
+export function renderDrill({ outlet, signal }) {
   let cleanupCurrent = null;
+  let generation = 0;
+  let mode = 'mixed', limit = 10;
 
   function cleanup() {
     if (typeof cleanupCurrent === 'function') cleanupCurrent();
@@ -55,32 +62,81 @@ export function renderDrill({ outlet }) {
 
   function renderFieldPicker() {
     cleanup();
+    const current=++generation;
+    const pools={};
     outlet.innerHTML = `
       <section aria-labelledby="drill-title">
-        <div class="page-heading">
-          <div><p class="page-eyebrow">分野を選ぶ</p><h1 id="drill-title">10問ドリル</h1></div>
-          <p class="date-label">3〜5分でひと区切り</p>
-        </div>
+        <div class="page-heading"><div><p class="page-eyebrow">目的に合わせて練習</p><h1 id="drill-title">分野別ドリル</h1></div><a class="secondary-button" href="#/review">今日の復習へ</a></div>
+        <article class="card plan-controls drill-options">
+          <h2>1. 練習のしかたを選ぶ</h2>
+          <div class="plan-options" role="group" aria-label="練習コース">${Object.entries(TRAINING_MODES).map(([id,[title,detail]])=>`<button type="button" data-training-mode="${id}"><strong>${title}</strong><small>${detail}</small></button>`).join('')}</div>
+          <h2>2. 問題数を選ぶ</h2>
+          <div class="plan-options" role="group" aria-label="問題数">${[5,10,20].map(n=>`<button type="button" data-training-limit="${n}">${n}問</button>`).join('')}</div>
+          <p class="source-note">24時間リトライ・要注意の問題は今日の復習で扱います。おすすめ10問を10問完了したセットがバッジ集計の対象です。少ないときは実数で練習します。</p>
+        </article>
+        <div data-drill-recommend aria-live="polite"><p>分野ごとの記録を確認しています。</p></div>
+        <h2 class="drill-field-heading">3. 分野を選んでスタート</h2>
         <div class="field-grid">${fieldCards()}</div>
+        <a class="card supplement-entry" href="#/supplement"><strong>もっと練習する</strong><span>読み・対語・熟語の構成・四字熟語・一字訂正</span><small>参考練習・学習記録には入りません</small></a>
       </section>`;
-    outlet.querySelectorAll('[data-field]').forEach((button) => {
-      button.addEventListener('click', () => startSession(button.dataset.field));
-    });
+    function refresh(){
+      if(current!==generation||signal?.aborted)return;
+      const state=loadState();
+      outlet.querySelectorAll('[data-training-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.trainingMode===mode)));
+      outlet.querySelectorAll('[data-training-limit]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.trainingLimit)===limit)));
+      outlet.querySelectorAll('[data-field]').forEach(button=>{
+        const field=button.dataset.field, data=pools[field], count=button.querySelector('[data-field-count]');
+        const history=summarizeDrillField(state.stats?.sessions,field);
+        const progress=history.accuracy===null?'正答率：記録不足（'+history.answered+'問）':'直近の正答率：'+Math.round(history.accuracy*100)+'％（'+history.answered+'問）';
+        if(!Array.isArray(data)){
+          button.disabled=data===null;
+          count.textContent=(data===null?'教材未取得':'教材数確認中')+' ・ '+progress;
+        }else{
+          const b=questionBuckets(data,state), available=mode==='weak'?b.weak.length:mode==='fresh'?b.fresh.length:b.total-b.blocked;
+          button.disabled=!available;
+          count.textContent=(available?Math.min(limit,available)+'問から開始・候補 '+available+'問':b.total?'このコースの対象問題なし':'教材準備中')+' ・ 未練習 '+b.fresh.length+'問 ・ 苦手 '+b.weak.length+'問 ・ '+progress;
+        }
+        button.classList.toggle('is-unavailable',button.disabled);
+      });
+      const rec=recommendDrillField(DRILL_FIELD_DEFINITIONS,pools,state,mode);
+      const host=outlet.querySelector('[data-drill-recommend]');
+      const pending=DRILL_FIELD_DEFINITIONS.some(f=>!Object.prototype.hasOwnProperty.call(pools,f.id));
+      host.innerHTML=rec?`<article class="card drill-recommend"><div><p class="page-eyebrow">次のおすすめ</p><h2>${escapeHtml(rec.label)}</h2><p>${escapeHtml(rec.reason)}</p></div><button class="primary-button" type="button" data-recommended-field="${escapeHtml(rec.id)}">この分野を練習する</button></article>`:`<p class="source-note">${pending?'教材を確認しています。':mode==='weak'?'このコースの苦手問題はありません。今日の復習やおすすめコースへ。':'この条件で練習できる問題がありません。コースを変更してください。'}</p>`;
+      host.querySelector('[data-recommended-field]')?.addEventListener('click',()=>startSession(rec.id));
+    }
+    outlet.querySelectorAll('[data-training-mode]').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.trainingMode;refresh();}));
+    outlet.querySelectorAll('[data-training-limit]').forEach(b=>b.addEventListener('click',()=>{limit=Number(b.dataset.trainingLimit);refresh();}));
+    outlet.querySelectorAll('[data-field]').forEach(b=>b.addEventListener('click',()=>startSession(b.dataset.field)));
+    refresh();
+    Promise.all(DRILL_FIELD_DEFINITIONS.map(async f=>{
+      pools[f.id]=await loadQuestions(f.id).catch(()=>null);
+    })).then(refresh).catch(()=>undefined);
   }
 
   async function startSession(fieldId) {
     cleanup();
+    const current=++generation;
     outlet.innerHTML = '<section class="loading-card" role="status">問題を選んでいます</section>';
-    const [pool, examConfig] = await Promise.all([loadQuestions(fieldId), loadExamConfig()]);
-    const questions = shuffled(pool).slice(0, 10).map((question) => ({ ...question, immediateAttempt: 0 }));
+    let pool,examConfig;
+    try { [pool,examConfig]=await Promise.all([loadQuestions(fieldId),loadExamConfig()]); }
+    catch (_error) {
+      if(current!==generation||signal?.aborted)return;
+      outlet.innerHTML='<section class="empty-state" role="alert"><div><h1>教材を開けませんでした</h1><p>通信状況を確認して、もう一度お試しください。</p><button class="primary-button" type="button" data-back>分野を選び直す</button></div></section>';
+      outlet.querySelector('[data-back]').addEventListener('click',renderFieldPicker);
+      return;
+    }
+    if(current!==generation||signal?.aborted)return;
+    const questions = selectDrillQuestions(shuffled(pool),loadState(),mode,limit).map(question=>({ ...question, immediateAttempt:0 }));
     if (!questions.length) {
       const rules = rulesPanel(fieldId);
-      outlet.innerHTML = `<section class="drill-layout ${rules ? 'has-rules' : ''}">${rules}<div class="empty-state"><div><h1>この分野の問題は準備中です</h1><button class="secondary-button" data-back>分野選択へ</button></div></div></section>`;
+      outlet.innerHTML = `<section class="drill-layout ${rules ? 'has-rules' : ''}">${rules}<div class="empty-state"><div><h1>この条件で練習できる問題がありません</h1><p>コースを変えるか、今日の復習へ進みましょう。</p><a class="secondary-button" href="#/review">今日の復習へ</a><button class="secondary-button" data-back>分野選択へ</button></div></div></section>`;
       outlet.querySelector('[data-back]').addEventListener('click', renderFieldPicker);
       return;
     }
     const session = {
       fieldId,
+      trainingMode:mode,
+      requestedCount:limit,
       questions,
       baseCount: questions.length,
       index: 0,
@@ -110,7 +166,7 @@ export function renderDrill({ outlet }) {
       <section class="drill-session" aria-labelledby="question-title">
         <header class="drill-header">
           <button type="button" class="tool-button" data-exit>分野選択</button>
-          <div><span>${field.number}</span> ${field.label}</div>
+          <div><span>${field.number}</span> ${field.label}<small class="drill-mode-label">${TRAINING_MODES[session.trainingMode][0]}・${session.baseCount}問</small></div>
           <div class="question-progress"><span>${session.index + 1}</span> / ${session.questions.length}</div>
         </header>
         <div class="progress-track"><span style="width:${((session.index + 1) / session.questions.length) * 100}%"></span></div>
@@ -118,6 +174,7 @@ export function renderDrill({ outlet }) {
           ${rulesPanel(session.fieldId)}
           <article class="card question-card">
             <p class="question-instruction">${escapeHtml(question.instruction || '問題に答えましょう')}</p>
+            ${['original-draft', 'original-reading-draft'].includes(question.sourceEvidence) ? '<p class="reading-scope-note">独自練習問題・校閲前</p>' : ''}
             ${question.needsReview ? '<p class="reading-scope-note">辞書の部首分類を使っています。漢検での分類は確認中です。</p>' : ''}
             <h1 id="question-title">${escapeHtml(question.prompt)}</h1>
             ${question.context ? `<p class="question-context">${escapeHtml(question.context)}</p>` : ''}
@@ -198,7 +255,7 @@ export function renderDrill({ outlet }) {
           <button type="button" data-writing-score="wrong" class="score-wrong">×<span>まだ</span></button>
         </div>
       </div>`;
-    const canvasApi = createHandwriteCanvas(area.querySelector('canvas'));
+    const canvasApi = mountWritingGrid(area, answerText(question));
     const undo = area.querySelector('[data-undo]');
     const clear = area.querySelector('[data-clear]');
     const submit = area.querySelector('.answer-submit');
@@ -227,11 +284,12 @@ export function renderDrill({ outlet }) {
     const hardWrong = result.rating === 'wrong';
     session.results.push({ itemId: question.id, isImmediateRetry, ...result });
     if (!isImmediateRetry) {
-      recordSrsResult(`question:${question.id}`, result.rating);
-      if (hardWrong) {
-        registerRetry(`question:${question.id}`, session.fieldId);
-        session.questions.push({ ...question, immediateAttempt: 1 });
+      const id=`question:${question.id}`,policy=drillAnswerPolicy(loadState(),id,result.rating);
+      if(policy==='record'){
+        recordSrsResult(id,result.rating);
+        if(hardWrong)registerRetry(id,session.fieldId);
       }
+      if(hardWrong&&policy!=='blocked')session.questions.push({...question,immediateAttempt:1});
     }
     const feedback = outlet.querySelector('.feedback');
     feedback.hidden = false;
@@ -240,7 +298,7 @@ export function renderDrill({ outlet }) {
       <strong>${result.correct ? '正解です' : result.rating === 'again' ? 'あと少しです' : 'ここで覚えよう'}</strong>
       <p>答え：${escapeHtml(answerText(question))}</p>
       <p>${escapeHtml(question.explanation || '')}</p>`;
-    if (isImmediateRetry && hardWrong) {
+    if (isImmediateRetry && hardWrong && !question.choices?.length && question.mode!=='kana' && session.fieldId!=='yomi') {
       renderCopyTwice(session, question);
       return;
     }
@@ -262,7 +320,7 @@ export function renderDrill({ outlet }) {
 
   function renderCopyTwice(session, question) {
     const bottom = outlet.querySelector('.question-bottom');
-    const target = question.targetChar || question.answerChar || answerText(question);
+    const target = answerText(question);
     let copies = 0;
     bottom.innerHTML = `
       <div class="copy-twice" aria-label="答えを2回書いて覚える">
@@ -271,7 +329,7 @@ export function renderDrill({ outlet }) {
         <canvas class="handwrite-canvas copy-canvas" width="240" height="240" aria-label="${escapeHtml(target)}の書き直し欄"></canvas>
         <button type="button" class="primary-button" data-copy-next>1回目を書いた</button>
       </div>`;
-    const copyCanvas = createHandwriteCanvas(bottom.querySelector('canvas'));
+    const copyCanvas = mountWritingGrid(bottom,target);
     copyCanvas.showAnswer(target);
     const previousCleanup = cleanupCurrent;
     cleanupCurrent = () => {
@@ -303,26 +361,26 @@ export function renderDrill({ outlet }) {
     updateState((state) => {
       state.stats.sessions = Array.isArray(state.stats.sessions) ? state.stats.sessions : [];
       state.stats.sessions.push({
-        at: new Date(endedAt).toISOString(), type: 'drill', field: session.fieldId,
+        at: new Date(endedAt).toISOString(), type: 'drill', field: session.fieldId, trainingMode:session.trainingMode,
         count: summary.count, correct: summary.correct, wrong: summary.wrong,
         seconds: Math.max(1, Math.round((endedAt - session.startedAt) / 1000))
       });
       state.stats.totalStudySeconds = (Number(state.stats.totalStudySeconds) || 0) + Math.round((endedAt - session.startedAt) / 1000);
       return state;
     });
-    recordDrillAchievement(session.fieldId, summary).catch(() => undefined);
+    if(badgeEligible(session.trainingMode,session.requestedCount,summary.count))recordDrillAchievement(session.fieldId,summary).catch(()=>undefined);
     const completedSession = {
-      at: new Date(endedAt).toISOString(), type: 'drill', field: session.fieldId,
+      at: new Date(endedAt).toISOString(), type: 'drill', field: session.fieldId, trainingMode:session.trainingMode,
       count: summary.count, correct: summary.correct, wrong: summary.wrong,
       seconds: Math.max(1, Math.round((endedAt - session.startedAt) / 1000))
     };
     window.dispatchEvent(new CustomEvent('k4:session-complete', { detail: completedSession }));
     outlet.innerHTML = `
       <section class="card drill-result">
-        <p class="page-eyebrow">${field.label}・10問ドリル</p>
+        <p class="page-eyebrow">${field.label}・${TRAINING_MODES[session.trainingMode][0]}</p>
         <h1>${summary.correct}<small> / ${summary.count}問</small></h1>
         <div class="result-meter"><span style="width:${Math.round(summary.accuracy * 100)}%"></span></div>
-        <p>${summary.accuracy >= .8 ? 'よく身についています。' : 'まちがえた問題は復習に入りました。'}</p>
+        <p>${summary.accuracy >= .8 ? '今回の練習はよくできました。' : '解説と今日の復習で、もう一度確かめましょう。'}</p><p class="source-note">初回回答の結果です。解き直しは点数に含めません。${badgeEligible(session.trainingMode,session.requestedCount,summary.count)?'バッジ集計対象です。':'このセットはバッジ集計対象外です。'}</p>
         <div class="button-row"><button class="primary-button" type="button" data-retry>もう1セット</button><button class="secondary-button" type="button" data-fields>分野を選ぶ</button></div>
       </section>`;
     outlet.querySelector('[data-retry]').addEventListener('click', () => startSession(session.fieldId));
@@ -330,5 +388,5 @@ export function renderDrill({ outlet }) {
   }
 
   renderFieldPicker();
-  return cleanup;
+  return ()=>{generation+=1;cleanup();};
 }

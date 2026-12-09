@@ -17,9 +17,14 @@ async function loadJson(path) {
   }
 }
 
-export async function loadKanji() {
-  const data = await loadJson(`${getDataRoot()}/${getGradeProfile().masterFile}`);
+export async function loadKanjiForProfile(profile) {
+  if (!profile || typeof profile.dataRoot !== 'string' || typeof profile.masterFile !== 'string') throw new Error('級別教材の設定がありません');
+  const data = await loadJson(`${profile.dataRoot}/${profile.masterFile}`);
   return Array.isArray(data) ? data : (data.kanji || data.items || []);
+}
+
+export async function loadKanji() {
+  return loadKanjiForProfile(getGradeProfile());
 }
 
 export async function loadSteps() {
@@ -60,7 +65,9 @@ export async function loadQuestions(field) {
     meaning: 'q_meaning.json',
     sameBushu: 'q_sameBushu.json',
     readChoice: 'q_readChoice.json',
-    addYomi: 'q_addYomi.json'
+    addYomi: 'q_addYomi.json',
+    yojiMeaning: 'q_yojiMeaning.json', jukujikun: 'q_jukujikun.json', ateji: 'q_ateji.json',
+    kokuji: 'q_kokuji.json', variant: 'q_variant.json', kotowaza: 'q_kotowaza.json', classical: 'q_classical.json'
   };
   if (!files[field]) throw new Error('不明な分野です');
   const data = await loadJson(`${getDataRoot()}/questions/${files[field]}`);
@@ -80,4 +87,31 @@ export function clearDataCache() {
 export async function loadCoverage() {
   if (getGradeProfile().grade === 4) return null;
   return loadJson(`${getDataRoot()}/coverage.json`);
+}
+
+// 既存の共通参考教材。級の保存設定を切り替えない。
+export async function loadContextSources() {
+  const [context, usage, titles] = await Promise.all([
+    loadJson('./data/source/upper-context-drafts.json'),
+    loadJson('./data/source/upper-usage-drafts.json'),
+    loadJson('./data/titles.json')
+  ]);
+  return { context, usage, titles };
+}
+
+export async function loadSupplementDrafts(){ return loadJson('./data/source/supplemental-vocab-drafts.json'); }
+
+export async function loadContextSupplementDrafts(){ return loadJson('./data/source/supplemental-context-drafts.json'); }
+
+// 固定版KanjiVGの級別筆順資料。実行時に外部CDNへ接続しない。
+export async function loadStrokeManifest(){
+  const {validateStrokeManifest}=await import('./stroke-reference.js');
+  return validateStrokeManifest(await loadJson('./data/strokes/manifest.json'));
+}
+export async function loadStrokePacks(grade=10,manifest=null){
+  const data=manifest||await loadStrokeManifest();
+  const {validateStrokeManifest}=await import('./stroke-reference.js');
+  const record=validateStrokeManifest(data).grades.find(x=>x.grade===grade);
+  if(!record)throw Error('この級の筆順資料は準備中です。');
+  return Promise.all(record.paths.map(p=>loadJson('./'+p)));
 }

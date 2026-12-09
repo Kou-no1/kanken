@@ -1,6 +1,6 @@
 {
-  "_comment": "漢検4級アプリ — 端末設定がない場合の既定値",
-  "examDate": "2026-10-24",
+  "_comment": "漢検4級アプリ — 受検日は未設定を既定とし、本人が設定した日付を使う",
+  "examDate": "",
   "gasUrl": "",
   "syncToken": "",
   "dailyNewCount": 8,

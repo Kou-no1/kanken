@@ -29,7 +29,7 @@ function stepWordExamples(words) {
       index,
       priority: word?.usableForQuestions === true && hasConfirmedWordReading(word)
         ? 0
-        : hasConfirmedWordReading(word) ? 1 : 2
+        : hasConfirmedWordReading(word) ? 1 : word?.sourceEvidence === 'original-reading-draft' && word?.reading ? 2 : 3
     }))
     .sort((left, right) => left.priority - right.priority || left.index - right.index)
     .slice(0, 3)
@@ -38,6 +38,7 @@ function stepWordExamples(words) {
 
 function wordReadingLabel(word) {
   if (hasConfirmedWordReading(word)) return `読み：${word.reading}`;
+  if (word?.sourceEvidence === 'original-reading-draft' && word?.reading) return `読み：${word.reading}（校閲前）`;
   if (word?.r) return `この字の音訓：${word.r}（語全体の読みは未確認）`;
   return '語全体の読みは未確認';
 }

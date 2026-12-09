@@ -1,5 +1,0 @@
-# 漢検4級アプリ — ローカル生成物だけを除外する
-.DS_Store
-Thumbs.db
-*.log
-tools/out/qa/

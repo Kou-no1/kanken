@@ -1,6 +1,6 @@
 // 漢検まなび帖 — 模試推移と分野別到達度の記録画面
 import { loadState } from '../store.js';
-import { FIELD_DEFINITIONS, getExamDefinition } from '../scoring.js';
+import { DRILL_FIELD_DEFINITIONS, getExamDefinition } from '../scoring.js';
 import { getGradeProfile } from '../grade-runtime.js';
 import { drawRadar, drawScoreLine, observeChart } from '../charts.js';
 import { isMastered } from '../srs.js';
@@ -59,7 +59,7 @@ export function renderStats({ outlet }) {
           <canvas class="stats-canvas" data-score-chart aria-label="模試スコア推移グラフ"></canvas>
         </article>
         <article class="card chart-card">
-          <div class="chart-heading"><div><h2>分野別の到達度</h2><p>外側に近いほど正答率が高い分野</p></div></div>
+          <div class="chart-heading"><div><h2>分野別の到達度</h2><p>外側に近いほど正答率が高い分野。未練習の分野も0として表示します。</p></div><a href="#/drill" class="secondary-button">おすすめの特訓へ</a></div>
           <canvas class="stats-canvas" data-radar-chart aria-label="分野別到達度レーダーチャート"></canvas>
         </article>
       </div>
@@ -67,8 +67,8 @@ export function renderStats({ outlet }) {
 
   const scoreCanvas = outlet.querySelector('[data-score-chart]');
   const radarCanvas = outlet.querySelector('[data-radar-chart]');
-  const labels = FIELD_DEFINITIONS.map((field) => field.label.replace('漢字と', '').replace('・部首名', ''));
-  const values = FIELD_DEFINITIONS.map((field) => fieldAccuracy(sessions, field.id));
+  const labels = DRILL_FIELD_DEFINITIONS.map((field) => field.label.replace('漢字と', '').replace('・部首名', ''));
+  const values = DRILL_FIELD_DEFINITIONS.map((field) => fieldAccuracy(sessions, field.id));
   const stopScore = observeChart(scoreCanvas, () => drawScoreLine(scoreCanvas, formalScores.slice(-8), {
     maxScore: exam.totalPoints,
     passScore: exam.passScore

@@ -1,0 +1,1623 @@
+{
+  "_comment": "配信候補のファイル台帳。開発用ソース・校閲画面を含まない。",
+  "version": 1,
+  "cache": "29",
+  "files": [
+    {
+      "path": "ATTRIBUTION.md",
+      "bytes": 4819,
+      "sha256": "81cd93c21e7269607d43dd442b931259ee24dcc6a188c46cccbe3f416111ebb8"
+    },
+    {
+      "path": "css/actions.css",
+      "bytes": 8850,
+      "sha256": "c14d9269c86bac60c247692820bcc4310587d0e5a65228dc6259d1f80e7cc1d6"
+    },
+    {
+      "path": "css/catalog.css",
+      "bytes": 4711,
+      "sha256": "9817ecb99bab844a33c24a4ec7a50d881e70947393844b209a7b9e8e1622ece4"
+    },
+    {
+      "path": "css/diagnostic.css",
+      "bytes": 4812,
+      "sha256": "140b84fc42c8e7d4a3de87a7eff8778f9ad3fa194bcbe4ccffc8d66938fb8f89"
+    },
+    {
+      "path": "css/drill.css",
+      "bytes": 9972,
+      "sha256": "70a4f1734e725d20e761f3135bdbb8c3ff9494c330dfe5ce1996930a0c8b88be"
+    },
+    {
+      "path": "css/gamify.css",
+      "bytes": 9816,
+      "sha256": "8a9b369480439f453722582df0109c6453a0b8d39fa845b0a925a72ad59592ca"
+    },
+    {
+      "path": "css/grades.css",
+      "bytes": 4548,
+      "sha256": "04ed6e991d1f48ab87d0cc9578dd9f0ccaeb197164b2de846699aa6973904ae8"
+    },
+    {
+      "path": "css/learn.css",
+      "bytes": 5737,
+      "sha256": "f5f8ded489dd2cecfcd574723540632c7deea1fc5b69098a20ab53ae2db5da91"
+    },
+    {
+      "path": "css/mock-review.css",
+      "bytes": 6180,
+      "sha256": "05659e2e81395d01fc05e1ed90f199e8495f57cb0b3b6a49bb51aac7b85a86f5"
+    },
+    {
+      "path": "css/plan.css",
+      "bytes": 7875,
+      "sha256": "becdcbd27278c068a35a4f826a265c97f3c60ae5898f3a217b73eaf850360b13"
+    },
+    {
+      "path": "css/stats-settings.css",
+      "bytes": 6340,
+      "sha256": "e661f8faa2ae0649830fc32e1630712f4422298c5a47b922f69d1527cac6a95b"
+    },
+    {
+      "path": "css/strokes.css",
+      "bytes": 2485,
+      "sha256": "48c2750157ef405725b85310323d64797fdbf8d20832037f4d5f87bd94ee090a"
+    },
+    {
+      "path": "css/style.css",
+      "bytes": 10562,
+      "sha256": "962322ca9f1e4547a38e4b217af49522d2d05f02382281a1236efa524f9c2e05"
+    },
+    {
+      "path": "data/config.json",
+      "bytes": 237,
+      "sha256": "e3f15d63774846d12c2ee65f6fe67a92cfe16af4b85f26ab7928c47c1364c918"
+    },
+    {
+      "path": "data/exam_config.json",
+      "bytes": 2621,
+      "sha256": "1a8786a8938c621fb504894057c0bb97c92ac15b82d44ab1d1bf9ab2a3df09b1"
+    },
+    {
+      "path": "data/exceptions.json",
+      "bytes": 1146,
+      "sha256": "ef81f84f807c99663ae5360056e13621f43c6dd6ed31daa8fd4a6253706d7148"
+    },
+    {
+      "path": "data/grades.json",
+      "bytes": 5895,
+      "sha256": "ffedfa82b3b5709194b81b4b02cc1e8c2ca53368d1fae26d059e8d71d9141211"
+    },
+    {
+      "path": "data/grades/10/base.json",
+      "bytes": 189,
+      "sha256": "8089eff7e3756e606a39113f1943eab6c040bb2a100a6f4a898458c1d66705d5"
+    },
+    {
+      "path": "data/grades/10/config.json",
+      "bytes": 233,
+      "sha256": "57e0ddbb7b76d0368b0d11900e6c9a84ef77ca50c84f2254deba1e361185c993"
+    },
+    {
+      "path": "data/grades/10/coverage.json",
+      "bytes": 2104,
+      "sha256": "c2982628e4e3ca94fe4cac2d335a2776fbd3e2e10ee827132f9e061722671ab5"
+    },
+    {
+      "path": "data/grades/10/exam_config.json",
+      "bytes": 2124,
+      "sha256": "026b2b098c2382ab023838937694ede5dcc45f720dc119f52e06d7d460b58c5c"
+    },
+    {
+      "path": "data/grades/10/kanji.json",
+      "bytes": 134402,
+      "sha256": "045f7f8398b02362e7ad9e9358e39793d4b003b6098999ddfddaee6a8553fa85"
+    },
+    {
+      "path": "data/grades/10/questions/q_addYomi.json",
+      "bytes": 1237,
+      "sha256": "ff0c4560e3763517bb126d5260907563f78d4a6e5cecf6e0cbe03e6680e1e96e"
+    },
+    {
+      "path": "data/grades/10/questions/q_hitsujun.json",
+      "bytes": 1259,
+      "sha256": "559ed5ff9052c314dd62063233dd5c26a9047981058a5122059c2b3ce8ffdf3d"
+    },
+    {
+      "path": "data/grades/10/questions/q_kakitori.json",
+      "bytes": 66363,
+      "sha256": "c278915919a125854edcbf57d53c1ddaaeb0cf7120cf9b5ed57eb4dd58819267"
+    },
+    {
+      "path": "data/grades/10/questions/q_readChoice.json",
+      "bytes": 70576,
+      "sha256": "af5de10bf9169b32e1181ec8f70024650da3eae110b337687cac22bcafe76598"
+    },
+    {
+      "path": "data/grades/10/questions/q_sameReading.json",
+      "bytes": 76699,
+      "sha256": "3d28897c05308885c32d04e0d873c03338ecdee563909248d228920c7c2895c8"
+    },
+    {
+      "path": "data/grades/10/questions/q_taigi.json",
+      "bytes": 1250,
+      "sha256": "97b3fecc02da43a80bc51737163c41285d290c31ea5cadda06918770e0e1f487"
+    },
+    {
+      "path": "data/grades/10/questions/q_yomi.json",
+      "bytes": 59214,
+      "sha256": "66bf4fc0d87df1e52fddab7a6a52fe489c50975d69f5a21161705c5d2f96da9e"
+    },
+    {
+      "path": "data/grades/10/steps.json",
+      "bytes": 3424,
+      "sha256": "edd0ecb651d53482ede7db89f697bf400f08e7f675db6e1b1502ad31eb12b9ac"
+    },
+    {
+      "path": "data/grades/10/titles.json",
+      "bytes": 5148,
+      "sha256": "09c34e0e16575902051ae67b5ceed7e520039a31535c4b6935db96b11fc16fd3"
+    },
+    {
+      "path": "data/grades/2.5/base.json",
+      "bytes": 9788,
+      "sha256": "1e5400893a8c9a1cc19baddb0db507ce1c3883752d8ae3b31d957b761bfd1c8f"
+    },
+    {
+      "path": "data/grades/2.5/config.json",
+      "bytes": 149,
+      "sha256": "e29a075d569e3d2d281cbd22eeb7d5b6b579770a32c953631da8984d5b9b70a4"
+    },
+    {
+      "path": "data/grades/2.5/coverage.json",
+      "bytes": 1300,
+      "sha256": "d027954851eb7f1f54083dab966958575f5261ba30aa9dfbcf151d4394a5ddef"
+    },
+    {
+      "path": "data/grades/2.5/exam_config.json",
+      "bytes": 2077,
+      "sha256": "5df788d8529e28f2dc771e185a6580728892f1b7badf28f9e13fc85e738fadc3"
+    },
+    {
+      "path": "data/grades/2.5/kanji.json",
+      "bytes": 185021,
+      "sha256": "2a8f520543a0f4ad7e378c46d40a9ef05510acc2745b0be45a2b50b554210c84"
+    },
+    {
+      "path": "data/grades/2.5/questions/q_bushu.json",
+      "bytes": 95274,
+      "sha256": "d9bb980ee128027458a0d2efbd0d73104ccad3b36fb134c47d811bf410dac4db"
+    },
+    {
+      "path": "data/grades/2.5/questions/q_doon.json",
+      "bytes": 13723,
+      "sha256": "661f125e0f4d4a4ad3c6a48b9050eb625bdaef2aceb3b042d0784579b31b97e5"
+    },
+    {
+      "path": "data/grades/2.5/questions/q_goji.json",
+      "bytes": 18204,
+      "sha256": "a58b98ea91a35402a85d8113a9743d21d9ea546d317f48cae600bc95017aaffc"
+    },
+    {
+      "path": "data/grades/2.5/questions/q_kakitori.json",
+      "bytes": 150779,
+      "sha256": "b6100c14d31e465981d7e6dad1b585a5f7607303651a1a3847193916aadd9bee"
+    },
+    {
+      "path": "data/grades/2.5/questions/q_kousei.json",
+      "bytes": 38707,
+      "sha256": "f305fcce4b870a3734d5822d24d073df36a228221335045ae12322dbc6527e56"
+    },
+    {
+      "path": "data/grades/2.5/questions/q_okurigana.json",
+      "bytes": 55559,
+      "sha256": "671ac89bc717e48ecac233f7ba708f1102eb675a0dd5d0bf6f2e99a75041f9c8"
+    },
+    {
+      "path": "data/grades/2.5/questions/q_onkun.json",
+      "bytes": 206794,
+      "sha256": "38a93ff1877adc4de36b027683b9428e751f6e9bacc081b625370d1678cae680"
+    },
+    {
+      "path": "data/grades/2.5/questions/q_taigi.json",
+      "bytes": 12425,
+      "sha256": "1fa78db3ef6d0cfdc53daac0fc09c9f55b7dfe0e7777cc27124f96f05b01d4d7"
+    },
+    {
+      "path": "data/grades/2.5/questions/q_yoji.json",
+      "bytes": 24260,
+      "sha256": "cb547d457a1afab6a693b94e7b453efea676cd8d474b25d349e681784c98366d"
+    },
+    {
+      "path": "data/grades/2.5/questions/q_yojiMeaning.json",
+      "bytes": 33639,
+      "sha256": "b404469cb806d27a2f7825b3832e3ac9484d72076e2ac1c4c598e2a21b6cc53b"
+    },
+    {
+      "path": "data/grades/2.5/questions/q_yomi.json",
+      "bytes": 134948,
+      "sha256": "f27ba4f0356da2fe85454e820ac7227f8ea3fb028b86259e221e0d20a811c6a2"
+    },
+    {
+      "path": "data/grades/2.5/questions/q_yomi_base.json",
+      "bytes": 1585709,
+      "sha256": "7b78e55e3a9d636361185f5cf8dfc883790af28c1d830aee22688ca7177c4d38"
+    },
+    {
+      "path": "data/grades/2.5/steps.json",
+      "bytes": 4124,
+      "sha256": "02e258a72b38daa60d6dbc5f1890cdb2d9acfbaf4b4e56af24711750ed404e67"
+    },
+    {
+      "path": "data/grades/2.5/titles.json",
+      "bytes": 3826,
+      "sha256": "89ee7a0f8b441c54681c7c2f7ec82011bd837581a9b83d00ff6a4e3acd9c07eb"
+    },
+    {
+      "path": "data/grades/2/base.json",
+      "bytes": 11754,
+      "sha256": "c685bab32c0ad78280fc90d3256aff075d87a68547d611a93c6b3d12ab4d2478"
+    },
+    {
+      "path": "data/grades/2/config.json",
+      "bytes": 149,
+      "sha256": "71410df3f0e94614c4d033b9e856e382668bdee973668623fd54f821f753ba88"
+    },
+    {
+      "path": "data/grades/2/coverage.json",
+      "bytes": 1177,
+      "sha256": "658bbf3115c5697888768a11aa524bb763b42f7224242cfb1926ab3f59eff337"
+    },
+    {
+      "path": "data/grades/2/exam_config.json",
+      "bytes": 2071,
+      "sha256": "75bce18f87722098b5539266111c7b417a9ec3400e9842d11f2a13b31f6f4734"
+    },
+    {
+      "path": "data/grades/2/kanji.json",
+      "bytes": 84133,
+      "sha256": "a6f084f8c3096fb8bed5791192ef55c602d6b665589646d6da997281979f9221"
+    },
+    {
+      "path": "data/grades/2/questions/q_bushu.json",
+      "bytes": 51087,
+      "sha256": "f8bdf0982edec4e22a208c0109e953d9096348352b1b8526bbdc95989e9d4623"
+    },
+    {
+      "path": "data/grades/2/questions/q_doon.json",
+      "bytes": 13643,
+      "sha256": "a9fbb8943d6dd9d6840ba09b5cd6130a596be80855f0a00f2b0bcf6c9ef39c80"
+    },
+    {
+      "path": "data/grades/2/questions/q_goji.json",
+      "bytes": 18379,
+      "sha256": "249d256fbdb3efb24b0b79d22e9e9c890fa20b1168ad445bb16fdd760f20cf9f"
+    },
+    {
+      "path": "data/grades/2/questions/q_kakitori.json",
+      "bytes": 108567,
+      "sha256": "791ba3ed3c7be548552d547ccb0a3cdc66b38f706c7dc096c5456f540f100082"
+    },
+    {
+      "path": "data/grades/2/questions/q_kousei.json",
+      "bytes": 38561,
+      "sha256": "20d75934ff337a30e429c47684323a5664f506ed52151588084ae1437ae07f5d"
+    },
+    {
+      "path": "data/grades/2/questions/q_okurigana.json",
+      "bytes": 38842,
+      "sha256": "1950258e5061a0e4d57ab590c0300dfc83bd38faaccafec5221ad9681b2f7787"
+    },
+    {
+      "path": "data/grades/2/questions/q_onkun.json",
+      "bytes": 114321,
+      "sha256": "c9e623f384db7b595ef63bb4df0711420abeaa20f335cb551f704500a05015c0"
+    },
+    {
+      "path": "data/grades/2/questions/q_taigi.json",
+      "bytes": 12715,
+      "sha256": "53147cfeac2e0b6405df511f77b9e030414303d7b123cf38381edfe112577a17"
+    },
+    {
+      "path": "data/grades/2/questions/q_yoji.json",
+      "bytes": 24146,
+      "sha256": "9f04f69a7a94d3f4f0f303202b235910158e9c8eb227888158574021f20c5d86"
+    },
+    {
+      "path": "data/grades/2/questions/q_yojiMeaning.json",
+      "bytes": 33525,
+      "sha256": "b6f514b91e41c3f9091ff683413d981ab1aaf217c015ac95601a53e9ff39dc6a"
+    },
+    {
+      "path": "data/grades/2/questions/q_yomi.json",
+      "bytes": 92733,
+      "sha256": "38e53ba55ba22b600ae7acfaca9d0be088c7881492f8cbf923ce2f527462dd77"
+    },
+    {
+      "path": "data/grades/2/questions/q_yomi_base.json",
+      "bytes": 1786046,
+      "sha256": "908b7370938d00dc32107ee1e5f8f45b22d830745e10569344fb3b29007e3637"
+    },
+    {
+      "path": "data/grades/2/steps.json",
+      "bytes": 2398,
+      "sha256": "d29db07b2ca8bc2d1dab6ffe94854f42ebe82a4215f503a1ed12ace3d39ef16a"
+    },
+    {
+      "path": "data/grades/2/titles.json",
+      "bytes": 3825,
+      "sha256": "7e86ce690ada220b7e5d10f25bbbc49bfbd72d070936b974684d4db6588b6893"
+    },
+    {
+      "path": "data/grades/3/base.json",
+      "bytes": 8082,
+      "sha256": "09599639e59737617018011037c9e225464cfeab0847792f1b5f6f9b7866fb38"
+    },
+    {
+      "path": "data/grades/3/config.json",
+      "bytes": 149,
+      "sha256": "6e2223ea1fdbaae4b621f8baeee53b0204ce8ffd7c684dd0e752b411f3b7bd41"
+    },
+    {
+      "path": "data/grades/3/coverage.json",
+      "bytes": 1235,
+      "sha256": "6d2c7b77a367dc7b5dac29b4a2e0190d4f5f5a589f611e993bdc955419cc3054"
+    },
+    {
+      "path": "data/grades/3/exam_config.json",
+      "bytes": 1889,
+      "sha256": "fb1128d5f9f723acdc6a37cbe069834eb8754c02f06bb4c82c5367c684a0d409"
+    },
+    {
+      "path": "data/grades/3/kanji.json",
+      "bytes": 188747,
+      "sha256": "205758c22709b141103377fa1a3070a5c22d7b5a358314a1234838f077bfcc93"
+    },
+    {
+      "path": "data/grades/3/questions/q_bushu.json",
+      "bytes": 81665,
+      "sha256": "42c431bde690fa94162c7a041df0f7f8f31c13c9ba97797d6794e73ac5b21392"
+    },
+    {
+      "path": "data/grades/3/questions/q_doon.json",
+      "bytes": 14262,
+      "sha256": "480a26fb98206a9c15d9daa5b8edfbfc2a3b762735030d7ee99bdadd49ca7598"
+    },
+    {
+      "path": "data/grades/3/questions/q_goji.json",
+      "bytes": 15806,
+      "sha256": "30517b43a5cf07e0df14ee8ef9120bfb54ef72aadc559b0913c558989d4af084"
+    },
+    {
+      "path": "data/grades/3/questions/q_kakitori.json",
+      "bytes": 155976,
+      "sha256": "84496a9524f457f7915296a5a1739d47b5e9eee0341a29ffdca5efead1bf2c19"
+    },
+    {
+      "path": "data/grades/3/questions/q_kousei.json",
+      "bytes": 38017,
+      "sha256": "af9aadd1e2e6a5b145fb85194d611a8d71573a941daf7559b0483cede75bed3c"
+    },
+    {
+      "path": "data/grades/3/questions/q_okurigana.json",
+      "bytes": 84362,
+      "sha256": "25c1e4875cb3ac7d83be916417d37a368ac1cebf612bbd14d29d7a331937628d"
+    },
+    {
+      "path": "data/grades/3/questions/q_shikibetsu.json",
+      "bytes": 3491,
+      "sha256": "35a0aa1f6f5aead5e98fcc4370cb3171a09336284e3df9fb35e9d4016e3c0bf1"
+    },
+    {
+      "path": "data/grades/3/questions/q_taigi.json",
+      "bytes": 9942,
+      "sha256": "389cecef16e73390bfc31aa70078c47eab187dab339ed9c40591787661161442"
+    },
+    {
+      "path": "data/grades/3/questions/q_yoji.json",
+      "bytes": 22335,
+      "sha256": "7d7077040f19d19b533800a0f4630937536d79aea2fd427eaa812950af4940e8"
+    },
+    {
+      "path": "data/grades/3/questions/q_yomi.json",
+      "bytes": 138927,
+      "sha256": "27baad9b5179c14d018c58883cebd59fd929872ab02829166dec80014497b3a1"
+    },
+    {
+      "path": "data/grades/3/questions/q_yomi_base.json",
+      "bytes": 1349215,
+      "sha256": "7ff9d475d2c34f20fd73a789dd88c566457fad361ba420dc04977d39925be922"
+    },
+    {
+      "path": "data/grades/3/steps.json",
+      "bytes": 3603,
+      "sha256": "2ef544ea3ecf37641f381f22b523d2e4139517dba24a957a6ec5efd78ada9f87"
+    },
+    {
+      "path": "data/grades/3/titles.json",
+      "bytes": 3825,
+      "sha256": "9e3084b07e3d4ce519d8ac31e61bad3e3c77d9235a0280248796e0ff2b279833"
+    },
+    {
+      "path": "data/grades/5/base.json",
+      "bytes": 9377,
+      "sha256": "6c866dfaf7e1f44c988ecf666f72db240b7f7e1958d598e360627206d209d7e5"
+    },
+    {
+      "path": "data/grades/5/config.json",
+      "bytes": 233,
+      "sha256": "3442fee66043a37e236d4c07049920ecda8214a0cdc2fae205feb315a76e0355"
+    },
+    {
+      "path": "data/grades/5/coverage.json",
+      "bytes": 2510,
+      "sha256": "2a3cce141ee7d81903c840af45bce3fda6b06335f33473d37a8f1aa620ab61a0"
+    },
+    {
+      "path": "data/grades/5/exam_config.json",
+      "bytes": 3157,
+      "sha256": "5a30a69ef6a55d245ea319e9a512562b4700a1ffb034d24f05bc9e24a5915e29"
+    },
+    {
+      "path": "data/grades/5/kanji.json",
+      "bytes": 223283,
+      "sha256": "5a28882480619e59b815427bbf9a5fbe2b5d5c6aaae9affd7b15b91b6cbaae0c"
+    },
+    {
+      "path": "data/grades/5/questions/q_bushu.json",
+      "bytes": 104843,
+      "sha256": "61b0b56793cda9a3941faa81955974ccd82e158dd1e18636747fa7e3ee36634f"
+    },
+    {
+      "path": "data/grades/5/questions/q_doon.json",
+      "bytes": 199897,
+      "sha256": "fe2a1732b960847fd66ee289e0970b3df4b70ed83123d76052458cd789e930ba"
+    },
+    {
+      "path": "data/grades/5/questions/q_hitsujun.json",
+      "bytes": 1256,
+      "sha256": "159cfb99c61b3cf33c8bb8953081557a2bea3b9de87da5ba67b6b98052f8e308"
+    },
+    {
+      "path": "data/grades/5/questions/q_kakitori.json",
+      "bytes": 294322,
+      "sha256": "df0066f0a5bd2351e933c54b0195b638b01ff102dda4638ac4a1320751958b28"
+    },
+    {
+      "path": "data/grades/5/questions/q_kousei.json",
+      "bytes": 1291,
+      "sha256": "dc43f28e7b2e64084aba997bdaea2019c764c4e8c35a00ccdb426c3b0f008d40"
+    },
+    {
+      "path": "data/grades/5/questions/q_meaning.json",
+      "bytes": 1243,
+      "sha256": "5b4d445776113269bd5a6aa0a32d40823e4cbce12423770344cba39213665513"
+    },
+    {
+      "path": "data/grades/5/questions/q_okurigana.json",
+      "bytes": 47175,
+      "sha256": "94f57d68626aeb0d8c715d7a873a64189ab0fadb587ff61555facb86b4620c96"
+    },
+    {
+      "path": "data/grades/5/questions/q_onkun.json",
+      "bytes": 184005,
+      "sha256": "75d7826a688382137a117b8c872f62cac4b86a0f57748563691f5b92de6c50e4"
+    },
+    {
+      "path": "data/grades/5/questions/q_strokes.json",
+      "bytes": 67520,
+      "sha256": "edceb78c7ec3039407612f7356fe8c1e136a1f25e917d7da4cd5a53121bc93d2"
+    },
+    {
+      "path": "data/grades/5/questions/q_taigi.json",
+      "bytes": 1247,
+      "sha256": "91db9879eef032f742a7a6708b7a2a1ce2c095b1f06449247f175b193c64bb1f"
+    },
+    {
+      "path": "data/grades/5/questions/q_yoji.json",
+      "bytes": 1216,
+      "sha256": "b2e88cf69c40d28da2fdc9657b161292c6d1e0f714188ff3d2e0ce4acbe1a20d"
+    },
+    {
+      "path": "data/grades/5/questions/q_yomi.json",
+      "bytes": 262227,
+      "sha256": "d7270bf797bc88ef171ef05e8516f7307eb1653765231e8186ca8ac0564b3675"
+    },
+    {
+      "path": "data/grades/5/questions/q_yomi_base.json",
+      "bytes": 1166439,
+      "sha256": "84f0c576d03f52b5408056cc44dbd73563cad79f6865468d9d80a1f097ea9102"
+    },
+    {
+      "path": "data/grades/5/steps.json",
+      "bytes": 5489,
+      "sha256": "be63fb227f2a0e963f68d25688e448a1f30252d9dcd97be3841b81114746fb91"
+    },
+    {
+      "path": "data/grades/5/titles.json",
+      "bytes": 5151,
+      "sha256": "4205507173c04a49b5efb70cc68743d4f219939ebc7ebe10e639790326c28574"
+    },
+    {
+      "path": "data/grades/6/base.json",
+      "bytes": 7254,
+      "sha256": "ff2c10038cb5c99f2c5cb16600b83166548913a7deae99e06e083cc1034fc56c"
+    },
+    {
+      "path": "data/grades/6/config.json",
+      "bytes": 233,
+      "sha256": "0b165abc9847b9fd2cf739d6abbc0d61bb5aa2286e5df0dfff4ff5954eafdbf6"
+    },
+    {
+      "path": "data/grades/6/coverage.json",
+      "bytes": 2457,
+      "sha256": "f2f18d5cb4a2d32567675be584f698d64b0ac311f24cb5ce9b17187d6f8e3601"
+    },
+    {
+      "path": "data/grades/6/exam_config.json",
+      "bytes": 3157,
+      "sha256": "a4e48ba545cae9c3d822b3ef8fc07bda8f07770a906f30143d9f0eb6a7cc4e3a"
+    },
+    {
+      "path": "data/grades/6/kanji.json",
+      "bytes": 218992,
+      "sha256": "6aa0a9ff570f9c43b5f15e27788a0d9c1b7ae134352009e932d9469395a30e82"
+    },
+    {
+      "path": "data/grades/6/questions/q_bushu.json",
+      "bytes": 106059,
+      "sha256": "597c05e699a0e224e01ed879ee250327143277b44078d48ab4c356fa3502b94c"
+    },
+    {
+      "path": "data/grades/6/questions/q_doon.json",
+      "bytes": 190453,
+      "sha256": "56c70ba61d67b3a9612cadc54a49e4548c20603c8fba099b1533f2a408b926a7"
+    },
+    {
+      "path": "data/grades/6/questions/q_hitsujun.json",
+      "bytes": 1256,
+      "sha256": "1f6c413ab4a4f1d700c544db47c486c7c7ba4d650128b572cf8e4e21243b07d7"
+    },
+    {
+      "path": "data/grades/6/questions/q_kakitori.json",
+      "bytes": 268520,
+      "sha256": "be9b87f71f3fc29afe992995a2292932db43ca3558684b74c658e582a8aa0c55"
+    },
+    {
+      "path": "data/grades/6/questions/q_kousei.json",
+      "bytes": 1291,
+      "sha256": "32253f5904734db1d1e3de743d4f3a18332fad2e835c538d97ba8037f497f8e4"
+    },
+    {
+      "path": "data/grades/6/questions/q_meaning.json",
+      "bytes": 1243,
+      "sha256": "56b6ec9c769d3cf3fefe9f3a97b08d139f33e78d66b9384d731beeb77f363663"
+    },
+    {
+      "path": "data/grades/6/questions/q_okurigana.json",
+      "bytes": 42489,
+      "sha256": "d60500534f35a8b5bdae298e0e4c9d57009c33f2311919f9ce2e48cd89a33eb0"
+    },
+    {
+      "path": "data/grades/6/questions/q_onkun.json",
+      "bytes": 172589,
+      "sha256": "546025d9d1eb5a51b4cc0a38fb5805d900b7f536e8110e47946f80b6584e3c7a"
+    },
+    {
+      "path": "data/grades/6/questions/q_sanji.json",
+      "bytes": 1221,
+      "sha256": "b09ae8ad18abd5a92d40acf9c3c242b394efce23306791a86f7cb397efce683d"
+    },
+    {
+      "path": "data/grades/6/questions/q_strokes.json",
+      "bytes": 68249,
+      "sha256": "9a51431925a307f82ed9ae1c7c18d6c8944e724cc1a5a110fad4861012c02b83"
+    },
+    {
+      "path": "data/grades/6/questions/q_taigi.json",
+      "bytes": 1247,
+      "sha256": "9e435bc6c6f387dcc645f225ee02412d03daefbbfe3f24d7c58917e7420fc476"
+    },
+    {
+      "path": "data/grades/6/questions/q_yomi.json",
+      "bytes": 239156,
+      "sha256": "dbc40189f8752f893878c64c33f8cdf9e445f855ca4debb5b20842e5e313d6f0"
+    },
+    {
+      "path": "data/grades/6/questions/q_yomi_base.json",
+      "bytes": 941679,
+      "sha256": "16ecba7907099d8e18fdcb24ee01a1b13bd9949b78be783964f7f0d3ca2ea516"
+    },
+    {
+      "path": "data/grades/6/steps.json",
+      "bytes": 5519,
+      "sha256": "2f8e8bd6f8a95c4c1f18c5dd1bd8925fdad4921c2a7fb4583b39b925f1cbf93b"
+    },
+    {
+      "path": "data/grades/6/titles.json",
+      "bytes": 5151,
+      "sha256": "f9d766af559e6d2592ef773b8ef6b47cb149e706b4652cefc8bb2368506fc67d"
+    },
+    {
+      "path": "data/grades/7/base.json",
+      "bytes": 5032,
+      "sha256": "9a221bcae53780a27cd909d474c030418be2843078f2692c5e0be7fdb6aab946"
+    },
+    {
+      "path": "data/grades/7/config.json",
+      "bytes": 233,
+      "sha256": "32d8464cbda8f1a445d6f3d5a4fc152840bd801f6ab8e8d3d377c4c85cccdd87"
+    },
+    {
+      "path": "data/grades/7/coverage.json",
+      "bytes": 2722,
+      "sha256": "58d73c2911afef0adadefdc0ea20a1918f37967f9015d1854e1061dc8059f82e"
+    },
+    {
+      "path": "data/grades/7/exam_config.json",
+      "bytes": 3161,
+      "sha256": "840f93fa98453ec1bdd155705b6fa97f406ad7fbffa383063f194d0ba97772d1"
+    },
+    {
+      "path": "data/grades/7/kanji.json",
+      "bytes": 235958,
+      "sha256": "b5a7acc6994f612583d985b65b9d052b139672cbeafcb2f408dbc413014da6f3"
+    },
+    {
+      "path": "data/grades/7/questions/q_doon.json",
+      "bytes": 138532,
+      "sha256": "ced96e2aa00bcc6c172fc0c461c184684ea958b1f4740f64c810b372d2cc0aac"
+    },
+    {
+      "path": "data/grades/7/questions/q_hitsujun.json",
+      "bytes": 1256,
+      "sha256": "396d487e24bc8091c34fa842efd9f744db4008ef2b56c3da3baf0562d9efc3e2"
+    },
+    {
+      "path": "data/grades/7/questions/q_kakitori.json",
+      "bytes": 263824,
+      "sha256": "4b77592ec89ade0c38b09ea1f0e4063074750c1e3f1c2df500b04fd9780effdf"
+    },
+    {
+      "path": "data/grades/7/questions/q_meaning.json",
+      "bytes": 1243,
+      "sha256": "d62b9a9437bdce12473a81152c79674b0a447a6aad0be8710ea383e9288586a6"
+    },
+    {
+      "path": "data/grades/7/questions/q_okurigana.json",
+      "bytes": 48954,
+      "sha256": "95bb073a772da080c599a6b496729ce4258d86a4e7753969211e554c83ad48a6"
+    },
+    {
+      "path": "data/grades/7/questions/q_onkun.json",
+      "bytes": 188027,
+      "sha256": "cd6e965e5f9f02072b79e891acc0b6ef97f67fb6842b69530975e78df5a28b40"
+    },
+    {
+      "path": "data/grades/7/questions/q_sameBushu.json",
+      "bytes": 81921,
+      "sha256": "0aba1c98ec4a46f48a8707f98abc0a8b029410a1bbb70892496e3a4e0e48eaa9"
+    },
+    {
+      "path": "data/grades/7/questions/q_sameReading.json",
+      "bytes": 298913,
+      "sha256": "76dd984e1d93feeec206e3526f063ff64d013dcdcec8b8dc4bb0da0b4c93d228"
+    },
+    {
+      "path": "data/grades/7/questions/q_shikibetsu.json",
+      "bytes": 1332,
+      "sha256": "0bb134c909195a045edc4cfb5665fe3efda6c801e1a17e8aa0a13cd06c637d33"
+    },
+    {
+      "path": "data/grades/7/questions/q_strokes.json",
+      "bytes": 71254,
+      "sha256": "b91d1c2fd171988fde4a669d33587a5095894d27cfbc488f0981309719a54f53"
+    },
+    {
+      "path": "data/grades/7/questions/q_taigi.json",
+      "bytes": 1247,
+      "sha256": "ed4772c53515592a3560ce7a9e39344f245a12424d838eb263012d2b8ddc008f"
+    },
+    {
+      "path": "data/grades/7/questions/q_yomi.json",
+      "bytes": 235130,
+      "sha256": "275c8a5eea2193b835439af332319d6f7ac1a66e6a6ed3f204d3591c247f3db8"
+    },
+    {
+      "path": "data/grades/7/questions/q_yomi_base.json",
+      "bytes": 688581,
+      "sha256": "df5a82ad7c630d797a9173126eb24d98c452f32b65add6046177303dfae54029"
+    },
+    {
+      "path": "data/grades/7/steps.json",
+      "bytes": 5754,
+      "sha256": "c1e32b278d8c439a9a361cbf4dd0cf389f98600cfbf9b7127262b38f31a8c588"
+    },
+    {
+      "path": "data/grades/7/titles.json",
+      "bytes": 5151,
+      "sha256": "d795548f4feffd8aa674751d13b504e0310fd1a4022783de3cfc1a797a347a16"
+    },
+    {
+      "path": "data/grades/8/base.json",
+      "bytes": 2832,
+      "sha256": "03d3b59297729bfe7f970479e12dd4593bbd4bfbbb84560c6566ec854c7ca30d"
+    },
+    {
+      "path": "data/grades/8/config.json",
+      "bytes": 233,
+      "sha256": "67f090b5a6f47fc00876051dbb315cf9ea6e52af2d6aeb981088c03e052153e2"
+    },
+    {
+      "path": "data/grades/8/coverage.json",
+      "bytes": 2854,
+      "sha256": "aacf362ee6a9dc50b886441fbace5d3e9d2d16a813485b8a438c72d292e01df8"
+    },
+    {
+      "path": "data/grades/8/exam_config.json",
+      "bytes": 2286,
+      "sha256": "5db2f342bf54791110855e33c4ae0d884c790da195ad48bd68ece8f79acc1e85"
+    },
+    {
+      "path": "data/grades/8/kanji.json",
+      "bytes": 264376,
+      "sha256": "0494682f56d28738a2846326bfa6bbf613498560112920346a2134abc6bc411e"
+    },
+    {
+      "path": "data/grades/8/questions/q_doon.json",
+      "bytes": 100960,
+      "sha256": "47b86e340e633753fee2ba247fe83aa0c84cdb3aed80d5581bad89a063e44ab9"
+    },
+    {
+      "path": "data/grades/8/questions/q_hitsujun.json",
+      "bytes": 1256,
+      "sha256": "93f45b8cbd29dd3e77c27ccebcbfadaaa1b695312fbe665c24f695ca8af13037"
+    },
+    {
+      "path": "data/grades/8/questions/q_kakitori.json",
+      "bytes": 259574,
+      "sha256": "2ae32dc9506c21202cd7e2b7309e834a908d7d83092193c9fe51621ab08b5e94"
+    },
+    {
+      "path": "data/grades/8/questions/q_okurigana.json",
+      "bytes": 53778,
+      "sha256": "a4a90952aae29a230889293f09515a3acafaf4ac19d278a1452119cc18674fb9"
+    },
+    {
+      "path": "data/grades/8/questions/q_onkun.json",
+      "bytes": 199702,
+      "sha256": "373b3ffed4d7887dca0d53330455631a9f4306216b42fe29f5f3c3a72d4757f2"
+    },
+    {
+      "path": "data/grades/8/questions/q_sameBushu.json",
+      "bytes": 78929,
+      "sha256": "fd00ea708def942310023906a8523e1100f36a88b33242e558b6a32de3f4da69"
+    },
+    {
+      "path": "data/grades/8/questions/q_taigi.json",
+      "bytes": 1247,
+      "sha256": "2199571b187cf0ddce18e0cb829f536ebde76e9edbf79ad82cf5e7c4f2b8d58e"
+    },
+    {
+      "path": "data/grades/8/questions/q_yomi.json",
+      "bytes": 231332,
+      "sha256": "acf97cfa64519de8ab199157b6760ba51d13451301a7e25f5d0957873938d65c"
+    },
+    {
+      "path": "data/grades/8/questions/q_yomi_base.json",
+      "bytes": 405917,
+      "sha256": "f425f352b62e5042eb76a4e3941491883f49acce8c1329e699aea71a72d6c4ec"
+    },
+    {
+      "path": "data/grades/8/steps.json",
+      "bytes": 5724,
+      "sha256": "accda303b190ccd999b1e961b2d4a70c64e49cc20b4b14e6d2ce87da5ee51d71"
+    },
+    {
+      "path": "data/grades/8/titles.json",
+      "bytes": 5150,
+      "sha256": "90bf1c8de4277bb2300ef780049b169955d50d6a224ada7e5b5f7b10b64adc7c"
+    },
+    {
+      "path": "data/grades/9/base.json",
+      "bytes": 1071,
+      "sha256": "356e66a312c0b3381ce89e3792702bf255c246488495c68d8c7bdb498ba7918e"
+    },
+    {
+      "path": "data/grades/9/config.json",
+      "bytes": 233,
+      "sha256": "4c27a42a01fc84cb3776a447ee8f54224925072b6ebddc3c08b637febe9b67de"
+    },
+    {
+      "path": "data/grades/9/coverage.json",
+      "bytes": 2521,
+      "sha256": "f3d2fe2d0486813d0ccbfdd75a7425054334de7a5fe7e72e508a3a9f6e372e77"
+    },
+    {
+      "path": "data/grades/9/exam_config.json",
+      "bytes": 2320,
+      "sha256": "fccb9372a27dd1334d9f53df941dd8b0d8fc09ef7787e67cdf11e468cb14b6e8"
+    },
+    {
+      "path": "data/grades/9/kanji.json",
+      "bytes": 237806,
+      "sha256": "72b2cd7d9e4e7d1747df8555768d5fc71aebdd3e8a39f9a2d12cd5684c264c4c"
+    },
+    {
+      "path": "data/grades/9/questions/q_addYomi.json",
+      "bytes": 1234,
+      "sha256": "b34294b162a3d4a981da109cab966731395b307cd9401ea02be31299010f6136"
+    },
+    {
+      "path": "data/grades/9/questions/q_hitsujun.json",
+      "bytes": 1256,
+      "sha256": "daf641ef0a036c2511195e8f2112d951c4001fbf9262c3453dab1fd1dd16c3da"
+    },
+    {
+      "path": "data/grades/9/questions/q_kakitori.json",
+      "bytes": 179420,
+      "sha256": "0c26255098f5599c128ffb43d2dc1d92e0ba50e9aef5c8139d0ab24106f5ac30"
+    },
+    {
+      "path": "data/grades/9/questions/q_sameBushu.json",
+      "bytes": 50699,
+      "sha256": "639d6511a0c39195d2208b331509415ba9108c4feee956a30cbba1bedc9288de"
+    },
+    {
+      "path": "data/grades/9/questions/q_sameReading.json",
+      "bytes": 207011,
+      "sha256": "620723ec201cac87b559ca88ae17729287a4181e699dcc82ac15c5afbc760b69"
+    },
+    {
+      "path": "data/grades/9/questions/q_shikibetsu.json",
+      "bytes": 1332,
+      "sha256": "77898a6dc25d4f4e308ccbb7c418f248a7de6e89aef965b1bc6fb1b00f168f64"
+    },
+    {
+      "path": "data/grades/9/questions/q_taigi.json",
+      "bytes": 1247,
+      "sha256": "1aa6bf651423ac90b202f8108dbd9836f1fbdd27c6abc534f939b1cdc3459d49"
+    },
+    {
+      "path": "data/grades/9/questions/q_yomi.json",
+      "bytes": 159905,
+      "sha256": "442df0e06ef5606d9df8f28fe629e336322f0cd86e5e9111aaf9ef271cc0b4fe"
+    },
+    {
+      "path": "data/grades/9/questions/q_yomi_base.json",
+      "bytes": 149546,
+      "sha256": "fb5ad0ed9afa743d862cae604e440b7bc141f69d8087f045bb496a9241188175"
+    },
+    {
+      "path": "data/grades/9/steps.json",
+      "bytes": 6624,
+      "sha256": "fc690ee9a94f7534bfdd66a8b281e7f8254906cab7a635ea236427ed5310f0ef"
+    },
+    {
+      "path": "data/grades/9/titles.json",
+      "bytes": 5150,
+      "sha256": "cb163801be4d3e2ed6ce67728b3d70fc78b0d69219329e49f155159825f15c2d"
+    },
+    {
+      "path": "data/kanji4.json",
+      "bytes": 330053,
+      "sha256": "db81b9cfc1fb3e05d935efca569022f1a68c6f9ffafb3045e97c77b0b0f4bcc8"
+    },
+    {
+      "path": "data/questions/q_bushu.json",
+      "bytes": 172186,
+      "sha256": "7510c6ef70ad8ffa0e2c757db3beb2bc84303a99a3e4846ee9efce61f09534cc"
+    },
+    {
+      "path": "data/questions/q_doon.json",
+      "bytes": 83976,
+      "sha256": "79d6496cf4e4a4b7a8d2a02ddb42aa4c44dfe4024a44220961ce74816dd560c0"
+    },
+    {
+      "path": "data/questions/q_goji.json",
+      "bytes": 1239,
+      "sha256": "709b50b057fa591d72b119a9be63dbf23a58862de64b73de30564fb3aaf33200"
+    },
+    {
+      "path": "data/questions/q_kakitori.json",
+      "bytes": 165346,
+      "sha256": "db8e7225c7e7e59ce6b45dfd082dc415c92579136d4d8c17ff7317afff2b3eca"
+    },
+    {
+      "path": "data/questions/q_kousei.json",
+      "bytes": 4473,
+      "sha256": "acba4bbd0a8fb8e80b86df27b4e5565fa112505285245e26312d649f99b93893"
+    },
+    {
+      "path": "data/questions/q_okurigana.json",
+      "bytes": 29820,
+      "sha256": "2fc94720f07f9043622f6e517decec7739d2fe3414d2fbe2761da67ec1d6051e"
+    },
+    {
+      "path": "data/questions/q_shikibetsu.json",
+      "bytes": 33620,
+      "sha256": "e7de571362c99bcd5cda6eafa98eba09b49aa3825af26a4a89740315526dbd2f"
+    },
+    {
+      "path": "data/questions/q_taigi.json",
+      "bytes": 1200,
+      "sha256": "a06b058b848db2464545474233a06ad73505365bab253c8541a1c51daa477cab"
+    },
+    {
+      "path": "data/questions/q_yoji.json",
+      "bytes": 1106,
+      "sha256": "a21c61d6d56fbb473d5c97accf395f7e852c8dec42e246dd3752d92bedc72760"
+    },
+    {
+      "path": "data/questions/q_yomi.json",
+      "bytes": 155102,
+      "sha256": "f9e11f8a965bc0cebb66481c582867fdea17e4b2c23ed780e624e41c404dfa5b"
+    },
+    {
+      "path": "data/questions/q_yomi_base.json",
+      "bytes": 1169229,
+      "sha256": "558a4659a8ba5d078e7d5a96f34b8632f1d4e9dbe4e08bafb75970428f6d5d1f"
+    },
+    {
+      "path": "data/source/README.md",
+      "bytes": 2320,
+      "sha256": "ebdb9ff58dbb4618d91f0b205552b5d6b320afae155f16e68a1efb4924acfef8"
+    },
+    {
+      "path": "data/source/manifest.json",
+      "bytes": 1191,
+      "sha256": "1e3c7be617243cc491f9f579a9e42b89bcad77d6a91c1e445b5448d1eb561c8b"
+    },
+    {
+      "path": "data/source/school_manifest.json",
+      "bytes": 1120,
+      "sha256": "216393775a1d52878934cda4b37366377a1b35c036cd4e2ccdf6a5eed5c76710"
+    },
+    {
+      "path": "data/source/supplemental-context-drafts.json",
+      "bytes": 24002,
+      "sha256": "287597212add86aa67f4ba25a3d203873a752dea80a1c8454595805feb34b973"
+    },
+    {
+      "path": "data/source/supplemental-vocab-drafts.json",
+      "bytes": 35949,
+      "sha256": "ee782061e12119895850e1fcf6ef597690be638703d6f2aab5c7540044ebfbf2"
+    },
+    {
+      "path": "data/source/upper-context-drafts.json",
+      "bytes": 12715,
+      "sha256": "42ae3235c303e1d43a61762b32f0b473e7dbc6b003168e5b05d1de6139a9a2fe"
+    },
+    {
+      "path": "data/source/upper-reference-readings.json",
+      "bytes": 5589,
+      "sha256": "c720d497d8299bc4745dce45731a1e274bbc6322622aeee8ea07c0bc7b02f61c"
+    },
+    {
+      "path": "data/source/upper-usage-drafts.json",
+      "bytes": 13262,
+      "sha256": "7137095fc1f0b52f4dedce0507c9f0d5888aa4b779b7c613ed30849549f064d4"
+    },
+    {
+      "path": "data/steps.json",
+      "bytes": 8918,
+      "sha256": "87e791fa268d708ce90dc3fb7abbc75fd8a0ca6e9b751897437d298219a31d88"
+    },
+    {
+      "path": "data/strokes/README.md",
+      "bytes": 1364,
+      "sha256": "bacde2a316da2c0d8e078ea9b770362f6c44bcd18c670ec8e398496b24589d16"
+    },
+    {
+      "path": "data/strokes/grade10-01.json",
+      "bytes": 8041,
+      "sha256": "db70fcef8473a2593acf0ec2648b8992e150bcb3f697ed7080d54b7c3b907291"
+    },
+    {
+      "path": "data/strokes/grade10-02.json",
+      "bytes": 9474,
+      "sha256": "b89a0a6db72b5a22edcf879a6f36d2bb181ecd523e1aafa90905f35a54f2cb0b"
+    },
+    {
+      "path": "data/strokes/grade10-03.json",
+      "bytes": 11204,
+      "sha256": "4c72a522b4ab40aef7d72a85c967123bece0d952276e53a25e3fa0720716b99f"
+    },
+    {
+      "path": "data/strokes/grade10-04.json",
+      "bytes": 10965,
+      "sha256": "136881a683e8200cdc07aee9a51bb978ace06a2f59217353d928ff399043dbee"
+    },
+    {
+      "path": "data/strokes/grade10-05.json",
+      "bytes": 13255,
+      "sha256": "7491ba834dc1be93b4c1a41b267f0af405f73104d3478bd4f134f58e2c6360c5"
+    },
+    {
+      "path": "data/strokes/grade5-01.json",
+      "bytes": 16737,
+      "sha256": "98ef7b1c5ca0bdf2ebc37bc6f7e126d36bdc1d9204fe780484a1c7dc61a8173a"
+    },
+    {
+      "path": "data/strokes/grade5-02.json",
+      "bytes": 16588,
+      "sha256": "bee44b2d44e545490b2b575ca8e062fa0f9e8d414fcf57f95b00f801d210cccb"
+    },
+    {
+      "path": "data/strokes/grade5-03.json",
+      "bytes": 15263,
+      "sha256": "e4b4988d446b7c74d4e13d8f136ae33b0451bdf4268b76171db10bdfc0cb6c13"
+    },
+    {
+      "path": "data/strokes/grade5-04.json",
+      "bytes": 16285,
+      "sha256": "936dfd8ee14d095974d684ddf0d868cdba6147da9515f71af27aed7639a8e5c9"
+    },
+    {
+      "path": "data/strokes/grade5-05.json",
+      "bytes": 18250,
+      "sha256": "9e8050309ac61a6dff7f787ba1b9451df9485492c59f82628f48d3cf19cd34e1"
+    },
+    {
+      "path": "data/strokes/grade5-06.json",
+      "bytes": 20151,
+      "sha256": "8a4523620cc685538016ae3dc4cbb36a1a92f241f718939f2602ad1da508bc55"
+    },
+    {
+      "path": "data/strokes/grade5-07.json",
+      "bytes": 18322,
+      "sha256": "8d6d466200b026008cb30c7ac1910572689753df72cf7d98276ba4f0d2ee5cfd"
+    },
+    {
+      "path": "data/strokes/grade5-08.json",
+      "bytes": 19595,
+      "sha256": "52bed3c07b97c7407f2dca722ad24456a7c1f34a5944fd92c7f11eecdffc82d6"
+    },
+    {
+      "path": "data/strokes/grade5-09.json",
+      "bytes": 21052,
+      "sha256": "407ef153a6b807d55f950769d39cfcccb4841ea10fd740a67051d77386dc8456"
+    },
+    {
+      "path": "data/strokes/grade5-10.json",
+      "bytes": 21354,
+      "sha256": "fb6b9bb9d05ff63aa4ae0227c26c526b522f1156234018cdec7584b4e6dfd552"
+    },
+    {
+      "path": "data/strokes/grade5-11.json",
+      "bytes": 22798,
+      "sha256": "6e887869176d332e13c5162c06751a48a9e0fe3c45d0a98c02fd12b9157c30de"
+    },
+    {
+      "path": "data/strokes/grade5-12.json",
+      "bytes": 19800,
+      "sha256": "a8f5c6737660ec87cdf2cea624a53d25076850113784de9ebcf2a35e2f705408"
+    },
+    {
+      "path": "data/strokes/grade6-01.json",
+      "bytes": 15195,
+      "sha256": "5b7a33e60ba4e5d786fb5e609e65f3cf59d38eeafef01f64b3d1f2a301d4748f"
+    },
+    {
+      "path": "data/strokes/grade6-02.json",
+      "bytes": 15833,
+      "sha256": "45fb490517cadcf76531e44a36c2936242a1933ea922132d82bcd1ca3734013d"
+    },
+    {
+      "path": "data/strokes/grade6-03.json",
+      "bytes": 18088,
+      "sha256": "8a93cc7a66e1d2a26fb7b0a25aee1841675461ee2ff03892a4aea0e6c49ce7b4"
+    },
+    {
+      "path": "data/strokes/grade6-04.json",
+      "bytes": 17782,
+      "sha256": "171877f7ae1b4012fd056cdcad310d1c93f29db16f8864e51c55294159f50cb2"
+    },
+    {
+      "path": "data/strokes/grade6-05.json",
+      "bytes": 17827,
+      "sha256": "386e3da78e01b77198ff71352b6ae1c8192103857aeb72dca23eb39aa2f60373"
+    },
+    {
+      "path": "data/strokes/grade6-06.json",
+      "bytes": 17745,
+      "sha256": "5de3329a563ff23adf97f470bfceb8dbc8db45b568070a77d8dbe1453b15faf2"
+    },
+    {
+      "path": "data/strokes/grade6-07.json",
+      "bytes": 17524,
+      "sha256": "416cd8d0b77bf807fa20cab5d27e0d0ce6526a4ff4faeb22ec8836c60beeeecd"
+    },
+    {
+      "path": "data/strokes/grade6-08.json",
+      "bytes": 19788,
+      "sha256": "6d743cf6822a0d04231b2f00fea930a4b610e6773e53ad07a680c3d02abaa29b"
+    },
+    {
+      "path": "data/strokes/grade6-09.json",
+      "bytes": 22683,
+      "sha256": "3030f35368b37e030375cd8c29185a8d80a7a8b3b755b0535038e56a7cd79c08"
+    },
+    {
+      "path": "data/strokes/grade6-10.json",
+      "bytes": 24549,
+      "sha256": "72907b8caf5ec646cbf1bbbb1299c95494f3e7471ba79029affaecadbfa59054"
+    },
+    {
+      "path": "data/strokes/grade6-11.json",
+      "bytes": 21395,
+      "sha256": "605e37335daf30496b318782653f523d0d83e79c02c39a6851998a07e184c0f3"
+    },
+    {
+      "path": "data/strokes/grade6-12.json",
+      "bytes": 20724,
+      "sha256": "c080cf133e2b050b7de6eb9c046d0756f95fb592a496b64282a0c42d181988bf"
+    },
+    {
+      "path": "data/strokes/grade6-13.json",
+      "bytes": 1929,
+      "sha256": "efe83986d0519c2201ba710fc6edf98a0a7a98d88873a37069a0f8930179d1d2"
+    },
+    {
+      "path": "data/strokes/grade7-01.json",
+      "bytes": 15334,
+      "sha256": "53ce7dc89a365802b133479106867846de3828db88428f4099928dd2dc781aae"
+    },
+    {
+      "path": "data/strokes/grade7-02.json",
+      "bytes": 14550,
+      "sha256": "081b276700a521f66a9fa78783e804dab0679632c217231e179b3f37bc2e7124"
+    },
+    {
+      "path": "data/strokes/grade7-03.json",
+      "bytes": 15680,
+      "sha256": "bbe6e59b617ee873a1954acba2f269a97a6a1a4ce931d48a2e77d188dc90aa4e"
+    },
+    {
+      "path": "data/strokes/grade7-04.json",
+      "bytes": 16619,
+      "sha256": "abcd229b226431b51754a524df987224f282cb50a31812eaacb85612f3a86161"
+    },
+    {
+      "path": "data/strokes/grade7-05.json",
+      "bytes": 18056,
+      "sha256": "bae3ad9af025555ca8f33de507aa4c154359adb2d4cac506ca6480b1fa5d2b07"
+    },
+    {
+      "path": "data/strokes/grade7-06.json",
+      "bytes": 17410,
+      "sha256": "31678e96c033f099a39a825a1ac98beb19c00fcc5aa94a8f67191916ceaccd64"
+    },
+    {
+      "path": "data/strokes/grade7-07.json",
+      "bytes": 17254,
+      "sha256": "cafa3b4543686e51ee2fa5480e35e5ab32b789a82a64798c61501c6aa72df54a"
+    },
+    {
+      "path": "data/strokes/grade7-08.json",
+      "bytes": 16095,
+      "sha256": "1a2cbcf7a3bbc4abbbc7d7c98ca6284a9bcfa361a23b0bce96350e141a7fddad"
+    },
+    {
+      "path": "data/strokes/grade7-09.json",
+      "bytes": 18516,
+      "sha256": "c21ed8257f657964cc75679dca6e41485eacb0c16957e0329838e73b498f0ce2"
+    },
+    {
+      "path": "data/strokes/grade7-10.json",
+      "bytes": 21085,
+      "sha256": "8268a118bb6f0b010b16a163162625c839dde83417e0d1156ed7f7b88d61c8f7"
+    },
+    {
+      "path": "data/strokes/grade7-11.json",
+      "bytes": 20581,
+      "sha256": "ec282c27fc37863b6977fec4347da1d8cfcb84b28571315008295123e2b749cf"
+    },
+    {
+      "path": "data/strokes/grade7-12.json",
+      "bytes": 21358,
+      "sha256": "2d2a996df465016ca9efb89a1c060a253ed45121309e953748b15fe1c615f832"
+    },
+    {
+      "path": "data/strokes/grade7-13.json",
+      "bytes": 14692,
+      "sha256": "660e0b4de26f73270ac8e39b3f6c77eefb33ffea9a485fb8bb74e4e788ad0fd8"
+    },
+    {
+      "path": "data/strokes/grade8-01.json",
+      "bytes": 13253,
+      "sha256": "f0c76dc8125e8b298f9c73e4f0684b20b8502bb63df07b7d89438ce1c0a20d7f"
+    },
+    {
+      "path": "data/strokes/grade8-02.json",
+      "bytes": 14431,
+      "sha256": "4bcd828251b20104d7fca8617b362aefb2cc5980bfca280698808f25259dc577"
+    },
+    {
+      "path": "data/strokes/grade8-03.json",
+      "bytes": 16162,
+      "sha256": "649481a42af454b1b99fc197ec505d72917864ef939a911208312c5cf002d3ee"
+    },
+    {
+      "path": "data/strokes/grade8-04.json",
+      "bytes": 15826,
+      "sha256": "4094ddc66635a2e8fc414769b419eb18e4e27721be481ada208dec05bf89a897"
+    },
+    {
+      "path": "data/strokes/grade8-05.json",
+      "bytes": 17461,
+      "sha256": "53d30893000ae51fc71ec4509d324dd45bb88d8bd072e00eaf588d5ef88ff614"
+    },
+    {
+      "path": "data/strokes/grade8-06.json",
+      "bytes": 18940,
+      "sha256": "e81f5530efdc8746360ebdc9f731b8b4c56a366e0a064ba3ebdb966651795ccb"
+    },
+    {
+      "path": "data/strokes/grade8-07.json",
+      "bytes": 17221,
+      "sha256": "fa375356cffe5f1f045275d1a96a06bc546e6aa5eda57c3e55e12350002511f2"
+    },
+    {
+      "path": "data/strokes/grade8-08.json",
+      "bytes": 15028,
+      "sha256": "9b1145b156d1012db57bf980c1e14638bba870a0c09ad9fb31612a74c06d9d39"
+    },
+    {
+      "path": "data/strokes/grade8-09.json",
+      "bytes": 17375,
+      "sha256": "0fcf57016afe27b518b5d472c6d51e6006488657c32830beb65325c573297dc8"
+    },
+    {
+      "path": "data/strokes/grade8-10.json",
+      "bytes": 19165,
+      "sha256": "e2316adc10c4e373cd2a83179971cac6e39af22db3a43ec798e31dca6e7acb05"
+    },
+    {
+      "path": "data/strokes/grade8-11.json",
+      "bytes": 20041,
+      "sha256": "3b44ee6d305699a1c7ebd50580fb4400c5cad6ceb976a857860e9439862a40e3"
+    },
+    {
+      "path": "data/strokes/grade8-12.json",
+      "bytes": 19493,
+      "sha256": "f874b958a6902bab07ccba2093c69ab02f88da2bbc2077796a49e975c02c59a4"
+    },
+    {
+      "path": "data/strokes/grade8-13.json",
+      "bytes": 11304,
+      "sha256": "9435eea550a9f926c2e82771dd587bb86c67d6bb8d115bd66b57bbd5de173478"
+    },
+    {
+      "path": "data/strokes/grade9-01.json",
+      "bytes": 11360,
+      "sha256": "ca0a71bf6d3a66c3ecedb17704b7fecfdbb56d690eb9d76b042e4048966bc7ff"
+    },
+    {
+      "path": "data/strokes/grade9-02.json",
+      "bytes": 13039,
+      "sha256": "15d44afafc25ffabe39db6da1a5002f155d8349e79dd9065bd75bf4d38079966"
+    },
+    {
+      "path": "data/strokes/grade9-03.json",
+      "bytes": 14102,
+      "sha256": "7426b4836ac433e274170988b58f3f6923efbe3632101b4a46189afb869c840a"
+    },
+    {
+      "path": "data/strokes/grade9-04.json",
+      "bytes": 14382,
+      "sha256": "a03746f194e7f16a96390e35a7621eda34fcc4e0f4572bb241e2d1b6c7db26f6"
+    },
+    {
+      "path": "data/strokes/grade9-05.json",
+      "bytes": 17897,
+      "sha256": "a2c2dd5a71437ddff7cfd6550fb0632c666775b34e8f42258895d8618ea93053"
+    },
+    {
+      "path": "data/strokes/grade9-06.json",
+      "bytes": 13973,
+      "sha256": "5dce5377024c230d9b8bca37c9f68f93429b270425f015281860fd0a06939f59"
+    },
+    {
+      "path": "data/strokes/grade9-07.json",
+      "bytes": 17009,
+      "sha256": "4e64267b10b35f40a0101da06c53df84ee54d88b40b7165ab8a49f97234043f5"
+    },
+    {
+      "path": "data/strokes/grade9-08.json",
+      "bytes": 16135,
+      "sha256": "bfc1fc69899a8c468fe429565c2c54274eb8ce8cc706cfb70d73aca90c38f065"
+    },
+    {
+      "path": "data/strokes/grade9-09.json",
+      "bytes": 18999,
+      "sha256": "529697bf244b50dd989968a5ef75d717be631d31d9e3c851ba12b9f8511d6edd"
+    },
+    {
+      "path": "data/strokes/grade9-10.json",
+      "bytes": 18764,
+      "sha256": "f8414f118b727a7c8fb8d2e7663281b01ca72ea13f73f250b6e81ef7e0a5b770"
+    },
+    {
+      "path": "data/strokes/manifest.json",
+      "bytes": 3412,
+      "sha256": "8af45960dc3357892c7cee3482eedbffb465465318083a120b0e8b317c91dd93"
+    },
+    {
+      "path": "data/titles.json",
+      "bytes": 4931,
+      "sha256": "508c73b93edf3852b10d0c01151d96701cfa6fb7001ecadbbcb42ef298a03520"
+    },
+    {
+      "path": "index.html",
+      "bytes": 3134,
+      "sha256": "0abf75bf222590de541f6caff0a9a6718412d6678db8852ff5ae185a96aaa304"
+    },
+    {
+      "path": "js/action-cards.js",
+      "bytes": 7402,
+      "sha256": "95dae53cacc2a305546f38e466b47baaa36fcfaef3d82c89fd4de2daba225d4f"
+    },
+    {
+      "path": "js/atlas-context.js",
+      "bytes": 5048,
+      "sha256": "84f25df70aeb529d69657adc0bb46a8b4d89509f02d946ca3ad5e4e862054b9f"
+    },
+    {
+      "path": "js/atlas.js",
+      "bytes": 4226,
+      "sha256": "e1303b824eb3a46c57ae2fa06b3ca845c1f03f5dc7a394080a8e0af9f455b836"
+    },
+    {
+      "path": "js/backup.js",
+      "bytes": 2571,
+      "sha256": "12e5cf3a1fe1b107c7a8ddd951af36d72ce00210a5a62f80f6967030ba3027ab"
+    },
+    {
+      "path": "js/catalog.js",
+      "bytes": 2273,
+      "sha256": "bb862f91f807ecb3796570d485311c750010d787bbc58a4366dd629220fe6c7b"
+    },
+    {
+      "path": "js/charts.js",
+      "bytes": 6428,
+      "sha256": "587e11278bbbca436536eb3cbf964621a2558c1a311bfca9e98323e4d8cdfa2e"
+    },
+    {
+      "path": "js/config-runtime.js",
+      "bytes": 823,
+      "sha256": "9f13ee39956c6e64e7735a991883e4f93e50d87d529a93fc7c28700d2285345b"
+    },
+    {
+      "path": "js/data.js",
+      "bytes": 4380,
+      "sha256": "37be6d9d121a7b49a736731d7f64629fdcacde50343527e111a8686b2d173aed"
+    },
+    {
+      "path": "js/drill-training.js",
+      "bytes": 5116,
+      "sha256": "24a210e64b25b0d5470082f91b662b0a26e39655ff4d61e38b9cb11ee3f00741"
+    },
+    {
+      "path": "js/exam-plan.js",
+      "bytes": 4369,
+      "sha256": "835dd9363a9e225fa42f4623d3af76a3b2612bfc00d3eac599a8d108950bd4d0"
+    },
+    {
+      "path": "js/focus-training.js",
+      "bytes": 2449,
+      "sha256": "10c49dc064837d41b0a978a91be3daad3cb839b67ecfe657f4153925874303eb"
+    },
+    {
+      "path": "js/gamify-runtime.js",
+      "bytes": 6374,
+      "sha256": "9162d85d038fd7e8cde5be3d58bc4f09c4b5dcbf06f54cbafa3a4e2f0206b8e3"
+    },
+    {
+      "path": "js/gamify.js",
+      "bytes": 17364,
+      "sha256": "77ed904c50415f817791b8a6a5753f199ca75203fb28bb3a29bbffaf045ee004"
+    },
+    {
+      "path": "js/grade-runtime.js",
+      "bytes": 2151,
+      "sha256": "015eab5544d59361648abe53ae93787257d70b593ad2df4865b837b7db678c98"
+    },
+    {
+      "path": "js/handwrite-grid.js",
+      "bytes": 1821,
+      "sha256": "12a75396d17b615e1cb16a9cfbf016a489901bb39ce61101ee102565572f7dfd"
+    },
+    {
+      "path": "js/handwrite.js",
+      "bytes": 6006,
+      "sha256": "ecd3b0dfe0f0935d221172220701efc608cf211acaebc648dad5f067d257a6be"
+    },
+    {
+      "path": "js/item-resolver.js",
+      "bytes": 3676,
+      "sha256": "9c934db21336307b9d194e39c5cb267ed195bb97fbd0fcec1acb6346e0454957"
+    },
+    {
+      "path": "js/kanapad.js",
+      "bytes": 3885,
+      "sha256": "64c57f7c3cf0d1e1c0d3f698d8a91d9da0e23940055b85bafcc4e6573eb88540"
+    },
+    {
+      "path": "js/learning-nav.js",
+      "bytes": 2364,
+      "sha256": "95c24ec438dedced320a8805980413daf4d157ab4487cc0fcc5f9af90a483582"
+    },
+    {
+      "path": "js/main.js",
+      "bytes": 4532,
+      "sha256": "032033537ce6e0c167d667ceecd5b9c40d881256a234bd4448df71ebe014842f"
+    },
+    {
+      "path": "js/mock-audit.js",
+      "bytes": 3097,
+      "sha256": "efca28db0128dda0d794eae541217af5a23ed56524d8ddd87481f01923afa388"
+    },
+    {
+      "path": "js/mock-selection.js",
+      "bytes": 3696,
+      "sha256": "c585071117a17e69c740808dced7c6c081f0692b9cc5dd3bd5a8b3612f8b75ef"
+    },
+    {
+      "path": "js/notifications.js",
+      "bytes": 2382,
+      "sha256": "5086110c829e1a651f614d403706f98cfc18533ada048c4c7052823f7d6900da"
+    },
+    {
+      "path": "js/retry24.js",
+      "bytes": 11269,
+      "sha256": "033df295036d4b0aa5720bea3b2ffda44b2763d1f86f9ab19556b9373d9f26f1"
+    },
+    {
+      "path": "js/router.js",
+      "bytes": 1958,
+      "sha256": "8e32a491e4554da121bcc8fa7128fef9e610e6cf0d1ac0a2ff6f01a97e6676e6"
+    },
+    {
+      "path": "js/scoring.js",
+      "bytes": 4210,
+      "sha256": "3c10060fc4871a1d27e40c1be53dd408ac48d6563a04646152773a888519aae8"
+    },
+    {
+      "path": "js/srs.js",
+      "bytes": 3063,
+      "sha256": "cb9c55e4277059844f3bf490c54db0f4337281e7a55e4fb0b871f2875fac69aa"
+    },
+    {
+      "path": "js/step-plan.js",
+      "bytes": 697,
+      "sha256": "3bcf659806086eb3324c8fd3c0e80b8bdd9f3a5247829eb30729d7c9e143d78c"
+    },
+    {
+      "path": "js/store.js",
+      "bytes": 5281,
+      "sha256": "77554496a9b22fcdc467fb5cc6b33372e42b36edc22a28cc9f33f479c4f226f2"
+    },
+    {
+      "path": "js/stroke-drawing.js",
+      "bytes": 1950,
+      "sha256": "07828080a11ad62caeb447f37975c6fd8266097ea4dd13c18ba78f066121032d"
+    },
+    {
+      "path": "js/stroke-reference.js",
+      "bytes": 4215,
+      "sha256": "3d45ea3f995c76eaf89cbdf71adf6028990fe2e11e47a6da60d3259c7150cd5f"
+    },
+    {
+      "path": "js/supplement-context.js",
+      "bytes": 4421,
+      "sha256": "10c8209fd4069780d4dfc9d41b0c2f4e32ae3ea6303c810e59536029c84da924"
+    },
+    {
+      "path": "js/supplement.js",
+      "bytes": 3744,
+      "sha256": "db202f6c809dc2c517453f14ff7d7fe119e9cc814f325274de3a4efb035df1e3"
+    },
+    {
+      "path": "js/sync.js",
+      "bytes": 11722,
+      "sha256": "58c13cfe6dbca6ed323fb449dc1885da1b6e4dac3d374c65b7798af25d71dcbf"
+    },
+    {
+      "path": "js/views/atlas-context.js",
+      "bytes": 7446,
+      "sha256": "8ec36fc31ba8d4bfd7a2e7bc8cdccdb6a8337b5556dce625ec2a1fa8291b3b35"
+    },
+    {
+      "path": "js/views/catalog.js",
+      "bytes": 15919,
+      "sha256": "7f4ee6731e680aeec8274ee9065d6adace48a55c5eb419994912c036b99f9d0a"
+    },
+    {
+      "path": "js/views/diagnostic.js",
+      "bytes": 15844,
+      "sha256": "67cfc52fda2c449cc3aa70779cb6c5fef80da862f56bbbf53d2183aa56fc64a4"
+    },
+    {
+      "path": "js/views/drill.js",
+      "bytes": 23230,
+      "sha256": "cf8e695cc53295849438f391aca1717236aacd9b92c54899b76a2a94acbdba32"
+    },
+    {
+      "path": "js/views/grades.js",
+      "bytes": 5018,
+      "sha256": "4e82406c40d3649440ab5c742c609d0da9c0074fd72ca5b7fd4e8e31e61c59ba"
+    },
+    {
+      "path": "js/views/home.js",
+      "bytes": 19142,
+      "sha256": "8cabbb2892c0151c8f836db001f06e0770e6ba9d4fb5f210a8f92e22ec2044e8"
+    },
+    {
+      "path": "js/views/mock.js",
+      "bytes": 23006,
+      "sha256": "96793a28e9177a105911409ad2f05835856f284e09167724777df566bb9d3e37"
+    },
+    {
+      "path": "js/views/plan.js",
+      "bytes": 6111,
+      "sha256": "c5e3cc5a8c2a9c51f1e0bfd3ef47ce5cbb7499065a9ebedad8b5743bf0d117a1"
+    },
+    {
+      "path": "js/views/quality.js",
+      "bytes": 3276,
+      "sha256": "df36c9b6a237db3ca5f6c15f25d54536d5161096103daf8fa1cec0259d697fb4"
+    },
+    {
+      "path": "js/views/review.js",
+      "bytes": 16701,
+      "sha256": "7bccdf3e58ac5bff058d8020fd7efc13b6237d78e14bb54c87d494d6a056d3e1"
+    },
+    {
+      "path": "js/views/settings.js",
+      "bytes": 15767,
+      "sha256": "c094c2b40e8dfd78614631e0c333ef00270c2faa474b17b771ae271a78c027da"
+    },
+    {
+      "path": "js/views/stats.js",
+      "bytes": 5451,
+      "sha256": "85786ec4fe278150520ca34e31cc1ad353086845348c9f1f5151aff794ccb5d0"
+    },
+    {
+      "path": "js/views/step.js",
+      "bytes": 13077,
+      "sha256": "a622d572fda46077c15331837fb584e3bc96b0b50ebe148b9e11ed3167d12372"
+    },
+    {
+      "path": "js/views/strokes.js",
+      "bytes": 12359,
+      "sha256": "1542a0d50bc2d9ba3cd0d4adc943742cb68799907efb9222a32bc896024cc41a"
+    },
+    {
+      "path": "js/views/supplement.js",
+      "bytes": 8113,
+      "sha256": "c510f91d99f4115fd3b2800595869cbce13ca65e877fee56e73e20670afde1a2"
+    },
+    {
+      "path": "js/views/worksheet.js",
+      "bytes": 8644,
+      "sha256": "a08af09f2ee9f2c2c86eb6da9d7401432cade3bd451f2eff12238f2481c73f95"
+    },
+    {
+      "path": "js/worksheet.js",
+      "bytes": 2499,
+      "sha256": "468586840e99068e23f84232272f379105c21d814cc7a6d73cb463888a5fa5dd"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 483,
+      "sha256": "abd541e3b9c898b869da8f7b5944f915afe73bc49792b855e18d8a0644c37d08"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 6878,
+      "sha256": "2c6f50d10f7598f240d0b8f4a376a931ac6512891b0722dcf9a7b64a376dd464"
+    }
+  ],
+  "totalBytes": 21156550
+}
