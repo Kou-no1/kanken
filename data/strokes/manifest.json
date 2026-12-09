@@ -30,6 +30,85 @@
         "data/strokes/grade9-09.json",
         "data/strokes/grade9-10.json"
       ]
+    },
+    {
+      "grade": 8,
+      "characters": 200,
+      "strokes": 1881,
+      "paths": [
+        "data/strokes/grade8-01.json",
+        "data/strokes/grade8-02.json",
+        "data/strokes/grade8-03.json",
+        "data/strokes/grade8-04.json",
+        "data/strokes/grade8-05.json",
+        "data/strokes/grade8-06.json",
+        "data/strokes/grade8-07.json",
+        "data/strokes/grade8-08.json",
+        "data/strokes/grade8-09.json",
+        "data/strokes/grade8-10.json",
+        "data/strokes/grade8-11.json",
+        "data/strokes/grade8-12.json",
+        "data/strokes/grade8-13.json"
+      ]
+    },
+    {
+      "grade": 7,
+      "characters": 202,
+      "strokes": 1995,
+      "paths": [
+        "data/strokes/grade7-01.json",
+        "data/strokes/grade7-02.json",
+        "data/strokes/grade7-03.json",
+        "data/strokes/grade7-04.json",
+        "data/strokes/grade7-05.json",
+        "data/strokes/grade7-06.json",
+        "data/strokes/grade7-07.json",
+        "data/strokes/grade7-08.json",
+        "data/strokes/grade7-09.json",
+        "data/strokes/grade7-10.json",
+        "data/strokes/grade7-11.json",
+        "data/strokes/grade7-12.json",
+        "data/strokes/grade7-13.json"
+      ]
+    },
+    {
+      "grade": 6,
+      "characters": 193,
+      "strokes": 2047,
+      "paths": [
+        "data/strokes/grade6-01.json",
+        "data/strokes/grade6-02.json",
+        "data/strokes/grade6-03.json",
+        "data/strokes/grade6-04.json",
+        "data/strokes/grade6-05.json",
+        "data/strokes/grade6-06.json",
+        "data/strokes/grade6-07.json",
+        "data/strokes/grade6-08.json",
+        "data/strokes/grade6-09.json",
+        "data/strokes/grade6-10.json",
+        "data/strokes/grade6-11.json",
+        "data/strokes/grade6-12.json",
+        "data/strokes/grade6-13.json"
+      ]
+    },
+    {
+      "grade": 5,
+      "characters": 191,
+      "strokes": 2021,
+      "paths": [
+        "data/strokes/grade5-01.json",
+        "data/strokes/grade5-02.json",
+        "data/strokes/grade5-03.json",
+        "data/strokes/grade5-04.json",
+        "data/strokes/grade5-05.json",
+        "data/strokes/grade5-06.json",
+        "data/strokes/grade5-07.json",
+        "data/strokes/grade5-08.json",
+        "data/strokes/grade5-09.json",
+        "data/strokes/grade5-10.json",
+        "data/strokes/grade5-11.json",
+        "data/strokes/grade5-12.json"
+      ]
     }
   ]
 }
