@@ -1,4 +1,4 @@
-name: Build and verify advanced glyph evidence
+name: Build and verify advanced glyph evidence (multiple old forms)
 on:
   push:
     branches: [feature/upper-grades]

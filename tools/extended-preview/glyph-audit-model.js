@@ -27,8 +27,10 @@ export function buildGlyphAudit({csvRows,joyo,pre1,one,variants,dictionarySummar
  for(const row of joyo){
   const common=row['漢字']?.['通用字体'],old=row['漢字']?.['康熙字典体'];
   if(!han(common)||oldForms.has(common))throw Error('常用漢字表の文字不正');
-  if(old&&!han(old))throw Error('康熙字典体の形式不正');
-  oldForms.set(common,old||'');
+  // 常用漢字表の「弁」は丸括弧で3字体を並記する。各文字を独立して参照する。
+  const forms=old?old.split('）（'):[];
+  if(forms.some(c=>!han(c))||new Set(forms).size!==forms.length)throw Error('康熙字典体の形式不正: '+common);
+  oldForms.set(common,forms);
  }
  const noteMap=new Map();
  for(const n of officialNotes.items){
@@ -44,8 +46,9 @@ export function buildGlyphAudit({csvRows,joyo,pre1,one,variants,dictionarySummar
   const unresolved=r.char===null,parent=type==='variant'?r.parentChar:null;
   const hint=unresolved?imageNameHint(s['漢字画像']):null;
   const matches=hint?(textRows.get(hint.char)||[]):[];
-  const old=parent?oldForms.get(parent)||'':'';
-  const exactJoyo=!!r.char&&!!old&&old===r.char;
+  const forms=parent?(oldForms.get(parent)||[]):[];
+  const old=forms.join('・');
+  const exactJoyo=!!r.char&&forms.includes(r.char);
   const normalizationHint=!!r.char&&!!parent&&r.char!==parent&&r.char.normalize('NFKC')===parent;
   const note=noteMap.get(r.id)||null;
   if(note&&(!unresolved||type!=='parent'||note.ref!==safeRef(r.ref)||!hint||note.alias!==hint.char||!matches.some(m=>m.group===r.group)))throw Error('公式参照メモが元資料と不一致 '+r.id);

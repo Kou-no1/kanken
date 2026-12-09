@@ -18,7 +18,7 @@ function summary(){
 function cell(label,char,point,hidden=false){const c=el('div',undefined,'audit-cell');c.append(el('strong',label),el('span',hidden?'？':char||'未解決','audit-char'),el('small',hidden?'見本で確認':point||'文字コード未確定','audit-small'));return c;}
 function pairsView(){
  const p=panel('常用漢字表の字体比較'),items=data.pairs.filter(r=>(grade==='all'||r.gradeLabel==='1/準1級'||r.gradeLabel===grade)&&(!query||[r.parent,r.old,r.rowId,r.parentCodepoint,r.oldCodepoint].some(v=>String(v).toUpperCase().includes(query.toUpperCase()))));
- p.append(el('p','固定済み常用漢字表の転記資料で完全一致した361組。通用字体と康熙字典体を確認する参考カードです。字体の表示は端末のフォントに依存します。','audit-note'));
+ p.append(el('p','固定済み常用漢字表の転記資料で完全一致した'+fmt(data.metrics.exactJoyo)+'組。通用字体と康熙字典体を確認する参考カードです。字体の表示は端末のフォントに依存します。','audit-note'));
  if(!items.length){p.append(el('p','該当する比較カードはありません。'));return p;}
  pairIndex=Math.max(0,Math.min(pairIndex,items.length-1));const item=items[pairIndex],g=el('div',undefined,'audit-pair');
  g.append(cell('通用字体',item.parent,item.parentCodepoint),cell('康熙字典体',item.old,item.oldCodepoint,!reveal));p.append(el('p',(pairIndex+1)+' / '+items.length+'組｜'+item.rowId),g);

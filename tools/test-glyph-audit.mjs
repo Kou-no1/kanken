@@ -10,9 +10,9 @@ const before=JSON.stringify(input),data=verifyGlyphAudit(buildGlyphAudit(input))
 assert.equal(JSON.stringify(input),before);
 assert.deepEqual(data,await json(dir+'glyph-audit.json'));
 assert.equal(data.metrics.rows,798);assert.equal(data.metrics.unresolved,371);assert.equal(data.metrics.unresolvedParents,122);assert.equal(data.metrics.unresolvedVariants,249);
-assert.equal(data.metrics.exactJoyo,361);assert.equal(data.metrics.unresolvedWithJoyo,26);assert.equal(data.metrics.dictionaryMissing,12);assert.equal(data.metrics.officialAlias,5);
+assert.equal(data.metrics.exactJoyo,363);assert.ok(data.pairs.some(p=>p.parent==='弁'&&p.old==='辨'));assert.ok(data.pairs.some(p=>p.parent==='弁'&&p.old==='辯'));assert.ok(!data.pairs.some(p=>p.rowId==='CE-005704'));assert.equal(data.metrics.unresolvedWithJoyo,26);assert.equal(data.metrics.dictionaryMissing,12);assert.equal(data.metrics.officialAlias,5);
 assert.equal(data.metrics.collision+data.metrics.nonCollidingHint+data.metrics.noHint,371);
-assert.equal(filterGlyphAudit(data.rows,{category:'joyo'}).length,361);
+assert.equal(filterGlyphAudit(data.rows,{category:'joyo'}).length,363);
 assert.equal(filterGlyphAudit(data.rows,{category:'officialAlias'}).length,5);
 assert.equal(filterGlyphAudit(data.rows,{grade:'準1級',category:'parent'}).length,5);
 assert.ok(data.rows.filter(r=>r.unresolved).every(r=>r.char===null&&r.glyphResolved===false));
