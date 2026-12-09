@@ -1,0 +1,927 @@
+{
+  "metadata": {
+    "version": 1,
+    "reviewStatus": "unreviewed",
+    "gradeScopeVerified": false,
+    "releaseStatus": "development-only",
+    "description": "対義・対照、類義、同音異義の独自編集案。読みの辞書照合と意味・関係・用例の校閲は別。"
+  },
+  "grades": {
+    "pre1": [
+      {
+        "id": "robust",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "堅牢",
+            "reading": "けんろう",
+            "meaning": "丈夫で容易に壊れないこと。",
+            "example": "災害に備え、□な建物を設計する。"
+          },
+          {
+            "word": "脆弱",
+            "reading": "ぜいじゃく",
+            "meaning": "もろく弱いこと。",
+            "example": "古い設備の□な部分を補強する。"
+          }
+        ],
+        "contrast": "構造や仕組みの強さと弱さを対照させる。"
+      },
+      {
+        "id": "volume",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "膨脹",
+            "reading": "ぼうちょう",
+            "meaning": "体積や規模が大きくなること。",
+            "example": "温度が上がると気体は□する。"
+          },
+          {
+            "word": "収縮",
+            "reading": "しゅうしゅく",
+            "meaning": "縮んで小さくなること。",
+            "example": "冷えると材料が□することがある。"
+          }
+        ],
+        "contrast": "膨脹は膨張とも表記される。体積などが増す方向と減る方向の違い。"
+      },
+      {
+        "id": "relief",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "安堵",
+            "reading": "あんど",
+            "meaning": "心配事が解消してほっとすること。",
+            "example": "無事に到着したという知らせに□した。"
+          },
+          {
+            "word": "不安",
+            "reading": "ふあん",
+            "meaning": "心配で落ち着かないこと。",
+            "example": "結果が分からず□を覚えた。"
+          }
+        ],
+        "contrast": "心配が解消した状態と、心配が残っている状態を対照させる。"
+      },
+      {
+        "id": "security",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "危殆",
+            "reading": "きたい",
+            "meaning": "危険な状態にあること。",
+            "example": "資金不足で事業が□に瀕した。"
+          },
+          {
+            "word": "安泰",
+            "reading": "あんたい",
+            "meaning": "無事で安らかであること。",
+            "example": "今後も暮らしが□であるよう願う。"
+          }
+        ],
+        "contrast": "危険にさらされることと、安らかで安全であることの対照。"
+      },
+      {
+        "id": "old-new",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "陳套",
+            "reading": "ちんとう",
+            "meaning": "古くから繰り返され、新鮮さを失った手法。",
+            "example": "□を脱した新しい表現を探す。"
+          },
+          {
+            "word": "新機軸",
+            "reading": "しんきじく",
+            "meaning": "従来とは異なる新しい方法や工夫。",
+            "example": "企画に□を打ち出す。"
+          }
+        ],
+        "contrast": "古く使い慣らされた手法と、新たに考案した方法を比べる。"
+      },
+      {
+        "id": "town",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "賑わう",
+            "reading": "にぎわう",
+            "meaning": "人が集まり活気があること。",
+            "example": "祭りの日には通りが□。"
+          },
+          {
+            "word": "寂れる",
+            "reading": "さびれる",
+            "meaning": "活気が失われて寂しくなること。",
+            "example": "交通の変化で旧市街が□。"
+          }
+        ],
+        "contrast": "場所の活気が盛んになることと失われることの違い。"
+      },
+      {
+        "id": "peace",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "騒擾",
+            "reading": "そうじょう",
+            "meaning": "人々が騒ぎ立て、秩序が乱れること。",
+            "example": "街の□が収まるのを待った。"
+          },
+          {
+            "word": "平穏",
+            "reading": "へいおん",
+            "meaning": "変事がなく穏やかなこと。",
+            "example": "地域の□を願う。"
+          }
+        ],
+        "contrast": "社会の秩序が乱れる状態と静かで安定した状態を対照させる。"
+      },
+      {
+        "id": "wake",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "昏睡",
+            "reading": "こんすい",
+            "meaning": "意識を失った深い状態。",
+            "example": "患者は□状態にあった。"
+          },
+          {
+            "word": "覚醒",
+            "reading": "かくせい",
+            "meaning": "眠りなどから覚めること。",
+            "example": "眠りから□する。"
+          }
+        ],
+        "contrast": "意識が深く失われている状態と覚めることを比べる。医学的な判定には用いない。"
+      },
+      {
+        "id": "admire",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "欽慕",
+            "reading": "きんぼ",
+            "meaning": "相手を尊敬し慕うこと。",
+            "example": "先人の徳を□する。"
+          },
+          {
+            "word": "敬慕",
+            "reading": "けいぼ",
+            "meaning": "尊敬し、心から慕うこと。",
+            "example": "恩師を□する。"
+          }
+        ],
+        "contrast": "ともに尊敬して慕う意味を持つ。欽慕はより文語的な表現。"
+      },
+      {
+        "id": "mediate",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "斡旋",
+            "reading": "あっせん",
+            "meaning": "双方の間に入り、物事が進むよう世話をすること。",
+            "example": "就職先の□を依頼した。"
+          },
+          {
+            "word": "仲介",
+            "reading": "ちゅうかい",
+            "meaning": "当事者の間に入り、話や取引を取り持つこと。",
+            "example": "第三者が契約の□をした。"
+          }
+        ],
+        "contrast": "両者の間に立つ点が共通する。斡旋は世話や便宜を図る行為にも用いられる。"
+      },
+      {
+        "id": "advice",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "諫言",
+            "reading": "かんげん",
+            "meaning": "相手の過ちを指摘し改めるよう意見すること。",
+            "example": "臣下が君主に□した。"
+          },
+          {
+            "word": "忠告",
+            "reading": "ちゅうこく",
+            "meaning": "相手のためを思い注意や助言をすること。",
+            "example": "友人の□に耳を傾けた。"
+          }
+        ],
+        "contrast": "相手のために意見する点が共通。諫言は特に過ちを正すことに重点がある。"
+      },
+      {
+        "id": "anguish",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "煩悶",
+            "reading": "はんもん",
+            "meaning": "心を悩ませてもだえ苦しむこと。",
+            "example": "将来をめぐって□する。"
+          },
+          {
+            "word": "苦悩",
+            "reading": "くのう",
+            "meaning": "苦しみ悩むこと。",
+            "example": "選択の難しさに□した。"
+          }
+        ],
+        "contrast": "深い悩みや苦しみを示す。煩悶には心の中でもだえる様子が強く表れる。"
+      },
+      {
+        "id": "large",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "宏大",
+            "reading": "こうだい",
+            "meaning": "広く大きいこと。",
+            "example": "□な構想を描く。"
+          },
+          {
+            "word": "壮大",
+            "reading": "そうだい",
+            "meaning": "規模が大きく立派なこと。",
+            "example": "□な計画を立てる。"
+          }
+        ],
+        "contrast": "規模が大きい点が共通。壮大には立派で雄大な印象も含まれる。"
+      },
+      {
+        "id": "fluster",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "狼狽",
+            "reading": "ろうばい",
+            "meaning": "慌てふためくこと。",
+            "example": "突然の質問に□した。"
+          },
+          {
+            "word": "動揺",
+            "reading": "どうよう",
+            "meaning": "心や物事が揺れて安定を失うこと。",
+            "example": "予想外の結果に心が□した。"
+          }
+        ],
+        "contrast": "心が落ち着かなくなる点が共通。狼狽は慌てふためく様子が強い。"
+      },
+      {
+        "id": "joy",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "欣喜",
+            "reading": "きんき",
+            "meaning": "心から喜ぶこと。",
+            "example": "吉報に□した。"
+          },
+          {
+            "word": "歓喜",
+            "reading": "かんき",
+            "meaning": "非常に喜ぶこと。",
+            "example": "優勝の知らせに□した。"
+          }
+        ],
+        "contrast": "どちらも大きな喜びを示す。欣喜は文語的な表現。"
+      },
+      {
+        "id": "appoint",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "抜擢",
+            "reading": "ばってき",
+            "meaning": "多くの人の中から優れた人を選び、重要な役目に就けること。",
+            "example": "若手を責任者に□する。"
+          },
+          {
+            "word": "登用",
+            "reading": "とうよう",
+            "meaning": "人材を取り立てて用いること。",
+            "example": "優秀な人材を□する。"
+          }
+        ],
+        "contrast": "人材を役目に就ける点が共通。抜擢は目立つ選抜や引き上げに重点がある。"
+      },
+      {
+        "id": "badge-weather",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "徽章",
+            "reading": "きしょう",
+            "meaning": "所属や資格を示すしるし。",
+            "example": "胸元に学校の□を付ける。"
+          },
+          {
+            "word": "気象",
+            "reading": "きしょう",
+            "meaning": "大気中に起こる現象。",
+            "example": "観測所で□データを集める。"
+          }
+        ],
+        "contrast": "しるしを表す語と、大気の現象を表す語。"
+      },
+      {
+        "id": "advice-return",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "諫言",
+            "reading": "かんげん",
+            "meaning": "過ちを改めるよう意見すること。",
+            "example": "臣下が君主に□した。"
+          },
+          {
+            "word": "還元",
+            "reading": "かんげん",
+            "meaning": "元に戻すことや、利益などを返すこと。",
+            "example": "研究の成果を地域社会に□する。"
+          }
+        ],
+        "contrast": "相手の過ちを指摘する行為と、元に返す行為。"
+      },
+      {
+        "id": "fatigue-specimen",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "倦怠",
+            "reading": "けんたい",
+            "meaning": "飽きたり疲れたりして気力が乏しいこと。",
+            "example": "長い作業で□感を覚えた。"
+          },
+          {
+            "word": "検体",
+            "reading": "けんたい",
+            "meaning": "検査の対象となる試料。",
+            "example": "採取した□を検査室へ送る。"
+          }
+        ],
+        "contrast": "気力が乏しい状態と、検査に用いる試料。"
+      },
+      {
+        "id": "worry-question",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "煩悶",
+            "reading": "はんもん",
+            "meaning": "悩み苦しむこと。",
+            "example": "進路を決めかねて□する。"
+          },
+          {
+            "word": "反問",
+            "reading": "はんもん",
+            "meaning": "質問に対して問い返すこと。",
+            "example": "相手の質問に□した。"
+          }
+        ],
+        "contrast": "心の苦しみと、問い返す行為。"
+      },
+      {
+        "id": "usual-quality",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "常套",
+            "reading": "じょうとう",
+            "meaning": "いつも用いられるありふれた方法。",
+            "example": "それは議論をそらす□手段だ。"
+          },
+          {
+            "word": "上等",
+            "reading": "じょうとう",
+            "meaning": "品質が優れていること。",
+            "example": "□な布地を選ぶ。"
+          }
+        ],
+        "contrast": "いつもの手法と、品質の高さ。"
+      },
+      {
+        "id": "admiration-simple",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "感歎",
+            "reading": "かんたん",
+            "meaning": "深く感じ入ること。",
+            "example": "見事な作品に□した。"
+          },
+          {
+            "word": "簡単",
+            "reading": "かんたん",
+            "meaning": "複雑でなく容易なこと。",
+            "example": "□な手順で完成する。"
+          }
+        ],
+        "contrast": "深く感じ入ることと、容易であること。"
+      },
+      {
+        "id": "joy-taboo",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "欣喜",
+            "reading": "きんき",
+            "meaning": "喜ぶこと。",
+            "example": "朗報に□した。"
+          },
+          {
+            "word": "禁忌",
+            "reading": "きんき",
+            "meaning": "してはならないとされること。",
+            "example": "地域の慣習における□を学ぶ。"
+          }
+        ],
+        "contrast": "喜びと、避けるべきこと。"
+      },
+      {
+        "id": "imposing-strange",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "魁偉",
+            "reading": "かいい",
+            "meaning": "体格などが大きく立派なこと。",
+            "example": "容貌□な人物が登場する。"
+          },
+          {
+            "word": "怪異",
+            "reading": "かいい",
+            "meaning": "不思議で怪しい出来事や存在。",
+            "example": "古い伝説に登場する□を調べる。"
+          }
+        ],
+        "contrast": "立派な風貌と、不思議な出来事。"
+      }
+    ],
+    "one": [
+      {
+        "id": "consciousness",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "明晰",
+            "reading": "めいせき",
+            "meaning": "はっきりしていて明らかなこと。",
+            "example": "□な思考で問題を整理する。"
+          },
+          {
+            "word": "朦朧",
+            "reading": "もうろう",
+            "meaning": "ぼんやりして明らかでないこと。",
+            "example": "眠気で意識が□としている。"
+          }
+        ],
+        "contrast": "思考や意識が明らかであることと、ぼんやりしていることの対照。"
+      },
+      {
+        "id": "courage",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "怯懦",
+            "reading": "きょうだ",
+            "meaning": "臆病で気が弱いこと。",
+            "example": "□な態度で責任から逃げる。"
+          },
+          {
+            "word": "勇敢",
+            "reading": "ゆうかん",
+            "meaning": "恐れず勇気を持って行動すること。",
+            "example": "□な行動で困難に立ち向かう。"
+          }
+        ],
+        "contrast": "臆病な態度と勇気ある態度を比べる。"
+      },
+      {
+        "id": "width",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "狭隘",
+            "reading": "きょうあい",
+            "meaning": "狭くゆとりがないこと。",
+            "example": "□な道路では車のすれ違いが難しい。"
+          },
+          {
+            "word": "広闊",
+            "reading": "こうかつ",
+            "meaning": "広々としていること。",
+            "example": "□な原野が広がる。"
+          }
+        ],
+        "contrast": "空間が狭いことと広いことを対照させる。"
+      },
+      {
+        "id": "frugal",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "奢侈",
+            "reading": "しゃし",
+            "meaning": "度を越してぜいたくをすること。",
+            "example": "□を戒め、出費を見直す。"
+          },
+          {
+            "word": "倹約",
+            "reading": "けんやく",
+            "meaning": "無駄遣いを控え、費用を節約すること。",
+            "example": "日々の生活で□に努める。"
+          }
+        ],
+        "contrast": "ぜいたくな支出と支出を抑えること。"
+      },
+      {
+        "id": "talk",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "饒舌",
+            "reading": "じょうぜつ",
+            "meaning": "口数が多く、よくしゃべること。",
+            "example": "得意な話題になると□になる。"
+          },
+          {
+            "word": "寡黙",
+            "reading": "かもく",
+            "meaning": "口数が少ないこと。",
+            "example": "普段は□な人物だ。"
+          }
+        ],
+        "contrast": "発言の多さと少なさを対照させる。"
+      },
+      {
+        "id": "eloquence",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "訥弁",
+            "reading": "とつべん",
+            "meaning": "話し方がたどたどしく、巧みでないこと。",
+            "example": "□ながら誠意を込めて語った。"
+          },
+          {
+            "word": "雄弁",
+            "reading": "ゆうべん",
+            "meaning": "力強く説得力のある話し方。",
+            "example": "□な演説に聴衆が耳を傾ける。"
+          }
+        ],
+        "contrast": "話す巧みさと表現力の違い。口数の多さとは別の観点。"
+      },
+      {
+        "id": "praise",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "誹謗",
+            "reading": "ひぼう",
+            "meaning": "他人を悪く言い、名誉を傷つけること。",
+            "example": "根拠のない□はやめよう。"
+          },
+          {
+            "word": "称賛",
+            "reading": "しょうさん",
+            "meaning": "良い点を認め、褒めること。",
+            "example": "その功績を□した。"
+          }
+        ],
+        "contrast": "人を悪く言う行為と評価して褒める行為を対照させる。"
+      },
+      {
+        "id": "day",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "黎明",
+            "reading": "れいめい",
+            "meaning": "夜が明けるころ。転じて新しい時代の始まり。",
+            "example": "□の空が次第に明るくなる。"
+          },
+          {
+            "word": "黄昏",
+            "reading": "たそがれ",
+            "meaning": "日暮れの薄暗い時刻。",
+            "example": "□の街を歩いた。"
+          }
+        ],
+        "contrast": "一日の始まりに近い時刻と終わりに近い時刻の対照。"
+      },
+      {
+        "id": "hesitate",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "逡巡",
+            "reading": "しゅんじゅん",
+            "meaning": "決断をためらい、なかなか進めないこと。",
+            "example": "答えを出す前に□した。"
+          },
+          {
+            "word": "躊躇",
+            "reading": "ちゅうちょ",
+            "meaning": "ためらうこと。",
+            "example": "発言するのを□した。"
+          }
+        ],
+        "contrast": "ためらいを表す二語。逡巡は決断できずぐずぐずする様子も表す。"
+      },
+      {
+        "id": "distress",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "懊悩",
+            "reading": "おうのう",
+            "meaning": "心の中で深く悩み苦しむこと。",
+            "example": "解決できない問題に□した。"
+          },
+          {
+            "word": "苦悩",
+            "reading": "くのう",
+            "meaning": "苦しみ悩むこと。",
+            "example": "難しい選択に□する。"
+          }
+        ],
+        "contrast": "悩み苦しむ点が共通。懊悩は内面的な苦しみを強く表す文語的な語。"
+      },
+      {
+        "id": "fear",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "恐懼",
+            "reading": "きょうく",
+            "meaning": "恐れおののくこと。",
+            "example": "重大な責任を前に□する。"
+          },
+          {
+            "word": "畏怖",
+            "reading": "いふ",
+            "meaning": "恐れおののくこと。",
+            "example": "自然の力に□の念を抱く。"
+          }
+        ],
+        "contrast": "恐れを抱く点が共通する。畏怖は畏敬を伴う場合もある。"
+      },
+      {
+        "id": "infer",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "忖度",
+            "reading": "そんたく",
+            "meaning": "他人の心中や意向を推し量ること。",
+            "example": "相手の意図を□する。"
+          },
+          {
+            "word": "推量",
+            "reading": "すいりょう",
+            "meaning": "分からないことを手掛かりから推し量ること。",
+            "example": "状況から結果を□した。"
+          }
+        ],
+        "contrast": "推し量る点が共通。忖度は特に他者の気持ちや意向を対象とする。"
+      },
+      {
+        "id": "luxury",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "豪奢",
+            "reading": "ごうしゃ",
+            "meaning": "非常にぜいたくで華やかなこと。",
+            "example": "□な装飾が目を引く。"
+          },
+          {
+            "word": "豪華",
+            "reading": "ごうか",
+            "meaning": "華やかで立派なこと。",
+            "example": "□な舞台を用意する。"
+          }
+        ],
+        "contrast": "華やかさを示す。豪奢にはぜいたくさの含意が強い。"
+      },
+      {
+        "id": "luck",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "僥倖",
+            "reading": "ぎょうこう",
+            "meaning": "思いがけない幸運。",
+            "example": "偶然の出会いは□だった。"
+          },
+          {
+            "word": "幸運",
+            "reading": "こううん",
+            "meaning": "運に恵まれること。",
+            "example": "□に恵まれた。"
+          }
+        ],
+        "contrast": "運に恵まれる点が共通。僥倖は予期しない幸運に重点がある。"
+      },
+      {
+        "id": "study",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "研鑽",
+            "reading": "けんさん",
+            "meaning": "学問や技芸を深く研究し磨くこと。",
+            "example": "日々の□を積む。"
+          },
+          {
+            "word": "修練",
+            "reading": "しゅうれん",
+            "meaning": "技術や心身を鍛え磨くこと。",
+            "example": "長い□を経て上達した。"
+          }
+        ],
+        "contrast": "能力を磨く点が共通。研鑽は研究を深めることにも、修練は鍛錬にも用いる。"
+      },
+      {
+        "id": "stroll",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "逍遥",
+            "reading": "しょうよう",
+            "meaning": "気ままに歩き回ること。",
+            "example": "庭園を□する。"
+          },
+          {
+            "word": "散策",
+            "reading": "さんさく",
+            "meaning": "景色などを楽しみながら歩くこと。",
+            "example": "休日に川沿いを□する。"
+          }
+        ],
+        "contrast": "歩き回る点が共通。逍遥は自由で気ままな歩き方を表す文語的な語。"
+      },
+      {
+        "id": "study-calc",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "研鑽",
+            "reading": "けんさん",
+            "meaning": "学問や技能を磨くこと。",
+            "example": "専門技術の□に努める。"
+          },
+          {
+            "word": "検算",
+            "reading": "けんさん",
+            "meaning": "計算が正しいか確かめること。",
+            "example": "解答後に□する。"
+          }
+        ],
+        "contrast": "能力を磨くことと、計算を確かめること。"
+      },
+      {
+        "id": "narrow-view",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "狷介",
+            "reading": "けんかい",
+            "meaning": "頑固で人と打ち解けにくいこと。",
+            "example": "□な性格で妥協を好まない。"
+          },
+          {
+            "word": "見解",
+            "reading": "けんかい",
+            "meaning": "ある物事についての考え方や判断。",
+            "example": "専門家の□を聞く。"
+          }
+        ],
+        "contrast": "性格の頑固さと、考え方や意見。"
+      },
+      {
+        "id": "encounter-course",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "邂逅",
+            "reading": "かいこう",
+            "meaning": "偶然に出会うこと。",
+            "example": "旅先で旧友と□した。"
+          },
+          {
+            "word": "開講",
+            "reading": "かいこう",
+            "meaning": "講義や講座を始めること。",
+            "example": "新しい講座を来月□する。"
+          }
+        ],
+        "contrast": "偶然の出会いと、講座の開始。"
+      },
+      {
+        "id": "wander-haiku",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "徘徊",
+            "reading": "はいかい",
+            "meaning": "あてもなく歩き回ること。",
+            "example": "夜の町を□する。"
+          },
+          {
+            "word": "俳諧",
+            "reading": "はいかい",
+            "meaning": "俳句や俳諧連歌などに関わる文芸。",
+            "example": "江戸時代の□を研究する。"
+          }
+        ],
+        "contrast": "歩き回る行為と、文芸の名称。"
+      },
+      {
+        "id": "eyes-name",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "瞑目",
+            "reading": "めいもく",
+            "meaning": "目を閉じること。",
+            "example": "静かに□して故人をしのぶ。"
+          },
+          {
+            "word": "名目",
+            "reading": "めいもく",
+            "meaning": "表向きの理由や名称。",
+            "example": "調査の□で出張する。"
+          }
+        ],
+        "contrast": "目を閉じる行為と、表向きの名称・理由。"
+      },
+      {
+        "id": "shock-coed",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "驚愕",
+            "reading": "きょうがく",
+            "meaning": "非常に驚くこと。",
+            "example": "突然の発表に□した。"
+          },
+          {
+            "word": "共学",
+            "reading": "きょうがく",
+            "meaning": "男女が同じ学校で学ぶこと。",
+            "example": "男女□の学校に通う。"
+          }
+        ],
+        "contrast": "大きな驚きと、学校教育の形態。"
+      },
+      {
+        "id": "wander-direction",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "彷徨",
+            "reading": "ほうこう",
+            "meaning": "さまよい歩くこと。",
+            "example": "出口を求めて□した。"
+          },
+          {
+            "word": "方向",
+            "reading": "ほうこう",
+            "meaning": "向きや方角。",
+            "example": "進む□を確かめる。"
+          }
+        ],
+        "contrast": "さまよう行為と、向き。"
+      },
+      {
+        "id": "luck-visit",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "僥倖",
+            "reading": "ぎょうこう",
+            "meaning": "思いがけない幸運。",
+            "example": "偶然助かったのは□だった。"
+          },
+          {
+            "word": "行幸",
+            "reading": "ぎょうこう",
+            "meaning": "天皇が外出すること。",
+            "example": "歴史資料で天皇の□について調べる。"
+          }
+        ],
+        "contrast": "予期しない幸運と、天皇の外出。"
+      }
+    ]
+  }
+}
