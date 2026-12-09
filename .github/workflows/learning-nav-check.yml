@@ -1,0 +1,27 @@
+name: Learning navigation checks
+on:
+  push:
+    branches: [feature/upper-grades]
+    paths:
+      - '.github/workflows/learning-nav-check.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    if: github.repository == 'Kou-no1/kanken' && github.ref == 'refs/heads/feature/upper-grades'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Navigation and grade isolation
+        run: |
+          set -e
+          node tools/test-learning-nav.mjs
+          node tools/test-grades.mjs
+          node tools/test-action-cards.mjs
+          node tools/test-service-worker.mjs
+      - name: Full validation baseline
+        run: node tools/validate.mjs
+        continue-on-error: true
