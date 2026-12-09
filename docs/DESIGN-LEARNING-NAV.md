@@ -3,3 +3,6 @@
 - 小学1〜6年生の大きな学年カード、全対応級から選ぶ受検級カード、以前の記録がある級の表示。準1級・1級は準備中。学校の学年は級の新出漢字を選ぶ目安。全読み・公式出題範囲とは区別する。
 - ホームに一つの「今日のおすすめ」を大きく提示し、理由を添える。既存 getHomeActions の優先順（要注意復習→新出STEP→今日の復習→中断検定→未開始診断→分野別ドリル）を保持し、他の学習は下から選べる。筆順練習1,026字への入口も追加。自動採点・学習記録・問題プールは変更しない。
 - 初回学年選択・級別記録の隔離・優先行動・PWAを検査。キャッシュv26。新規ロジックの実データ検査、Nodeの test-learning-nav.mjs、test-grades.mjs、test-action-cards.mjs、test-service-worker.mjs を実行対象とする。全体validate.mjsの既存エラーはPhase12で修正し、実機操作・初回オフライン起動も別途検証する。開発ブランチのみ。
+
+## 実行結果（2026-12-09）
+GitHub Actions run 48255457122 で `node tools/test-learning-nav.mjs`、`node tools/test-grades.mjs`、`node tools/test-action-cards.mjs`、`node tools/test-service-worker.mjs` がすべて成功。`node tools/validate.mjs` は既存の試験日設定とヘッダー・メタデータ不足の計43件（警告0件）で不合格。全体QAとブラウザ・端末検証は未完了。検査用の一時ワークフローは実行後に削除。
