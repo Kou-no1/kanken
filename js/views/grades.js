@@ -1,16 +1,69 @@
-// 漢検まなび帖 — 学年帯ごとに級を選択する。
-import { getGradeProfile, getGradeProfiles, getPlannedGradeProfiles, gradeUrl } from '../grade-runtime.js';
-export function renderGrades({ outlet }) {
-  const current = getGradeProfile();
-  const all = [...getGradeProfiles()].sort((a,b)=>b.grade-a.grade);
-  const groups = [['小学校の漢字',all.filter(p=>p.grade>=5)],['中学校の漢字',all.filter(p=>p.grade===4 || p.grade===3)],['高校・大学・一般',all.filter(p=>p.grade<=2.5)]];
-  const card = p => `<a class="card grade-card ${current.grade===p.grade?'is-current':''}" href="${gradeUrl(p.grade)}" ${current.grade===p.grade?'aria-current="page"':''}>
-      <span class="grade-seal">${p.mark}</span><div><h2>漢検${p.label}</h2><p>${p.levelLabel || (p.schoolYear ? '小学'+p.schoolYear+'年生修了程度' : '中学校在学程度')}</p><small>新しく学ぶ ${p.newKanjiCount}字 / 対象 ${p.scopeKanjiCount}字</small></div><strong>${current.grade===p.grade?'学習中':'この級で学ぶ ›'}</strong></a>`;
-  const planned = getPlannedGradeProfiles();
-  outlet.innerHTML = `<section class="grade-page" aria-labelledby="grade-title">
-    <div class="page-heading"><div><p class="page-eyebrow">学ぶ級を選ぶ</p><h1 id="grade-title">受検する級を選ぼう</h1></div></div>
-    <p>学習記録・復習・スタンプは級ごとに保存されます。</p>
-    ${groups.filter(([,items])=>items.length).map(([title,items])=>`<h2>${title}</h2><div class="grade-grid">${items.map(card).join('')}</div>`).join('')}
-    ${planned.length?`<h2>今後追加予定</h2><div class="grade-grid">${planned.map(p=>`<article class="card grade-card is-planned" aria-label="準備中の級"><span class="grade-seal">${p.mark}</span><div><h2>漢検${p.label}</h2><p>対象 ${p.scopeLabel}</p><small>教材を整備予定</small></div><strong>準備中</strong></article>`).join('')}</div>`:''}
-    <a class="secondary-button" href="#/home">ホームへ戻る</a></section>`;
+// 学年・受検級の目的別選択。選んだ級だけを通常の学習画面で初期化する。
+import {getGradeProfile,getGradeProfiles,getPlannedGradeProfiles,getRecordedGrades,gradeUrl} from '../grade-runtime.js';
+import {gradeGroups,initialChoiceMode,gradeCaption} from '../learning-nav.js';
+const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
+function button(title,detail,mode,change){
+ const b=el('button',undefined,'grade-mode-card');b.type='button';b.dataset.gradeMode=mode;
+ b.append(el('strong',title),el('span',detail));b.addEventListener('click',()=>change(mode));return b;
+}
+function gradeCard(p,{mode,current,recorded}){
+ const a=el('a',undefined,'card grade-card');
+ const selected=current===p.grade;
+ a.href=gradeUrl(p.grade);a.dataset.gradeChoice=String(p.grade);
+ if(selected){a.classList.add('is-current');a.setAttribute('aria-current','page');}
+ const mark=el('span',mode==='school'?String(p.schoolYear):p.mark,'grade-seal');mark.setAttribute('aria-hidden','true');
+ const copy=el('div');
+ copy.append(el('h3',gradeCaption(p,mode)),el('p',mode==='school'?'漢検'+p.label+'・この学年の漢字':p.levelLabel||(p.schoolYear?'小学'+p.schoolYear+'年生修了程度':'中学校在学程度')));
+ copy.append(el('small','新しく学ぶ '+p.newKanjiCount+'字／対象 '+p.scopeKanjiCount+'字'));
+ if(recorded.has(p.grade))copy.append(el('small','この端末に学習記録あり','grade-record-note'));
+ const call=el('strong',selected?'今の学習を続ける ›':'この'+(mode==='school'?'学年':'級')+'で学ぶ ›');
+ a.append(mark,copy,call);return a;
+}
+export function renderGrades({outlet,initial=false}){
+ const current=initial?null:getGradeProfile(),profiles=getGradeProfiles(),groups=gradeGroups(profiles);
+ const recorded=new Set(getRecordedGrades()),planned=getPlannedGradeProfiles();
+ let mode=initialChoiceMode(current,initial);
+ const root=el('section',undefined,'grade-page grade-guide');
+ root.setAttribute('aria-labelledby','grade-title');outlet.replaceChildren(root);
+ const head=el('div',undefined,'page-heading'),copy=el('div');
+ copy.append(el('p','まなびたね｜漢検まなび帖','page-eyebrow'));
+ const h=el('h1',initial?'どの学年の漢字を学ぶ？':'学年・受検級を選ぼう');h.id='grade-title';h.tabIndex=-1;copy.append(h);head.append(copy);root.append(head);
+ root.append(el('p',initial?'自分の学年や復習したい学年、受けたい漢検の級から選べます。':'学ぶ級を選び直せます。今までの記録は級ごとに残ります。'));
+ if(current){
+  const keep=el('a','漢検'+current.label+'の学習を続ける','secondary-button grade-continue');keep.href='#/home';root.append(keep);
+ }
+ const modes=el('div',undefined,'grade-mode-grid');modes.setAttribute('role','group');modes.setAttribute('aria-label','選び方');
+ const results=el('div',undefined,'grade-guide-results');
+ function change(next){
+  mode=next;draw();
+  modes.querySelector('[data-grade-mode="'+mode+'"]')?.focus();
+ }
+ modes.append(button('学年でえらぶ','学校の漢字を学ぶ・前の学年を復習する','school',change),button('漢検の級でえらぶ','受検する級や自分の目標から選ぶ','exam',change));
+ root.append(modes,results);
+ function draw(){
+  modes.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.gradeMode===mode)));
+  results.replaceChildren();
+  const shown=mode==='school'?groups.filter(g=>g.id==='primary'):groups;
+  results.append(el('p',mode==='school'?'学年のカードを押すと、その学年の漢字の学習を始められます。':'受検したい級のカードを選んでください。','grade-guide-hint'));
+  for(const g of shown){
+   results.append(el('h2',mode==='school'?'小学1〜6年生':g.label));
+   const grid=el('div',undefined,'grade-grid');
+   for(const p of g.profiles)grid.append(gradeCard(p,{mode,current:current?.grade,recorded}));
+   results.append(grid);
+  }
+  if(mode==='school'){
+   const extra=el('button','中学生・高校生以上の漢字を学ぶ','secondary-button');extra.type='button';extra.addEventListener('click',()=>change('exam'));results.append(extra);
+  }else if(planned.length){
+   results.append(el('h2','教材整備中の級'));
+   const grid=el('div',undefined,'grade-grid');
+   for(const p of planned){
+    const card=el('article',undefined,'card grade-card is-planned'),seal=el('span',p.mark,'grade-seal'),d=el('div');
+    seal.setAttribute('aria-hidden','true');d.append(el('h3','漢検'+p.label),el('p','対象 '+p.scopeLabel),el('small','通常学習・採点は準備中'));
+    card.append(seal,d,el('strong','準備中'));grid.append(card);
+   }
+   results.append(grid);
+  }
+  results.append(el('p','学年と級の対応は新出漢字の目安です。読み・熟語の正式な出題範囲や合格を保証するものではありません。','source-note'));
+ }
+ draw();h.focus();
 }

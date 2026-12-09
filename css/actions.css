@@ -43,3 +43,5 @@
  .mock-toolbar .mock-timer{grid-column:2;grid-row:1;text-align:right}
  .mock-toolbar .tool-button{grid-column:1;grid-row:1;font-size:.86rem;white-space:normal}
 }
+
+.study-next{display:grid;gap:.55rem;margin-bottom:1.2rem}.study-next h2{font-size:1.3rem;margin:0}.study-next-reason{margin:0;color:var(--ink);line-height:1.5}.study-next>.study-action{grid-template-columns:100px minmax(0,1fr) 24px;min-height:146px;padding:1rem;gap:1rem}.study-next>.study-action .study-preview{width:100px;min-height:100px}.study-next>.study-action .study-action-copy strong{font-size:clamp(1.15rem,3vw,1.6rem)}.study-next>.study-action .study-detail{font-size:1.05rem}.study-choices h2{margin:.15rem 0 .65rem}@media(max-width:520px){.study-next>.study-action{grid-template-columns:72px minmax(0,1fr) 16px;min-height:120px;padding:.75rem;gap:.7rem}.study-next>.study-action .study-preview{width:72px;min-height:80px}}

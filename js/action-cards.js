@@ -1,4 +1,5 @@
 // 漢検まなび帖 — マスターv2.3に沿った目的別CTA。教材の文字はHTMLで表示する。
+import {gradeReason} from './learning-nav.js';
 const escape = value => String(value ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const nonnegative = n => Math.max(0,Math.floor(Number(n)||0));
 
@@ -26,11 +27,24 @@ const previews={
  mock:'<span class="cta-preview-label">問題用紙</span><span class="cta-exam-lines"><b>1.</b><i></i><b>2.</b><i></i><b>3.</b><i></i></span>',
  diagnostic:'<span class="cta-preview-label">読みを確認</span><strong class="cta-word">山</strong><span class="cta-answer-line">やま</span>'
 };
-export function renderHomeActions(profile, options) {
- return getHomeActions(profile,options).map(a=>`<a class="study-action study-action--${a.id}${a.primary?' is-primary':''}" href="#/${a.id}" data-study-action="${a.id}">
+function actionHtml(a){
+ return `<a class="study-action study-action--${a.id}${a.primary?' is-primary':''}" href="#/${a.id}" data-study-action="${a.id}">
  <span class="study-preview" aria-hidden="true">${previews[a.id]}</span>
  <span class="study-action-copy">${a.primary?'<span class="study-recommend">おすすめの学習</span>':''}<strong>${escape(a.title)}</strong><span class="study-detail">${escape(a.detail)}</span><small>${escape(a.note)}</small></span>
- <span class="study-arrow" aria-hidden="true">›</span></a>`).join('');
+ <span class="study-arrow" aria-hidden="true">›</span></a>`;
+}
+export function renderHomeActions(profile, options) {
+ return getHomeActions(profile,options).map(actionHtml).join('');
+}
+export function renderHomeGuide(profile,options){
+ const actions=getHomeActions(profile,options),next=actions.find(a=>a.primary);
+ if(!next)throw Error('おすすめ学習がありません');
+ return `<section class="study-next" aria-labelledby="study-next-title">
+ <h2 id="study-next-title">${profile.grade>=8?'きょうは これから！':'今日のおすすめ'}</h2>
+ <p class="study-next-reason">${escape(gradeReason(next.id,options))}</p>
+ ${actionHtml(next)}</section>
+ <section class="study-choices" aria-labelledby="study-choices-title"><h2 id="study-choices-title">ほかの学習をえらぶ</h2>
+ <div class="study-action-grid">${actions.filter(a=>!a.primary).map(actionHtml).join('')}</div></section>`;
 }
 const fieldExamples={
  yomi:['読みを答える','山 → やま'],kakitori:['漢字を書く','やま → □'],bushu:['部首を見分ける','海 → さんずい'],

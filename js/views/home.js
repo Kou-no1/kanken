@@ -1,6 +1,6 @@
 // 漢検まなび帖 — カウントダウンと継続の仕組みを集めたホーム画面
 import { getFocusCandidates } from '../focus-training.js';
-import { renderHomeActions } from '../action-cards.js';
+import { renderHomeGuide } from '../action-cards.js';
 import { loadConfig, loadCoverage, loadKanji, loadTitles } from '../data.js';
 import { DRILL_FIELD_DEFINITIONS, getExamDefinition } from '../scoring.js';
 import { getGradeProfile } from '../grade-runtime.js';
@@ -208,14 +208,14 @@ export async function renderHome({ outlet, signal }) {
 
   outlet.innerHTML = `
     <section class="home-page" aria-labelledby="home-title">
-      <div class="page-heading"><div><p class="page-eyebrow">漢検${profile.label}・きょうの学び</p><h1 id="home-title">一歩ずつ、合格へ。</h1></div><div class="grade-heading-actions"><p class="date-label">${DATE_FORMAT.format(new Date())}</p><a class="grade-switch-link" href="#/grades">級を選ぶ</a></div></div>
+      <div class="page-heading"><div><p class="page-eyebrow">${profile.schoolYear?'小学'+profile.schoolYear+'年生・':''}漢検${profile.label}・きょうの学び</p><h1 id="home-title">一歩ずつ、合格へ。</h1></div><div class="grade-heading-actions"><p class="date-label">${DATE_FORMAT.format(new Date())}</p><a class="grade-switch-link" href="#/grades">学年・級を選ぶ</a></div></div>
 
-      <section class="study-launcher" aria-labelledby="study-actions-title">
-        <h2 id="study-actions-title">何を学ぶ？</h2>
-        <div class="study-action-grid">${renderHomeActions(profile,{nextStepCount,stepNumber:nextStep.step,stepDone,dueCount,urgentCount:dueRetries.length+relearnCount,diagnosticDone,diagnosedCount,mockInProgress:Boolean(state.mockInProgress),durationMinutes:exam.durationMinutes,totalPoints:exam.totalPoints})}</div>
+      <section class="study-launcher" aria-label="学習を選ぶ">
+        ${renderHomeGuide(profile,{nextStepCount,stepNumber:nextStep.step,stepDone,dueCount,urgentCount:dueRetries.length+relearnCount,diagnosticDone,diagnosedCount,mockInProgress:Boolean(state.mockInProgress),durationMinutes:exam.durationMinutes,totalPoints:exam.totalPoints})}
       </section>
 
       <section class="study-tools" aria-label="苦手克服と学習計画">
+        <a class="study-tool" href="#/strokes"><span class="study-tool-mark" aria-hidden="true">一→二</span><span><strong>書きじゅん・なぞり書き</strong><small>小学校1〜6年生の漢字1,026字</small></span><b aria-hidden="true">›</b></a>
         <a class="study-tool" href="#/focus"><span class="study-tool-mark" aria-hidden="true">△→○</span><span><strong>苦手だけを特訓する</strong><small>${focusCount?focusCount+'問の特訓候補':'誤答が集まる復習帳'}</small></span><b aria-hidden="true">›</b></a>
         <a class="study-tool" href="#/worksheet"><span class="study-tool-mark" aria-hidden="true">紙・✎</span><span><strong>復習プリントを作る</strong><small>間違えた問題を紙で練習</small></span><b aria-hidden="true">›</b></a>
         <a class="study-tool" href="#/plan"><span class="study-tool-mark" aria-hidden="true">計画</span><span><strong>受検までの計画を見る</strong><small>残りSTEPから学習ペースを計算</small></span><b aria-hidden="true">›</b></a>

@@ -49,7 +49,7 @@ function renderPreparing({ outlet: target, routeName }) {
     </section>`;
 }
 
-const router = createRouter({
+function buildRouter(){return createRouter({
   outlet,
   routes: {
     home: renderHome,
@@ -70,11 +70,20 @@ const router = createRouter({
     settings: renderSettings
   },
   fallback: renderHome
-});
+});}
 
 async function startApp() {
   try {
     const profile = await initializeGrade();
+    if(!profile){
+      // 初回の選択が終わるまで、級別の学習状態や同期を起動しない。
+      document.title='学年・受検級を選ぶ｜漢検まなび帖';
+      document.body.classList.add('grade-first-visit');
+      document.querySelector('.bottom-nav').hidden=true;
+      document.querySelector('.app-header').hidden=true;
+      renderGrades({outlet,initial:true});
+      return;
+    }
     configureStoreForGrade(profile);
     configureSyncForGrade(profile.grade);
     configureScoring(await loadExamConfig());
@@ -89,7 +98,7 @@ async function startApp() {
     return;
   }
   try { await initializeGamification(); } catch (_error) { /* 継続機能が使えなくても学習は開始する */ }
-  router.start();
+  buildRouter().start();
   startNotificationWatcher();
   initSync().catch(() => undefined);
 }
