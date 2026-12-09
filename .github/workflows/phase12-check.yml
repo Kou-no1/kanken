@@ -1,0 +1,40 @@
+name: Phase 12A regression suite
+on:
+  push:
+    branches: [feature/upper-grades]
+    paths:
+      - '.github/workflows/phase12-check.yml'
+permissions:
+  contents: read
+jobs:
+  checks:
+    if: github.repository == 'Kou-no1/kanken' && github.ref == 'refs/heads/feature/upper-grades'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Run full data validation and Node regression
+        shell: bash
+        run: |
+          set -u
+          node --version
+          failed=0
+          if node tools/validate.mjs; then echo 'VALIDATE PASS'; else echo 'VALIDATE FAIL'; failed=1; fi
+          passed=0
+          failed_tests=0
+          for file in tools/test-*.mjs; do
+            if test "$file" = tools/test-ui.mjs; then echo "SKIP browser-dependent $file"; continue; fi
+            echo "RUN $file"
+            if node "$file"; then
+              echo "PASS $file"
+              passed=$((passed+1))
+            else
+              echo "FAIL $file"
+              failed_tests=$((failed_tests+1))
+              failed=1
+            fi
+          done
+          echo "NODE SUITES PASS=$passed FAIL=$failed_tests"
+          exit "$failed"
