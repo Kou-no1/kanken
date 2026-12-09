@@ -3,6 +3,7 @@ import {GRADE_LABELS,FIELD_LABELS,storageKey,buildStudyPool,parseState,newState,
 const host=document.querySelector('#learning'),el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
 const btn=(label,action,cls)=>{const e=el('button',label,cls);e.type='button';e.addEventListener('click',action);return e;};
 const cache=new Map(),get=path=>{if(!cache.has(path))cache.set(path,fetch('data/'+path).then(r=>{if(!r.ok)throw Error('資料取得失敗');return r.json();}).catch(e=>{cache.delete(path);throw e;}));return cache.get(path);};
+const optionalYoji=grade=>fetch('data/yoji-'+grade+'.json').then(r=>{if(r.status===404)return null;if(!r.ok)throw Error('四字熟語資料取得失敗');return r.json();});
 let grade='pre1',pool=null,state=null,error='',serial=0,field='all',mode='recommended',limit=10,draft=false,session=[],position=0,revealed=false,results=[],sessionSeen=new Set(),saved=true;
 const modes={recommended:['今日のおすすめ','期限が来た復習 → 未確認のカード'],review:['復習だけ','確認の期限が来たカード'],new:['新しいカード','まだ自己確認していないカード'],free:['自由に確認','確認済みも含めて学ぶ']};
 const number=n=>n.toLocaleString('ja-JP');
@@ -25,6 +26,8 @@ function draw(){
  for(const [label,n] of [['出典付きカード',metrics.total],['自己確認済み',metrics.seen],['今日の復習',metrics.due],['未確認',metrics.newCount]]){const c=el('div');c.append(el('strong',number(n)),el('span',label));grid.append(c);}
  meta.append(grid,el('p','候補親字 '+number(pool.parentRows)+'件・辞書照合 '+number(pool.matched)+'件・未解決字形 '+number(pool.unresolved)+'件。公式の対象字数とは異なります。','learn-note'));
  if(pool.vocabulary)meta.append(el('p','新しい辞書語彙：'+number(pool.vocabulary.words)+'語／一字書き取り '+number(pool.vocabulary.writing)+'枚。候補字の語彙収録 '+number(pool.vocabulary.covered)+' / '+number(pool.vocabulary.focusTotal)+'字。','learn-note'));
+ if(pool.yoji)meta.append(el('p','四字熟語：'+number(pool.yoji.words)+'語／一字書き取り '+number(pool.yoji.writing)+'枚。辞書参照・語義と出題級は未確認。','learn-note'));
+ else meta.append(el('p','四字熟語の辞書参照教材は生成・検証中です。','learn-note'));
  if(error)meta.append(el('p',error,'error'));
  if(state){const p=el('progress',undefined,'learn-progress');p.max=metrics.total;p.value=metrics.seen;p.setAttribute('aria-label','自己確認したカード');meta.append(p);}
  host.append(meta);
@@ -86,9 +89,9 @@ function question(){
 async function load(key){
  const token=++serial;grade=key;pool=null;state=null;error='';field='all';mode='recommended';draft=false;sessionSeen.clear();draw();
  try{
-  const [index,dict,practice,summary,dictSummary,vocabulary]=await Promise.all([get(key+'.json'),get('dictionary-'+key+'.json'),get(key+'-practice.json'),get('summary.json'),get('dictionary-summary.json'),get('vocab-'+key+'.json')]);
+  const [index,dict,practice,summary,dictSummary,vocabulary,yoji]=await Promise.all([get(key+'.json'),get('dictionary-'+key+'.json'),get(key+'-practice.json'),get('summary.json'),get('dictionary-summary.json'),get('vocab-'+key+'.json'),optionalYoji(key)]);
   if(token!==serial)return;
-  pool=buildStudyPool(key,{index,dict,practice,summary,dictSummary,vocabulary});
+  pool=buildStudyPool(key,{index,dict,practice,summary,dictSummary,vocabulary,yoji});
   try{state=parseState(localStorage.getItem(storageKey(key)),key,pool.byId);}catch(e){error='保存済み記録の版または構造を確認できません。記録を変更せず、確認のみ利用できます。';mode='free';}
  }catch(e){if(token!==serial)return;pool=null;error='教材を確認できませんでした。再読み込みしてください。';}
  if(token===serial)draw();
