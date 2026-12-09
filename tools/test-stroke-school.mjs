@@ -1,9 +1,15 @@
+// 小学校筆順の収録台帳・字形データ・SVG数値表記の回帰検査。
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {SOURCE_REVISION,SCHOOL_COUNTS,packPaths,validateStrokeManifest,pickStrokeGrade,createStrokeIndex,sourceStart,searchStrokes} from '../js/stroke-reference.js';
 const root=new URL('../',import.meta.url),json=async path=>JSON.parse(await readFile(new URL(path,root),'utf8'));
 const manifest=validateStrokeManifest(await json('data/strokes/manifest.json'));
 const reports=[];
+assert.deepEqual(sourceStart('m1.2e1 5E1 c1,2,3,4,5,6'),{x:12,y:50});
+assert.deepEqual(sourceStart(' M.5.6 L 1,2 '),{x:.5,y:.6});
+assert.throws(()=>sourceStart('M1 1 X2 2'));
+assert.throws(()=>sourceStart('M1 2 <script>'));
+assert.throws(()=>sourceStart('M1 110 L2 2'));
 assert.equal(manifest.sourceRevision,SOURCE_REVISION);
 assert.equal(Object.values(SCHOOL_COUNTS).reduce((a,b)=>a+b,0),1026);
 assert.ok(manifest.grades.some(g=>g.grade===9));

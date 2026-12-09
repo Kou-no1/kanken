@@ -23,10 +23,13 @@ export function pickStrokeGrade(manifest,requested,appGrade){
 }
 
 export function sourceStart(d){
- if(typeof d!=="string"||!/^M[0-9.,\sCcSsQqTtLlHhVvAaZzMm+-]+$/.test(d))throw Error("線の形式不正");
- const p=d.match(/^M\s*([+-]?(?:\d+(?:\.\d*)?|\.\d+))[\s,]+([+-]?(?:\d+(?:\.\d*)?|\.\d+))/);
- if(!p)throw Error("始点不正");
- const x=Number(p[1]),y=Number(p[2]);
+ if(typeof d!=="string")throw Error("線の形式不正");
+ const s=d.trim(),numeric="[+-]?(?:\\d+(?:\\.\\d*)?|\\.\\d+)(?:[eE][+-]?\\d+)?";
+ const lexer=new RegExp(numeric+"|[MmLlHhVvCcSsQqTtAaZz]","g");
+ // 固定原資料のSVG数値・コマンドのみを許容。座標を書き換えない。
+ const tokens=s.match(lexer)||[];
+ if(s.replace(lexer,"").replace(/[\s,]/g,"")!==""||!["M","m"].includes(tokens[0])||tokens.length<3||!new RegExp("^"+numeric+"$").test(tokens[1])||!new RegExp("^"+numeric+"$").test(tokens[2]))throw Error("線の形式不正");
+ const x=Number(tokens[1]),y=Number(tokens[2]);
  if(!Number.isFinite(x)||!Number.isFinite(y)||x<0||y<0||x>109||y>109)throw Error("始点の範囲不正");
  return {x,y};
 }

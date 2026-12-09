@@ -32,7 +32,9 @@ function extract(char,expected){
  if(actual!==sha||!xml.includes('id="kvg:StrokePaths_'+hex+'"')||!xml.includes('id="kvg:'+hex+'" kvg:element="'+char+'"')||!xml.includes('viewBox="0 0 109 109"'))throw Error('原資料不一致：'+char);
  const strokes=[...xml.matchAll(/<path\b[^>]*\/>/g)].map(m=>{const s=m[0];return {id:s.match(/\bid="([^"]+)"/)?.[1],d:s.match(/\bd="([^"]+)"/)?.[1]};});
  if(strokes.length!==expected||strokes.some((s,i)=>s.id!=='kvg:'+hex+'-s'+(i+1)))throw Error('原資料と画数が不一致：'+char);
- for(const s of strokes)sourceStart(s.d);
+ for(const [i,s] of strokes.entries()){
+  try{sourceStart(s.d);}catch(error){throw Error(char+' '+sourcePath+' 第'+(i+1)+'画：'+error.message+' / '+JSON.stringify(s.d));}
+ }
  return {char,strokes:strokes.map(s=>s.d),sourcePath,blobSha:sha};
 }
 async function writeAtomic(path,content){

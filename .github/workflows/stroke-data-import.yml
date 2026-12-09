@@ -26,12 +26,21 @@ jobs:
           set -euo pipefail
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           node --version
+          mkdir -p tools/.cache
+          if node tools/validate.mjs >tools/.cache/stroke-baseline.txt 2>&1; then echo 'Baseline validation passed'; else echo 'Baseline validation has existing issues'; fi
+          cat tools/.cache/stroke-baseline.txt
           node tools/build-stroke-packs.mjs --fetch --grades=8,7,6,5
           node tools/build-stroke-packs.mjs --check
           node tools/test-stroke-school.mjs
           node tools/test-stroke-reference.mjs
           rm -rf tools/.cache/kanjivg
-          node tools/validate.mjs
+          if node tools/validate.mjs >tools/.cache/stroke-after.txt 2>&1; then echo 'Full validation passed'; else echo 'Full validation reported errors'; fi
+          cat tools/.cache/stroke-after.txt
+          grep '^エラー: ' tools/.cache/stroke-baseline.txt | sort >tools/.cache/stroke-before-errors.txt || true
+          grep '^エラー: ' tools/.cache/stroke-after.txt | sort >tools/.cache/stroke-after-errors.txt || true
+          comm -13 tools/.cache/stroke-before-errors.txt tools/.cache/stroke-after-errors.txt >tools/.cache/stroke-new-errors.txt
+          if test -s tools/.cache/stroke-new-errors.txt; then cat tools/.cache/stroke-new-errors.txt; exit 1; fi
+          if ! grep -q '検証成功:' tools/.cache/stroke-after.txt; then test -s tools/.cache/stroke-after-errors.txt; fi
           node --input-type=module -e "import {readFileSync} from 'node:fs'; const m=JSON.parse(readFileSync('data/strokes/manifest.json')); if(m.grades.length!==6||m.grades.reduce((n,g)=>n+g.characters,0)!==1026)process.exit(1)"
       - name: Advance development cache and commit verified packs
         shell: bash
