@@ -771,23 +771,23 @@
         "contrast": "歩き回る点が共通。逍遥は自由で気ままな歩き方を表す文語的な語。"
       },
       {
-        "id": "study-calc",
+        "id": "stroll-business",
         "kind": "hom",
         "terms": [
           {
-            "word": "研鑽",
-            "reading": "けんさん",
-            "meaning": "学問や技能を磨くこと。",
-            "example": "専門技術の□に努める。"
+            "word": "逍遥",
+            "reading": "しょうよう",
+            "meaning": "気ままに歩き回ること。",
+            "example": "静かな庭園を□する。"
           },
           {
-            "word": "検算",
-            "reading": "けんさん",
-            "meaning": "計算が正しいか確かめること。",
-            "example": "解答後に□する。"
+            "word": "商用",
+            "reading": "しょうよう",
+            "meaning": "商売上の用事や、商業目的で使用すること。",
+            "example": "取引先を訪ねるため□で出張する。"
           }
         ],
-        "contrast": "能力を磨くことと、計算を確かめること。"
+        "contrast": "気ままに歩く行為と、商売上の用事・用途。"
       },
       {
         "id": "narrow-view",
