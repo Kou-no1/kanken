@@ -77,7 +77,7 @@ export function csvCell(value){
 }
 
 export function reviewCsv(rows,records,meta){
-  const columns=["校閲ID","級","確認種別","元ID","グループ","文字","親字","親字ID","語","分野","問題","解答","解説","出典区分","参照URL","作業状態","確認メモ","字形台帳revision","辞書revision"];
-  const lines=[columns,...rows.map(r=>{const m=records.get(r.key)||{};return [r.key,gradeLabel(r.grade),categories[r.category],r.id,r.group,r.character,r.parent,r.parentId,r.word,r.field,r.prompt,r.answer,r.explanation,r.source,safeReference(r.reference),decisions[m.status||"pending"],m.note||"",meta.revision,meta.dictionaryRevision]})];
+  const columns=["校閲ID","級","確認種別","元ID","グループ","文字","親字","親字ID","語","分野","問題","解答","解説","出典区分","参照URL","作業状態","確認メモ","字形台帳revision","辞書revision","根拠資料名","参照箇所","修正候補"];
+  const lines=[columns,...rows.map(r=>{const m=records.get(r.key)||{};return [r.key,gradeLabel(r.grade),categories[r.category],r.id,r.group,r.character,r.parent,r.parentId,r.word,r.field,r.prompt,r.answer,r.explanation,r.source,safeReference(r.reference),decisions[m.status||"pending"],m.note||"",meta.revision,meta.dictionaryRevision,m.sourceTitle||"",m.sourceLocator||"",m.proposal||""]})];
   return "\uFEFF"+lines.map(row=>row.map(csvCell).join(",")).join("\r\n")+"\r\n";
 }

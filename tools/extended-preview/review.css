@@ -12,3 +12,5 @@
 @media(max-width:400px){.review-facts{grid-template-columns:1fr;gap:3px}.review-facts dd{margin-bottom:8px}.review-open{font-size:1.1rem}}
 
 .review-link{display:inline-block;padding:10px 16px;min-height:48px;font-weight:700;border:1px solid var(--line);border-radius:8px}
+
+.review-evidence{width:100%;max-width:100%;margin:6px 0 12px}.review-evidence[type=file]{height:auto;min-height:48px;overflow-wrap:anywhere}
