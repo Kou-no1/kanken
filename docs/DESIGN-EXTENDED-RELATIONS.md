@@ -3,3 +3,5 @@
 - 各語の表記・読みを固定版JMdictと完全一致照合。読みと表記の適用制限を守る。候補字集合は累積、各組の少なくとも一字はその級側候補。辞書収録は公式配当を証明しない。意味・関係・用例は独自編集で人的校閲前。別の正答を排除しない。
 - 上位級学習室に専用導線と3分野。通常の得点、復習記録、既存カードID、通常級、GAS、本番配信を変更しない。生成物がない場合は追加機能を隠す。
 - 生成：node tools/build-extended-vocab.mjs --check --fetch、node tools/build-extended-relations.mjs --build、同 --check。検証：node tools/test-extended-relations.mjs、node tools/validate.mjs、既存回帰、node tools/qa-extended-relations.mjs。公式範囲・人的校閲・iPad等の端末実機は未確認。
+
+2026-12-10: GitHub Actions 48434986928で固定辞書219,426項目との読み照合、48組144枚の生成・再生成一致、validateエラー0・警告0、全Node回帰、Chrome 4画面幅での両級の選択・解説・校閲前教材の記録分離を確認。初回の俳諧の説明と検算の読み不一致を修正し、逍遥・商用に差し替えた。生成済み教材は14c9915で開発ブランチへ反映。公開配信323ファイル・21,156,550バイト・cache v29は変更なし。検証用ワークフローは読み取り専用に戻す。人的校閲・公式出題級・端末実機は未確認。
