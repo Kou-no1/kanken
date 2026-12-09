@@ -1,66 +1,49 @@
-name: Prepare approved Kanken release
+name: Verify published Kanken release
 on:
   push:
     branches: [feature/upper-grades]
     paths:
       - '.github/workflows/prepare-approved-release.yml'
 permissions:
-  contents: write
-concurrency:
-  group: kanken-release-preparation
-  cancel-in-progress: false
+  contents: read
 jobs:
-  stage:
+  verify:
     if: github.repository == 'Kou-no1/kanken' && github.ref == 'refs/heads/feature/upper-grades'
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 4
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: 'b4c6bba01c8ff79ba63c63a4c2d3b292ccce9c29'
-          fetch-depth: 0
-      - name: Validate exact approved release
-        shell: bash
+          ref: '4b2b0c304d06f51306657317bab6cbb1aabc5fc6'
+          persist-credentials: false
+      - name: Verify live release files
         run: |
-          set -euo pipefail
-          test "$(git rev-parse HEAD)" = 'b4c6bba01c8ff79ba63c63a4c2d3b292ccce9c29'
-          test "$(git ls-remote origin refs/heads/main | cut -f1)" = '48150dc369a7d98901233b796b0c0497653079ec'
-          test "$(git ls-remote origin refs/heads/backup/pre-kanken-2026-12-09 | cut -f1)" = '48150dc369a7d98901233b796b0c0497653079ec'
-          test -z "$(git ls-remote origin refs/heads/release/kanken-2026-12-09)"
-          node tools/validate.mjs
-          for file in tools/test-*.mjs; do
-            if test "$file" = tools/test-ui.mjs; then continue; fi
-            node "$file"
-          done
-          node tools/build-release.mjs --build
-          CHROME="$(command -v google-chrome || command -v chromium || command -v chromium-browser || command -v microsoft-edge)"
-          node tools/qa-release.mjs "$CHROME"
-      - name: Create static release commit on staging branch only
-        shell: bash
-        run: |
-          set -euo pipefail
-          site="$GITHUB_WORKSPACE/tools/out/release-site"
-          gitdir="$GITHUB_WORKSPACE/.git"
-          mkdir -p "$GITHUB_WORKSPACE/tools/.cache"
-          export GIT_INDEX_FILE="$GITHUB_WORKSPACE/tools/.cache/release-index"
-          test ! -e "$GIT_INDEX_FILE"
-          git --git-dir="$gitdir" --work-tree="$site" -C "$site" read-tree --empty
-          git --git-dir="$gitdir" --work-tree="$site" -C "$site" add -f --all -- .
-          tree="$(git --git-dir="$gitdir" write-tree)"
           node --input-type=module <<'JS'
           import {readFileSync} from 'node:fs';
-          import {execFileSync} from 'node:child_process';
-          const manifest=JSON.parse(readFileSync('tools/out/release-site/release-manifest.json','utf8'));
-          const actual=execFileSync('git',['ls-files','-z'],{encoding:'utf8'}).split('\0').filter(Boolean).sort();
-          const expected=[...manifest.files.map(x=>x.path),'.nojekyll','release-manifest.json'].sort();
-          if(JSON.stringify(actual)!==JSON.stringify(expected))throw Error('Git配信ファイル集合不一致');
-          console.log('STAGED FILES '+actual.length);
+          import {createHash} from 'node:crypto';
+          const manifest=JSON.parse(readFileSync('release-manifest.json','utf8'));
+          const url='https://manabitane.jp/kanken/';
+          async function get(path){
+            const r=await fetch(url+path,{redirect:'follow',signal:AbortSignal.timeout(15000)});
+            if(!r.ok)throw Error(path+' HTTP '+r.status);
+            if(!r.url.startsWith(url))throw Error('Unexpected redirect '+r.url);
+            return Buffer.from(await r.arrayBuffer());
+          }
+          let live=null;
+          for(let i=0;i<3;i++){
+            try{live=JSON.parse((await get('release-manifest.json')).toString('utf8'));if(live.cache==='29'&&live.files.length===323)break;}
+            catch(e){console.log('CDN check '+(i+1)+': '+e.message);}
+            if(i<2)await new Promise(r=>setTimeout(r,5000));
+          }
+          if(JSON.stringify(live)!==JSON.stringify(manifest))throw Error('Public release manifest mismatch or unreachable');
+          const paths=['index.html','sw.js','manifest.json','js/main.js','js/backup.js','data/grades.json','data/strokes/manifest.json','data/grades/2/exam_config.json'];
+          for(const p of paths){
+            const bytes=await get(p),expected=manifest.files.find(x=>x.path===p);
+            if(!expected||createHash('sha256').update(bytes).digest('hex')!==expected.sha256)throw Error('Public file mismatch: '+p);
+            console.log('LIVE PASS '+p);
+          }
+          const hidden=await fetch(url+'tools/extended-preview/index.html',{signal:AbortSignal.timeout(15000)});
+          if(hidden.status!==404)throw Error('Unexpected development page status '+hidden.status);
+          console.log('LIVE PASS developer-only route excluded');
+          console.log('LIVE VERIFIED '+url+' cache v'+manifest.cache);
           JS
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          release="$(git commit-tree "$tree" -p '48150dc369a7d98901233b796b0c0497653079ec' -p 'b4c6bba01c8ff79ba63c63a4c2d3b292ccce9c29' -m 'release: Kanken Manabicho 10 through 2 with verified static site')"
-          test "$(git ls-remote origin refs/heads/main | cut -f1)" = '48150dc369a7d98901233b796b0c0497653079ec'
-          git push origin "$release:refs/heads/release/kanken-2026-12-09"
-          echo "RELEASE COMMIT $release"
-          echo "RELEASE TREE $tree"
-          echo 'MAIN NOT UPDATED'
