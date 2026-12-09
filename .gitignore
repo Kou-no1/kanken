@@ -6,3 +6,6 @@ tools/out/qa/
 
 # Local pinned stroke-data source checkout
 /tools/.cache/
+
+# 公開候補のローカル生成物
+/tools/out/release-site/

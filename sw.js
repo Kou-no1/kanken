@@ -1,6 +1,6 @@
 // 漢検4級アプリ — オフライン利用のためのService Worker
 const CACHE_PREFIX = `kanken-manabicho-${new URL(self.registration.scope).pathname}-`;
-const CACHE_NAME = `${CACHE_PREFIX}v28`;
+const CACHE_NAME = `${CACHE_PREFIX}v29`;
 const APP_SHELL = [
   './',
   './index.html',
@@ -68,6 +68,7 @@ const APP_SHELL = [
   './js/scoring.js',
   './js/srs.js',
   './js/store.js',
+  './js/backup.js',
   './js/step-plan.js',
   './js/sync.js',
   './js/views/home.js',
@@ -134,8 +135,20 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+// 同一ドメインに置かれる別アプリや開発用資料の要求は横取りしない。
+function isAppRequest(request) {
+  if (request.method !== 'GET') return false;
+  const url = new URL(request.url), scope = new URL(self.registration.scope);
+  if (url.origin !== scope.origin || !url.pathname.startsWith(scope.pathname)) return false;
+  const relative = url.pathname.slice(scope.pathname.length);
+  if (request.mode === 'navigate') return relative === '' || relative === 'index.html';
+  if (APP_SHELL.includes('./' + relative)) return true;
+  return /^data\/grades\/(?:10|[2-9]|2\.5)\/(?:kanji|base|steps|config|titles|coverage|exam_config)\.json$/.test(relative)
+    || /^data\/grades\/(?:10|[2-9]|2\.5)\/questions\/q_[A-Za-z0-9_]+\.json$/.test(relative)
+    || /^data\/strokes\/grade(?:10|[5-9])-\d{2}\.json$/.test(relative);
+}
 self.addEventListener('fetch', (event) => {
-  if (event.request.method !== 'GET' || new URL(event.request.url).origin !== self.location.origin) return;
+  if (!isAppRequest(event.request)) return;
   event.respondWith(
     caches.open(CACHE_NAME).then((cache) => cache.match(event.request).then((cached) => cached || fetch(event.request).then((response) => {
       if (!response || response.status !== 200 || response.type === 'opaque') return response;

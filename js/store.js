@@ -74,6 +74,7 @@ function mergeDefaults(defaults, saved) {
   if (!isPlainObject(defaults) || !isPlainObject(saved)) return saved ?? clone(defaults);
   const merged = clone(defaults);
   Object.keys(saved).forEach((key) => {
+    if (key==='__proto__'||key==='constructor'||key==='prototype') return;
     merged[key] = isPlainObject(defaults[key]) && isPlainObject(saved[key])
       ? mergeDefaults(defaults[key], saved[key])
       : saved[key];

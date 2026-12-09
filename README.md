@@ -233,3 +233,7 @@ node tools/test-service-worker.mjs
 
 ### Phase 8B（開発限定）
 固定版KANJIDIC2との完全一致照合により、準1級・1級の辞書参照カードを追加。音訓・基本画数・古典部首の自己確認用で、正式な出題範囲や別解・採点は未確認。`node tools/build-extended-dictionary.mjs --check` は固定版再取得・Git blob SHA照合・生成ファイル一致確認。通常アプリの保存・公開設定は変更しない。
+
+
+## 開発ブランチの現在の公開候補（Phase 12C）
+10級〜2級の10級種、2,136字の漢字・熟語図鑑、教育漢字1,026字の筆順・なぞり書き、学年選択・学習ナビを搭載。準1級・1級は開発用校閲資料のままです。正式な出題範囲・教材の全件校閲は別工程です。公開配信にはリポジトリ全体ではなく、`node tools/build-release.mjs --build` で作る許可リスト方式の配信候補を使用してください。詳細は docs/RELEASE-CANDIDATE.md。現行のPages設定・main・公開URLは未変更です。

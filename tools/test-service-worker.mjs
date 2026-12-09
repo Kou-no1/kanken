@@ -6,7 +6,7 @@ import vm from 'node:vm';
 const source = await readFile(new URL('../sw.js', import.meta.url), 'utf8');
 const handlers = {};
 const deleted = [];
-const currentCacheName = 'kanken-manabicho-/kanken4/-v28';
+const currentCacheName = 'kanken-manabicho-/kanken4/-v29';
 let cachedResponse;
 let networkCount = 0;
 let putCount = 0;
@@ -66,6 +66,14 @@ assert.equal(networkCount, 1);
 await Promise.resolve();
 assert.equal(putCount, 1, '取得した応答を現行キャッシュへ保存する');
 
+// 別アプリ、開発プレビュー、同一ドメインのAPI等は処理しない。
+for(const url of ['https://example.test/other-app/index.html','https://example.test/kanken4/tools/extended-preview/index.html','https://example.test/kanken4/api/user','https://other.test/kanken4/js/main.js']){
+  let intercepted=false;
+  handlers.fetch({request:{method:'GET',url,mode:'navigate'},respondWith:()=>{intercepted=true;}});
+  assert.equal(intercepted,false,url);
+  handlers.fetch({request:{method:'GET',url,mode:'same-origin'},respondWith:()=>{intercepted=true;}});
+  assert.equal(intercepted,false,url);
+}
 let notifiedUrl = '';
 let notificationWork;
 self.clients.matchAll = async () => [

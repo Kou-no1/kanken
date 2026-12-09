@@ -7,18 +7,24 @@ import {resolve,extname,sep} from 'node:path';
 const root=fileURLToPath(new URL('../../',import.meta.url));
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.md':'text/plain; charset=utf-8','.webmanifest':'application/manifest+json'};
-export async function openHarness(executable){
+export async function openHarness(executable, options={}){
+ const servedRoot=options.siteRoot?resolve(root,options.siteRoot):root;
+ if(servedRoot!==root&&!servedRoot.startsWith(root.endsWith(sep)?root:root+sep))throw Error('検証用サイトはリポジトリ内に限定');
+ const mount=options.mount||'/';
+ if(!/^\/(?:[A-Za-z0-9_-]+\/)*$/.test(mount))throw Error('検証用パスが不正');
  const server=createServer(async(req,res)=>{
   try{
    const path=decodeURIComponent(new URL(req.url,'http://127.0.0.1').pathname);
-   const file=resolve(root,'.'+(path.endsWith('/')?path+'index.html':path));
-   if(!file.startsWith(root.endsWith(sep)?root:root+sep))throw Error('outside');
+   if(!path.startsWith(mount))throw Error('outside mount');
+   const relative=path.slice(mount.length);
+   const file=resolve(servedRoot,relative.endsWith('/')||!relative?relative+'index.html':relative);
+   if(!file.startsWith(servedRoot.endsWith(sep)?servedRoot:servedRoot+sep))throw Error('outside');
    const bytes=await readFile(file);
    res.writeHead(200,{'Content-Type':mime[extname(file)]||'application/octet-stream','Cache-Control':'no-store'});res.end(bytes);
   }catch{res.writeHead(404);res.end('not found');}
  });
  await new Promise((r,j)=>{server.once('error',j);server.listen(0,'127.0.0.1',r);});
- const base='http://127.0.0.1:'+server.address().port+'/';
+ const base='http://127.0.0.1:'+server.address().port+mount;
  const dir=resolve(root,'tools/.cache');await mkdir(dir,{recursive:true});
  const profile=await mkdtemp(resolve(dir,'chrome-qa-'));
  const child=spawn(executable,['--headless=new','--no-sandbox','--disable-dev-shm-usage','--disable-background-networking','--disable-component-update','--no-first-run','--no-default-browser-check','--remote-debugging-port=0','--user-data-dir='+profile,'--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1, EXCLUDE localhost','about:blank'],{stdio:['ignore','ignore','pipe']});
