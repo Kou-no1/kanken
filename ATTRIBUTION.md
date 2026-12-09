@@ -35,3 +35,6 @@ KANJIDIC2 (Electronic Dictionary Research and Development Group) を scriptin/jm
 ## 上位級の不足字用の読み参照（2026-12-08）
 
 日本漢字能力検定協会「漢字ペディア」 https://www.kanjipedia.jp/ の個別項目で13字の読みを照合しました。項目URL、確認日、読みの種類は `data/source/upper-reference-readings.json` に記録。用語の読みという事実のみ参照し、辞書本文・図版・検定問題は転載せず問題文は独自作成。個別の級別読み範囲・商用利用条件・全教材の校閲は未確認です。
+
+## Phase 8B 開発用辞書
+KANJIDIC2 (EDRDG) via scriptin/jmdict-simplified and jkindrix/japanese-language-data、固定リビジョン `04014e06019fc9d4af76e6dbb64ec709fe863c4d` の [data/core/kanji.json](https://github.com/jkindrix/japanese-language-data/blob/04014e06019fc9d4af76e6dbb64ec709fe863c4d/data/core/kanji.json) から日本語音訓・画数・部首番号を抽出。辞書派生物・カードは [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) / [EDRDG license](https://www.edrdg.org/edrdg/licence.html)。名乗り・SKIPコード・他言語語義は取り込まない。漢検の採点基準との一致を保証しない。

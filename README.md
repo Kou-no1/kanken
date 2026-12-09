@@ -230,3 +230,6 @@ node tools/test-service-worker.mjs
 ### Phase 8A（開発限定）
 
 準1級・1級の候補字台帳、旧字・異体字の関係、付表に基づく復習素材と難読語等の独自練習を分離して整備しました。`tools/extended-preview/` は開発用の確認画面で、通常の級選択・SRS・模試・GASとは接続しません。ルートで `node tools/serve.mjs` を実行して `http://127.0.0.1:8127/tools/extended-preview/index.html` を開きます。`node tools/build-extended-draft.mjs --check` で生成ファイルの一致を確認できます。正式な級別語彙範囲、字体の許容関係、未解決字形、難読語の読み・意味の全件確認が必要です。
+
+### Phase 8B（開発限定）
+固定版KANJIDIC2との完全一致照合により、準1級・1級の辞書参照カードを追加。音訓・基本画数・古典部首の自己確認用で、正式な出題範囲や別解・採点は未確認。`node tools/build-extended-dictionary.mjs --check` は固定版再取得・Git blob SHA照合・生成ファイル一致確認。通常アプリの保存・公開設定は変更しない。
