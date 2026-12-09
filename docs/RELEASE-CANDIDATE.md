@@ -17,3 +17,13 @@
 - 全画面・操作のChrome回帰446項目すべて合格、両ブラウザ検査で未捕捉エラー0件。Chrome 158.0.8127.88。
 - テスト用の一時ワークフローを削除する。main、Pages設定、既存問題・採点・端末の保存データは変更しない。
 - 実機Safari・Apple Pencil・PWAインストールの確認、教材の人による校閲、出典の商用利用条件、現行の配信先設定の確認を残す。正式採点未確認の教材は練習用として扱う。公開を承認済みとはみなさない。
+
+## 本番公開記録（2026-12-09）
+ユーザーから本番公開の明示承認を受け、現行Pagesのmainルートを維持した。旧本番は `backup/pre-kanken-2026-12-09`（48150dc369a7d98901233b796b0c0497653079ec）に退避。開発候補 b4c6bba01c8ff79ba63c63a4c2d3b292ccce9c29 から配信物を再生成し、検証済み323ファイルと配信台帳・.nojekyllの計325ファイルの配信専用ツリーを作成。mainを強制更新せず反映した。開発用コード・一次資料・GAS・校閲画面はfeature/upper-gradesに保持し、本番配信には含めない。
+- 本番コミット：4b2b0c304d06f51306657317bab6cbb1aabc5fc6（release/kanken-2026-12-09）
+- 公開先：https://manabitane.jp/kanken/（従来のURLを維持）
+- 配信候補再検証： https://github.com/Kou-no1/kanken/actions/runs/48267932696 （validateエラー・警告0、全25 Nodeテスト成功、公開候補Chrome 7/7）
+- GitHub Pages公開： https://github.com/Kou-no1/kanken/actions/runs/48268109191 （build/deploy成功）
+- 公開URLのHTTPS確認： https://github.com/Kou-no1/kanken/actions/runs/48268288761 （配信台帳一致、主要8ファイルのSHA-256一致、開発画面404、v29確認）
+- 一時ワークフローは削除。既存端末データの直接操作・GAS変更なし。実機Safari、Apple Pencil、PWA実機再起動、教材校閲・商用利用条件の最終確認は未完了。未校閲教材を正式採点・公式検定と断定しない。
+- 復旧が必要な場合は、旧本番ブランチのツリーを親が現在mainの新規コミットとして復元し、Pages再配信を確認する。端末の学習履歴を削除する手順は採用しない。
