@@ -953,6 +953,1106 @@
       "answer": "慟哭",
       "explanation": "慟哭（どうこく）。",
       "mode": "writing"
+    },
+    {
+      "id": "yomi-096",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "斡旋",
+      "prompt": "「斡旋」の読みを答えましょう。手がかり：仕事や取引の仲立ちをする。",
+      "answer": "あっせん",
+      "explanation": "斡旋（あっせん）：仕事や取引の仲立ちをする。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-097",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "斡旋",
+      "prompt": "「あっせん」を漢字（必要なら送り仮名も）で書きましょう。手がかり：仕事や取引の仲立ちをする。",
+      "answer": "斡旋",
+      "explanation": "今回の見本は「斡旋」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-098",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "庵",
+      "prompt": "「庵」の読みを答えましょう。手がかり：質素な小さな住まい。",
+      "answer": "いおり",
+      "explanation": "庵（いおり）：質素な小さな住まい。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-099",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "庵",
+      "prompt": "「いおり」を漢字（必要なら送り仮名も）で書きましょう。手がかり：質素な小さな住まい。",
+      "answer": "庵",
+      "explanation": "今回の見本は「庵」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-100",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "鞍",
+      "prompt": "「鞍」の読みを答えましょう。手がかり：馬の背に置く乗馬用の道具。",
+      "answer": "くら",
+      "explanation": "鞍（くら）：馬の背に置く乗馬用の道具。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-101",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "鞍",
+      "prompt": "「くら」を漢字（必要なら送り仮名も）で書きましょう。手がかり：馬の背に置く乗馬用の道具。",
+      "answer": "鞍",
+      "explanation": "今回の見本は「鞍」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-102",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "葦",
+      "prompt": "「葦」の読みを答えましょう。手がかり：水辺に群生するイネ科の植物。",
+      "answer": "あし",
+      "explanation": "葦（あし）：水辺に群生するイネ科の植物。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-103",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "葦",
+      "prompt": "「あし」を漢字（必要なら送り仮名も）で書きましょう。手がかり：水辺に群生するイネ科の植物。",
+      "answer": "葦",
+      "explanation": "今回の見本は「葦」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-104",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "飴",
+      "prompt": "「飴」の読みを答えましょう。手がかり：砂糖などから作る甘い菓子。",
+      "answer": "あめ",
+      "explanation": "飴（あめ）：砂糖などから作る甘い菓子。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-105",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "飴",
+      "prompt": "「あめ」を漢字（必要なら送り仮名も）で書きましょう。手がかり：砂糖などから作る甘い菓子。",
+      "answer": "飴",
+      "explanation": "今回の見本は「飴」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-106",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "迂回",
+      "prompt": "「迂回」の読みを答えましょう。手がかり：通行止めを避けるため遠回りする。",
+      "answer": "うかい",
+      "explanation": "迂回（うかい）：通行止めを避けるため遠回りする。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-107",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "迂回",
+      "prompt": "「うかい」を漢字（必要なら送り仮名も）で書きましょう。手がかり：通行止めを避けるため遠回りする。",
+      "answer": "迂回",
+      "explanation": "今回の見本は「迂回」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-108",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "溢れる",
+      "prompt": "「溢れる」の読みを答えましょう。手がかり：水が容器からこぼれ出る。",
+      "answer": "あふれる",
+      "explanation": "溢れる（あふれる）：水が容器からこぼれ出る。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-109",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "溢れる",
+      "prompt": "「あふれる」を漢字（必要なら送り仮名も）で書きましょう。手がかり：水が容器からこぼれ出る。",
+      "answer": "溢れる",
+      "explanation": "今回の見本は「溢れる」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-110",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "厭う",
+      "prompt": "「厭う」の読みを答えましょう。手がかり：苦労を嫌って避けようとする。",
+      "answer": "いとう",
+      "explanation": "厭う（いとう）：苦労を嫌って避けようとする。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-111",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "厭う",
+      "prompt": "「いとう」を漢字（必要なら送り仮名も）で書きましょう。手がかり：苦労を嫌って避けようとする。",
+      "answer": "厭う",
+      "explanation": "今回の見本は「厭う」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-112",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "淵",
+      "prompt": "「淵」の読みを答えましょう。手がかり：川の水が深くたまった所。",
+      "answer": "ふち",
+      "explanation": "淵（ふち）：川の水が深くたまった所。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-113",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "淵",
+      "prompt": "「ふち」を漢字（必要なら送り仮名も）で書きましょう。手がかり：川の水が深くたまった所。",
+      "answer": "淵",
+      "explanation": "今回の見本は「淵」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-114",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "叡智",
+      "prompt": "「叡智」の読みを答えましょう。手がかり：すぐれた知恵。",
+      "answer": "えいち",
+      "explanation": "叡智（えいち）：すぐれた知恵。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-115",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "叡智",
+      "prompt": "「えいち」を漢字（必要なら送り仮名も）で書きましょう。手がかり：すぐれた知恵。",
+      "answer": "叡智",
+      "explanation": "今回の見本は「叡智」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-116",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "鴨",
+      "prompt": "「鴨」の読みを答えましょう。手がかり：水辺にいるカモ科の鳥。",
+      "answer": "かも",
+      "explanation": "鴨（かも）：水辺にいるカモ科の鳥。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-117",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "鴨",
+      "prompt": "「かも」を漢字（必要なら送り仮名も）で書きましょう。手がかり：水辺にいるカモ科の鳥。",
+      "answer": "鴨",
+      "explanation": "今回の見本は「鴨」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-118",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "霞",
+      "prompt": "「霞」の読みを答えましょう。手がかり：遠くの景色をぼんやりさせるもの。",
+      "answer": "かすみ",
+      "explanation": "霞（かすみ）：遠くの景色をぼんやりさせるもの。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-119",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "霞",
+      "prompt": "「かすみ」を漢字（必要なら送り仮名も）で書きましょう。手がかり：遠くの景色をぼんやりさせるもの。",
+      "answer": "霞",
+      "explanation": "今回の見本は「霞」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-120",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "凱旋",
+      "prompt": "「凱旋」の読みを答えましょう。手がかり：戦いなどに勝って帰る。",
+      "answer": "がいせん",
+      "explanation": "凱旋（がいせん）：戦いなどに勝って帰る。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-121",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "凱旋",
+      "prompt": "「がいせん」を漢字（必要なら送り仮名も）で書きましょう。手がかり：戦いなどに勝って帰る。",
+      "answer": "凱旋",
+      "explanation": "今回の見本は「凱旋」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-122",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "灌漑",
+      "prompt": "「灌漑」の読みを答えましょう。手がかり：農地へ必要な水を供給する。",
+      "answer": "かんがい",
+      "explanation": "灌漑（かんがい）：農地へ必要な水を供給する。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-123",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "灌漑",
+      "prompt": "「かんがい」を漢字（必要なら送り仮名も）で書きましょう。手がかり：農地へ必要な水を供給する。",
+      "answer": "灌漑",
+      "explanation": "今回の見本は「灌漑」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-124",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "鎧",
+      "prompt": "「鎧」の読みを答えましょう。手がかり：戦いで身を守るための防具。",
+      "answer": "よろい",
+      "explanation": "鎧（よろい）：戦いで身を守るための防具。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-125",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "鎧",
+      "prompt": "「よろい」を漢字（必要なら送り仮名も）で書きましょう。手がかり：戦いで身を守るための防具。",
+      "answer": "鎧",
+      "explanation": "今回の見本は「鎧」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-126",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "鍔",
+      "prompt": "「鍔」の読みを答えましょう。手がかり：刀の柄と刃の間にある部品。",
+      "answer": "つば",
+      "explanation": "鍔（つば）：刀の柄と刃の間にある部品。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-127",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "鍔",
+      "prompt": "「つば」を漢字（必要なら送り仮名も）で書きましょう。手がかり：刀の柄と刃の間にある部品。",
+      "answer": "鍔",
+      "explanation": "今回の見本は「鍔」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-128",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "竿",
+      "prompt": "「竿」の読みを答えましょう。手がかり：物干しなどに使う細長い棒。",
+      "answer": "さお",
+      "explanation": "竿（さお）：物干しなどに使う細長い棒。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-129",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "竿",
+      "prompt": "「さお」を漢字（必要なら送り仮名も）で書きましょう。手がかり：物干しなどに使う細長い棒。",
+      "answer": "竿",
+      "explanation": "今回の見本は「竿」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-130",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "諫める",
+      "prompt": "「諫める」の読みを答えましょう。手がかり：相手の誤りを指摘し改めるよう促す。",
+      "answer": "いさめる",
+      "explanation": "諫める（いさめる）：相手の誤りを指摘し改めるよう促す。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-131",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "諫める",
+      "prompt": "「いさめる」を漢字（必要なら送り仮名も）で書きましょう。手がかり：相手の誤りを指摘し改めるよう促す。",
+      "answer": "諫める",
+      "explanation": "今回の見本は「諫める」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-132",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "贋作",
+      "prompt": "「贋作」の読みを答えましょう。手がかり：本物に似せて作った偽物。",
+      "answer": "がんさく",
+      "explanation": "贋作（がんさく）：本物に似せて作った偽物。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-133",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "贋作",
+      "prompt": "「がんさく」を漢字（必要なら送り仮名も）で書きましょう。手がかり：本物に似せて作った偽物。",
+      "answer": "贋作",
+      "explanation": "今回の見本は「贋作」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-134",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "窺う",
+      "prompt": "「窺う」の読みを答えましょう。手がかり：相手の様子をそっと探る。",
+      "answer": "うかがう",
+      "explanation": "窺う（うかがう）：相手の様子をそっと探る。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-135",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "窺う",
+      "prompt": "「うかがう」を漢字（必要なら送り仮名も）で書きましょう。手がかり：相手の様子をそっと探る。",
+      "answer": "窺う",
+      "explanation": "今回の見本は「窺う」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-136",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "牽引",
+      "prompt": "「牽引」の読みを答えましょう。手がかり：車などを引っ張る。",
+      "answer": "けんいん",
+      "explanation": "牽引（けんいん）：車などを引っ張る。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-137",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "牽引",
+      "prompt": "「けんいん」を漢字（必要なら送り仮名も）で書きましょう。手がかり：車などを引っ張る。",
+      "answer": "牽引",
+      "explanation": "今回の見本は「牽引」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-138",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "罫線",
+      "prompt": "「罫線」の読みを答えましょう。手がかり：文字の位置をそろえるために引いた線。",
+      "answer": "けいせん",
+      "explanation": "罫線（けいせん）：文字の位置をそろえるために引いた線。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-139",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "罫線",
+      "prompt": "「けいせん」を漢字（必要なら送り仮名も）で書きましょう。手がかり：文字の位置をそろえるために引いた線。",
+      "answer": "罫線",
+      "explanation": "今回の見本は「罫線」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-140",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "喧騒",
+      "prompt": "「喧騒」の読みを答えましょう。手がかり：やかましく騒がしい状態。",
+      "answer": "けんそう",
+      "explanation": "喧騒（けんそう）：やかましく騒がしい状態。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-141",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "喧騒",
+      "prompt": "「けんそう」を漢字（必要なら送り仮名も）で書きましょう。手がかり：やかましく騒がしい状態。",
+      "answer": "喧騒",
+      "explanation": "今回の見本は「喧騒」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-142",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "硯",
+      "prompt": "「硯」の読みを答えましょう。手がかり：墨をするための道具。",
+      "answer": "すずり",
+      "explanation": "硯（すずり）：墨をするための道具。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-143",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "硯",
+      "prompt": "「すずり」を漢字（必要なら送り仮名も）で書きましょう。手がかり：墨をするための道具。",
+      "answer": "硯",
+      "explanation": "今回の見本は「硯」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-144",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "倦怠",
+      "prompt": "「倦怠」の読みを答えましょう。手がかり：飽きたり疲れたりしてだるく感じること。",
+      "answer": "けんたい",
+      "explanation": "倦怠（けんたい）：飽きたり疲れたりしてだるく感じること。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-145",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "倦怠",
+      "prompt": "「けんたい」を漢字（必要なら送り仮名も）で書きましょう。手がかり：飽きたり疲れたりしてだるく感じること。",
+      "answer": "倦怠",
+      "explanation": "今回の見本は「倦怠」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-146",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "喧嘩",
+      "prompt": "「喧嘩」の読みを答えましょう。手がかり：言い争いや争い。",
+      "answer": "けんか",
+      "explanation": "喧嘩（けんか）：言い争いや争い。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-147",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "喧嘩",
+      "prompt": "「けんか」を漢字（必要なら送り仮名も）で書きましょう。手がかり：言い争いや争い。",
+      "answer": "喧嘩",
+      "explanation": "今回の見本は「喧嘩」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-148",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "糠",
+      "prompt": "「糠」の読みを答えましょう。手がかり：玄米を精白するときに取れる粉状のもの。",
+      "answer": "ぬか",
+      "explanation": "糠（ぬか）：玄米を精白するときに取れる粉状のもの。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-149",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "糠",
+      "prompt": "「ぬか」を漢字（必要なら送り仮名も）で書きましょう。手がかり：玄米を精白するときに取れる粉状のもの。",
+      "answer": "糠",
+      "explanation": "今回の見本は「糠」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-150",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "轟く",
+      "prompt": "「轟く」の読みを答えましょう。手がかり：大きな音が辺りに響く。",
+      "answer": "とどろく",
+      "explanation": "轟く（とどろく）：大きな音が辺りに響く。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-151",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "轟く",
+      "prompt": "「とどろく」を漢字（必要なら送り仮名も）で書きましょう。手がかり：大きな音が辺りに響く。",
+      "answer": "轟く",
+      "explanation": "今回の見本は「轟く」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-152",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "昏睡",
+      "prompt": "「昏睡」の読みを答えましょう。手がかり：意識が深く失われた状態。",
+      "answer": "こんすい",
+      "explanation": "昏睡（こんすい）：意識が深く失われた状態。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-153",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "昏睡",
+      "prompt": "「こんすい」を漢字（必要なら送り仮名も）で書きましょう。手がかり：意識が深く失われた状態。",
+      "answer": "昏睡",
+      "explanation": "今回の見本は「昏睡」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-154",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "梱包",
+      "prompt": "「梱包」の読みを答えましょう。手がかり：輸送する品物を包み箱などに詰める。",
+      "answer": "こんぽう",
+      "explanation": "梱包（こんぽう）：輸送する品物を包み箱などに詰める。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-155",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "梱包",
+      "prompt": "「こんぽう」を漢字（必要なら送り仮名も）で書きましょう。手がかり：輸送する品物を包み箱などに詰める。",
+      "answer": "梱包",
+      "explanation": "今回の見本は「梱包」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-156",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "些細",
+      "prompt": "「些細」の読みを答えましょう。手がかり：わずかで取るに足らないこと。",
+      "answer": "ささい",
+      "explanation": "些細（ささい）：わずかで取るに足らないこと。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-157",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "些細",
+      "prompt": "「ささい」を漢字（必要なら送り仮名も）で書きましょう。手がかり：わずかで取るに足らないこと。",
+      "answer": "些細",
+      "explanation": "今回の見本は「些細」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-158",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "砦",
+      "prompt": "「砦」の読みを答えましょう。手がかり：敵の攻撃を防ぐための小さな防御施設。",
+      "answer": "とりで",
+      "explanation": "砦（とりで）：敵の攻撃を防ぐための小さな防御施設。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-159",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "砦",
+      "prompt": "「とりで」を漢字（必要なら送り仮名も）で書きましょう。手がかり：敵の攻撃を防ぐための小さな防御施設。",
+      "answer": "砦",
+      "explanation": "今回の見本は「砦」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-160",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "晒す",
+      "prompt": "「晒す」の読みを答えましょう。手がかり：外気や日光などに当てる。",
+      "answer": "さらす",
+      "explanation": "晒す（さらす）：外気や日光などに当てる。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-161",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "晒す",
+      "prompt": "「さらす」を漢字（必要なら送り仮名も）で書きましょう。手がかり：外気や日光などに当てる。",
+      "answer": "晒す",
+      "explanation": "今回の見本は「晒す」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-162",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "燦然",
+      "prompt": "「燦然」の読みを答えましょう。手がかり：きらきらと光り輝く様子。",
+      "answer": "さんぜん",
+      "explanation": "燦然（さんぜん）：きらきらと光り輝く様子。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-163",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "燦然",
+      "prompt": "「さんぜん」を漢字（必要なら送り仮名も）で書きましょう。手がかり：きらきらと光り輝く様子。",
+      "answer": "燦然",
+      "explanation": "今回の見本は「燦然」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-164",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "屍",
+      "prompt": "「屍」の読みを答えましょう。手がかり：死んだ人の体。",
+      "answer": "しかばね",
+      "explanation": "屍（しかばね）：死んだ人の体。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-165",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "屍",
+      "prompt": "「しかばね」を漢字（必要なら送り仮名も）で書きましょう。手がかり：死んだ人の体。",
+      "answer": "屍",
+      "explanation": "今回の見本は「屍」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-166",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "砥石",
+      "prompt": "「砥石」の読みを答えましょう。手がかり：刃物などを研ぐ石。",
+      "answer": "といし",
+      "explanation": "砥石（といし）：刃物などを研ぐ石。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-167",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "砥石",
+      "prompt": "「といし」を漢字（必要なら送り仮名も）で書きましょう。手がかり：刃物などを研ぐ石。",
+      "answer": "砥石",
+      "explanation": "今回の見本は「砥石」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-168",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "匙",
+      "prompt": "「匙」の読みを答えましょう。手がかり：物をすくうための道具。",
+      "answer": "さじ",
+      "explanation": "匙（さじ）：物をすくうための道具。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-169",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "匙",
+      "prompt": "「さじ」を漢字（必要なら送り仮名も）で書きましょう。手がかり：物をすくうための道具。",
+      "answer": "匙",
+      "explanation": "今回の見本は「匙」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-170",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "覗く",
+      "prompt": "「覗く」の読みを答えましょう。手がかり：穴などから中を見る。",
+      "answer": "のぞく",
+      "explanation": "覗く（のぞく）：穴などから中を見る。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-171",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "覗く",
+      "prompt": "「のぞく」を漢字（必要なら送り仮名も）で書きましょう。手がかり：穴などから中を見る。",
+      "answer": "覗く",
+      "explanation": "今回の見本は「覗く」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-172",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "蒔く",
+      "prompt": "「蒔く」の読みを答えましょう。手がかり：種をまいて発芽させる。",
+      "answer": "まく",
+      "explanation": "蒔く（まく）：種をまいて発芽させる。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-173",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "蒔く",
+      "prompt": "「まく」を漢字（必要なら送り仮名も）で書きましょう。手がかり：種をまいて発芽させる。",
+      "answer": "蒔く",
+      "explanation": "今回の見本は「蒔く」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-174",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "髭",
+      "prompt": "「髭」の読みを答えましょう。手がかり：口の周りやあごに生える毛。",
+      "answer": "ひげ",
+      "explanation": "髭（ひげ）：口の周りやあごに生える毛。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-175",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "髭",
+      "prompt": "「ひげ」を漢字（必要なら送り仮名も）で書きましょう。手がかり：口の周りやあごに生える毛。",
+      "answer": "髭",
+      "explanation": "今回の見本は「髭」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-176",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "櫛",
+      "prompt": "「櫛」の読みを答えましょう。手がかり：髪を整える道具。",
+      "answer": "くし",
+      "explanation": "櫛（くし）：髪を整える道具。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-177",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "櫛",
+      "prompt": "「くし」を漢字（必要なら送り仮名も）で書きましょう。手がかり：髪を整える道具。",
+      "answer": "櫛",
+      "explanation": "今回の見本は「櫛」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-178",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "濡れる",
+      "prompt": "「濡れる」の読みを答えましょう。手がかり：水分が付いて湿る。",
+      "answer": "ぬれる",
+      "explanation": "濡れる（ぬれる）：水分が付いて湿る。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-179",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "濡れる",
+      "prompt": "「ぬれる」を漢字（必要なら送り仮名も）で書きましょう。手がかり：水分が付いて湿る。",
+      "answer": "濡れる",
+      "explanation": "今回の見本は「濡れる」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-180",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "柊",
+      "prompt": "「柊」の読みを答えましょう。手がかり：とげのある葉を持つモクセイ科の常緑樹。",
+      "answer": "ひいらぎ",
+      "explanation": "柊（ひいらぎ）：とげのある葉を持つモクセイ科の常緑樹。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-181",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "柊",
+      "prompt": "「ひいらぎ」を漢字（必要なら送り仮名も）で書きましょう。手がかり：とげのある葉を持つモクセイ科の常緑樹。",
+      "answer": "柊",
+      "explanation": "今回の見本は「柊」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-182",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "竣工",
+      "prompt": "「竣工」の読みを答えましょう。手がかり：建設工事が完了すること。",
+      "answer": "しゅんこう",
+      "explanation": "竣工（しゅんこう）：建設工事が完了すること。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-183",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "竣工",
+      "prompt": "「しゅんこう」を漢字（必要なら送り仮名も）で書きましょう。手がかり：建設工事が完了すること。",
+      "answer": "竣工",
+      "explanation": "今回の見本は「竣工」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-184",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "閏年",
+      "prompt": "「閏年」の読みを答えましょう。手がかり：暦の調整のため日数を増やした年。",
+      "answer": "うるうどし",
+      "explanation": "閏年（うるうどし）：暦の調整のため日数を増やした年。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-185",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "閏年",
+      "prompt": "「うるうどし」を漢字（必要なら送り仮名も）で書きましょう。手がかり：暦の調整のため日数を増やした年。",
+      "answer": "閏年",
+      "explanation": "今回の見本は「閏年」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-186",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "渚",
+      "prompt": "「渚」の読みを答えましょう。手がかり：波が寄せる水際。",
+      "answer": "なぎさ",
+      "explanation": "渚（なぎさ）：波が寄せる水際。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-187",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "渚",
+      "prompt": "「なぎさ」を漢字（必要なら送り仮名も）で書きましょう。手がかり：波が寄せる水際。",
+      "answer": "渚",
+      "explanation": "今回の見本は「渚」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-188",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "鋤",
+      "prompt": "「鋤」の読みを答えましょう。手がかり：土を掘り起こす農具。",
+      "answer": "すき",
+      "explanation": "鋤（すき）：土を掘り起こす農具。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-189",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "鋤",
+      "prompt": "「すき」を漢字（必要なら送り仮名も）で書きましょう。手がかり：土を掘り起こす農具。",
+      "answer": "鋤",
+      "explanation": "今回の見本は「鋤」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-190",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "哨戒",
+      "prompt": "「哨戒」の読みを答えましょう。手がかり：見張りなどをして敵の接近を警戒する。",
+      "answer": "しょうかい",
+      "explanation": "哨戒（しょうかい）：見張りなどをして敵の接近を警戒する。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-191",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "哨戒",
+      "prompt": "「しょうかい」を漢字（必要なら送り仮名も）で書きましょう。手がかり：見張りなどをして敵の接近を警戒する。",
+      "answer": "哨戒",
+      "explanation": "今回の見本は「哨戒」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-192",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "秤",
+      "prompt": "「秤」の読みを答えましょう。手がかり：物の重さを量る器具。",
+      "answer": "はかり",
+      "explanation": "秤（はかり）：物の重さを量る器具。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-193",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "秤",
+      "prompt": "「はかり」を漢字（必要なら送り仮名も）で書きましょう。手がかり：物の重さを量る器具。",
+      "answer": "秤",
+      "explanation": "今回の見本は「秤」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-194",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "梢",
+      "prompt": "「梢」の読みを答えましょう。手がかり：木の枝の先端。",
+      "answer": "こずえ",
+      "explanation": "梢（こずえ）：木の枝の先端。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-195",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "梢",
+      "prompt": "「こずえ」を漢字（必要なら送り仮名も）で書きましょう。手がかり：木の枝の先端。",
+      "answer": "梢",
+      "explanation": "今回の見本は「梢」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-196",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "蛸",
+      "prompt": "「蛸」の読みを答えましょう。手がかり：八本の腕を持つ頭足類の動物。",
+      "answer": "たこ",
+      "explanation": "蛸（たこ）：八本の腕を持つ頭足類の動物。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-197",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "蛸",
+      "prompt": "「たこ」を漢字（必要なら送り仮名も）で書きましょう。手がかり：八本の腕を持つ頭足類の動物。",
+      "answer": "蛸",
+      "explanation": "今回の見本は「蛸」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-198",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "樵",
+      "prompt": "「樵」の読みを答えましょう。手がかり：山で木を切る仕事をする人。",
+      "answer": "きこり",
+      "explanation": "樵（きこり）：山で木を切る仕事をする人。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-199",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "樵",
+      "prompt": "「きこり」を漢字（必要なら送り仮名も）で書きましょう。手がかり：山で木を切る仕事をする人。",
+      "answer": "樵",
+      "explanation": "今回の見本は「樵」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-200",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "錆",
+      "prompt": "「錆」の読みを答えましょう。手がかり：金属が酸化などによって生じる生成物。",
+      "answer": "さび",
+      "explanation": "錆（さび）：金属が酸化などによって生じる生成物。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-201",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "錆",
+      "prompt": "「さび」を漢字（必要なら送り仮名も）で書きましょう。手がかり：金属が酸化などによって生じる生成物。",
+      "answer": "錆",
+      "explanation": "今回の見本は「錆」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-202",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "鞘",
+      "prompt": "「鞘」の読みを答えましょう。手がかり：刀身などを納める入れ物。",
+      "answer": "さや",
+      "explanation": "鞘（さや）：刀身などを納める入れ物。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-203",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "鞘",
+      "prompt": "「さや」を漢字（必要なら送り仮名も）で書きましょう。手がかり：刀身などを納める入れ物。",
+      "answer": "鞘",
+      "explanation": "今回の見本は「鞘」です。別表記の許容は未確認です。",
+      "mode": "writing"
+    },
+    {
+      "id": "yomi-204",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "鍬",
+      "prompt": "「鍬」の読みを答えましょう。手がかり：土を耕す農具。",
+      "answer": "くわ",
+      "explanation": "鍬（くわ）：土を耕す農具。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-205",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "鍬",
+      "prompt": "「くわ」を漢字（必要なら送り仮名も）で書きましょう。手がかり：土を耕す農具。",
+      "answer": "鍬",
+      "explanation": "今回の見本は「鍬」です。別表記の許容は未確認です。",
+      "mode": "writing"
     }
   ]
 }

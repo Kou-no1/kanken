@@ -1,0 +1,45 @@
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const names={yomi:'難読語',kakitori:'書き取り',jukujikun:'付表・熟字訓候補',ateji:'当て字候補',kokuji:'国字候補',variant:'字体',kotowaza:'故事成語・諺',classical:'文語・文章語',yoji:'四字熟語'};
+const cache=new Map();
+const get=path=>{if(!cache.has(path))cache.set(path,fetch('./data/'+path).then(r=>{if(!r.ok)throw Error('読み込み失敗');return r.json();}).catch(e=>{cache.delete(path);throw e;}));return cache.get(path);};
+let grade='pre1',mode='practice',field='all',query='',filter='all',page=0,index=0,revealed=false,serial=0;
+function pressed(selector,key,value){document.querySelectorAll(selector).forEach(b=>b.setAttribute('aria-pressed',String(b.dataset[key]===value)));}
+function reset(){page=0;index=0;revealed=false;}
+function metric(n,label){return '<div><strong>'+esc(n)+'</strong>'+esc(label)+'</div>';}
+async function render(){
+ const token=++serial,host=$('#content');pressed('[data-grade]','grade',grade);pressed('[data-mode]','mode',mode);
+ host.innerHTML='<p>教材を読み込んでいます。</p>';
+ try{
+ const summary=await get('summary.json');if(token!==serial)return;
+ const g=summary.grades[grade==='pre1'?'1.5':'1'];
+ $('#metrics').innerHTML='<div class="metrics">'+metric(g.parentRows,'親字の候補件数')+metric(g.textCandidates,'文字データあり')+metric(g.unresolvedGlyphs,'未解決字形')+metric(g.questionCount,'練習素材')+'</div><p class="hint">候補件数は公式の対象漢字数ではありません。採点に使える字体も未確定です。</p>';
+ $('#notes').innerHTML=summary.notes.map(n=>'<li>'+esc(n)+'</li>').join('');
+ if(mode==='practice'){
+  const pool=(await get(grade+'-practice.json')).questions;if(token!==serial)return;
+  const active=['all',...Object.keys(names).filter(f=>pool.some(q=>q.field===f))];if(!active.includes(field))field='all';
+  const items=pool.filter(q=>field==='all'||q.field===field);
+  index=Math.min(index,Math.max(0,items.length-1));const q=items[index];
+  host.innerHTML='<p class="hint">自主練習です。級別の出題範囲、別解、読みの分類は未確認。紙に書くか頭の中で考え、見本を確認してください。正誤や得点は保存しません。</p><div class="buttons" role="group" aria-label="分野">'+active.map(f=>'<button type="button" data-field="'+esc(f)+'" aria-pressed="'+(f===field)+'">'+esc(f==='all'?'すべて':names[f])+' '+pool.filter(q=>f==='all'||q.field===f).length+'</button>').join('')+'</div>';
+  if(q){host.innerHTML+='<article class="practice-card"><p class="eyebrow">'+(index+1)+' / '+items.length+'問｜'+esc(names[q.field])+'｜'+(q.reviewStatus==='source-matched'?'付表参照':'独自問題・校閲前')+'</p><h3>'+esc(q.prompt)+'</h3>'+(q.mode==='writing'?'<div class="paper-space" aria-label="紙に書いて練習"></div>':'')+'<button type="button" id="reveal" aria-expanded="'+revealed+'">'+(revealed?'見本を隠す':'見本と説明を見る')+'</button>'+(revealed?'<div class="answer"><strong>'+esc(q.answer)+'</strong><p>'+esc(q.explanation)+'</p></div>':'')+'<div class="pager"><button type="button" id="prev" '+(index===0?'disabled':'')+'>前の問題</button><button type="button" id="next" '+(index>=items.length-1?'disabled':'')+'>次の問題</button></div></article>';}
+  else host.innerHTML+='<p>この分野の素材は準備中です。</p>';
+  host.querySelectorAll('[data-field]').forEach(b=>b.addEventListener('click',()=>{field=b.dataset.field;reset();render();}));
+  $('#reveal')?.addEventListener('click',()=>{revealed=!revealed;render();});
+  $('#prev')?.addEventListener('click',()=>{index--;revealed=false;render();});
+  $('#next')?.addEventListener('click',()=>{index++;revealed=false;render();});
+ }else{
+  const data=await get(mode==='variants'?'variants.json':grade+'.json');if(token!==serial)return;
+  const rows=mode==='variants'?data.filter(v=>grade==='one'||v.label!=='1級'):data.items;
+  const matches=rows.filter(x=>(filter==='all'||(filter==='missing'?x.char===null:x.char!==null))&&(!query||[x.char,x.parentChar,x.id,x.group].some(v=>String(v??'').includes(query))));
+  const total=Math.max(1,Math.ceil(matches.length/40));page=Math.min(page,total-1);
+  host.innerHTML='<p class="hint">'+(mode==='variants'?'字体の関係候補を表示します。同値採点には使用しません。':'字形が未解決の項目はIDを残し、推測で補いません。')+'</p><div class="filters"><label for="query">字・ID</label><input id="query" type="search" placeholder="例：鞍、CE-000001" value="'+esc(query)+'"><button type="button" id="search">検索</button></div><div class="buttons" role="group" aria-label="字形の状態">'+[['all','すべて'],['text','文字あり'],['missing','字形未解決']].map(([k,label])=>'<button type="button" data-filter="'+k+'" aria-pressed="'+(filter===k)+'">'+label+'</button>').join('')+'</div><p>'+matches.length+'件｜'+(page+1)+' / '+total+'ページ</p><div class="result-list">'+matches.slice(page*40,page*40+40).map(x=>'<article class="entry"><div class="glyph">'+(x.char?esc(x.char):'未解決')+(mode==='variants'?' → '+(x.parentChar?esc(x.parentChar):'未解決'):'')+'</div><strong>'+esc(x.kind)+'・'+esc(x.label)+'</strong><small>'+esc(x.id)+'</small><small>'+esc(x.group)+'</small>'+(mode==='variants'?'<small>同値関係：未確認</small>':'')+'</article>').join('')+'</div><div class="pager"><button id="prev" type="button" '+(page===0?'disabled':'')+'>前へ</button><button id="next" type="button" '+(page>=total-1?'disabled':'')+'>次へ</button></div>';
+  const search=()=>{query=$('#query').value.trim();page=0;render();};
+  $('#search').addEventListener('click',search);$('#query').addEventListener('keydown',e=>{if(e.key==='Enter')search();});
+  host.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;page=0;render();}));
+  $('#prev').addEventListener('click',()=>{page--;render();});$('#next').addEventListener('click',()=>{page++;render();});
+ }
+ }catch(e){if(token!==serial)return;host.innerHTML='<p class="error" role="alert">教材を読み込めませんでした。HTTPサーバーから開いてください。</p><button id="retry" type="button">再試行</button>';$('#retry').addEventListener('click',render);}
+}
+document.querySelectorAll('[data-grade]').forEach(b=>b.addEventListener('click',()=>{grade=b.dataset.grade;field='all';query='';filter='all';reset();render();}));
+document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.mode;field='all';query='';filter='all';reset();render();}));
+render();

@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>漢検まなび帖 開発限定｜準1級・1級</title><link rel="stylesheet" href="preview.css"></head>
+<body><header><p class="eyebrow">まなびたね｜開発限定・未校閲</p><h1>準1級・1級 教材確認室</h1><p>出題候補の台帳と練習素材を確認するための画面。通常アプリとは接続せず、記録の保存・採点・通信送信は行いません。</p></header>
+<main><section class="panel"><h2>1. 級を選ぶ</h2><div class="buttons" role="group" aria-label="級"><button type="button" data-grade="pre1" aria-pressed="true">準1級</button><button type="button" data-grade="one" aria-pressed="false">1級</button></div><div id="metrics" role="status">読み込み中</div></section>
+<section class="panel"><h2>2. 確認する内容を選ぶ</h2><div class="buttons" role="group" aria-label="確認内容"><button type="button" data-mode="practice" aria-pressed="true">問題を練習する</button><button type="button" data-mode="index" aria-pressed="false">候補漢字を調べる</button><button type="button" data-mode="variants" aria-pressed="false">字体の関係を見る</button></div><div id="content" aria-live="polite"></div></section>
+<section class="panel"><h2>公開前の確認事項</h2><ul id="notes"></ul><p><a href="https://www.kanken.or.jp/kanken/grades/overview/">漢検公式 各級の概要・採点基準</a></p><p>元データ：mimneko/kanji-data 固定リビジョン。付表は常用漢字表由来。独自問題の校閲は未完了。</p></section></main><script type="module" src="preview.js"></script></body></html>
