@@ -3,3 +3,6 @@
 Thumbs.db
 *.log
 tools/out/qa/
+
+# Local pinned stroke-data source checkout
+/tools/.cache/

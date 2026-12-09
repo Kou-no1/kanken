@@ -1,6 +1,6 @@
-import {loadStrokePacks,loadKanjiForProfile} from '../data.js';
-import {getGradeProfiles} from '../grade-runtime.js';
-import {createStrokeIndex,searchStrokes,strokeCount,SOURCE_REVISION} from '../stroke-reference.js';
+import {loadStrokePacks,loadStrokeManifest,loadKanjiForProfile} from '../data.js';
+import {getGradeProfiles,getGradeProfile} from '../grade-runtime.js';
+import {createStrokeIndex,searchStrokes,strokeCount,SCHOOL_COUNTS,pickStrokeGrade} from '../stroke-reference.js';
 import {drawStrokeModel,drawTraceGuide} from '../stroke-drawing.js';
 import {createHandwriteCanvas} from '../handwrite.js';
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
@@ -9,17 +9,33 @@ function link(text,href){const a=el('a',text,'secondary-button');a.href=href;ret
 export async function renderStrokes({outlet,signal}){
  const root=el('section',undefined,'stroke-page');outlet.replaceChildren(root);
  let index=null,selected=null,count=0,guide=true,trace=true,api=null,timer=null,parts=null;
- let query='';
+ let query='',grade=10,manifest=null,generation=0,requestedChar=null,requestedGrade=null,notice='';
  const active=()=>!signal?.aborted&&root.isConnected;
  function stop(){if(timer!==null){clearInterval(timer);timer=null;}if(parts){parts.play.textContent='順番に見る';parts.play.setAttribute('aria-pressed','false');}}
  function destroyInk(){if(api){api.destroy();api=null;}}
- function cleanup(){stop();destroyInk();document.removeEventListener('visibilitychange',onVisibility);}
+ function cleanup(){generation++;stop();destroyInk();document.removeEventListener('visibilitychange',onVisibility);}
  function onVisibility(){if(document.hidden)stop();}
  document.addEventListener('visibilitychange',onVisibility);
  function header(title){
   const h=el('div',undefined,'page-heading'),box=el('div');
-  box.append(el('p','漢検10級｜小学1年生の漢字','page-eyebrow'),el('h1',title));
+  box.append(el('p','漢検まなび帖｜小学校の漢字','page-eyebrow'),el('h1',title));
   h.append(box,link('漢字図鑑へ','#/catalog'));root.append(h);
+ }
+ function gradePicker(){
+  if(!manifest)return;
+  const card=el('article',undefined,'card stroke-card'),grid=el('div',undefined,'stroke-grade-grid');
+  card.append(el('h2','学年をえらぶ'));
+  for(const g of [10,9,8,7,6,5]){
+   const ready=manifest.grades.some(r=>r.grade===g);
+   const b=btn('',()=>{if(g!==grade)loadGrade(g);});
+   b.classList.add('stroke-grade-button');b.setAttribute('aria-pressed',String(grade===g));b.disabled=!ready;
+   b.append(el('strong','小学'+(11-g)+'年生'),el('span',g+'級・'+SCHOOL_COUNTS[g]+'字'),el('small',ready?'筆順を練習できる':'準備中'));
+   grid.append(b);
+  }
+  const total=manifest.grades.reduce((n,g)=>n+g.characters,0);
+  card.append(el('p','収録済み '+total+' / 1,026字','source-note'),grid);
+  if(notice)card.append(el('p',notice,'source-note'));
+  root.append(card);
  }
  function renderModel(){
   if(!active()||!selected||!parts)return;
@@ -40,7 +56,7 @@ export async function renderStrokes({outlet,signal}){
   renderModel();
  }
  function showCharacter(item){
-  if(!active())return;
+  if(!active()||!item)return;
   stop();destroyInk();selected=item;count=0;guide=true;trace=true;
   const panel=root.querySelector('[data-stroke-panel]');panel.replaceChildren();
   const title=el('h2',item.char+'　'+item.strokes.length+'画');title.tabIndex=-1;
@@ -78,7 +94,7 @@ export async function renderStrokes({outlet,signal}){
   const grid=root.querySelector('[data-stroke-grid]'),status=root.querySelector('[data-stroke-count]');
   if(!grid||!index)return;
   const results=searchStrokes(index,query);
-  status.textContent=results.length+' / 80字';
+  status.textContent=results.length+' / '+index.items.length+'字';
   grid.replaceChildren();
   for(const item of results){
    const b=btn('',()=>showCharacter(item));b.classList.add('stroke-tile');
@@ -88,8 +104,8 @@ export async function renderStrokes({outlet,signal}){
   if(!results.length)grid.append(el('p','見つかりません。ほかの漢字や読みを入力してください。'));
  }
  function ready(){
-  root.replaceChildren();header('書きじゅんの練習室');
-  root.append(el('p','10級の80字。書きじゅんを見て、なぞって、見本を隠して書く練習です。学習中の級や記録は変わりません。'));
+  root.replaceChildren();header('書きじゅんの練習室');gradePicker();
+  root.append(el('p','小学'+(11-grade)+'年生（'+grade+'級）の'+index.items.length+'字。書きじゅんを見て、なぞって、見本を隠して書く練習です。学習中の級や記録は変わりません。'));
   const panel=el('section',undefined,'stroke-panel');panel.dataset.strokePanel='';root.append(panel);
   const picker=el('article',undefined,'card stroke-card');
   picker.append(el('h2','3. 練習する漢字を選ぶ'));
@@ -101,23 +117,44 @@ export async function renderStrokes({outlet,signal}){
   const source=el('a','KanjiVG');source.href='https://kanjivg.tagaini.net/';source.target='_blank';source.rel='noopener noreferrer';
   const licence=el('a','CC BY-SA 3.0');licence.href='https://creativecommons.org/licenses/by-sa/3.0/';licence.target='_blank';licence.rel='noopener noreferrer';credits.append(document.createTextNode(' 出典：'),source,document.createTextNode('／'),licence);
   root.append(credits,link('通常ドリルへ','#/drill'));
-  const hash=window.location.hash.split('?')[1]||'',requested=new URLSearchParams(hash).get('char');
-  showCharacter(index.byChar.get(requested)||index.items[0]);
+  const item=index.byChar.get(requestedChar);
+  if(requestedChar&&!item)root.append(el('p','指定の漢字はこの級の収録資料にありません。','source-note'));
+  requestedChar=null;showCharacter(item||index.items[0]);
  }
- async function load(){
-  root.replaceChildren();header('書きじゅんの練習室');root.append(el('p','筆順資料を確認しています。'));
+ async function loadGrade(nextGrade){
+  const serial=++generation;
+  stop();destroyInk();parts=null;index=null;selected=null;query='';grade=nextGrade;
+  root.replaceChildren();header('書きじゅんの練習室');gradePicker();root.append(el('p','筆順資料を確認しています。'));
   try{
-   const profile=getGradeProfiles().find(p=>p.grade===10);
-   if(!profile)throw Error('配当データ未取得');
-   const [packs,master]=await Promise.all([loadStrokePacks(),loadKanjiForProfile(profile)]);
-   if(!active())return;
-   index=createStrokeIndex(packs,master);ready();
+   const profile=getGradeProfiles().find(p=>p.grade===grade);
+   const record=manifest.grades.find(r=>r.grade===grade);
+   if(!profile||!record)throw Error('配当データ未取得');
+   const [packs,master]=await Promise.all([loadStrokePacks(grade,manifest),loadKanjiForProfile(profile)]);
+   if(!active()||serial!==generation)return;
+   index=createStrokeIndex(packs,master,grade);
+   if(index.items.reduce((n,x)=>n+x.strokes.length,0)!==record.strokes)throw Error('総画数不一致');
+   ready();
   }catch(e){
-   if(!active())return;
-   root.replaceChildren();header('筆順資料を開けませんでした');root.append(el('p','資料の版や画数を確認できないため、筆順の表示を中止しました。オンラインで再読み込みしてください。'),btn('もう一度読み込む',load,true));
+   if(!active()||serial!==generation)return;
+   root.replaceChildren();header('筆順資料を開けませんでした');gradePicker();root.append(el('p','資料の版や画数を確認できないため、この級の筆順表示を中止しました。'),btn('もう一度読み込む',()=>loadGrade(grade),true));
   }
  }
+ async function init(){
+  root.replaceChildren();header('書きじゅんの練習室');root.append(el('p','収録状況を確認しています。'));
+  try{
+   manifest=await loadStrokeManifest();if(!active())return;
+   const params=new URLSearchParams(window.location.hash.split('?')[1]||'');
+   requestedChar=params.get('char');
+   const raw=params.get('grade');
+   requestedGrade=raw===null?(requestedChar?10:null):Number(raw);
+   grade=pickStrokeGrade(manifest,requestedGrade,getGradeProfile().grade);
+   if(requestedGrade!==null&&grade!==requestedGrade){
+    notice='指定の級の筆順資料はまだ収録されていません。収録済みの級から選んでください。';requestedChar=null;
+   }
+   await loadGrade(grade);
+  }catch(e){if(!active())return;root.replaceChildren();header('収録状況を開けませんでした');root.append(el('p','オンラインで再読み込みしてください。'),btn('再試行',init,true));}
+ }
  if(signal)signal.addEventListener('abort',cleanup,{once:true});
- await load();
+ await init();
  return cleanup;
 }

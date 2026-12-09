@@ -1,6 +1,6 @@
 // 漢検4級アプリ — オフライン利用のためのService Worker
 const CACHE_PREFIX = `kanken-manabicho-${new URL(self.registration.scope).pathname}-`;
-const CACHE_NAME = `${CACHE_PREFIX}v23`;
+const CACHE_NAME = `${CACHE_PREFIX}v24`;
 const APP_SHELL = [
   './',
   './index.html',
@@ -30,6 +30,7 @@ const APP_SHELL = [
   './data/strokes/grade10-04.json',
   './data/strokes/grade10-05.json',
   './data/strokes/README.md',
+  './data/strokes/manifest.json',
   './js/supplement-context.js',
   './data/source/supplemental-context-drafts.json',
   './js/views/supplement.js',
@@ -107,11 +108,17 @@ async function schoolAssets() {
     [...config.fields, ...(config.supplementalFields || [])].forEach((field) => assets.push(`${root}/questions/q_${field.id}.json`));
     if (profile.diagnostic.enabled) assets.push(`${root}/questions/q_yomi_base.json`);
   }
+  const strokeManifest = await fetch('./data/strokes/manifest.json').then(response => { if (!response.ok) throw new Error('筆順台帳を取得できません'); return response.json(); });
+  if (strokeManifest.version !== 1 || strokeManifest.sourceRevision !== 'bd13ffbcc9d85cb86ae98bbbf001d9069220b901' || !Array.isArray(strokeManifest.grades)) throw new Error('筆順台帳の版が不正');
+  for (const grade of strokeManifest.grades) {
+    if (!Array.isArray(grade.paths) || !grade.paths.every(p => /^data\/strokes\/grade(?:10|[5-9])-\d{2}\.json$/.test(p))) throw new Error('筆順パックのパスが不正');
+    assets.push(...grade.paths.map(p => './' + p));
+  }
   return [...new Set(assets)];
 }
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(schoolAssets().then((assets) => caches.open(CACHE_NAME).then((cache) => cache.addAll([...APP_SHELL, ...assets]))));
+  event.waitUntil(schoolAssets().then((assets) => caches.open(CACHE_NAME).then((cache) => cache.addAll([...new Set([...APP_SHELL, ...assets])]))));
   self.skipWaiting();
 });
 

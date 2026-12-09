@@ -21,7 +21,7 @@ export async function renderSupplement({outlet,signal}){
   if(!active())return;
   root.replaceChildren();header('もっと練習する');
   root.append(el('p','答えを考え、見本を確認する追加練習です。学習記録・模試・称号には入りません。'));
-  const strokeLink=el('a','書きじゅんを見て書く（10級・80字）','primary-button');strokeLink.href='#/strokes';root.append(strokeLink);
+  const strokeLink=el('a','書きじゅんを見て書く（小学校の漢字）','primary-button');strokeLink.href='#/strokes';root.append(strokeLink);
   root.append(el('p','漢字の配当を目安にした参考練習です。正式な級別出題範囲や読みの習得学年は未確認です。','source-note'));
   const settings=el('article',undefined,'card supplement-settings');
   const toggle=btn(showDraft?'校閲前の問題を隠す':'校閲前の参考問題も練習する',()=>{showDraft=!showDraft;if(!showDraft&&field!=='addYomi')field='addYomi';picker();root.querySelector('[data-toggle]')?.focus();});toggle.dataset.toggle='';toggle.setAttribute('aria-pressed',String(showDraft));

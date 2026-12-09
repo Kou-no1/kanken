@@ -103,7 +103,15 @@ export async function loadSupplementDrafts(){ return loadJson('./data/source/sup
 
 export async function loadContextSupplementDrafts(){ return loadJson('./data/source/supplemental-context-drafts.json'); }
 
-// 固定版KanjiVGの10級用筆順パック。外部CDNには接続しない。
-export async function loadStrokePacks(){
-  return Promise.all([1,2,3,4,5].map(n=>loadJson('./data/strokes/grade10-0'+n+'.json')));
+// 固定版KanjiVGの級別筆順資料。実行時に外部CDNへ接続しない。
+export async function loadStrokeManifest(){
+  const {validateStrokeManifest}=await import('./stroke-reference.js');
+  return validateStrokeManifest(await loadJson('./data/strokes/manifest.json'));
+}
+export async function loadStrokePacks(grade=10,manifest=null){
+  const data=manifest||await loadStrokeManifest();
+  const {validateStrokeManifest}=await import('./stroke-reference.js');
+  const record=validateStrokeManifest(data).grades.find(x=>x.grade===grade);
+  if(!record)throw Error('この級の筆順資料は準備中です。');
+  return Promise.all(record.paths.map(p=>loadJson('./'+p)));
 }

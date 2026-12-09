@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sourceRevision": "bd13ffbcc9d85cb86ae98bbbf001d9069220b901",
+  "grades": [
+    {
+      "grade": 10,
+      "characters": 80,
+      "strokes": 400,
+      "paths": [
+        "data/strokes/grade10-01.json",
+        "data/strokes/grade10-02.json",
+        "data/strokes/grade10-03.json",
+        "data/strokes/grade10-04.json",
+        "data/strokes/grade10-05.json"
+      ]
+    },
+    {
+      "grade": 9,
+      "characters": 160,
+      "strokes": 1318,
+      "paths": [
+        "data/strokes/grade9-01.json",
+        "data/strokes/grade9-02.json",
+        "data/strokes/grade9-03.json",
+        "data/strokes/grade9-04.json",
+        "data/strokes/grade9-05.json",
+        "data/strokes/grade9-06.json",
+        "data/strokes/grade9-07.json",
+        "data/strokes/grade9-08.json",
+        "data/strokes/grade9-09.json",
+        "data/strokes/grade9-10.json"
+      ]
+    }
+  ]
+}
