@@ -77,6 +77,7 @@ export function renderDrill({ outlet, signal }) {
         <div data-drill-recommend aria-live="polite"><p>分野ごとの記録を確認しています。</p></div>
         <h2 class="drill-field-heading">3. 分野を選んでスタート</h2>
         <div class="field-grid">${fieldCards()}</div>
+        <a class="card supplement-entry" href="#/supplement"><strong>もっと練習する</strong><span>読みの □・対になることば・熟語の組み立て</span><small>参考練習・学習記録には入りません</small></a>
       </section>`;
     function refresh(){
       if(current!==generation||signal?.aborted)return;

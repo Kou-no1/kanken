@@ -5,6 +5,7 @@ import { createRouter } from './router.js';
 import { renderHome } from './views/home.js';
 import { renderStep } from './views/step.js';
 import { renderDrill } from './views/drill.js';
+import { renderSupplement } from './views/supplement.js';
 import { renderMock } from './views/mock.js';
 import { renderStats } from './views/stats.js';
 import { renderSettings } from './views/settings.js';
@@ -57,6 +58,7 @@ const router = createRouter({
     diagnostic: renderDiagnostic,
     step: renderStep,
     drill: renderDrill,
+    supplement: renderSupplement,
     review: renderReview,
     focus: renderFocus,
     plan: renderPlan,

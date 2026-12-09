@@ -98,3 +98,5 @@ export async function loadContextSources() {
   ]);
   return { context, usage, titles };
 }
+
+export async function loadSupplementDrafts(){ return loadJson('./data/source/supplemental-vocab-drafts.json'); }
