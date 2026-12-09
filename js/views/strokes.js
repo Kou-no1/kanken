@@ -1,3 +1,4 @@
+// 学年別筆順・なぞり書きの練習画面。学習記録には接続しない。
 import {loadStrokePacks,loadStrokeManifest,loadKanjiForProfile} from '../data.js';
 import {getGradeProfiles,getGradeProfile} from '../grade-runtime.js';
 import {createStrokeIndex,searchStrokes,strokeCount,SCHOOL_COUNTS,pickStrokeGrade} from '../stroke-reference.js';

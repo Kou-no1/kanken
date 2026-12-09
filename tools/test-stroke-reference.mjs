@@ -1,3 +1,4 @@
+// 10級の固定筆順資料と描画前の座標検査の回帰テスト。
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {createStrokeIndex,sourceStart,strokeCount,searchStrokes,SOURCE_REVISION} from '../js/stroke-reference.js';

@@ -43,3 +43,5 @@ KANJIDIC2 (EDRDG) via scriptin/jmdict-simplified and jkindrix/japanese-language-
 KanjiVG — Copyright (C) 2009/2010/2011 Ulrich Apel、[KanjiVG](https://kanjivg.tagaini.net/) / [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。固定版 [r20250816](https://github.com/KanjiVG/kanjivg/tree/bd13ffbcc9d85cb86ae98bbbf001d9069220b901) の標準字形のSVGから、原資料の path の d 属性のみを順番のまま抽出し、JSON化してCanvasに描画します。形状や順序は変更していません。派生する筆順データ `data/strokes/grade10-*.json` は同じCC BY-SA 3.0で提供します。元字形へのリンクとblob SHAを各項目に記録しています。検定協会の公式採点基準ではありません。
 
 Phase 10D：9級160字を同じ固定版・同じライセンスで追加。data/strokes/grade9-*.json はCC BY-SA 3.0。収録台帳 manifest.json に完全取得した級だけを登録します。
+
+Phase 10D-B：小学1〜6年生（10〜5級）の教育漢字1,026字・9,662画を収録。全66パック `data/strokes/grade*.json` に同じ固定版KanjiVGの出典、blob SHA、CC BY-SA 3.0を適用します。
