@@ -17,9 +17,14 @@ async function loadJson(path) {
   }
 }
 
-export async function loadKanji() {
-  const data = await loadJson(`${getDataRoot()}/${getGradeProfile().masterFile}`);
+export async function loadKanjiForProfile(profile) {
+  if (!profile || typeof profile.dataRoot !== 'string' || typeof profile.masterFile !== 'string') throw new Error('級別教材の設定がありません');
+  const data = await loadJson(`${profile.dataRoot}/${profile.masterFile}`);
   return Array.isArray(data) ? data : (data.kanji || data.items || []);
+}
+
+export async function loadKanji() {
+  return loadKanjiForProfile(getGradeProfile());
 }
 
 export async function loadSteps() {

@@ -11,7 +11,7 @@ export function getHomeActions(profile, options={}) {
   {id:'step',title:next?(low?'あたらしい かんじを おぼえる':'新しい漢字を覚える'):(low?'おぼえた かんじを たしかめる':'新出漢字の学習状況を見る'),detail:next?(low?'つぎの '+next+'字を かいてみよう':'次のSTEP '+nonnegative(options.stepNumber)+'・新出'+next+'字を練習'):(low?'おぼえた かんじを たしかめよう':'新出ステップ完了。復習・図鑑で定着させよう'),note:next?'手書き学習':'新出学習完了'},
   {id:'drill',title:low?'もんだいに チャレンジ':'分野別ドリルに挑戦する',detail:low?'よむ・かく などを れんしゅう':'読み・書き取り・熟語など、分野を選んで練習',note:'分野別・5／10／20問'},
   {id:'review',title:low?'まちがいを ふくしゅう':'苦手な問題を復習する',detail:due?(due+'問'+(urgent?'（うち学び直し '+urgent+'問）':'')):(low?'きょうの ふくしゅうは おわり':'今日の復習は完了。記録を確認できます'),note:due?'復習する問題あり':'今日の復習 0問'},
-  {id:'catalog',title:low?'かんじを しらべる':'漢字・熟語を調べる',detail:low?'よみかた・ぶしゅを さがそう':'新出'+nonnegative(profile.newKanjiCount)+'字を読み・部首・熟語から検索',note:'漢字図鑑'},
+  {id:'catalog',title:low?'かんじを しらべる':'漢字・熟語を調べる',detail:low?'よみかた・ぶしゅ・ことばを さがそう':'今の級から10級〜2級まで、読み・部首・熟語を検索',note:'漢字・熟語大図鑑'},
   {id:'mock',title:options.mockInProgress?(low?'テストの つづきから':'練習検定を再開する'):(low?'テストに チャレンジ':'練習検定に挑戦する'),detail:options.mockInProgress?'保存した解答の続きから':nonnegative(options.durationMinutes)+'分・'+nonnegative(options.totalPoints)+'点満点を基準に練習',note:options.mockInProgress?'中断データあり':'時間を計って練習'}
  ];
  if(diag) actions.push({id:'diagnostic',title:options.diagnosticDone?'読みの診断結果を見る':options.diagnosedCount?'読みの診断を続ける':low?'よめる かんじを たしかめる':'読みの実力を確かめる',detail:options.diagnosticDone?'診断済みの問題と復習の状況':nonnegative(profile.diagnostic.durationMinutes)+'分・既習'+nonnegative(profile.baseKanjiCount)+'字の読みを確認',note:'読みの診断'});
