@@ -7,4 +7,4 @@
 - 生成・検証: `node tools/build-extended-vocab.mjs --check --fetch`、`node tools/build-extended-yoji.mjs --build`、`node tools/build-extended-yoji.mjs --check`、`node tools/test-extended-yoji.mjs`、`node tools/validate.mjs`、既存Node回帰と実機確認。固定フィクスチャのみの場合は `node tools/test-extended-yoji.mjs --fixture-only`。
 - 配信許可リストに含めず、開発限定のままとする。人による語義・問題形式・公式範囲・字体確認は別工程。
 
-実データ生成・全回帰・実機の結果は未記入。検証完了後に別途記録する。
+2026-12-09: GitHub Actions 48277916839で準1級208語・書き取り163枚、1級263語・書き取り216枚、合計850枚の生成・再生成一致を確認。validateエラー0件／警告0件、既存Node回帰28本と新規テスト合格。配信候補323ファイル、21,156,550バイト、v29のまま。実機未確認。

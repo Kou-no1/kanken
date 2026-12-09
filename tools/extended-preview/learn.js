@@ -28,11 +28,13 @@ function draw(){
  if(pool.vocabulary)meta.append(el('p','新しい辞書語彙：'+number(pool.vocabulary.words)+'語／一字書き取り '+number(pool.vocabulary.writing)+'枚。候補字の語彙収録 '+number(pool.vocabulary.covered)+' / '+number(pool.vocabulary.focusTotal)+'字。','learn-note'));
  if(pool.yoji)meta.append(el('p','四字熟語：'+number(pool.yoji.words)+'語／一字書き取り '+number(pool.yoji.writing)+'枚。辞書参照・語義と出題級は未確認。','learn-note'));
  else meta.append(el('p','四字熟語の辞書参照教材は生成・検証中です。','learn-note'));
+ if(pool.yojiContext)meta.append(el('p','意味・逆引き・用例：'+number(pool.yojiContext.words)+'語、'+number(pool.yojiContext.cards)+'枚（独自編集・校閲前）。','learn-note'));
  if(error)meta.append(el('p',error,'error'));
  if(state){const p=el('progress',undefined,'learn-progress');p.max=metrics.total;p.value=metrics.seen;p.setAttribute('aria-label','自己確認したカード');meta.append(p);}
  host.append(meta);
  const s=panel('2. 学習内容を選ぶ');
  s.append(el('p','出典付きカードはKANJIDIC2・JMdict・常用漢字表付表の参照です。読みが複数ある語はすべての掲載読みを示します。書き取りは一字穴埋めの見本確認です。個々の級の出題範囲・許容字体は未確認。自己評価は合否・正答率ではありません。','hint'));
+ if(pool.yojiContext&&!draft){const quick=btn('四字熟語の意味・用例を学ぶ（校閲前）',()=>{draft=true;field='yoji-meaning';mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="yoji-meaning"]')?.focus();},'learn-action');quick.dataset.yojiContext='';s.append(quick);}
  const toggle=btn(draft?'出典付きカードに戻る':'校閲前の独自問題も確認する',()=>{draft=!draft;field='all';mode=draft?'free':'recommended';sessionSeen.clear();draw();});toggle.dataset.draft='';toggle.setAttribute('aria-pressed',String(draft));s.append(toggle);
  if(draft)s.append(el('p','校閲前の問題 '+number(pool.drafts.length)+'件。正答・別解・級別範囲は確認中です。このモードでは評価を保存しません。','learn-note learn-draft'));
  else if(!state)s.append(el('p','記録を安全に読み込めないため、出典付きカードは記録なしの確認に限ります。既存記録は上書きしません。','error'));
@@ -61,7 +63,7 @@ function question(){
   s.append(btn('次の練習を選ぶ',draw,'learn-action'));host.append(s);focusHeading();return;
  }
  const s=panel(GRADE_LABELS[grade]+'｜'+(position+1)+' / '+session.length+'枚');s.classList.add('learn-review');
- s.append(el('p',FIELD_LABELS[q.field]+'｜'+(q.reviewStatus==='dictionary-matched'?'辞書参照':q.sourceEvidence==='jmdict'?'JMdict参照':q.reviewStatus==='source-matched'?'常用漢字表付表':'校閲前・独自問題'),'eyebrow'));
+ s.append(el('p',FIELD_LABELS[q.field]+'｜'+(q.reviewStatus==='dictionary-matched'?'辞書参照':q.sourceEvidence==='jmdict'?'JMdict参照':q.reviewStatus==='source-matched'?'常用漢字表付表':q.sourceEvidence==='editorial-draft'?'独自編集・意味と用例は校閲前':'校閲前・独自問題'),'eyebrow'));
  if(q.field.startsWith('dict-'))s.append(el('p',q.word,'learn-glyph'));
  s.append(el('p',q.prompt));
  if(q.mode==='writing')s.append(el('p','紙に書いてから見本を見ましょう。','hint'));
@@ -89,9 +91,9 @@ function question(){
 async function load(key){
  const token=++serial;grade=key;pool=null;state=null;error='';field='all';mode='recommended';draft=false;sessionSeen.clear();draw();
  try{
-  const [index,dict,practice,summary,dictSummary,vocabulary,yoji]=await Promise.all([get(key+'.json'),get('dictionary-'+key+'.json'),get(key+'-practice.json'),get('summary.json'),get('dictionary-summary.json'),get('vocab-'+key+'.json'),optionalYoji(key)]);
+  const [index,dict,practice,summary,dictSummary,vocabulary,yoji,yojiContext]=await Promise.all([get(key+'.json'),get('dictionary-'+key+'.json'),get(key+'-practice.json'),get('summary.json'),get('dictionary-summary.json'),get('vocab-'+key+'.json'),optionalYoji(key),get('yoji-context-drafts.json')]);
   if(token!==serial)return;
-  pool=buildStudyPool(key,{index,dict,practice,summary,dictSummary,vocabulary,yoji});
+  pool=buildStudyPool(key,{index,dict,practice,summary,dictSummary,vocabulary,yoji,yojiContext:yoji?yojiContext:null});
   try{state=parseState(localStorage.getItem(storageKey(key)),key,pool.byId);}catch(e){error='保存済み記録の版または構造を確認できません。記録を変更せず、確認のみ利用できます。';mode='free';}
  }catch(e){if(token!==serial)return;pool=null;error='教材を確認できませんでした。再読み込みしてください。';}
  if(token===serial)draw();

@@ -1,51 +1,32 @@
-# 四字熟語教材の開発限定検証・生成。
-name: Advanced idiom generation QA (development only)
+# 上位級教材の開発限定・読み取り専用検証。
+name: Advanced idiom QA (development only)
 on:
   push:
     branches: ['feature/upper-grades']
-    paths: ['.github/workflows/advanced-yoji-qa.yml']
+    paths:
+      - 'tools/extended-preview/**'
+      - 'tools/test-extended-*.mjs'
+      - 'tools/build-extended-*.mjs'
+      - '.github/workflows/advanced-yoji-qa.yml'
 permissions:
-  contents: write
-concurrency:
-  group: advanced-yoji-generation
-  cancel-in-progress: false
+  contents: read
 jobs:
-  validate-and-materialize:
+  validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: feature/upper-grades
-          persist-credentials: true
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Verify checkout
-        run: |
-          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-          test "$(git branch --show-current)" = "feature/upper-grades"
-      - name: Check fixture and generate from verified pinned dictionary
-        run: |
-          node tools/test-extended-yoji.mjs --fixture-only
-          node tools/build-extended-vocab.mjs --check --fetch
-          node tools/build-extended-yoji.mjs --build
-          node tools/build-extended-yoji.mjs --check
-          node tools/test-extended-yoji.mjs
-      - name: Validate existing materials and regression tests
+      - name: Validate materials and regression tests
         run: |
           node tools/validate.mjs
           for f in tools/test-*.mjs; do
-            if [ "$f" = "tools/test-ui.mjs" ] || [ "$f" = "tools/test-extended-yoji.mjs" ]; then continue; fi
+            if [ "$f" = "tools/test-ui.mjs" ]; then continue; fi
             echo "=== $f ==="
             node "$f"
           done
           node tools/build-release.mjs --check
-      - name: Commit only generated development packs
-        run: |
-          git add tools/extended-preview/data/yoji-pre1.json tools/extended-preview/data/yoji-one.json tools/extended-preview/data/yoji-summary.json
-          if git diff --cached --quiet; then exit 0; fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "data: add validated development-only four-character idiom packs"
-          git push origin HEAD:refs/heads/feature/upper-grades

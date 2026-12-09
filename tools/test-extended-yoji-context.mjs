@@ -1,0 +1,38 @@
+// 四字熟語の編集案と辞書照合、旧カード・保存記録・校閲前の隔離を検証する。
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {contextCards,CONTEXT_FIELDS} from './extended-preview/yoji-context-model.js';
+import {buildStudyPool,newState,rateStudyCard,parseState,selectStudyCards} from './extended-preview/learn-model.js';
+const dir=new URL('./extended-preview/data/',import.meta.url),json=async p=>JSON.parse(await readFile(new URL(p,dir),'utf8'));
+const [data,summary,dictSummary]=await Promise.all([json('yoji-context-drafts.json'),json('summary.json'),json('dictionary-summary.json')]);
+const words=new Set();
+for(const grade of ['pre1','one']){
+ const [index,dict,practice,vocabulary,yoji]=await Promise.all([json(grade+'.json'),json('dictionary-'+grade+'.json'),json(grade+'-practice.json'),json('vocab-'+grade+'.json'),json('yoji-'+grade+'.json')]);
+ const base={index,dict,practice,summary,dictSummary,vocabulary,yoji};
+ const old=buildStudyPool(grade,base),next=buildStudyPool(grade,{...base,yojiContext:data}),c=contextCards(data,yoji,grade);
+ assert.equal(c.words,32);assert.equal(c.cards.length,96);
+ assert.equal(next.drafts.length,old.drafts.length+96);
+ assert.deepEqual(next.reference,old.reference);assert.deepEqual(next.byId,old.byId);
+ const rated=rateStudyCard(newState(grade),old.byId,old.reference[0].id,'good',1700000000000);
+ assert.deepEqual(parseState(JSON.stringify(rated),grade,next.byId),rated);
+ for(const row of data.grades[grade]){assert.ok(!words.has(row.word));words.add(row.word);}
+ for(const card of c.cards){
+  assert.equal(card.reviewStatus,'unreviewed');assert.equal(card.sourceEvidence,'editorial-draft');
+  assert.equal(card.gradeScopeVerified,false);assert.ok(!next.byId.has(card.id));
+  assert.throws(()=>rateStudyCard(rated,next.byId,card.id,'good',1700000000000));
+  if(card.field!=='yoji-meaning')assert.ok(!card.prompt.includes(card.word));
+ }
+ for(const field of CONTEXT_FIELDS){
+  assert.equal(c.cards.filter(q=>q.field===field).length,32);
+  const s=selectStudyCards(next.drafts,rated,{field,mode:'free',limit:5});
+  assert.equal(s.length,5);assert.ok(s.every(q=>q.field===field));
+ }
+ const bad=row=>({...data,grades:{...data.grades,[grade]:[row]}});
+ const first=data.grades[grade][0];
+ assert.throws(()=>contextCards(bad({...first,word:'存在しない'}),yoji,grade));
+ assert.throws(()=>contextCards(bad({...first,context:first.word+'□'}),yoji,grade));
+ assert.throws(()=>contextCards(bad({...first,context:'空欄が二個ある文□と□'}),yoji,grade));
+ assert.throws(()=>contextCards({...data,metadata:{...data.metadata,reviewStatus:'reviewed'}},yoji,grade));
+ assert.throws(()=>contextCards({...data,grades:{...data.grades,[grade]:[first,first]}},yoji,grade));
+}
+console.log('YOJI CONTEXT: 64 words / 192 draft cards; existing source-backed records unchanged');
