@@ -1,4 +1,5 @@
 import { loadKanjiForProfile } from '../data.js';
+import { mountContext } from './atlas-context.js';
 import { getGradeProfile, getGradeProfiles, gradeUrl } from '../grade-runtime.js';
 import { loadState } from '../store.js';
 import { makeAtlas, filterChars, filterWords, relatedCards, confirmedWord } from '../atlas.js';
@@ -26,15 +27,18 @@ export async function renderCatalog({outlet,signal}){
  <div class="atlas-choice"><h2>1. どこから探す？</h2><div class="catalog-filters" role="group" aria-label="級の範囲" data-scopes></div><p class="source-note" data-load-status role="status"></p><button class="secondary-button" type="button" data-retry hidden>教材を再読み込み</button></div>
  <div class="atlas-choice"><h2>2. 何を調べる？</h2><div class="atlas-mode-grid" data-tabs role="group" aria-label="図鑑の種類">
  <button type="button" data-tab="char" aria-pressed="true"><b>漢</b><strong>漢字を探す</strong><small>音読み・訓読み・部首・画数</small></button>
- <button type="button" data-tab="word" aria-pressed="false"><b>言葉</b><strong>熟語・用例を探す</strong><small>辞書と照合した読み</small></button></div></div>
+ <button type="button" data-tab="word" aria-pressed="false"><b>言葉</b><strong>熟語・用例を探す</strong><small>辞書と照合した読み</small></button></div><button class="secondary-button atlas-context-entry" type="button" data-open-context>意味と使い方を調べる　例：保障・保証・補償</button></div>
  <label class="catalog-search">漢字・ことば・読みで検索<input type="search" data-query placeholder="例：海、かい、学校" autocomplete="off"></label>
  <div class="atlas-char-controls" data-char-controls><div class="atlas-numeric"><label>画数（空欄なら全画数）<input data-strokes type="number" min="1" max="64" inputmode="numeric" placeholder="例：8"></label><label>部首（名前・文字）<input data-radical type="search" placeholder="例：さんずい、氵"></label></div><div class="catalog-filters" data-mastery role="group" aria-label="現在の級の習得状況"></div></div>
  <div class="catalog-filters" data-word-status role="group" aria-label="読みの確認状況" hidden></div>
  <button class="secondary-button atlas-clear" type="button" data-clear>検索条件をクリア</button>
  <p data-count role="status"></p><div class="catalog-grid" data-grid></div><button class="secondary-button" type="button" data-more hidden>さらに表示</button><article class="card catalog-detail" data-detail hidden></article><section class="card atlas-practice" data-practice hidden></section>
+ <section class="card atlas-context" data-context-host hidden></section>
  <p class="source-note">新出漢字マスターの音訓・部首・用例を参照します。語義、全読み、検定範囲は網羅していません。未確認の読みや部首は区別して表示します。準1級・1級は別途教材整備中です。</p></section>`;
  const root=outlet.querySelector('.atlas-page');
  const $=s=>root.querySelector(s),grid=$('[data-grid]'),detail=$('[data-detail]'),practice=$('[data-practice]');
+ const context=mountContext($('[data-context-host]'),{signal});
+ $('[data-open-context]').addEventListener('click',()=>context.show());
  function active(){return alive()&&root.isConnected;}
  function controlState(){
   $('[data-scopes]').innerHTML=btn('current','今の級 '+profile.label,'scope',scope==='current')+btn('all','10級〜2級すべて','scope',scope==='all')+profiles.map(p=>btn(String(p.grade),gradeCaption(p),'scope',scope===String(p.grade))).join('');
@@ -76,7 +80,8 @@ export async function renderCatalog({outlet,signal}){
    detail.querySelector('[data-start-cards]')?.addEventListener('click',()=>{cards=candidates;cardIndex=0;revealed=false;drawPractice();practice.querySelector('h3')?.focus();practice.scrollIntoView({block:'nearest'});});
   }else{
    const chars=[...new Set(x.sources.map(s=>s.char))];
-   detail.innerHTML=`<p class="page-eyebrow">熟語・用例</p><h2 tabindex="-1">${esc(x.word)}</h2><p>${x.readings.length?'確認できた読み：'+esc(x.readings.join('・')):'語全体の読みは確認中です。'}</p>${x.unconfirmed?'<p class="source-note">選択範囲に未確認の用例もあります。読みを推測して表示しません。</p>':''}${x.allReadings.length>1?'<p class="source-note">全取得教材には複数の読みがあります。文脈によって使い分けます。</p>':''}<h3>関連する漢字・級</h3><div class="catalog-filters">${chars.map((c,i)=>btn(String(i),c+'（'+atlas.charMap.get(c).gradeLabel+'）','related',false)).join('')}</div><p class="source-note">級は用例の出典となる新出漢字の級です。熟語そのものの公式出題級を保証するものではありません。語義は未整備です。</p>`;
+   detail.innerHTML=`<p class="page-eyebrow">熟語・用例</p><h2 tabindex="-1">${esc(x.word)}</h2><p>${x.readings.length?'確認できた読み：'+esc(x.readings.join('・')):'語全体の読みは確認中です。'}</p>${x.unconfirmed?'<p class="source-note">選択範囲に未確認の用例もあります。読みを推測して表示しません。</p>':''}${x.allReadings.length>1?'<p class="source-note">全取得教材には複数の読みがあります。文脈によって使い分けます。</p>':''}<button type="button" class="secondary-button" data-word-context>この語の意味・使い方の参考教材を探す</button><h3>関連する漢字・級</h3><div class="catalog-filters">${chars.map((c,i)=>btn(String(i),c+'（'+atlas.charMap.get(c).gradeLabel+'）','related',false)).join('')}</div><p class="source-note">級は用例の出典となる新出漢字の級です。熟語そのものの公式出題級を保証するものではありません。語義は一部の参考教材で確認できます。</p>`;
+   detail.querySelector('[data-word-context]')?.addEventListener('click',()=>context.show(x.word));
    detail.querySelectorAll('[data-related]').forEach(b=>b.addEventListener('click',()=>{const ch=chars[Number(b.dataset.related)],item=atlas.charMap.get(ch);if(!item)return;tab='char';scope=String(item.grade);mastery='all';strokes='';radical='';query=ch;$('[data-query]').value=query;$('[data-strokes]').value='';$('[data-radical]').value='';limit=48;selected=ch;draw();drawDetail(item);detail.querySelector('h2')?.focus();}));
   }
  }

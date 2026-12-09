@@ -88,3 +88,13 @@ export async function loadCoverage() {
   if (getGradeProfile().grade === 4) return null;
   return loadJson(`${getDataRoot()}/coverage.json`);
 }
+
+// 既存の共通参考教材。級の保存設定を切り替えない。
+export async function loadContextSources() {
+  const [context, usage, titles] = await Promise.all([
+    loadJson('./data/source/upper-context-drafts.json'),
+    loadJson('./data/source/upper-usage-drafts.json'),
+    loadJson('./data/titles.json')
+  ]);
+  return { context, usage, titles };
+}

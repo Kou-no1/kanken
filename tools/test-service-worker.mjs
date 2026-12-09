@@ -6,7 +6,7 @@ import vm from 'node:vm';
 const source = await readFile(new URL('../sw.js', import.meta.url), 'utf8');
 const handlers = {};
 const deleted = [];
-const currentCacheName = 'kanken-manabicho-/kanken4/-v19';
+const currentCacheName = 'kanken-manabicho-/kanken4/-v20';
 let cachedResponse;
 let networkCount = 0;
 let putCount = 0;
