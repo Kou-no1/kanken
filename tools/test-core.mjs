@@ -144,15 +144,18 @@ const resolverDataStubUrl = dataUrl(`
   ]; }
   export async function loadTitles() { return []; }
   export async function loadBaseYomiQuestions() { return []; }
-  export async function loadQuestions() { return []; }
+  export async function loadQuestions(field) { return field === 'yomi' ? [{id:'test-yomi', field:'yomi', mode:'kana', prompt:'山の読み', answer:'やま', explanation:'山はやま'}] : []; }
 `);
-const resolverScoringStubUrl = dataUrl('export const FIELD_DEFINITIONS = [];');
+// 実際の分野定義を使い、通常のドリル教材の解決も検査する。
+const resolverScoringStubUrl = scoringUrl;
 let resolverCode = replaceImport(source('js/item-resolver.js'), './data.js', resolverDataStubUrl);
 resolverCode = replaceImport(resolverCode, './scoring.js', resolverScoringStubUrl);
 const resolver = await import(dataUrl(resolverCode));
 const trustedReview = await resolver.resolveLearningItem('kanji:試');
 assert(trustedReview.prompt.includes('□験') && !trustedReview.prompt.includes('試着'), '未確認の熟語より確認済み用例を優先できません');
 assert(trustedReview.explanation.includes('しけん'), '確認済みの熟語全体読みを解説に表示できません');
+const drillReview = await resolver.resolveLearningItem('question:test-yomi');
+assert(drillReview?.field === 'yomi' && drillReview?.answer === 'やま', '現在の分野定義から復習教材を解決できません');
 const fallbackReview = await resolver.resolveLearningItem('kanji:謎');
 assert(fallbackReview.prompt.includes('常用漢字表の音訓「なぞ」') && !fallbackReview.prompt.includes('謎々'), '未確認読みしかない字を安全な音訓ヒントへ切り替えられません');
 

@@ -1,4 +1,4 @@
-name: Phase 12A regression suite
+name: Phase 12A regression suite (resolver compatibility)
 on:
   push:
     branches: [feature/upper-grades]
