@@ -1,0 +1,26 @@
+// 字形照合台帳の元資料・候補区分・非採点境界の検査。
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {imageNameHint,filterGlyphAudit,verifyGlyphAudit,buildGlyphAudit} from './extended-preview/glyph-audit-model.js';
+import {parseGradeCsv} from './lib/extended-index.mjs';
+const root=new URL('../',import.meta.url),read=p=>readFile(new URL(p,root),'utf8'),json=async p=>JSON.parse(await read(p)),dir='tools/extended-preview/data/';
+const pre1=await json(dir+'pre1.json'),one=await json(dir+'one.json'),variants=await json(dir+'variants.json');
+const input={csvRows:parseGradeCsv(await read('data/source/漢検漢字辞典漢字.csv')),joyo:await json('data/source/常用漢字表本表.json'),pre1,one,variants,dictionarySummary:await json(dir+'dictionary-summary.json'),summary:await json(dir+'summary.json'),officialNotes:await json(dir+'glyph-official-notes.json')};
+const before=JSON.stringify(input),data=verifyGlyphAudit(buildGlyphAudit(input));
+assert.equal(JSON.stringify(input),before);
+assert.deepEqual(data,await json(dir+'glyph-audit.json'));
+assert.equal(data.metrics.rows,798);assert.equal(data.metrics.unresolved,371);assert.equal(data.metrics.unresolvedParents,122);assert.equal(data.metrics.unresolvedVariants,249);
+assert.equal(data.metrics.exactJoyo,361);assert.equal(data.metrics.unresolvedWithJoyo,26);assert.equal(data.metrics.dictionaryMissing,12);assert.equal(data.metrics.officialAlias,5);
+assert.equal(data.metrics.collision+data.metrics.nonCollidingHint+data.metrics.noHint,371);
+assert.equal(filterGlyphAudit(data.rows,{category:'joyo'}).length,361);
+assert.equal(filterGlyphAudit(data.rows,{category:'officialAlias'}).length,5);
+assert.equal(filterGlyphAudit(data.rows,{grade:'準1級',category:'parent'}).length,5);
+assert.ok(data.rows.filter(r=>r.unresolved).every(r=>r.char===null&&r.glyphResolved===false));
+assert.ok(data.rows.every(r=>r.acceptedAnswerVerified===false&&r.officialScopeVerified===false));
+assert.ok(data.pairs.every(p=>p.acceptedAnswerVerified===false));
+assert.equal(imageNameHint('https://www.kanjipedia.jp/common/images/kanji/180/std_9C48.png').char,'鱈');
+for(const s of ['https://www.kanjipedia.jp/common/images/kanji/180/std_E598.png','https://www.kanjipedia.jp/common/images/kanji/60/pr_2F83F_01.png','https://www.kanjipedia.jp/common/images/kanji/180/nw_0001.png','https://other.example/common/images/kanji/180/std_9C48.png'])assert.equal(imageNameHint(s),null);
+assert.throws(()=>verifyGlyphAudit({...data,pairs:[{...data.pairs[0],acceptedAnswerVerified:true},...data.pairs.slice(1)]}));
+assert.throws(()=>verifyGlyphAudit({...data,rows:[{...data.rows[0],char:'鱈'},...data.rows.slice(1)]}));
+assert.equal(filterGlyphAudit(data.rows,{query:'CE-003670'}).length,1);
+console.log('glyph audit checks passed '+JSON.stringify(data.metrics));

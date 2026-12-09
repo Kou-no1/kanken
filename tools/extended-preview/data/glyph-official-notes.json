@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "version": 1,
+    "source": "漢字ペディア・個別ページの事実情報（異体字欄）",
+    "checkedAt": "2026-12-09",
+    "note": "見出しが画像表示されるため、異体字欄で表示された文字を参照として記録。見出し字形・コードポイント・許容字体は確定しない。"
+  },
+  "items": [
+    {
+      "id": "CE-003670",
+      "alias": "鱈",
+      "ref": "https://www.kanjipedia.jp/kanji/0004016600",
+      "sourceStrokeCount": 22,
+      "checkedAt": "2026-12-09",
+      "scopeVerified": false,
+      "glyphResolved": false,
+      "acceptedAnswerVerified": false
+    },
+    {
+      "id": "CE-003805",
+      "alias": "苒",
+      "ref": "https://www.kanjipedia.jp/kanji/0004134900",
+      "sourceStrokeCount": 8,
+      "checkedAt": "2026-12-09",
+      "scopeVerified": false,
+      "glyphResolved": false,
+      "acceptedAnswerVerified": false
+    },
+    {
+      "id": "CE-004428",
+      "alias": "凋",
+      "ref": "https://www.kanjipedia.jp/kanji/0004793400",
+      "sourceStrokeCount": 10,
+      "checkedAt": "2026-12-09",
+      "scopeVerified": false,
+      "glyphResolved": false,
+      "acceptedAnswerVerified": false
+    },
+    {
+      "id": "CE-004722",
+      "alias": "菟",
+      "ref": "https://www.kanjipedia.jp/kanji/0005114900",
+      "sourceStrokeCount": 11,
+      "checkedAt": "2026-12-09",
+      "scopeVerified": false,
+      "glyphResolved": false,
+      "acceptedAnswerVerified": false
+    },
+    {
+      "id": "CE-004813",
+      "alias": "塘",
+      "ref": "https://www.kanjipedia.jp/kanji/0005215100",
+      "sourceStrokeCount": 13,
+      "checkedAt": "2026-12-09",
+      "scopeVerified": false,
+      "glyphResolved": false,
+      "acceptedAnswerVerified": false
+    }
+  ]
+}
