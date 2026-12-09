@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>漢検まなび帖｜教材校閲室（開発限定）</title><link rel="stylesheet" href="preview.css"><link rel="stylesheet" href="review.css"></head>
+<body><header><p class="eyebrow">まなびたね｜開発限定・未校閲</p><h1>教材校閲室</h1><p>準1級・1級の公開前に必要な根拠確認を整理する開発者向けの作業台です。通常の学習機能・採点・GASには接続しません。</p><a class="review-back" href="index.html">教材確認室へ戻る</a></header>
+<main>
+<section class="panel"><h2>確認が必要な項目</h2><p id="load-state" role="status">読み込み中</p><button type="button" id="retry" hidden>再試行</button><div id="metrics" class="metrics"></div><p class="hint">級別の公式範囲・全読み・許容字体・採点基準は未確認です。ここでの作業メモは承認や教材の編集ではありません。</p></section>
+<section id="controls" class="panel" hidden><h2>1. 確認する項目を絞る</h2>
+<p class="hint">旧字・異体字の共通候補は両方の級で表示します。メモはページ内だけに保持されます。画面を閉じる前にCSVを書き出してください。</p>
+<h3>級</h3><div id="grade-options" class="buttons" role="group" aria-label="級"></div>
+<h3>確認種別</h3><div id="category-options" class="buttons" role="group" aria-label="確認種別"></div>
+<h3>作業状態</h3><div id="status-options" class="buttons" role="group" aria-label="作業状態"></div>
+<form class="filters" id="search-form"><label for="query">漢字・語・ID・分野</label><input id="query" type="search" placeholder="例：紫陽花、CE-000208"><button type="submit">検索</button><button type="button" id="reset">条件をクリア</button></form></section>
+<section id="results" class="panel" hidden><h2>2. 確認する項目を選ぶ</h2><p id="result-count" role="status"></p><div id="list" class="result-list"></div>
+<div class="pager"><button type="button" id="prev-page">前のページ</button><button type="button" id="next-page">次のページ</button></div></section>
+<section id="detail-panel" class="panel" hidden><h2>3. 根拠確認・作業メモ</h2><div id="detail"></div><hr><h3>CSVで書き出す</h3><p id="record-count" role="status"></p><p class="hint">書き出すのは確認台帳とメモです。元データや学習記録への反映・再取り込みは行いません。</p><div class="buttons"><button type="button" id="export-filtered" disabled>表示条件の全件をCSV</button><button type="button" id="export-notes" disabled>作業記録がある項目をCSV</button></div></section>
+</main><script type="module" src="review.js"></script></body></html>
