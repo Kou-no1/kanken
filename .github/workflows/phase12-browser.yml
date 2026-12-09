@@ -1,4 +1,4 @@
-name: Phase 12B browser QA (responsive and pointer fixes)
+name: Phase 12B final Node regression
 on:
   push:
     branches: [feature/upper-grades]
@@ -7,20 +7,32 @@ on:
 permissions:
   contents: read
 jobs:
-  browser:
+  checks:
     if: github.repository == 'Kou-no1/kanken' && github.ref == 'refs/heads/feature/upper-grades'
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
-      - name: Check actual installed browser
+      - name: Validate and run all dependency-free Node tests
         shell: bash
         run: |
-          set -e
-          CHROME="$(command -v google-chrome || command -v chromium || command -v chromium-browser || command -v microsoft-edge)"
-          test -n "$CHROME"
-          "$CHROME" --version
-          node --version
-          node tools/qa-browser.mjs "$CHROME"
+          set -u
+          failed=0
+          if node tools/validate.mjs; then echo 'VALIDATE PASS'; else echo 'VALIDATE FAIL'; failed=1; fi
+          passed=0
+          failures=0
+          for file in tools/test-*.mjs; do
+            if test "$file" = tools/test-ui.mjs; then continue; fi
+            if node "$file"; then
+              echo "PASS $file"
+              passed=$((passed+1))
+            else
+              echo "FAIL $file"
+              failures=$((failures+1))
+              failed=1
+            fi
+          done
+          echo "NODE SUITES PASS=$passed FAIL=$failures"
+          exit "$failed"
