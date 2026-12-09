@@ -4,14 +4,16 @@ import {vocabularyCards} from './vocab-model.js';
 import {yojiCards} from './yoji-model.js';
 import {contextCards} from './yoji-context-model.js';
 import {deepCards} from './yoji-deep-model.js';
+import {specialCards} from './special-reading-model.js';
+import {kokujiCards} from './kokuji-model.js';
 export const VERSION='2026-12-09-fixed-1';
 export const DAY=86400000;
 export const GRADE_LABELS={pre1:'準1級',one:'1級'};
-export const FIELD_LABELS={'dict-on':'音読み','dict-kun':'訓読み','dict-strokes':'基本画数','dict-radical':'古典部首','voc-read':'辞書の難読語','voc-write':'辞書の一字書き取り','yoji-dict-read':'四字熟語の読み','yoji-dict-write':'四字熟語の一字書き取り','yoji-meaning':'四字熟語の意味','yoji-recall':'意味から四字熟語','yoji-context':'四字熟語の用例','yoji-compare':'似た熟語の比較','yoji-choice':'文脈から二択','yoji-structure':'四字熟語の構成','yoji-origin':'故事の由来',yomi:'難読語',kakitori:'書き取り',jukujikun:'付表・熟字訓候補',ateji:'当て字候補',kokuji:'国字候補',variant:'字体',kotowaza:'故事成語・諺',classical:'文語・文章語',yoji:'四字熟語'};
+export const FIELD_LABELS={'dict-on':'音読み','dict-kun':'訓読み','dict-strokes':'基本画数','dict-radical':'古典部首','voc-read':'辞書の難読語','voc-write':'辞書の一字書き取り','yoji-dict-read':'四字熟語の読み','yoji-dict-write':'四字熟語の一字書き取り','yoji-meaning':'四字熟語の意味','yoji-recall':'意味から四字熟語','yoji-context':'四字熟語の用例','yoji-compare':'似た熟語の比較','yoji-choice':'文脈から二択','yoji-structure':'四字熟語の構成','yoji-origin':'故事の由来','special-gikun':'義訓・熟字訓（辞書タグ）','special-ateji':'当て字（辞書タグ）','kokuji-read':'国字の読み','kokuji-write':'国字の書き取り',yomi:'難読語',kakitori:'書き取り',jukujikun:'付表・熟字訓候補',ateji:'当て字候補',kokuji:'国字候補',variant:'字体',kotowaza:'故事成語・諺',classical:'文語・文章語',yoji:'四字熟語'};
 const obj=v=>!!v&&typeof v==='object'&&!Array.isArray(v);
 const owns=(v,k)=>Object.prototype.hasOwnProperty.call(v,k);
 export function storageKey(grade){if(!owns(GRADE_LABELS,grade))throw Error('級不正');return 'kanken_extended_'+grade+'_selfcheck_v1';}
-export function buildStudyPool(grade,{index,dict,practice,summary,dictSummary,vocabulary=null,yoji=null,yojiContext=null,yojiDeep=null}){
+export function buildStudyPool(grade,{index,dict,practice,summary,dictSummary,vocabulary=null,yoji=null,yojiContext=null,yojiDeep=null,special=null,kokuji=null}){
  storageKey(grade);
  const id=grade==='pre1'?1.5:1,expected=summary?.grades?.[id],coverage=dictSummary?.coverage?.[grade];
  if(index?.metadata?.grade!==id||practice?.metadata?.grade!==id||practice.metadata.gradeScopeVerified!==false||index.metadata.sourceStatus!=='candidate-not-official-scope'||summary?.metadata?.officialScopeVerified!==false||dictSummary?.metadata?.gradeScopeVerified!==false||dictSummary?.metadata?.exactMatchOnly!==true||!expected||!coverage)throw Error('資料の版・級・確認状態が不正');
@@ -25,14 +27,16 @@ export function buildStudyPool(grade,{index,dict,practice,summary,dictSummary,vo
  const vocab=vocabulary?vocabularyCards(vocabulary,grade):[];
  const context=yojiContext?contextCards(yojiContext,yoji,grade):null;
  const deep=yojiDeep?deepCards(yojiDeep,yojiContext,yoji,grade):null;
- for(const q of [...dictionary,...practice.questions,...vocab,...(yoji?yojiCards(yoji,grade):[]),...(context?context.cards:[]),...(deep?deep.cards:[])]){
-  if(typeof q.id!=='string'||!q.id.startsWith('extended-'+(q.reviewStatus==='dictionary-matched'||q.sourceEvidence==='jmdict'?grade:id)+'-')||ids.has(q.id)||!owns(FIELD_LABELS,q.field)||typeof q.prompt!=='string'||!q.prompt.trim()||typeof q.answer!=='string'||!q.answer.trim()||q.gradeScopeVerified!==false)throw Error('カードの構造・IDが不正: '+q.id);
+ const tagged=special?specialCards(special,grade,vocab):null;
+ const national=kokuji?kokujiCards(kokuji,index,grade):null;
+ for(const q of [...dictionary,...practice.questions,...vocab,...(yoji?yojiCards(yoji,grade):[]),...(context?context.cards:[]),...(deep?deep.cards:[]),...(tagged?tagged.cards:[]),...(national?national.cards:[])]){
+  if(typeof q.id!=='string'||!q.id.startsWith('extended-'+(q.reviewStatus==='dictionary-matched'||['jmdict','kanjipedia'].includes(q.sourceEvidence)?grade:id)+'-')||ids.has(q.id)||!owns(FIELD_LABELS,q.field)||typeof q.prompt!=='string'||!q.prompt.trim()||typeof q.answer!=='string'||!q.answer.trim()||q.gradeScopeVerified!==false)throw Error('カードの構造・IDが不正: '+q.id);
   ids.add(q.id);
-  if(q.reviewStatus==='dictionary-matched'&&q.sourceEvidence==='kanjidic2'||q.reviewStatus==='source-matched'&&['joyo-appendix','jmdict'].includes(q.sourceEvidence))reference.push(q);
+  if(q.reviewStatus==='dictionary-matched'&&q.sourceEvidence==='kanjidic2'||q.reviewStatus==='source-matched'&&['joyo-appendix','jmdict','kanjipedia'].includes(q.sourceEvidence))reference.push(q);
   else if(q.reviewStatus==='unreviewed')drafts.push(q);
   else throw Error('根拠区分が不正: '+q.id);
  }
- return {reference,drafts,byId:new Map(reference.map(q=>[q.id,q])),parentRows:expected.parentRows,matched:coverage.matched,unresolved:expected.unresolvedGlyphs,vocabulary:vocabulary?.metrics||null,yoji:yoji?.metrics||null,yojiContext:context?{words:context.words,cards:context.cards.length}:null,yojiDeep:deep?{pairs:deep.pairs,stories:deep.stories,structures:deep.structures,cards:deep.cards.length}:null};
+ return {reference,drafts,byId:new Map(reference.map(q=>[q.id,q])),parentRows:expected.parentRows,matched:coverage.matched,unresolved:expected.unresolvedGlyphs,vocabulary:vocabulary?.metrics||null,yoji:yoji?.metrics||null,yojiContext:context?{words:context.words,cards:context.cards.length}:null,yojiDeep:deep?{pairs:deep.pairs,stories:deep.stories,structures:deep.structures,cards:deep.cards.length}:null,special:tagged?.metrics||null,specialGroups:tagged?.groups||new Map(),specialNotes:tagged?.notes||new Map(),kokuji:national?{characters:national.characters,cards:national.cards.length}:null};
 }
 export function newState(grade){storageKey(grade);return {version:1,revision:VERSION,grade,ratings:{}};}
 export function parseState(raw,grade,byId){
@@ -49,9 +53,10 @@ export function studyMetrics(pool,state,now){
  for(const q of pool){const r=state.ratings[q.id];if(r){seen++;if(r.dueAt<=now)due++;if(r.rating==='again')again++;}}
  return {total:pool.length,seen,newCount:pool.length-seen,due,again};
 }
-export function selectStudyCards(pool,state,{field='all',mode='recommended',limit=10,now=Date.now(),exclude=[]}={}){
+export function matchesStudyField(q,field,groups=null){return field==='all'||(groups?.has(field)?groups.get(field).has(q.id):q.field===field);}
+export function selectStudyCards(pool,state,{field='all',mode='recommended',limit=10,now=Date.now(),exclude=[],groups=null}={}){
  if(!['recommended','review','new','free'].includes(mode)||![5,10,20,30].includes(limit)||field!=='all'&&!owns(FIELD_LABELS,field))throw Error('学習条件が不正');
- const excluded=new Set(exclude),items=pool.filter(q=>(field==='all'||q.field===field)&&!excluded.has(q.id)),due=[],fresh=[],later=[];
+ const excluded=new Set(exclude),items=pool.filter(q=>matchesStudyField(q,field,groups)&&!excluded.has(q.id)),due=[],fresh=[],later=[];
  for(const q of items){const r=state.ratings[q.id];if(!r)fresh.push(q);else if(r.dueAt<=now)due.push(q);else later.push(q);}
  due.sort((a,b)=>state.ratings[a.id].dueAt-state.ratings[b.id].dueAt||a.id.localeCompare(b.id));
  later.sort((a,b)=>state.ratings[a.id].dueAt-state.ratings[b.id].dueAt||a.id.localeCompare(b.id));

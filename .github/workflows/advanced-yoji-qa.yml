@@ -1,32 +1,47 @@
-# 上位級教材の開発限定・読み取り専用検証。
-name: Advanced idiom QA (development only)
+# 固定辞書から特殊読みパックを生成・検証して開発ブランチだけへ反映する。
+name: Advanced special reading QA (development only)
 on:
   push:
     branches: ['feature/upper-grades']
-    paths:
-      - 'tools/extended-preview/**'
-      - 'tools/test-extended-*.mjs'
-      - 'tools/build-extended-*.mjs'
-      - '.github/workflows/advanced-yoji-qa.yml'
+    paths: ['.github/workflows/advanced-yoji-qa.yml']
 permissions:
-  contents: read
+  contents: write
 jobs:
-  validate:
+  validate-and-materialize:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
-          persist-credentials: false
+          ref: feature/upper-grades
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Verify checkout
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git branch --show-current)" = "feature/upper-grades"
+      - name: Generate from pinned dictionary and verify
+        run: |
+          node tools/test-extended-special.mjs --fixture-only
+          node tools/build-extended-vocab.mjs --check --fetch
+          node tools/build-extended-special.mjs --build
+          node tools/build-extended-special.mjs --check
+          node tools/test-extended-special.mjs
       - name: Validate materials and regression tests
         run: |
           node tools/validate.mjs
           for f in tools/test-*.mjs; do
-            if [ "$f" = "tools/test-ui.mjs" ]; then continue; fi
+            if [ "$f" = "tools/test-ui.mjs" ] || [ "$f" = "tools/test-extended-special.mjs" ]; then continue; fi
             echo "=== $f ==="
             node "$f"
           done
           node tools/build-release.mjs --check
+      - name: Commit only generated development packs
+        run: |
+          git add tools/extended-preview/data/special-pre1.json tools/extended-preview/data/special-one.json tools/extended-preview/data/special-summary.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: add validated special reading tag packs"
+          git push origin HEAD:refs/heads/feature/upper-grades

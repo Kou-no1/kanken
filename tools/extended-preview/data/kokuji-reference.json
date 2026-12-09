@@ -1,0 +1,200 @@
+{
+  "metadata": {
+    "version": 1,
+    "source": "漢字ペディア（国字表示・掲載読みを個別確認）",
+    "gradeScopeVerified": false,
+    "answerEquivalenceVerified": false,
+    "releaseStatus": "development-only",
+    "note": "語義メモと用例は独自編集。書き取りは指定された国字の見本確認で、許容字体・別解は保証しない。"
+  },
+  "grades": {
+    "pre1": [
+      {
+        "character": "凧",
+        "word": "凧",
+        "reading": "たこ",
+        "hint": "風を受けて空に揚がる遊び道具",
+        "context": "広場で凧を揚げる。",
+        "url": "https://www.kanjipedia.jp/kanji/0004544900"
+      },
+      {
+        "character": "畠",
+        "word": "畠",
+        "reading": "はたけ",
+        "hint": "野菜などを栽培する土地",
+        "context": "畠で野菜を育てる。",
+        "url": "https://www.kanjipedia.jp/kanji/0005672000"
+      },
+      {
+        "character": "榊",
+        "word": "榊",
+        "reading": "さかき",
+        "hint": "神事に使われる常緑樹",
+        "context": "神前に榊を供える。",
+        "url": "https://www.kanjipedia.jp/kanji/0002556800"
+      },
+      {
+        "character": "鰯",
+        "word": "鰯",
+        "reading": "いわし",
+        "hint": "海にすむ小型の魚の仲間",
+        "context": "鰯の群れが泳いでいる。",
+        "url": "https://www.kanjipedia.jp/kanji/0000270800"
+      },
+      {
+        "character": "辻",
+        "word": "辻",
+        "reading": "つじ",
+        "hint": "道路が交わるところ",
+        "context": "村の辻で友人と会った。",
+        "url": "https://www.kanjipedia.jp/kanji/0004911500"
+      },
+      {
+        "character": "喰",
+        "word": "喰う",
+        "reading": "くう",
+        "hint": "食べること",
+        "context": "鳥が木の実を喰う。",
+        "url": "https://www.kanjipedia.jp/kanji/0001719300"
+      },
+      {
+        "character": "鋲",
+        "word": "鋲",
+        "reading": "びょう",
+        "hint": "頭が広い形をしたくぎ",
+        "context": "木の板に鋲を打つ。",
+        "url": "https://www.kanjipedia.jp/kanji/0005966000"
+      },
+      {
+        "character": "硲",
+        "word": "硲",
+        "reading": "はざま",
+        "hint": "谷間や山の間のくぼんだ場所",
+        "context": "山の硲に小さな集落がある。",
+        "url": "https://www.kanjipedia.jp/kanji/0005663200"
+      },
+      {
+        "character": "麿",
+        "word": "麿",
+        "reading": "まろ",
+        "hint": "古い時代に用いられた自称",
+        "context": "古い物語で人物が麿と名乗る。",
+        "url": "https://www.kanjipedia.jp/kanji/0006572100"
+      }
+    ],
+    "one": [
+      {
+        "character": "怺",
+        "word": "怺える",
+        "reading": "こらえる",
+        "hint": "苦しさを我慢すること",
+        "context": "悔し涙を怺える。",
+        "url": "https://www.kanjipedia.jp/kanji/0002413100"
+      },
+      {
+        "character": "毟",
+        "word": "毟る",
+        "reading": "むしる",
+        "hint": "つかんで引き抜くこと",
+        "context": "枯れた草を毟る。",
+        "url": "https://www.kanjipedia.jp/kanji/0006658600"
+      },
+      {
+        "character": "躾",
+        "word": "躾",
+        "reading": "しつけ",
+        "hint": "生活習慣や礼儀を身につけさせること",
+        "context": "家庭での躾について話し合う。",
+        "url": "https://www.kanjipedia.jp/kanji/0002953500"
+      },
+      {
+        "character": "襷",
+        "word": "襷",
+        "reading": "たすき",
+        "hint": "袖などをたくし上げるひも",
+        "context": "作業の前に襷を掛ける。",
+        "url": "https://www.kanjipedia.jp/kanji/0004546600"
+      },
+      {
+        "character": "椚",
+        "word": "椚",
+        "reading": "くぬぎ",
+        "hint": "どんぐりをつけるブナ科の落葉樹",
+        "context": "森で椚の実を拾った。",
+        "url": "https://www.kanjipedia.jp/kanji/0001709200"
+      },
+      {
+        "character": "軈",
+        "word": "軈て",
+        "reading": "やがて",
+        "hint": "少し時間がたった後に",
+        "context": "軈て春が訪れる。",
+        "url": "https://www.kanjipedia.jp/kanji/0006796500"
+      },
+      {
+        "character": "俤",
+        "word": "俤",
+        "reading": "おもかげ",
+        "hint": "記憶に残る人の姿や様子",
+        "context": "昔の友人の俤を思い出す。",
+        "url": "https://www.kanjipedia.jp/kanji/0000589200"
+      },
+      {
+        "character": "蓙",
+        "word": "蓙",
+        "reading": "ござ",
+        "hint": "草などを編んだ敷物",
+        "context": "庭に蓙を敷いて座る。",
+        "url": "https://www.kanjipedia.jp/kanji/0002391600"
+      },
+      {
+        "character": "袰",
+        "word": "袰",
+        "reading": "ほろ",
+        "hint": "昔の武具で背中につけた袋状の布",
+        "context": "博物館で武具の袰を見学した。",
+        "url": "https://www.kanjipedia.jp/kanji/0006504900"
+      },
+      {
+        "character": "辷",
+        "word": "辷る",
+        "reading": "すべる",
+        "hint": "なめらかに動くこと",
+        "context": "凍った道で足が辷る。",
+        "url": "https://www.kanjipedia.jp/kanji/0003806700"
+      },
+      {
+        "character": "躮",
+        "word": "躮",
+        "reading": "せがれ",
+        "hint": "自分の息子を指す言葉",
+        "context": "古い手紙に躮の近況が記されていた。",
+        "url": "https://www.kanjipedia.jp/kanji/0003944900"
+      },
+      {
+        "character": "凩",
+        "word": "凩",
+        "reading": "こがらし",
+        "hint": "冬の訪れを感じさせる冷たい風",
+        "context": "凩が吹き、木の葉が舞った。",
+        "url": "https://www.kanjipedia.jp/kanji/0002366500"
+      },
+      {
+        "character": "裃",
+        "word": "裃",
+        "reading": "かみしも",
+        "hint": "江戸時代の武士の正装の一つ",
+        "context": "時代劇の役者が裃を着る。",
+        "url": "https://www.kanjipedia.jp/kanji/0000999000"
+      },
+      {
+        "character": "屶",
+        "word": "屶",
+        "reading": "なた",
+        "hint": "木などを割るための厚い刃物",
+        "context": "道具棚に屶をしまう。",
+        "url": "https://www.kanjipedia.jp/kanji/0005394600"
+      }
+    ]
+  }
+}
