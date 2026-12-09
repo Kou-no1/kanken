@@ -1,0 +1,958 @@
+{
+  "metadata": {
+    "status": "original-draft",
+    "note": "独自例文・説明。全件未校閲。級別配当は候補字集合による選別のみ。"
+  },
+  "items": [
+    {
+      "id": "jukujikun-001",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "紫陽花",
+      "prompt": "「紫陽花」の読みを答えましょう。",
+      "answer": "あじさい",
+      "explanation": "あじさい。梅雨のころに花を咲かせる植物。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-002",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "向日葵",
+      "prompt": "「向日葵」の読みを答えましょう。",
+      "answer": "ひまわり",
+      "explanation": "ひまわり。大きな黄色い花を咲かせる植物。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-003",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "山茶花",
+      "prompt": "「山茶花」の読みを答えましょう。",
+      "answer": "さざんか",
+      "explanation": "さざんか。秋から冬に花が咲くツバキの仲間。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-004",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "蒲公英",
+      "prompt": "「蒲公英」の読みを答えましょう。",
+      "answer": "たんぽぽ",
+      "explanation": "たんぽぽ。黄色い花と綿毛が見られる植物。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-005",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "土筆",
+      "prompt": "「土筆」の読みを答えましょう。",
+      "answer": "つくし",
+      "explanation": "つくし。スギナの胞子茎。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-006",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "杜若",
+      "prompt": "「杜若」の読みを答えましょう。",
+      "answer": "かきつばた",
+      "explanation": "かきつばた。水辺に育つアヤメ科の植物。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-007",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "百合",
+      "prompt": "「百合」の読みを答えましょう。",
+      "answer": "ゆり",
+      "explanation": "ゆり。ユリ属の植物。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-008",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "蕎麦",
+      "prompt": "「蕎麦」の読みを答えましょう。",
+      "answer": "そば",
+      "explanation": "そば。穀物、またはその実を使った食品。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-009",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "山葵",
+      "prompt": "「山葵」の読みを答えましょう。",
+      "answer": "わさび",
+      "explanation": "わさび。辛みのある植物。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-010",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "海老",
+      "prompt": "「海老」の読みを答えましょう。",
+      "answer": "えび",
+      "explanation": "えび。十脚類の甲殻類を指す語。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-011",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "烏賊",
+      "prompt": "「烏賊」の読みを答えましょう。",
+      "answer": "いか",
+      "explanation": "いか。頭足類の軟体動物。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-012",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "河豚",
+      "prompt": "「河豚」の読みを答えましょう。",
+      "answer": "ふぐ",
+      "explanation": "ふぐ。フグ目の魚などを指す語。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-013",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "海豚",
+      "prompt": "「海豚」の読みを答えましょう。",
+      "answer": "いるか",
+      "explanation": "いるか。小型のハクジラ類を指す語。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-014",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "海月",
+      "prompt": "「海月」の読みを答えましょう。",
+      "answer": "くらげ",
+      "explanation": "くらげ。水中に浮遊する刺胞動物などを指す語。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-015",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "鮟鱇",
+      "prompt": "「鮟鱇」の読みを答えましょう。",
+      "answer": "あんこう",
+      "explanation": "あんこう。アンコウの仲間の魚。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-016",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "蝸牛",
+      "prompt": "「蝸牛」の読みを答えましょう。",
+      "answer": "かたつむり",
+      "explanation": "かたつむり。陸にすむ殻のある巻貝の総称。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-017",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "蜻蛉",
+      "prompt": "「蜻蛉」の読みを答えましょう。",
+      "answer": "とんぼ",
+      "explanation": "とんぼ。トンボ目の昆虫。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-018",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "蟋蟀",
+      "prompt": "「蟋蟀」の読みを答えましょう。",
+      "answer": "こおろぎ",
+      "explanation": "こおろぎ。秋に鳴き声を聞くことの多い昆虫。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-019",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "雲雀",
+      "prompt": "「雲雀」の読みを答えましょう。",
+      "answer": "ひばり",
+      "explanation": "ひばり。空高くさえずる鳥。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-020",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "鶯",
+      "prompt": "「鶯」の読みを答えましょう。",
+      "answer": "うぐいす",
+      "explanation": "うぐいす。春を告げる鳴き声で知られる鳥。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-021",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "蝙蝠",
+      "prompt": "「蝙蝠」の読みを答えましょう。",
+      "answer": "こうもり",
+      "explanation": "こうもり。飛行できる哺乳類。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-022",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "蚯蚓",
+      "prompt": "「蚯蚓」の読みを答えましょう。",
+      "answer": "みみず",
+      "explanation": "みみず。土中などにすむ環形動物。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-023",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "鸚鵡",
+      "prompt": "「鸚鵡」の読みを答えましょう。",
+      "answer": "おうむ",
+      "explanation": "おうむ。オウム科などの鳥。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-024",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "蜥蜴",
+      "prompt": "「蜥蜴」の読みを答えましょう。",
+      "answer": "とかげ",
+      "explanation": "とかげ。細長い体を持つ爬虫類の一群。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-025",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "百舌",
+      "prompt": "「百舌」の読みを答えましょう。",
+      "answer": "もず",
+      "explanation": "もず。モズ科の鳥。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-026",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "時雨",
+      "prompt": "「時雨」の読みを答えましょう。",
+      "answer": "しぐれ",
+      "explanation": "しぐれ。秋の末から冬にかけて降ったりやんだりする雨。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-027",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "五月雨",
+      "prompt": "「五月雨」の読みを答えましょう。",
+      "answer": "さみだれ",
+      "explanation": "さみだれ。旧暦五月ごろの長雨。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-028",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "雪崩",
+      "prompt": "「雪崩」の読みを答えましょう。",
+      "answer": "なだれ",
+      "explanation": "なだれ。斜面の雪が崩れ落ちる現象。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-029",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "土産",
+      "prompt": "「土産」の読みを答えましょう。",
+      "answer": "みやげ",
+      "explanation": "みやげ。旅先などから持ち帰る品。",
+      "mode": "kana"
+    },
+    {
+      "id": "jukujikun-030",
+      "minGrade": 1.5,
+      "field": "jukujikun",
+      "word": "流石",
+      "prompt": "「流石」の読みを答えましょう。",
+      "answer": "さすが",
+      "explanation": "さすが。評判や期待にたがわないという気持ちを表す語。",
+      "mode": "kana"
+    },
+    {
+      "id": "ateji-031",
+      "minGrade": 1.5,
+      "field": "ateji",
+      "word": "珈琲",
+      "prompt": "「珈琲」の漢字表記の読みを答えましょう。",
+      "answer": "こーひー",
+      "explanation": "こーひー。飲み物。",
+      "mode": "kana"
+    },
+    {
+      "id": "ateji-032",
+      "minGrade": 1.5,
+      "field": "ateji",
+      "word": "硝子",
+      "prompt": "「硝子」の漢字表記の読みを答えましょう。",
+      "answer": "がらす",
+      "explanation": "がらす。透明な材料。",
+      "mode": "kana"
+    },
+    {
+      "id": "ateji-033",
+      "minGrade": 1.5,
+      "field": "ateji",
+      "word": "煙草",
+      "prompt": "「煙草」の漢字表記の読みを答えましょう。",
+      "answer": "たばこ",
+      "explanation": "たばこ。植物名やその加工品。",
+      "mode": "kana"
+    },
+    {
+      "id": "ateji-034",
+      "minGrade": 1.5,
+      "field": "ateji",
+      "word": "倶楽部",
+      "prompt": "「倶楽部」の漢字表記の読みを答えましょう。",
+      "answer": "くらぶ",
+      "explanation": "くらぶ。共通の目的で活動する集まり。",
+      "mode": "kana"
+    },
+    {
+      "id": "ateji-035",
+      "minGrade": 1.5,
+      "field": "ateji",
+      "word": "亜米利加",
+      "prompt": "「亜米利加」の漢字表記の読みを答えましょう。",
+      "answer": "あめりか",
+      "explanation": "あめりか。国や地域を表す漢字表記。",
+      "mode": "kana"
+    },
+    {
+      "id": "ateji-036",
+      "minGrade": 1.5,
+      "field": "ateji",
+      "word": "仏蘭西",
+      "prompt": "「仏蘭西」の漢字表記の読みを答えましょう。",
+      "answer": "ふらんす",
+      "explanation": "ふらんす。国名を表す漢字表記。",
+      "mode": "kana"
+    },
+    {
+      "id": "ateji-037",
+      "minGrade": 1.5,
+      "field": "ateji",
+      "word": "独逸",
+      "prompt": "「独逸」の漢字表記の読みを答えましょう。",
+      "answer": "どいつ",
+      "explanation": "どいつ。国名を表す漢字表記。",
+      "mode": "kana"
+    },
+    {
+      "id": "ateji-038",
+      "minGrade": 1.5,
+      "field": "ateji",
+      "word": "伊太利亜",
+      "prompt": "「伊太利亜」の漢字表記の読みを答えましょう。",
+      "answer": "いたりあ",
+      "explanation": "いたりあ。国名を表す漢字表記。",
+      "mode": "kana"
+    },
+    {
+      "id": "ateji-039",
+      "minGrade": 1.5,
+      "field": "ateji",
+      "word": "西班牙",
+      "prompt": "「西班牙」の漢字表記の読みを答えましょう。",
+      "answer": "すぺいん",
+      "explanation": "すぺいん。国名を表す漢字表記。",
+      "mode": "kana"
+    },
+    {
+      "id": "ateji-040",
+      "minGrade": 1.5,
+      "field": "ateji",
+      "word": "葡萄牙",
+      "prompt": "「葡萄牙」の漢字表記の読みを答えましょう。",
+      "answer": "ぽるとがる",
+      "explanation": "ぽるとがる。国名を表す漢字表記。",
+      "mode": "kana"
+    },
+    {
+      "id": "ateji-041",
+      "minGrade": 1.5,
+      "field": "ateji",
+      "word": "墨西哥",
+      "prompt": "「墨西哥」の漢字表記の読みを答えましょう。",
+      "answer": "めきしこ",
+      "explanation": "めきしこ。国名を表す漢字表記。",
+      "mode": "kana"
+    },
+    {
+      "id": "ateji-042",
+      "minGrade": 1.5,
+      "field": "ateji",
+      "word": "露西亜",
+      "prompt": "「露西亜」の漢字表記の読みを答えましょう。",
+      "answer": "ろしあ",
+      "explanation": "ろしあ。国名を表す漢字表記。",
+      "mode": "kana"
+    },
+    {
+      "id": "kokuji-043",
+      "minGrade": 1.5,
+      "field": "kokuji",
+      "word": "峠",
+      "prompt": "「峠」の読みを答えましょう。",
+      "answer": "とうげ",
+      "explanation": "とうげ。山道の上りと下りの境。",
+      "mode": "kana"
+    },
+    {
+      "id": "kokuji-044",
+      "minGrade": 1.5,
+      "field": "kokuji",
+      "word": "畑",
+      "prompt": "「畑」の読みを答えましょう。",
+      "answer": "はたけ",
+      "explanation": "はたけ。作物を育てる土地。",
+      "mode": "kana"
+    },
+    {
+      "id": "kokuji-045",
+      "minGrade": 1.5,
+      "field": "kokuji",
+      "word": "辻",
+      "prompt": "「辻」の読みを答えましょう。",
+      "answer": "つじ",
+      "explanation": "つじ。道が交差する場所。",
+      "mode": "kana"
+    },
+    {
+      "id": "kokuji-046",
+      "minGrade": 1.5,
+      "field": "kokuji",
+      "word": "榊",
+      "prompt": "「榊」の読みを答えましょう。",
+      "answer": "さかき",
+      "explanation": "さかき。神事などに用いる常緑樹。",
+      "mode": "kana"
+    },
+    {
+      "id": "kokuji-047",
+      "minGrade": 1.5,
+      "field": "kokuji",
+      "word": "凧",
+      "prompt": "「凧」の読みを答えましょう。",
+      "answer": "たこ",
+      "explanation": "たこ。風を受けて空に揚がる玩具。",
+      "mode": "kana"
+    },
+    {
+      "id": "kokuji-048",
+      "minGrade": 1.5,
+      "field": "kokuji",
+      "word": "凩",
+      "prompt": "「凩」の読みを答えましょう。",
+      "answer": "こがらし",
+      "explanation": "こがらし。晩秋から初冬に吹く冷たい風。",
+      "mode": "kana"
+    },
+    {
+      "id": "kokuji-049",
+      "minGrade": 1.5,
+      "field": "kokuji",
+      "word": "鰯",
+      "prompt": "「鰯」の読みを答えましょう。",
+      "answer": "いわし",
+      "explanation": "いわし。イワシ類の魚。",
+      "mode": "kana"
+    },
+    {
+      "id": "kokuji-050",
+      "minGrade": 1.5,
+      "field": "kokuji",
+      "word": "鱈",
+      "prompt": "「鱈」の読みを答えましょう。",
+      "answer": "たら",
+      "explanation": "たら。タラ類の魚。",
+      "mode": "kana"
+    },
+    {
+      "id": "kokuji-051",
+      "minGrade": 1.5,
+      "field": "kokuji",
+      "word": "働く",
+      "prompt": "「働く」の読みを答えましょう。",
+      "answer": "はたらく",
+      "explanation": "はたらく。仕事をする。",
+      "mode": "kana"
+    },
+    {
+      "id": "kokuji-052",
+      "minGrade": 1.5,
+      "field": "kokuji",
+      "word": "毟る",
+      "prompt": "「毟る」の読みを答えましょう。",
+      "answer": "むしる",
+      "explanation": "むしる。つかんで引き抜く。",
+      "mode": "kana"
+    },
+    {
+      "id": "kokuji-053",
+      "minGrade": 1.5,
+      "field": "kokuji",
+      "word": "怺える",
+      "prompt": "「怺える」の読みを答えましょう。",
+      "answer": "こらえる",
+      "explanation": "こらえる。苦しさなどに耐える。",
+      "mode": "kana"
+    },
+    {
+      "id": "yomi-054",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "齟齬",
+      "prompt": "「齟齬」の読みを答えましょう。",
+      "answer": "そご",
+      "explanation": "そご。物事が食い違うこと。",
+      "mode": "kana"
+    },
+    {
+      "id": "yomi-055",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "憂鬱",
+      "prompt": "「憂鬱」の読みを答えましょう。",
+      "answer": "ゆううつ",
+      "explanation": "ゆううつ。気分が晴れないこと。",
+      "mode": "kana"
+    },
+    {
+      "id": "yomi-056",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "躊躇",
+      "prompt": "「躊躇」の読みを答えましょう。",
+      "answer": "ちゅうちょ",
+      "explanation": "ちゅうちょ。ためらうこと。",
+      "mode": "kana"
+    },
+    {
+      "id": "yomi-057",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "逡巡",
+      "prompt": "「逡巡」の読みを答えましょう。",
+      "answer": "しゅんじゅん",
+      "explanation": "しゅんじゅん。決断できずためらうこと。",
+      "mode": "kana"
+    },
+    {
+      "id": "yomi-058",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "忖度",
+      "prompt": "「忖度」の読みを答えましょう。",
+      "answer": "そんたく",
+      "explanation": "そんたく。他者の気持ちや意向を推し量ること。",
+      "mode": "kana"
+    },
+    {
+      "id": "yomi-059",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "邂逅",
+      "prompt": "「邂逅」の読みを答えましょう。",
+      "answer": "かいこう",
+      "explanation": "かいこう。思いがけず出会うこと。",
+      "mode": "kana"
+    },
+    {
+      "id": "yomi-060",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "矜持",
+      "prompt": "「矜持」の読みを答えましょう。",
+      "answer": "きょうじ",
+      "explanation": "きょうじ。自分の能力などに対する誇り。",
+      "mode": "kana"
+    },
+    {
+      "id": "yomi-061",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "俯瞰",
+      "prompt": "「俯瞰」の読みを答えましょう。",
+      "answer": "ふかん",
+      "explanation": "ふかん。高い所から見下ろすこと。",
+      "mode": "kana"
+    },
+    {
+      "id": "yomi-062",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "蹂躙",
+      "prompt": "「蹂躙」の読みを答えましょう。",
+      "answer": "じゅうりん",
+      "explanation": "じゅうりん。踏みにじること。",
+      "mode": "kana"
+    },
+    {
+      "id": "yomi-063",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "慟哭",
+      "prompt": "「慟哭」の読みを答えましょう。",
+      "answer": "どうこく",
+      "explanation": "どうこく。悲しみのあまり声を上げて泣くこと。",
+      "mode": "kana"
+    },
+    {
+      "id": "yomi-064",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "顰蹙",
+      "prompt": "「顰蹙」の読みを答えましょう。",
+      "answer": "ひんしゅく",
+      "explanation": "ひんしゅく。不快に思って顔をしかめること。",
+      "mode": "kana"
+    },
+    {
+      "id": "yomi-065",
+      "minGrade": 1.5,
+      "field": "yomi",
+      "word": "跋扈",
+      "prompt": "「跋扈」の読みを答えましょう。",
+      "answer": "ばっこ",
+      "explanation": "ばっこ。勝手に勢力を振るうこと。",
+      "mode": "kana"
+    },
+    {
+      "id": "kotowaza-066",
+      "minGrade": 1.5,
+      "field": "kotowaza",
+      "word": "矛盾",
+      "prompt": "故事に由来する「矛盾」の読みを答えましょう。",
+      "answer": "むじゅん",
+      "explanation": "むじゅん。二つのことが食い違い、両立しないこと。",
+      "mode": "kana"
+    },
+    {
+      "id": "kotowaza-067",
+      "minGrade": 1.5,
+      "field": "kotowaza",
+      "word": "蛇足",
+      "prompt": "故事に由来する「蛇足」の読みを答えましょう。",
+      "answer": "だそく",
+      "explanation": "だそく。余計なものを付け加えること。",
+      "mode": "kana"
+    },
+    {
+      "id": "kotowaza-068",
+      "minGrade": 1.5,
+      "field": "kotowaza",
+      "word": "杞憂",
+      "prompt": "故事に由来する「杞憂」の読みを答えましょう。",
+      "answer": "きゆう",
+      "explanation": "きゆう。必要のない心配をすること。",
+      "mode": "kana"
+    },
+    {
+      "id": "kotowaza-069",
+      "minGrade": 1.5,
+      "field": "kotowaza",
+      "word": "推敲",
+      "prompt": "故事に由来する「推敲」の読みを答えましょう。",
+      "answer": "すいこう",
+      "explanation": "すいこう。文章を練り直すこと。",
+      "mode": "kana"
+    },
+    {
+      "id": "kotowaza-070",
+      "minGrade": 1.5,
+      "field": "kotowaza",
+      "word": "漁夫の利",
+      "prompt": "故事に由来する「漁夫の利」の読みを答えましょう。",
+      "answer": "ぎょふのり",
+      "explanation": "ぎょふのり。争う当事者以外の者が利益を得ること。",
+      "mode": "kana"
+    },
+    {
+      "id": "kotowaza-071",
+      "minGrade": 1.5,
+      "field": "kotowaza",
+      "word": "塞翁が馬",
+      "prompt": "故事に由来する「塞翁が馬」の読みを答えましょう。",
+      "answer": "さいおうがうま",
+      "explanation": "さいおうがうま。幸不幸の変化は予測しがたいこと。",
+      "mode": "kana"
+    },
+    {
+      "id": "kotowaza-072",
+      "minGrade": 1.5,
+      "field": "kotowaza",
+      "word": "五十歩百歩",
+      "prompt": "故事に由来する「五十歩百歩」の読みを答えましょう。",
+      "answer": "ごじっぽひゃっぽ",
+      "explanation": "ごじっぽひゃっぽ。多少の違いはあっても本質は同じであること。",
+      "mode": "kana"
+    },
+    {
+      "id": "classical-073",
+      "minGrade": 1.5,
+      "field": "classical",
+      "word": "暫く",
+      "prompt": "「暫く」の読みを答えましょう。",
+      "answer": "しばらく",
+      "explanation": "しばらく。少しの間。（文語・文章語の練習）",
+      "mode": "kana"
+    },
+    {
+      "id": "classical-074",
+      "minGrade": 1.5,
+      "field": "classical",
+      "word": "漸く",
+      "prompt": "「漸く」の読みを答えましょう。",
+      "answer": "ようやく",
+      "explanation": "ようやく。長い過程を経て、やっと。（文語・文章語の練習）",
+      "mode": "kana"
+    },
+    {
+      "id": "classical-075",
+      "minGrade": 1.5,
+      "field": "classical",
+      "word": "忽ち",
+      "prompt": "「忽ち」の読みを答えましょう。",
+      "answer": "たちまち",
+      "explanation": "たちまち。短い時間で変化が起こるさま。（文語・文章語の練習）",
+      "mode": "kana"
+    },
+    {
+      "id": "classical-076",
+      "minGrade": 1.5,
+      "field": "classical",
+      "word": "聊か",
+      "prompt": "「聊か」の読みを答えましょう。",
+      "answer": "いささか",
+      "explanation": "いささか。少し。（文語・文章語の練習）",
+      "mode": "kana"
+    },
+    {
+      "id": "classical-077",
+      "minGrade": 1.5,
+      "field": "classical",
+      "word": "寧ろ",
+      "prompt": "「寧ろ」の読みを答えましょう。",
+      "answer": "むしろ",
+      "explanation": "むしろ。比較して一方を選ぶ気持ちを表す語。（文語・文章語の練習）",
+      "mode": "kana"
+    },
+    {
+      "id": "classical-078",
+      "minGrade": 1.5,
+      "field": "classical",
+      "word": "予め",
+      "prompt": "「予め」の読みを答えましょう。",
+      "answer": "あらかじめ",
+      "explanation": "あらかじめ。前もって。（文語・文章語の練習）",
+      "mode": "kana"
+    },
+    {
+      "id": "classical-079",
+      "minGrade": 1.5,
+      "field": "classical",
+      "word": "悉く",
+      "prompt": "「悉く」の読みを答えましょう。",
+      "answer": "ことごとく",
+      "explanation": "ことごとく。すべて。（文語・文章語の練習）",
+      "mode": "kana"
+    },
+    {
+      "id": "classical-080",
+      "minGrade": 1.5,
+      "field": "classical",
+      "word": "徒に",
+      "prompt": "「徒に」の読みを答えましょう。",
+      "answer": "いたずらに",
+      "explanation": "いたずらに。むだに。（文語・文章語の練習）",
+      "mode": "kana"
+    },
+    {
+      "id": "classical-081",
+      "minGrade": 1.5,
+      "field": "classical",
+      "word": "徐に",
+      "prompt": "「徐に」の読みを答えましょう。",
+      "answer": "おもむろに",
+      "explanation": "おもむろに。落ち着いてゆっくりと。（文語・文章語の練習）",
+      "mode": "kana"
+    },
+    {
+      "id": "yoji-082",
+      "minGrade": 1.5,
+      "field": "yoji",
+      "word": "臥薪嘗胆",
+      "prompt": "「臥薪嘗胆」の読みを答えましょう。",
+      "answer": "がしんしょうたん",
+      "explanation": "がしんしょうたん。目的のため苦労に耐えること。",
+      "mode": "kana"
+    },
+    {
+      "id": "yoji-083",
+      "minGrade": 1.5,
+      "field": "yoji",
+      "word": "魑魅魍魎",
+      "prompt": "「魑魅魍魎」の読みを答えましょう。",
+      "answer": "ちみもうりょう",
+      "explanation": "ちみもうりょう。さまざまな妖怪や怪しい存在。",
+      "mode": "kana"
+    },
+    {
+      "id": "yoji-084",
+      "minGrade": 1.5,
+      "field": "yoji",
+      "word": "捲土重来",
+      "prompt": "「捲土重来」の読みを答えましょう。",
+      "answer": "けんどちょうらい",
+      "explanation": "けんどちょうらい。一度敗れた後に勢いを取り戻して再び挑むこと。",
+      "mode": "kana"
+    },
+    {
+      "id": "yoji-085",
+      "minGrade": 1.5,
+      "field": "yoji",
+      "word": "一網打尽",
+      "prompt": "「一網打尽」の読みを答えましょう。",
+      "answer": "いちもうだじん",
+      "explanation": "いちもうだじん。一度にまとめて捕らえること。",
+      "mode": "kana"
+    },
+    {
+      "id": "yoji-086",
+      "minGrade": 1.5,
+      "field": "yoji",
+      "word": "晴耕雨読",
+      "prompt": "「晴耕雨読」の読みを答えましょう。",
+      "answer": "せいこううどく",
+      "explanation": "せいこううどく。晴れた日は耕し雨の日は読書する生活。",
+      "mode": "kana"
+    },
+    {
+      "id": "yoji-087",
+      "minGrade": 1.5,
+      "field": "yoji",
+      "word": "百花繚乱",
+      "prompt": "「百花繚乱」の読みを答えましょう。",
+      "answer": "ひゃっかりょうらん",
+      "explanation": "ひゃっかりょうらん。多くの花が咲き乱れること、また多彩な才能が現れること。",
+      "mode": "kana"
+    },
+    {
+      "id": "yoji-088",
+      "minGrade": 1.5,
+      "field": "yoji",
+      "word": "傍若無人",
+      "prompt": "「傍若無人」の読みを答えましょう。",
+      "answer": "ぼうじゃくぶじん",
+      "explanation": "ぼうじゃくぶじん。他人を気にせず勝手に振る舞うこと。",
+      "mode": "kana"
+    },
+    {
+      "id": "yoji-089",
+      "minGrade": 1.5,
+      "field": "yoji",
+      "word": "温故知新",
+      "prompt": "「温故知新」の読みを答えましょう。",
+      "answer": "おんこちしん",
+      "explanation": "おんこちしん。古いことを学んで新しい知識を得ること。",
+      "mode": "kana"
+    },
+    {
+      "id": "kakitori-090",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "矜持",
+      "prompt": "自分の仕事への誇りを表す「きょうじ」を漢字で書きましょう。",
+      "answer": "矜持",
+      "explanation": "矜持（きょうじ）。",
+      "mode": "writing"
+    },
+    {
+      "id": "kakitori-091",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "齟齬",
+      "prompt": "説明どうしの食い違いを表す「そご」を漢字で書きましょう。",
+      "answer": "齟齬",
+      "explanation": "齟齬（そご）。",
+      "mode": "writing"
+    },
+    {
+      "id": "kakitori-092",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "躊躇",
+      "prompt": "決断をためらうことを表す「ちゅうちょ」を漢字で書きましょう。",
+      "answer": "躊躇",
+      "explanation": "躊躇（ちゅうちょ）。",
+      "mode": "writing"
+    },
+    {
+      "id": "kakitori-093",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "邂逅",
+      "prompt": "偶然の出会いを表す「かいこう」を漢字で書きましょう。",
+      "answer": "邂逅",
+      "explanation": "邂逅（かいこう）。",
+      "mode": "writing"
+    },
+    {
+      "id": "kakitori-094",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "俯瞰",
+      "prompt": "全体を高所から見下ろすことを表す「ふかん」を漢字で書きましょう。",
+      "answer": "俯瞰",
+      "explanation": "俯瞰（ふかん）。",
+      "mode": "writing"
+    },
+    {
+      "id": "kakitori-095",
+      "minGrade": 1.5,
+      "field": "kakitori",
+      "word": "慟哭",
+      "prompt": "声を上げて悲しみ泣くことを表す「どうこく」を漢字で書きましょう。",
+      "answer": "慟哭",
+      "explanation": "慟哭（どうこく）。",
+      "mode": "writing"
+    }
+  ]
+}
