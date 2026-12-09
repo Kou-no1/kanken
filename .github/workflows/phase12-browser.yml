@@ -1,0 +1,26 @@
+name: Phase 12B browser QA
+on:
+  push:
+    branches: [feature/upper-grades]
+    paths:
+      - '.github/workflows/phase12-browser.yml'
+permissions:
+  contents: read
+jobs:
+  browser:
+    if: github.repository == 'Kou-no1/kanken' && github.ref == 'refs/heads/feature/upper-grades'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check actual installed browser
+        shell: bash
+        run: |
+          set -e
+          CHROME="$(command -v google-chrome || command -v chromium || command -v chromium-browser || command -v microsoft-edge)"
+          test -n "$CHROME"
+          "$CHROME" --version
+          node --version
+          node tools/qa-browser.mjs "$CHROME"
