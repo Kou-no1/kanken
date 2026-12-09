@@ -1,3 +1,4 @@
+# 四字熟語教材の開発限定検証・生成。
 name: Advanced idiom generation QA (development only)
 on:
   push:

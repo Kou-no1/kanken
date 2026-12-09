@@ -1,3 +1,4 @@
+// 四字熟語の読み・書き取り生成、固定資料との照合と旧記録の互換性を検証する。
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {collectYoji,yojiCards} from './extended-preview/yoji-model.js';
