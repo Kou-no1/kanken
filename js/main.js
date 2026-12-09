@@ -6,6 +6,7 @@ import { renderHome } from './views/home.js';
 import { renderStep } from './views/step.js';
 import { renderDrill } from './views/drill.js';
 import { renderSupplement } from './views/supplement.js';
+import { renderStrokes } from './views/strokes.js';
 import { renderMock } from './views/mock.js';
 import { renderStats } from './views/stats.js';
 import { renderSettings } from './views/settings.js';
@@ -59,6 +60,7 @@ const router = createRouter({
     step: renderStep,
     drill: renderDrill,
     supplement: renderSupplement,
+    strokes: renderStrokes,
     review: renderReview,
     focus: renderFocus,
     plan: renderPlan,

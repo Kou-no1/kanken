@@ -1,6 +1,6 @@
 // 漢検4級アプリ — オフライン利用のためのService Worker
 const CACHE_PREFIX = `kanken-manabicho-${new URL(self.registration.scope).pathname}-`;
-const CACHE_NAME = `${CACHE_PREFIX}v22`;
+const CACHE_NAME = `${CACHE_PREFIX}v23`;
 const APP_SHELL = [
   './',
   './index.html',
@@ -8,6 +8,7 @@ const APP_SHELL = [
   './ATTRIBUTION.md',
   './css/style.css',
   './css/learn.css',
+  './css/strokes.css',
   './css/drill.css',
   './css/mock-review.css',
   './css/stats-settings.css',
@@ -20,6 +21,15 @@ const APP_SHELL = [
   './js/focus-training.js',
   './js/drill-training.js',
   './js/supplement.js',
+  './js/stroke-reference.js',
+  './js/stroke-drawing.js',
+  './js/views/strokes.js',
+  './data/strokes/grade10-01.json',
+  './data/strokes/grade10-02.json',
+  './data/strokes/grade10-03.json',
+  './data/strokes/grade10-04.json',
+  './data/strokes/grade10-05.json',
+  './data/strokes/README.md',
   './js/supplement-context.js',
   './data/source/supplemental-context-drafts.json',
   './js/views/supplement.js',

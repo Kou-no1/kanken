@@ -38,3 +38,6 @@ KANJIDIC2 (Electronic Dictionary Research and Development Group) を scriptin/jm
 
 ## Phase 8B 開発用辞書
 KANJIDIC2 (EDRDG) via scriptin/jmdict-simplified and jkindrix/japanese-language-data、固定リビジョン `04014e06019fc9d4af76e6dbb64ec709fe863c4d` の [data/core/kanji.json](https://github.com/jkindrix/japanese-language-data/blob/04014e06019fc9d4af76e6dbb64ec709fe863c4d/data/core/kanji.json) から日本語音訓・画数・部首番号を抽出。辞書派生物・カードは [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) / [EDRDG license](https://www.edrdg.org/edrdg/licence.html)。名乗り・SKIPコード・他言語語義は取り込まない。漢検の採点基準との一致を保証しない。
+
+## 筆順見本（Phase 10C）
+KanjiVG — Copyright (C) 2009/2010/2011 Ulrich Apel、[KanjiVG](https://kanjivg.tagaini.net/) / [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。固定版 [r20250816](https://github.com/KanjiVG/kanjivg/tree/bd13ffbcc9d85cb86ae98bbbf001d9069220b901) の標準字形のSVGから、原資料の path の d 属性のみを順番のまま抽出し、JSON化してCanvasに描画します。形状や順序は変更していません。派生する筆順データ `data/strokes/grade10-*.json` は同じCC BY-SA 3.0で提供します。元字形へのリンクとblob SHAを各項目に記録しています。検定協会の公式採点基準ではありません。

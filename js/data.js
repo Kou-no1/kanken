@@ -102,3 +102,8 @@ export async function loadContextSources() {
 export async function loadSupplementDrafts(){ return loadJson('./data/source/supplemental-vocab-drafts.json'); }
 
 export async function loadContextSupplementDrafts(){ return loadJson('./data/source/supplemental-context-drafts.json'); }
+
+// 固定版KanjiVGの10級用筆順パック。外部CDNには接続しない。
+export async function loadStrokePacks(){
+  return Promise.all([1,2,3,4,5].map(n=>loadJson('./data/strokes/grade10-0'+n+'.json')));
+}
