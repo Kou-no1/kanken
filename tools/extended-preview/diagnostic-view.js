@@ -18,7 +18,7 @@ function radar(rows){
  if(rows.every(r=>r.recall!==null))s.insertBefore(svg('polygon',{points:rows.map((r,i)=>point(i,r.recall/100).join(',')).join(' '),fill:'#267b9f','fill-opacity':.13,stroke:'#267b9f','stroke-width':2}),s.children[4]);
  return s;
 }
-export function diagnosticPanel({grade,pool,state,onStart,onSettingsChanged,settingsCache}){
+export function diagnosticPanel({grade,pool,state,onStart,onSettingsChanged,onSettingsSaved,settingsCache}){
  const section=el('section',undefined,'panel diagnostic-panel');section.dataset.diagnostic='';
  section.append(el('h2','学習診断と今日の計画'),el('p','自己評価の記録から学習状況を整理します。合格可能性・正式な正答率ではありません。','learn-note'));
  if(!state){section.append(el('p','既存記録を安全に読めないため、診断・計画からの記録更新はできません。','error'));return section;}
@@ -56,7 +56,7 @@ export function diagnosticPanel({grade,pool,state,onStart,onSettingsChanged,sett
   wrap.append(grid);return wrap;
  }
  date.addEventListener('change',()=>{try{const next=parseSettings(JSON.stringify({...settings,examDate:date.value}),grade);settings.examDate=next.examDate;refresh();}catch{date.value=settings.examDate;status.textContent='有効な日付を選んでください。';}});
- const save=btn('計画設定を保存',()=>{try{if(entry.error)throw Error('既存計画を保護');parseSettings(localStorage.getItem(planSettingsKey(grade)),grade);const value=parseSettings(JSON.stringify(settings),grade);localStorage.setItem(planSettingsKey(grade),JSON.stringify(value));status.textContent='この級の計画設定を保存しました。';}catch{status.textContent='計画設定を保存できません。既存の保存データは変更していません。';}});save.dataset.planSave='';save.disabled=!!entry.error;
+ const save=btn('計画設定を保存',()=>{try{if(entry.error)throw Error('既存計画を保護');parseSettings(localStorage.getItem(planSettingsKey(grade)),grade);const value=parseSettings(JSON.stringify(settings),grade);localStorage.setItem(planSettingsKey(grade),JSON.stringify(value));status.textContent='この級の計画設定を保存しました。';onSettingsSaved?.();}catch{status.textContent='計画設定を保存できません。既存の保存データは変更していません。';}});save.dataset.planSave='';save.disabled=!!entry.error;
  plan.append(heading,el('p','未確認 '+fmt(newCount)+'枚・確認済み '+fmt(seen)+'枚。目標は今後確認する新規カード枚数であり、全範囲の習得保証ではありません。','hint'),dateLabel,controls('1日の学習枚数','budget',BUDGETS,'枚'),controls('これから確認したい新規カード','goal',GOALS,'枚'),summary,launch,save,status);refresh();section.append(plan);return section;
 }
 export function appendDiagnosticResult(host,rows){

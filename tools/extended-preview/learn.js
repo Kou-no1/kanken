@@ -2,6 +2,7 @@
 import {GRADE_LABELS,FIELD_LABELS,storageKey,buildStudyPool,parseState,newState,studyMetrics,selectStudyCards,matchesStudyField,rateStudyCard} from './learn-model.js';
 import {diagnosticPanel,appendDiagnosticResult} from './diagnostic-view.js';
 import {diagnosticResult} from './diagnostic-model.js';
+import {finalReviewPanel} from './final-review-view.js';
 const host=document.querySelector('#learning'),el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
 const btn=(label,action,cls)=>{const e=el('button',label,cls);e.type='button';e.addEventListener('click',action);return e;};
 const cache=new Map(),get=path=>{if(!cache.has(path))cache.set(path,fetch('data/'+path).then(r=>{if(!r.ok)throw Error('資料取得失敗');return r.json();}).catch(e=>{cache.delete(path);throw e;}));return cache.get(path);};
@@ -43,7 +44,11 @@ function draw(){
  if(error)meta.append(el('p',error,'error'));
  if(state){const p=el('progress',undefined,'learn-progress');p.max=metrics.total;p.value=metrics.seen;p.setAttribute('aria-label','自己確認したカード');meta.append(p);}
  host.append(meta);
- if(!draft)host.append(diagnosticPanel({grade,pool,state,settingsCache,onStart:(cards,kind)=>{draft=false;field='all';sessionSeen.clear();startSession(cards,kind);}}));
+ if(!draft){
+  const begin=(cards,kind)=>{draft=false;field='all';sessionSeen.clear();startSession(cards,kind);};
+  const finalPanel=()=>finalReviewPanel({grade,pool,state,onStart:begin});
+  host.append(diagnosticPanel({grade,pool,state,settingsCache,onStart:begin,onSettingsSaved:()=>{host.querySelector('#final-review')?.replaceWith(finalPanel());}}),finalPanel());
+ }
  const s=panel('2. 学習内容を選ぶ');
  s.append(el('p','出典付きカードはKANJIDIC2・JMdict・常用漢字表付表の参照です。読みが複数ある語はすべての掲載読みを示します。書き取りは一字穴埋めの見本確認です。個々の級の出題範囲・許容字体は未確認。自己評価は合否・正答率ではありません。','hint'));
  if(pool.yojiContext&&!draft){const quick=btn('四字熟語の意味・用例を学ぶ（校閲前）',()=>{draft=true;field='yoji-meaning';mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="yoji-meaning"]')?.focus();},'learn-action');quick.dataset.yojiContext='';s.append(quick);}
@@ -74,6 +79,7 @@ function question(){
   s.append(el('p',results.length+'枚の見本を確認しました。'+(draft||!saved?'このセットは記録に反映していません。':'自己評価の記録を更新しました。')));
   if(!draft&&saved)s.append(el('p','思い出せた '+results.filter(x=>x==='good').length+'枚・もう一度 '+results.filter(x=>x==='again').length+'枚。合否判定ではありません。'));
   if(sessionKind==='diagnostic')appendDiagnosticResult(s,diagnosticResult(pool,session,results));
+  if(sessionKind==='mock-review'||sessionKind==='final-review')s.append(el('p','練習検定の答案・参考点は変更しません。次の直前対策は最新の自己評価から再計算されます。','learn-note'));
   if(error)s.append(el('p',error,'error'));
   s.append(btn('次の練習を選ぶ',draw,'learn-action'));host.append(s);focusHeading();return;
  }
@@ -124,6 +130,6 @@ async function load(key){
   pool=buildStudyPool(key,{index,dict,practice,summary,dictSummary,vocabulary,yoji,yojiContext:yoji?yojiContext:null,yojiDeep:yoji?yojiDeep:null,special,kokuji,relations,passages:yoji?passages:null});
   try{state=parseState(localStorage.getItem(storageKey(key)),key,pool.byId);}catch(e){error='保存済み記録の版または構造を確認できません。記録を変更せず、確認のみ利用できます。';mode='free';}
  }catch(e){if(token!==serial)return;pool=null;error='教材を確認できませんでした。再読み込みしてください。';}
- if(token===serial)draw();
+ if(token===serial){draw();if(location.hash==='#final-review'){const section=host.querySelector('#final-review');if(section)section.scrollIntoView({block:'start'});}}
 }
-load('pre1');
+load(new URLSearchParams(location.search).get('grade')==='one'?'one':'pre1');
