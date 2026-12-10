@@ -463,6 +463,310 @@
           }
         ],
         "contrast": "立派な風貌と、不思議な出来事。"
+      },
+      {
+        "id": "context-sad-joy",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "悲歎",
+            "reading": "ひたん",
+            "meaning": "悲しみ嘆くこと。",
+            "example": "悲しい知らせに□する人々を描いた詩を読んだ。"
+          },
+          {
+            "word": "欣喜",
+            "reading": "きんき",
+            "meaning": "心から喜ぶこと。",
+            "example": "長年の願いがかなったとの知らせに□の念を抱いた。"
+          }
+        ],
+        "contrast": "悲しみを表す語と、喜びを表す語を対照させる。"
+      },
+      {
+        "id": "context-calm-fluster",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "毅然",
+            "reading": "きぜん",
+            "meaning": "意志が強く態度が揺るがない様子。",
+            "example": "不当な要求に□とした態度を取った。"
+          },
+          {
+            "word": "狼狽",
+            "reading": "ろうばい",
+            "meaning": "慌ててどうしてよいか分からなくなること。",
+            "example": "予想外の故障に□して手順を忘れた。"
+          }
+        ],
+        "contrast": "困難に直面しても態度が揺るがない様子と、慌ててしまう様子の対照。"
+      },
+      {
+        "id": "context-desire",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "無慾",
+            "reading": "むよく",
+            "meaning": "自分の利益などをむやみに求めないこと。",
+            "example": "名声を求めない□な人柄が尊敬された。"
+          },
+          {
+            "word": "慾望",
+            "reading": "よくぼう",
+            "meaning": "何かを手に入れたい、満たしたいと思う気持ち。",
+            "example": "際限のない□に振り回されない生活を心掛けた。"
+          }
+        ],
+        "contrast": "欲が少ない態度と、物事を求める気持ちを対照させる。"
+      },
+      {
+        "id": "context-join-secede",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "聯合",
+            "reading": "れんごう",
+            "meaning": "複数の団体などが結び付いて一つのまとまりを作ること。",
+            "example": "地域の団体が□して共同の活動を行った。"
+          },
+          {
+            "word": "離叛",
+            "reading": "りはん",
+            "meaning": "従っていた勢力などから離れ、背くこと。",
+            "example": "史料には家臣の□が起きた経緯が記されていた。"
+          }
+        ],
+        "contrast": "結び付く動きと、所属していた側から離れて背く動きを対照させる。"
+      },
+      {
+        "id": "context-obstruction",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "妨碍",
+            "reading": "ぼうがい",
+            "meaning": "物事が進むのをじゃますること。",
+            "example": "通路の荷物が避難の□になる。"
+          },
+          {
+            "word": "阻碍",
+            "reading": "そがい",
+            "meaning": "物事の進行を妨げること。",
+            "example": "成長を□する要因を分析した。"
+          }
+        ],
+        "contrast": "どちらも妨げる意味。前者は行為への邪魔、後者は進行を止める要因などにも用いられるが、用法は重なる。"
+      },
+      {
+        "id": "context-praise-art",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "称讃",
+            "reading": "しょうさん",
+            "meaning": "人の行いや成果などをほめること。",
+            "example": "研究の成果を多くの人が□した。"
+          },
+          {
+            "word": "讃美",
+            "reading": "さんび",
+            "meaning": "美しさやすばらしさをほめたたえること。",
+            "example": "その詩は自然の美を□している。"
+          }
+        ],
+        "contrast": "いずれもほめる語。成果を評価する場合と、美や価値をほめたたえる場合を比較する。"
+      },
+      {
+        "id": "context-sigh",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "歎息",
+            "reading": "たんそく",
+            "meaning": "嘆いたり感慨を抱いたりしてため息をつくこと。",
+            "example": "古い物語には時代の変化を嘆く人の□が描かれていた。"
+          },
+          {
+            "word": "溜息",
+            "reading": "ためいき",
+            "meaning": "感情や疲れなどから大きく息を吐くこと。",
+            "example": "長い作業が終わり、ほっとして□をついた。"
+          }
+        ],
+        "contrast": "前者は嘆きや感慨に重点がある文章語、後者は息を吐く動作を指し、安心した場面にも使う。"
+      },
+      {
+        "id": "context-understand-accept",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "諒解",
+            "reading": "りょうかい",
+            "meaning": "事情や内容を理解し、納得すること。",
+            "example": "事情を説明し、関係者の□を得た。"
+          },
+          {
+            "word": "諒承",
+            "reading": "りょうしょう",
+            "meaning": "事情などを理解して受け入れること。",
+            "example": "古い通知文には変更について□を求める言葉があった。"
+          }
+        ],
+        "contrast": "理解して認める点は共通。前者は事情の理解、後者は受け入れることに重点を置く用法がある。"
+      },
+      {
+        "id": "context-integrate-summary",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "綜合",
+            "reading": "そうごう",
+            "meaning": "複数の要素をまとめて一つにすること。",
+            "example": "各調査の結果を□して結論を出した。"
+          },
+          {
+            "word": "綜括",
+            "reading": "そうかつ",
+            "meaning": "複数の事項をまとめ、全体を取りまとめること。",
+            "example": "活動を□し、今後の課題を整理した。"
+          }
+        ],
+        "contrast": "どちらもまとめる語。要素を組み合わせることと、全体をまとめ上げることの違いに注目する。"
+      },
+      {
+        "id": "context-lodging",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "寄寓",
+            "reading": "きぐう",
+            "meaning": "他人の家などに身を寄せて住むこと。",
+            "example": "古い日記には親戚宅に□していた時期のことが書かれていた。"
+          },
+          {
+            "word": "寓居",
+            "reading": "ぐうきょ",
+            "meaning": "仮の住まいに住むこと。また、その住まい。",
+            "example": "作家は旅先の□で作品を書き進めた。"
+          }
+        ],
+        "contrast": "仮に住む点は共通。前者は人の家などに身を寄せること、後者は仮住まいそのものにも用いる。"
+      },
+      {
+        "id": "context-badge-rare",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "徽章",
+            "reading": "きしょう",
+            "meaning": "所属や資格などを示す記章。",
+            "example": "制服の胸に□を付けた。"
+          },
+          {
+            "word": "稀少",
+            "reading": "きしょう",
+            "meaning": "数が少なく珍しいこと。",
+            "example": "現存数の少ない□な資料を保存する。"
+          }
+        ],
+        "contrast": "所属などを表す記章と、数が少ないことの違い。"
+      },
+      {
+        "id": "context-lute-fruit",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "琵琶",
+            "reading": "びわ",
+            "meaning": "弦をはじいて演奏する伝統的な楽器。",
+            "example": "演奏会で□の音色を聞いた。"
+          },
+          {
+            "word": "枇杷",
+            "reading": "びわ",
+            "meaning": "バラ科の果樹。また、その果実。",
+            "example": "初夏に庭の□が実った。"
+          }
+        ],
+        "contrast": "楽器の名称と、植物や果実の名称を区別する。"
+      },
+      {
+        "id": "context-alienation-obstacle",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "疏外",
+            "reading": "そがい",
+            "meaning": "他人を仲間から遠ざけること。",
+            "example": "集団の中で□される人がいないようにした。"
+          },
+          {
+            "word": "阻碍",
+            "reading": "そがい",
+            "meaning": "進行や活動を妨げること。",
+            "example": "計画の実行を□する原因を取り除いた。"
+          }
+        ],
+        "contrast": "人を遠ざけることと、物事の進行を妨げることの違い。"
+      },
+      {
+        "id": "context-binding-rowing",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "装釘",
+            "reading": "そうてい",
+            "meaning": "本の表紙や外装を整えること。",
+            "example": "古書の□には時代ごとの特徴が見られた。"
+          },
+          {
+            "word": "漕艇",
+            "reading": "そうてい",
+            "meaning": "ボートをこぐこと。また、その競技。",
+            "example": "湖では□競技の練習が行われていた。"
+          }
+        ],
+        "contrast": "本の外装と、ボートをこぐ活動を区別する。"
+      },
+      {
+        "id": "context-coexist-correct",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "共棲",
+            "reading": "きょうせい",
+            "meaning": "生物などが同じ場所で生活すること。",
+            "example": "複数の生物が同じ環境で□していた。"
+          },
+          {
+            "word": "匡正",
+            "reading": "きょうせい",
+            "meaning": "誤りや不正をただして正しくすること。",
+            "example": "古い論文には制度の欠点を□する提案があった。"
+          }
+        ],
+        "contrast": "同じ場所で生きることと、誤りを正すことの違い。"
+      },
+      {
+        "id": "context-hole-flash",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "穿孔",
+            "reading": "せんこう",
+            "meaning": "物に穴を開けること。また、開いた穴。",
+            "example": "部品に□する加工工程を見学した。"
+          },
+          {
+            "word": "閃光",
+            "reading": "せんこう",
+            "meaning": "一瞬強くひらめく光。",
+            "example": "遠くの空に□が走った。"
+          }
+        ],
+        "contrast": "穴を開けることと、一瞬の光の違い。"
       }
     ],
     "one": [
@@ -921,6 +1225,310 @@
           }
         ],
         "contrast": "予期しない幸運と、天皇の外出。"
+      },
+      {
+        "id": "context-noise-quiet",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "喧噪",
+            "reading": "けんそう",
+            "meaning": "多くの声や音が入り混じって騒がしいこと。",
+            "example": "大通りの□から離れて公園に入った。"
+          },
+          {
+            "word": "静謐",
+            "reading": "せいひつ",
+            "meaning": "静かで落ち着いていること。",
+            "example": "早朝の庭には□な空気が漂っていた。"
+          }
+        ],
+        "contrast": "騒がしさと静かさを対照させる。"
+      },
+      {
+        "id": "context-origin-end",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "濫觴",
+            "reading": "らんしょう",
+            "meaning": "物事の始まりや起源。",
+            "example": "現在の制度の□を古い資料からたどった。"
+          },
+          {
+            "word": "終焉",
+            "reading": "しゅうえん",
+            "meaning": "生命や物事が終わること。",
+            "example": "その作品は一つの時代の□を描いていた。"
+          }
+        ],
+        "contrast": "物事の始まりと終わりの対照。"
+      },
+      {
+        "id": "context-rise-decline",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "擡頭",
+            "reading": "たいとう",
+            "meaning": "勢力などが力を増し、目立つようになること。",
+            "example": "新しい産業の□で町の様子が変わった。"
+          },
+          {
+            "word": "衰頽",
+            "reading": "すいたい",
+            "meaning": "勢いが衰え、弱くなること。",
+            "example": "旧来の産業の□を統計から確認した。"
+          }
+        ],
+        "contrast": "勢いを増す方向と、勢いを失う方向を対照させる。"
+      },
+      {
+        "id": "context-bright-gloom",
+        "kind": "ant",
+        "terms": [
+          {
+            "word": "快闊",
+            "reading": "かいかつ",
+            "meaning": "気持ちや性格が明るくのびやかな様子。",
+            "example": "□な人柄で周囲を明るくした。"
+          },
+          {
+            "word": "悒鬱",
+            "reading": "ゆううつ",
+            "meaning": "気分が沈み心が晴れない様子。",
+            "example": "小説の人物は□な気持ちで雨音を聞いていた。"
+          }
+        ],
+        "contrast": "明るくのびやかな様子と、心が沈んでいる様子の対照。"
+      },
+      {
+        "id": "context-exhaustion",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "憔悴",
+            "reading": "しょうすい",
+            "meaning": "心配や疲れでやつれ、衰えること。",
+            "example": "長い看病で□した人を周囲が支えた。"
+          },
+          {
+            "word": "疲憊",
+            "reading": "ひはい",
+            "meaning": "非常に疲れ、力が尽きること。",
+            "example": "長時間の作業で□したため休息を取った。"
+          }
+        ],
+        "contrast": "疲れの点は共通。前者はやつれ、後者は極度の疲労に重点がある。"
+      },
+      {
+        "id": "context-crying",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "慟哭",
+            "reading": "どうこく",
+            "meaning": "悲しみのため声を上げて激しく泣くこと。",
+            "example": "物語の人物は別れの知らせに□した。"
+          },
+          {
+            "word": "嗚咽",
+            "reading": "おえつ",
+            "meaning": "声が詰まるように泣くこと。",
+            "example": "悲しい手紙を読み、□をこらえきれなかった。"
+          }
+        ],
+        "contrast": "どちらも泣く様子。声を上げて激しく泣く場合と、声が詰まる場合を比べる。"
+      },
+      {
+        "id": "context-friction-mismatch",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "軋轢",
+            "reading": "あつれき",
+            "meaning": "人間関係などがうまくいかず、不和が生じること。",
+            "example": "部署間の□を減らすため対話の場を設けた。"
+          },
+          {
+            "word": "齟齬",
+            "reading": "そご",
+            "meaning": "意見や認識などが食い違い、かみ合わないこと。",
+            "example": "記録と説明に□がないか確認した。"
+          }
+        ],
+        "contrast": "いずれもかみ合わない状況を表すが、前者は関係の不和、後者は内容の食い違いに重点がある。"
+      },
+      {
+        "id": "context-compassion",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "惻隠",
+            "reading": "そくいん",
+            "meaning": "人の苦しみを気の毒に思う心。",
+            "example": "古典では困っている人への□の心を大切にした。"
+          },
+          {
+            "word": "憐憫",
+            "reading": "れんびん",
+            "meaning": "苦しんでいる人などをあわれみ、気の毒に思うこと。",
+            "example": "物語には弱い立場の人々への□が表れていた。"
+          }
+        ],
+        "contrast": "ともに他者を気の毒に思う気持ち。前者は道徳的な思いやりを論じる文脈でも用いられる。"
+      },
+      {
+        "id": "context-illness",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "罹患",
+            "reading": "りかん",
+            "meaning": "病気にかかること。",
+            "example": "感染症への□を防ぐため手洗いを心掛けた。"
+          },
+          {
+            "word": "罹病",
+            "reading": "りびょう",
+            "meaning": "病気にかかること。",
+            "example": "古い衛生資料に結核に□した人の記録があった。"
+          }
+        ],
+        "contrast": "どちらも病気にかかる意味で、用法は大きく重なる。異なる表現の例として学ぶ。"
+      },
+      {
+        "id": "context-wish-expect",
+        "kind": "syn",
+        "terms": [
+          {
+            "word": "冀望",
+            "reading": "きぼう",
+            "meaning": "何かを強く願い望むこと。",
+            "example": "古い手紙には事業の成功を□する言葉があった。"
+          },
+          {
+            "word": "矚望",
+            "reading": "しょくぼう",
+            "meaning": "将来に期待して注目すること。",
+            "example": "若い研究者は今後の活躍を□されていた。"
+          }
+        ],
+        "contrast": "望む点は共通。前者は願い、後者は将来への期待や注目に重点を置く。"
+      },
+      {
+        "id": "context-spirit-thin",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "気魄",
+            "reading": "きはく",
+            "meaning": "物事に立ち向かう力強い精神。",
+            "example": "選手の□に満ちた演技に心を動かされた。"
+          },
+          {
+            "word": "稀薄",
+            "reading": "きはく",
+            "meaning": "密度や濃度が低く薄いこと。",
+            "example": "標高の高い場所では空気が□になる。"
+          }
+        ],
+        "contrast": "精神の力強さと、密度などの低さの違い。"
+      },
+      {
+        "id": "context-intention-since",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "意嚮",
+            "reading": "いこう",
+            "meaning": "意向や考えの向かうところ。",
+            "example": "古文書には依頼者の□を尋ねる文があった。"
+          },
+          {
+            "word": "已降",
+            "reading": "いこう",
+            "meaning": "ある時点から後という意味。",
+            "example": "古い年表では明治□の出来事を別にまとめていた。"
+          }
+        ],
+        "contrast": "考えの方向と、ある時点から後の時期を表す語の違い。"
+      },
+      {
+        "id": "context-dispute-costume",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "紛諍",
+            "reading": "ふんそう",
+            "meaning": "意見の対立から争いが起きること。",
+            "example": "地域の□を解決するため対話を重ねた。"
+          },
+          {
+            "word": "扮装",
+            "reading": "ふんそう",
+            "meaning": "別の人物や役柄などの姿に装うこと。",
+            "example": "劇では昔の人物に□して登場した。"
+          }
+        ],
+        "contrast": "争いやもめ事と、役柄などに姿を変えることの違い。"
+      },
+      {
+        "id": "context-plain-protein",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "澹泊",
+            "reading": "たんぱく",
+            "meaning": "物事に執着せず、あっさりした様子。",
+            "example": "名声にこだわらない□な人柄だった。"
+          },
+          {
+            "word": "蛋白",
+            "reading": "たんぱく",
+            "meaning": "タンパク質、または卵白を指す語。",
+            "example": "古い栄養学の資料には□質についての記述があった。"
+          }
+        ],
+        "contrast": "執着の少ない様子と、栄養成分などを指す語の違い。"
+      },
+      {
+        "id": "context-age-corridor",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "偕老",
+            "reading": "かいろう",
+            "meaning": "夫婦がともに年を重ねること。",
+            "example": "古典の詩には夫婦の□を願う言葉があった。"
+          },
+          {
+            "word": "廻廊",
+            "reading": "かいろう",
+            "meaning": "建物の周囲を巡るなどの通路。",
+            "example": "寺院の□を歩いて建築の配置を確認した。"
+          }
+        ],
+        "contrast": "夫婦がともに老いることと、建物の通路の違い。"
+      },
+      {
+        "id": "context-selection-flash",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "銓衡",
+            "reading": "せんこう",
+            "meaning": "能力などをよく調べ、適した人を選ぶこと。",
+            "example": "古い人事資料には候補者を□する手続きが記されていた。"
+          },
+          {
+            "word": "閃光",
+            "reading": "せんこう",
+            "meaning": "一瞬強くひらめく光。",
+            "example": "写真には夜空を走る□が写っていた。"
+          }
+        ],
+        "contrast": "人を選考することと、一瞬の光の違い。"
       }
     ]
   }
