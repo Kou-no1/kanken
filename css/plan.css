@@ -71,3 +71,5 @@
  .worksheet-route .worksheet-key-list p{font-size:10pt;margin:1mm 0}
  .worksheet-route .worksheet-note{font-size:8.5pt}
 }
+
+@media print{.worksheet-route #app-main{min-height:0!important}.worksheet-route .worksheet-preview>.worksheet-paper+.worksheet-answers{break-before:auto;page-break-before:auto}}

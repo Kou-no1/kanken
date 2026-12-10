@@ -3,8 +3,8 @@ import {loadState} from '../store.js';
 import {getGradeProfile} from '../grade-runtime.js';
 import {getFocusCandidates,localDay} from '../focus-training.js';
 import {resolveLearningItems} from '../item-resolver.js';
-import {loadQuestions,loadExamConfig} from '../data.js';
-import {prepareWorksheet,splitWorksheet,dailyPracticeOrder,worksheetAnswerStyle} from '../worksheet.js';
+import {loadQuestions,loadExamConfig,loadKanji} from '../data.js';
+import {prepareWorksheet,splitWorksheet,dailyPracticeOrder,worksheetAnswerStyle,schoolWorksheetEvidence} from '../worksheet.js';
 
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const labels={yomi:'読み',kakitori:'書き取り'};
@@ -28,13 +28,16 @@ function answerPage(rows,index,total,grade,date,count,title){
 export async function renderWorksheet({outlet,signal}){
   outlet.innerHTML='<section class="loading-card" role="status">プリント用の教材を集めています</section>';
   const date=localDay(),profile=getGradeProfile(),state=loadState();
-  const [focus,reading,writing,exam]=await Promise.all([
+  const [rawFocus,reading,rawWriting,exam,kanji]=await Promise.all([
     resolveLearningItems(getFocusCandidates(state)),
     loadQuestions('yomi').catch(()=>null),
     loadQuestions('kakitori').catch(()=>null),
-    loadExamConfig()
+    loadExamConfig(),
+    profile.grade>=5&&profile.grade<=10?loadKanji().catch(()=>[]):Promise.resolve([])
   ]);
   if(signal?.aborted)return;
+  const focus=schoolWorksheetEvidence(rawFocus,profile.grade,kanji);
+  const writing=rawWriting===null?null:schoolWorksheetEvidence(rawWriting,profile.grade,kanji);
   const basics=dailyPracticeOrder([...(reading||[]),...(writing||[])],date);
   let mode=prepareWorksheet(focus).length?'focus':'basic',field='all',limit=10,withAnswers=true;
   outlet.innerHTML='<section class="plan-page worksheet-page" aria-labelledby="worksheet-title"><div class="worksheet-controls"><div class="page-heading"><div><p class="page-eyebrow">'+esc(profile.label)+'・紙で復習</p><h1 id="worksheet-title">わたしの復習プリント</h1></div><a class="secondary-button" href="#/home">ホームへ</a></div>'

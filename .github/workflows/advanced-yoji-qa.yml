@@ -36,6 +36,12 @@ jobs:
             node "$f"
           done
           node tools/build-release.mjs --check
+      - name: Print QA dependencies
+        run: |
+          if ! command -v pdfinfo >/dev/null || ! command -v pdftoppm >/dev/null || ! fc-list :lang=ja | grep -q .; then
+            sudo apt-get update
+            sudo apt-get install -y poppler-utils fonts-noto-cjk
+          fi
       - name: Browser regression
         run: |
           node tools/qa-extended-relations.mjs
