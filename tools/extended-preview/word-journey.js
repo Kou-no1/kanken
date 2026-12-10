@@ -1,4 +1,5 @@
 // 既存の辞書と校閲前の意味・用例を、級・表記・出典IDの完全一致で接続する。保存や採点は行わない。
+import {WORD_THEMES,wordTheme} from './word-themes.js';
 export function buildWordJourneys(pool,grade){
  if(!['pre1','one'].includes(grade)||!Array.isArray(pool?.reference)||!Array.isArray(pool?.drafts))throw Error('語彙学習の条件不正');
  const referencePrefix='extended-'+grade+'-',draftPrefix='extended-'+(grade==='pre1'?'1.5':'1')+'-';
@@ -34,14 +35,14 @@ export function buildWordJourneys(pool,grade){
   const advanced=get(connected,['yoji-origin','yoji-structure']);
   const steps=[['read','読み',read],['write','書き取り',write],['meaning','意味',meaning],['context','文脈・用例',context],['recall','意味から思い出す',recall],['advanced','故事・構成',advanced]].filter(x=>x[2]).map(([id,label,card])=>({id,label,card}));
   if(!steps.some(s=>s.card.reviewStatus==='unreviewed'))continue;
-  out.push({id:read.id,word:read.word,reading:read.answer,kind:read.field==='yoji-dict-read'?'yoji':'vocab',steps});
+  out.push({id:read.id,word:read.word,reading:read.answer,kind:read.field==='yoji-dict-read'?'yoji':'vocab',theme:read.field==='voc-read'?wordTheme(grade,read.word):null,steps});
  }
  return out.sort((a,b)=>order(a.word,b.word)||order(a.id,b.id));
 }
-export function searchWordJourneys(rows,{query='',kind='all',page=0,pageSize=8}={}){
- if(!Array.isArray(rows)||typeof query!=='string'||Array.from(query).length>60||!['all','yoji','vocab'].includes(kind)||!Number.isSafeInteger(page)||page<0||!Number.isSafeInteger(pageSize)||pageSize<1||pageSize>20)throw Error('語彙検索条件不正');
+export function searchWordJourneys(rows,{query='',kind='all',theme='all',page=0,pageSize=8}={}){
+ if(!Array.isArray(rows)||typeof query!=='string'||Array.from(query).length>60||!['all','yoji','vocab'].includes(kind)||!(theme==='all'||WORD_THEMES.some(([id])=>id===theme))||!Number.isSafeInteger(page)||page<0||!Number.isSafeInteger(pageSize)||pageSize<1||pageSize>20)throw Error('語彙検索条件不正');
  const kana=s=>Array.from(s.normalize('NFKC')).map(c=>c>='ァ'&&c<='ヶ'?String.fromCodePoint(c.codePointAt(0)-96):c).join('');
- const term=kana(query.trim()),filtered=rows.filter(r=>(kind==='all'||r.kind===kind)&&(!term||kana(r.word).includes(term)||kana(r.reading).includes(term)));
+ const term=kana(query.trim()),filtered=rows.filter(r=>(kind==='all'||r.kind===kind)&&(theme==='all'||r.kind==='vocab'&&r.theme===theme)&&(!term||kana(r.word).includes(term)||kana(r.reading).includes(term)));
  const pages=Math.max(1,Math.ceil(filtered.length/pageSize)),current=Math.min(page,pages-1);
  return {total:filtered.length,pages,page:current,items:filtered.slice(current*pageSize,(current+1)*pageSize)};
 }
