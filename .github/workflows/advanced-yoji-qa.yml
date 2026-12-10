@@ -36,3 +36,4 @@ jobs:
           node tools/qa-extended-relations.mjs
           node tools/qa-extended-passages.mjs
           node tools/qa-extended-diagnostic.mjs
+          node tools/qa-extended-mock.mjs
