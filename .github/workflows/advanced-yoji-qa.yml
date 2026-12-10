@@ -1,4 +1,4 @@
-# 固定辞書で同訓異字を照合し、開発限定教材を生成する。
+# 固定辞書で同訓異字を照合し、開発限定教材を生成する（送り仮名境界を語ごとに検証）。
 name: Advanced same-kun QA (development only)
 on:
   push:
