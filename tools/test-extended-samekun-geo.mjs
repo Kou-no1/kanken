@@ -13,7 +13,8 @@ for(const g of ['pre1','one']){
  const old=before.pools[g],next=after.pools[g],pack=data['samekun-'+g],kun=sameKunCards(pack,g);
  assert.equal(kun.metrics.pairs,6);assert.equal(kun.cards.length,18);
  assert.deepEqual(next.reference,old.reference);assert.deepEqual(next.byId,old.byId);
- assert.deepEqual(next.drafts.slice(0,old.drafts.length),old.drafts);
+ // 後続分野の追加後も、同訓異字だけを除いた全カードの順序と内容が一致する。
+ assert.deepEqual(next.drafts.filter(q=>!q.id.includes('-samekun-')),old.drafts);
  assert.equal(next.drafts.length,old.drafts.length+18);
  assert.equal(next.geo.words,g==='pre1'?24:16);
  const ids=next.specialGroups.get('geo-name');
