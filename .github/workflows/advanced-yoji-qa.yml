@@ -43,3 +43,4 @@ jobs:
           node tools/qa-extended-samekun-geo.mjs
           node tools/qa-extended-classics.mjs
           node tools/qa-extended-spellings.mjs
+          node tools/qa-extended-format.mjs
