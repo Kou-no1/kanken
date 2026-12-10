@@ -1,6 +1,8 @@
 // 校閲作業の検索・メモ・引継ぎ。
 import {glyphInfo,hasRecord,cleanRecord,makeHandoff,mergeHandoff,qualitySummary} from './review-handoff.js';
-import {categories,decisions,buildQueue,filterQueue,pageOf,gradeLabel,safeReference,reviewCsv} from './review-queue.js';
+import {categories,decisions,filterQueue,pageOf,gradeLabel,safeReviewReference,reviewCsv} from './review-queue.js';
+import {assembleReview,names} from './review-expanded.js';
+import {renderCoverage} from './review-coverage-view.js';
 function startReview(){
   const $=id=>document.getElementById(id);
   const el=(tag,text,cls)=>{const node=document.createElement(tag);if(text!==undefined)node.textContent=text;if(cls)node.className=cls;return node;};
@@ -19,7 +21,10 @@ function startReview(){
     "variant-dictionary":"辞書の完全一致がない理由を調べる。互換文字を勝手に同一視しない。",
     "variant-equivalence":"漢検の採点基準・字体資料を確認する。同値と断定しない。",
     "question-review":"問題文・正答・別解・説明・分野・級の出題範囲を確認する。",
-    "question-scope":"付表掲載と検定範囲を区別し、級別の対象か確認する。"
+    "question-scope":"付表掲載と検定範囲を区別し、級別の対象か確認する。",
+    "extended-content":"本文・選択肢・正答例・解説・出典・別解を確認する。メモは承認ではない。",
+    "extended-glyph":"資料上の字形関係、端末の字体差、公式許容字体を区別して確認する。",
+    "extended-scope":"辞書の掲載と級別出題範囲、読み・字体・採点の許容を区別して確認する。"
   };
   function buttons(host,options,name){
     host.replaceChildren();
@@ -88,10 +93,11 @@ function startReview(){
       if(g.parentPoints)label(details,"親字のUnicode",g.parentPoints);
       if(g.normalized)label(details,"NFKC参考",g.normalized+(g.matchesParent?"（親字と一致・採点上の同値は未確認）":"（同値未確認）"));
     }
+    if(r.field)label(details,"学習分野",r.field);
     if(r.prompt){label(details,"問題",r.prompt);label(details,"解答候補",r.answer);label(details,"解説候補",r.explanation);label(details,"出典区分",r.source);}
     $("detail").append(details);
-    const url=safeReference(r.reference);
-    if(url){const a=el("a","参照先（漢字ペディア）を別タブで開く");a.href=url;a.target="_blank";a.rel="noopener noreferrer";$("detail").append(a);}
+    const url=safeReviewReference(r.reference);
+    if(url){const a=el("a","参照資料を別タブで開く");a.href=url;a.target="_blank";a.rel="noopener noreferrer";$("detail").append(a);}
     const noteLabel=el("label","確認メモ（根拠資料・修正案など。個人情報は入力しない）");
     noteLabel.htmlFor="review-note";
     const note=el("textarea");note.id="review-note";note.rows=5;note.maxLength=2000;note.value=stored.note;
@@ -132,13 +138,12 @@ function startReview(){
   function download(rows,name){downloadText(reviewCsv(rows,records,model),name,"text/csv;charset=utf-8");}
   async function init(){
     $("load-state").textContent="教材台帳を読み込んでいます。";$("retry").hidden=true;
-    $("controls").hidden=true;$("results").hidden=true;$("detail-panel").hidden=true;
+    $("controls").hidden=true;$("results").hidden=true;$("detail-panel").hidden=true;$("coverage").hidden=true;
     try{
-      const names=["pre1","one","variants","pre1-practice","one-practice","dictionary-summary","summary"];
-      const loaded=await Promise.all(names.map(async n=>{const r=await fetch("./data/"+n+".json");if(!r.ok)throw Error("HTTP "+r.status);return r.json();}));
-      const [pre1,one,variants,pre1Practice,onePractice,dictionarySummary,summary]=loaded;
-      model=buildQueue({pre1,one,variants,pre1Practice,onePractice,dictionarySummary,summary});
-      const quality=qualitySummary(variants,pre1Practice,onePractice,dictionarySummary);
+      const loaded=await Promise.all(names.map(async n=>{const r=await fetch("./data/"+n+".json");if(!r.ok)throw Error("HTTP "+r.status);return [n,await r.json()];}));
+      const data=Object.fromEntries(loaded),expanded=assembleReview(data);model=expanded.model;
+      renderCoverage($("coverage"),expanded.coverage);$("coverage").hidden=false;
+      const quality=qualitySummary(data.variants,data["pre1-practice"],data["one-practice"],data["dictionary-summary"]);
       $("quality").textContent="機械検査：字体の正規化で親字と一致する候補 "+quality.normalizationCandidates+"件（辞書未照合内 "+quality.missingNormalizationCandidates+"件）。準1級：同一問題文 "+quality.practice.pre1.duplicatePrompts.length+"組、読み候補の相違 "+quality.practice.pre1.readingConflicts.length+"組。1級：同一問題文 "+quality.practice.one.duplicatePrompts.length+"組、読み候補の相違 "+quality.practice.one.readingConflicts.length+"組。教材の正しさを保証する検査ではありません。";
       $("load-state").textContent=`${model.rows.length}件の確認作業を整理しました。複数の確認種別に同一の文字が含まれます。`;
       $("controls").hidden=false;$("results").hidden=false;$("detail-panel").hidden=false;

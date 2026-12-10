@@ -1,0 +1,44 @@
+// 全教材を校閲台帳に接続し、旧引き継ぎ・出典・網羅性・安全なCSVを検証する。
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {assembleReview,names} from './extended-preview/review-expanded.js';
+import {filterQueue,reviewCsv,safeReviewReference} from './extended-preview/review-queue.js';
+import {rowSnapshot,makeHandoff,mergeHandoff} from './extended-preview/review-handoff.js';
+const dir=new URL('./extended-preview/data/',import.meta.url);
+const data=Object.fromEntries(await Promise.all(names.map(async n=>[n,JSON.parse(await readFile(new URL(n+'.json',dir),'utf8'))])));
+const {base,pools,model,coverage}=assembleReview(data);
+assert.equal(base.rows.length,1672);
+assert.deepEqual(model.rows.slice(0,base.rows.length),base.rows);
+assert.equal(new Set(model.rows.map(r=>r.key)).size,model.rows.length);
+assert.equal(model.counts['extended-content'],733);
+assert.equal(model.counts['extended-glyph'],723);
+assert.equal(model.counts['extended-scope'],29915);
+assert.equal(model.rows.length,33043);
+assert.equal(coverage.releaseAllowed,false);
+for(const grade of ['pre1','one']){
+ const pool=pools[grade],g=coverage.grades[grade];
+ assert.equal(g.reference,pool.reference.length);assert.equal(g.drafts,pool.drafts.length);
+ const represented=new Set(model.rows.filter(r=>r.grade===grade&&r.category.includes('question')||r.grade===grade&&r.category.startsWith('extended-')).map(r=>r.id));
+ assert.equal(represented.size,pool.reference.length+pool.drafts.length);
+ assert.ok([...pool.reference,...pool.drafts].every(q=>represented.has(q.id)));
+ assert.ok(g.fields.every(r=>r.verified===false&&r.mockEligible<=r.reference));
+ assert.equal(g.fields.find(r=>r.id==='same-kun').reference,0);
+ assert.equal(g.fields.find(r=>r.id==='correction').drafts,16);
+ assert.equal(g.fields.some(r=>r.id==='places'),grade==='one');
+ assert.equal(filterQueue(model.rows,{grade,category:'extended-glyph'}).length,grade==='pre1'?360:363);
+}
+const record={status:'memo',note:'=1+2',sourceTitle:'資料',sourceLocator:'p.1',proposal:''};
+const old=base.rows[0],oldPack=makeHandoff(base,new Map([[old.key,record]]));
+assert.equal(rowSnapshot(old),rowSnapshot(model.rows[0]));
+assert.equal(mergeHandoff(model,new Map(),oldPack).records.get(old.key).note,'=1+2');
+const extra=model.rows.find(r=>r.category==='extended-content'&&r.prompt.includes('選択肢'));
+assert.ok(extra.sourceSnapshot&&extra.prompt.includes('選択肢'));
+const pack=makeHandoff(model,new Map([[extra.key,record]]));
+assert.equal(mergeHandoff(model,new Map(),pack).records.size,1);
+assert.throws(()=>mergeHandoff({...model,rows:model.rows.map(r=>r.key===extra.key?{...r,sourceSnapshot:'changed'}:r)},new Map(),pack));
+const csv=reviewCsv([extra],new Map([[extra.key,record]]),model);
+assert.ok(csv.includes('選択肢')&&csv.includes("\"'=1+2\""));
+assert.equal(safeReviewReference('https://www.kanjipedia.jp/kotoba/0000000000'),'https://www.kanjipedia.jp/kotoba/0000000000');
+assert.equal(safeReviewReference('https://www.kanjipedia.jp.evil.example/kotoba/1'),'');
+assert.equal(safeReviewReference('javascript:alert(1)'),'');
+console.log('EXPANDED REVIEW PASS '+JSON.stringify({tasks:model.rows.length,counts:model.counts,grades:Object.fromEntries(Object.entries(coverage.grades).map(([g,v])=>[g,{reference:v.reference,drafts:v.drafts}]))}));

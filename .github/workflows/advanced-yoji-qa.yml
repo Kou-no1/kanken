@@ -39,3 +39,4 @@ jobs:
           node tools/qa-extended-mock.mjs
           node tools/qa-extended-final-review.mjs
           node tools/qa-extended-quality.mjs
+          node tools/qa-extended-review-expanded.mjs

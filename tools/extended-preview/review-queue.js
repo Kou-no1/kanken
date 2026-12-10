@@ -5,7 +5,10 @@ export const categories={
   "variant-dictionary": "異体字の辞書未照合",
   "variant-equivalence": "字体の許容・同値関係",
   "question-review": "独自練習の内容校閲",
-  "question-scope": "付表練習の級別範囲"
+  "question-scope": "付表練習の級別範囲",
+  "extended-content": "追加教材の内容校閲",
+  "extended-glyph": "字体比較教材の確認",
+  "extended-scope": "辞書参照教材の級別範囲"
 };
 export const decisions={
   "pending": "未着手",
@@ -69,6 +72,8 @@ export function gradeLabel(grade){return ({"pre1":"準1級","one":"1級","both":
 
 export function safeReference(value){return /^https:\/\/www\.kanjipedia\.jp\/kanji\/[0-9]+$/.test(value)?value:"";}
 
+export function safeReviewReference(value){return safeReference(value)||(/^https:\/\/www\.kanjipedia\.jp\/kotoba\/[0-9]+$/.test(value)?value:'')||(value==='https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/kanji/joyokanjisakuin/index.html'?value:'');}
+
 export function csvCell(value){
   let s=String(value??"");
   // 表計算ソフトで数式として評価される可能性がある値を文字列化する。
@@ -78,6 +83,6 @@ export function csvCell(value){
 
 export function reviewCsv(rows,records,meta){
   const columns=["校閲ID","級","確認種別","元ID","グループ","文字","親字","親字ID","語","分野","問題","解答","解説","出典区分","参照URL","作業状態","確認メモ","字形台帳revision","辞書revision","根拠資料名","参照箇所","修正候補"];
-  const lines=[columns,...rows.map(r=>{const m=records.get(r.key)||{};return [r.key,gradeLabel(r.grade),categories[r.category],r.id,r.group,r.character,r.parent,r.parentId,r.word,r.field,r.prompt,r.answer,r.explanation,r.source,safeReference(r.reference),decisions[m.status||"pending"],m.note||"",meta.revision,meta.dictionaryRevision,m.sourceTitle||"",m.sourceLocator||"",m.proposal||""]})];
+  const lines=[columns,...rows.map(r=>{const m=records.get(r.key)||{};return [r.key,gradeLabel(r.grade),categories[r.category],r.id,r.group,r.character,r.parent,r.parentId,r.word,r.field,r.prompt,r.answer,r.explanation,r.source,safeReviewReference(r.reference),decisions[m.status||"pending"],m.note||"",meta.revision,meta.dictionaryRevision,m.sourceTitle||"",m.sourceLocator||"",m.proposal||""]})];
   return "\uFEFF"+lines.map(row=>row.map(csvCell).join(",")).join("\r\n")+"\r\n";
 }

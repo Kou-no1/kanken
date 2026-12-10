@@ -23,7 +23,10 @@ export function cleanRecord(input){
 
 export function rowSnapshot(r){
   // キーだけでなく、同じIDの元問題・字体・出典が変更されていないことを検証する。
-  return JSON.stringify(["review-row-v1",r.key,r.category,r.grade,r.id,r.group,r.character,r.parent,r.parentId,r.word,r.field,r.kind,r.reference,r.prompt,r.answer,r.explanation,r.source,r.scopeVerified===true]);
+  const fields=["review-row-v1",r.key,r.category,r.grade,r.id,r.group,r.character,r.parent,r.parentId,r.word,r.field,r.kind,r.reference,r.prompt,r.answer,r.explanation,r.source,r.scopeVerified===true];
+  // 旧行のスナップショットは不変。追加行だけ、選択肢・本文・出典を含む元カードを検証する。
+  if(typeof r.sourceSnapshot==="string")fields.push(r.sourceSnapshot);
+  return JSON.stringify(fields);
 }
 
 export function makeHandoff(model,records){

@@ -15,3 +15,6 @@
 .review-link{display:inline-block;padding:10px 16px;min-height:48px;font-weight:700;border:1px solid var(--line);border-radius:8px}
 
 .review-evidence{width:100%;max-width:100%;margin:6px 0 12px}.review-evidence[type=file]{height:auto;min-height:48px;overflow-wrap:anywhere}
+
+/* 網羅性の確認はカードの件数と未確認状態を併記する。 */
+.coverage-details{margin:12px 0}.coverage-details summary{font-weight:bold;cursor:pointer;min-height:48px;display:flex;align-items:center;overflow-wrap:anywhere}.coverage-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px}.coverage-item,.coverage-gates{border:1px solid var(--line);border-radius:10px;padding:12px;min-width:0;overflow-wrap:anywhere}.coverage-item p{margin:.35em 0}.coverage-item small{display:block}.coverage-gap{font-weight:bold;border-left:3px solid #b77929;padding-left:8px}.coverage-gates{margin-top:16px}.review-facts dd{white-space:pre-wrap}
