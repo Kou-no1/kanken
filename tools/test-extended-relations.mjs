@@ -20,8 +20,10 @@ for(const g of ['pre1','one']){
  const index=g==='pre1'?pre1:one,base={index,dict,practice,summary,dictSummary,vocabulary,yoji,special,kokuji,yojiContext,yojiDeep};
  const before=buildStudyPool(g,base),after=buildStudyPool(g,{...base,relations}),out=relationCards(relations,g);
  assert.equal(relations.metrics.sourceEntries,SOURCE.entries);
- assert.deepEqual(relations.metrics,{sourceEntries:SOURCE.entries,pairs:24,ant:8,syn:8,hom:8,cards:72});
- assert.equal(out.cards.length,72);assert.equal(after.drafts.length,before.drafts.length+72);
+ assert.deepEqual(relations.metrics,{sourceEntries:SOURCE.entries,pairs:40,ant:12,syn:14,hom:14,cards:172});
+ assert.equal(out.cards.length,172);assert.equal(after.drafts.length,before.drafts.length+172);
+ assert.equal(out.cards.filter(q=>q.field==='rel-context').length,52);
+ assert.ok(out.cards.filter(q=>q.field==='rel-context').every(q=>!q.prompt.includes(q.word)&&q.explanation.includes('別の適切な語')));
  assert.deepEqual(after.drafts.slice(0,before.drafts.length),before.drafts);
  assert.deepEqual(after.reference,before.reference);assert.deepEqual(after.byId,before.byId);
  const rated=rateStudyCard(newState(g),before.byId,before.reference[0].id,'good',1700000000000);
@@ -40,4 +42,4 @@ for(const g of ['pre1','one']){
  assert.throws(()=>relationCards(bad({...hp,terms:[hp.terms[0],{...hp.terms[1],reading:'ちがう'}]}),g));
  assert.throws(()=>relationCards({...relations,metadata:{...relations.metadata,reviewStatus:'reviewed'}},g));
 }
-console.log('RELATIONS PASS: 48 pairs / 144 draft cards; source-backed cards and records unchanged');
+console.log('RELATIONS PASS: 80 pairs / 344 draft cards; source-backed cards and records unchanged');
