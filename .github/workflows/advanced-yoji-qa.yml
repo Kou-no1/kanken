@@ -35,3 +35,4 @@ jobs:
         run: |
           node tools/qa-extended-relations.mjs
           node tools/qa-extended-passages.mjs
+          node tools/qa-extended-diagnostic.mjs

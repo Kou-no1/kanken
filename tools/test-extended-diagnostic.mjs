@@ -1,0 +1,40 @@
+// 上位級の診断サンプル・学習計画・日付・保存互換性を検証する。
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {buildStudyPool,newState,rateStudyCard,parseState} from './extended-preview/learn-model.js';
+import {DOMAINS,MIN_SAMPLE,domainBuckets,domainStats,diagnosticSample,diagnosticResult,dailyPlan,calendarDay,scheduleEstimate,defaultSettings,parseSettings,planSettingsKey} from './extended-preview/diagnostic-model.js';
+const dir=new URL('./extended-preview/data/',import.meta.url),json=async p=>JSON.parse(await readFile(new URL(p,dir),'utf8')),now=1700000000000;
+const [summary,dictSummary,kokuji,yojiContext,yojiDeep,passages]=await Promise.all([json('summary.json'),json('dictionary-summary.json'),json('kokuji-reference.json'),json('yoji-context-drafts.json'),json('yoji-deep-drafts.json'),json('passages-drafts.json')]);
+for(const grade of ['pre1','one']){
+ const [index,dict,practice,vocabulary,yoji,special,relations]=await Promise.all([json(grade+'.json'),json('dictionary-'+grade+'.json'),json(grade+'-practice.json'),json('vocab-'+grade+'.json'),json('yoji-'+grade+'.json'),json('special-'+grade+'.json'),json('relations-'+grade+'.json')]);
+ const pool=buildStudyPool(grade,{index,dict,practice,summary,dictSummary,vocabulary,yoji,special,kokuji,yojiContext,yojiDeep,relations,passages});
+ const buckets=domainBuckets(pool),empty=newState(grade),blank=domainStats(pool,empty,now);
+ assert.equal(buckets.size,6);assert.equal(blank.reduce((n,r)=>n+r.total,0),pool.reference.length);assert.ok(blank.every(r=>r.seen===0&&r.recall===null));
+ const sample=diagnosticSample(pool,'fixed',5);assert.equal(sample.length,30);assert.deepEqual(sample,diagnosticSample(pool,'fixed',5));assert.equal(new Set(sample.map(q=>q.id)).size,30);assert.ok(sample.every(q=>pool.byId.has(q.id)));
+ assert.ok(diagnosticResult(pool,sample,[]).every(r=>r.asked===5&&r.answered===0));
+ const partial=diagnosticResult(pool,sample,['good','again']);assert.equal(partial[0].answered,2);assert.equal(partial[0].good,1);assert.equal(partial[0].again,1);
+ let state=empty;
+ for(const q of sample.slice(0,MIN_SAMPLE-1))state=rateStudyCard(state,pool.byId,q.id,'good',now);
+ assert.equal(domainStats(pool,state,now)[0].recall,null);
+ state=rateStudyCard(state,pool.byId,sample[MIN_SAMPLE-1].id,'again',now);
+ const stats=domainStats(pool,state,now);assert.equal(stats[0].recall,80);assert.equal(stats[0].due,1);assert.equal(stats[0].again,1);
+ const p=dailyPlan(pool,state,{budget:20,now});assert.equal(p.cards.length,20);assert.equal(p.reviews,1);assert.equal(p.newCards,19);assert.equal(p.cards[0].id,sample[MIN_SAMPLE-1].id);assert.equal(new Set(p.cards.map(q=>q.id)).size,20);
+ assert.equal(p.cards.filter(q=>state.ratings[q.id]?.dueAt>now).length,0);
+ assert.deepEqual(parseState(JSON.stringify(state),grade,pool.byId),state);
+ assert.throws(()=>domainBuckets({...pool,reference:[...pool.reference,pool.reference[0]]}));
+ assert.throws(()=>domainBuckets({...pool,reference:[...pool.reference,pool.drafts[0]]}));
+ assert.throws(()=>dailyPlan(pool,state,{budget:999,now}));
+ let allDue=empty;for(const q of sample)allDue=rateStudyCard(allDue,pool.byId,q.id,'again',now);
+ const reviewOnly=dailyPlan(pool,allDue,{budget:10,now});assert.equal(reviewOnly.reviews,10);assert.equal(reviewOnly.newCards,0);assert.equal(reviewOnly.dueRemaining,20);
+ const settings={...defaultSettings(grade),examDate:'2027-02-10',budget:20,goal:300};
+ assert.deepEqual(parseSettings(JSON.stringify(settings),grade),settings);
+ assert.notEqual(planSettingsKey(grade),'kanken_extended_'+grade+'_selfcheck_v1');
+ assert.throws(()=>parseSettings(JSON.stringify(settings),grade==='pre1'?'one':'pre1'));
+ assert.throws(()=>parseSettings('broken',grade));assert.throws(()=>parseSettings(JSON.stringify({...settings,examDate:'2027-02-30'}),grade));
+ const estimate=scheduleEstimate(settings,'2027-02-01',1000);assert.equal(estimate.days,9);assert.equal(estimate.minimumNewPerDay,34);assert.equal(estimate.possible,false);
+ assert.equal(scheduleEstimate(settings,'2027-02-10',1000).status,'elapsed');
+ assert.equal(scheduleEstimate({...settings,examDate:''},'2027-02-01',1000).status,'unset');
+ assert.equal(scheduleEstimate(settings,'2027-02-01',5).target,5);
+}
+assert.equal(calendarDay('2024-02-29')+1,calendarDay('2024-03-01'));assert.equal(calendarDay('2027-02-29'),null);
+console.log('ADVANCED DIAGNOSTIC PASS: six disjoint domains, balanced samples, record preservation, review priority, calendar estimates');

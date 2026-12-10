@@ -1,5 +1,7 @@
 // 出典付きカードの自己評価・級別の復習計画。通常アプリの保存キーは使わない。
 import {GRADE_LABELS,FIELD_LABELS,storageKey,buildStudyPool,parseState,newState,studyMetrics,selectStudyCards,matchesStudyField,rateStudyCard} from './learn-model.js';
+import {diagnosticPanel,appendDiagnosticResult} from './diagnostic-view.js';
+import {diagnosticResult} from './diagnostic-model.js';
 const host=document.querySelector('#learning'),el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
 const btn=(label,action,cls)=>{const e=el('button',label,cls);e.type='button';e.addEventListener('click',action);return e;};
 const cache=new Map(),get=path=>{if(!cache.has(path))cache.set(path,fetch('data/'+path).then(r=>{if(!r.ok)throw Error('資料取得失敗');return r.json();}).catch(e=>{cache.delete(path);throw e;}));return cache.get(path);};
@@ -7,6 +9,8 @@ const optionalYoji=grade=>fetch('data/yoji-'+grade+'.json').then(r=>{if(r.status
 const optionalSpecial=grade=>fetch('data/special-'+grade+'.json').then(r=>{if(r.status===404)return null;if(!r.ok)throw Error('特殊読み資料取得失敗');return r.json();});
 const optionalRelations=grade=>fetch('data/relations-'+grade+'.json').then(r=>{if(r.status===404)return null;if(!r.ok)throw Error('語彙関係資料取得失敗');return r.json();});
 let grade='pre1',pool=null,state=null,error='',serial=0,field='all',mode='recommended',limit=10,draft=false,session=[],position=0,revealed=false,results=[],sessionSeen=new Set(),saved=true;
+let sessionKind='normal';const settingsCache=new Map();
+function startSession(cards,kind='normal'){if(!cards.length)return;session=cards;sessionKind=kind;position=0;revealed=false;results=[];saved=!!state&&!draft;question();}
 const modes={recommended:['今日のおすすめ','期限が来た復習 → 未確認のカード'],review:['復習だけ','確認の期限が来たカード'],new:['新しいカード','まだ自己確認していないカード'],free:['自由に確認','確認済みも含めて学ぶ']};
 const number=n=>n.toLocaleString('ja-JP');
 function panel(title){const s=el('section',undefined,'panel'),h=el('h2',title);s.append(h);return s;}
@@ -39,6 +43,7 @@ function draw(){
  if(error)meta.append(el('p',error,'error'));
  if(state){const p=el('progress',undefined,'learn-progress');p.max=metrics.total;p.value=metrics.seen;p.setAttribute('aria-label','自己確認したカード');meta.append(p);}
  host.append(meta);
+ if(!draft)host.append(diagnosticPanel({grade,pool,state,settingsCache,onStart:(cards,kind)=>{draft=false;field='all';sessionSeen.clear();startSession(cards,kind);}}));
  const s=panel('2. 学習内容を選ぶ');
  s.append(el('p','出典付きカードはKANJIDIC2・JMdict・常用漢字表付表の参照です。読みが複数ある語はすべての掲載読みを示します。書き取りは一字穴埋めの見本確認です。個々の級の出題範囲・許容字体は未確認。自己評価は合否・正答率ではありません。','hint'));
  if(pool.yojiContext&&!draft){const quick=btn('四字熟語の意味・用例を学ぶ（校閲前）',()=>{draft=true;field='yoji-meaning';mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="yoji-meaning"]')?.focus();},'learn-action');quick.dataset.yojiContext='';s.append(quick);}
@@ -56,7 +61,7 @@ function draw(){
  if(!draft&&state){const grid=el('div',undefined,'learn-grid');for(const [key,[title,sub]] of Object.entries(modes)){const b=chooseButton(title,sub,mode===key,()=>{mode=key;sessionSeen.clear();draw();host.querySelector('[data-mode="'+key+'"]')?.focus();});b.dataset.mode=key;grid.append(b);}plan.append(grid);}
  const sizes=el('div',undefined,'buttons');for(const n of [5,10,20,30]){const b=btn(n+'枚',()=>{limit=n;draw();host.querySelector('[data-size="'+n+'"]')?.focus();});b.dataset.size=n;b.setAttribute('aria-pressed',String(n===limit));sizes.append(b);}plan.append(sizes);
  const options={field,mode:draft||!state?'free':mode,limit,now:Date.now(),exclude:[...sessionSeen],groups:pool.specialGroups},next=selectStudyCards(available,state||newState(grade),options);
- const start=btn(next.length?next.length+'枚を始める':'この条件ではカードがありません',()=>{session=next;position=0;revealed=false;results=[];saved=!!state&&!draft;question();},'learn-action');start.dataset.start='';start.disabled=!next.length;plan.append(start);
+ const start=btn(next.length?next.length+'枚を始める':'この条件ではカードがありません',()=>startSession(next),'learn-action');start.dataset.start='';start.disabled=!next.length;plan.append(start);
  if(sessionSeen.size)plan.append(btn('今回確認したカードも対象に戻す',()=>{sessionSeen.clear();draw();}));
  if(!next.length)plan.append(el('p','復習の期限・分野を変えるか、自由に確認を選んでください。','hint'));
  host.append(s,plan);
@@ -68,6 +73,7 @@ function question(){
   const s=panel('確認を終えました');
   s.append(el('p',results.length+'枚の見本を確認しました。'+(draft||!saved?'このセットは記録に反映していません。':'自己評価の記録を更新しました。')));
   if(!draft&&saved)s.append(el('p','思い出せた '+results.filter(x=>x==='good').length+'枚・もう一度 '+results.filter(x=>x==='again').length+'枚。合否判定ではありません。'));
+  if(sessionKind==='diagnostic')appendDiagnosticResult(s,diagnosticResult(pool,session,results));
   if(error)s.append(el('p',error,'error'));
   s.append(btn('次の練習を選ぶ',draw,'learn-action'));host.append(s);focusHeading();return;
  }
