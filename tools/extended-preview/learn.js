@@ -110,6 +110,7 @@ function question(){
  if(q.completedPassage){answer.append(el('h3','見本の文章'),el('p',q.completedPassage,'learn-passage-text'));}
  if(pool.specialGroups.get('geo-name')?.has(q.id))answer.append(el('p','地名・国名の当て字として選んだ辞書表記です。旧称・歴史的表記を含み、現代の正式名称とは限りません。','learn-note'));
  if(pool.specialNotes.has(q.id))answer.append(el('p',pool.specialNotes.get(q.id),'learn-note'));
+ if(q.sourceEvidence==='jmdict'&&q.word){const link=el('a','この語の辞書異表記を調べる（掲載がある場合）');link.href='spellings.html?'+new URLSearchParams({grade,q:q.word,exact:'1'}).toString();answer.append(link);}
  if(q.referenceUrl){const link=el('a','参照先（漢字ペディア）');link.href=q.referenceUrl;link.target='_blank';link.rel='noopener noreferrer';answer.append(link);}
  if(q.mode==='choice')answer.prepend(feedback);
  const ratings=el('div',undefined,'learn-ratings');ratings.hidden=!revealed;
