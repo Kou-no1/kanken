@@ -30,6 +30,10 @@ try{
   await click('.learn-ratings button');await back();
   await click('[data-field="rel-ant"]');await click('[data-start]');await click('[data-reveal]');await click('.learn-ratings button');await back();
   await click('[data-field="rel-syn"]');await click('[data-start]');await click('[data-reveal]');await click('.learn-ratings button');await back();
+  await click('[data-field="rel-context"]');await click('[data-start]');
+  assert.ok(await ev("document.querySelector('#learning').textContent.includes('読みの手掛かり')"));
+  await click('[data-reveal]');assert.ok(await ev("document.querySelector('.learn-answer').textContent.includes('別の適切な語')"));
+  await click('.learn-ratings button');await back();
   assert.equal(await ev("localStorage.getItem('kanken_extended_pre1_selfcheck_v1')"),before);
   assert.equal(await ev("localStorage.getItem('kanken_extended_one_selfcheck_v1')"),null);
  }
