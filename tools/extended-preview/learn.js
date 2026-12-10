@@ -51,6 +51,7 @@ function draw(){
  if(pool.classics)meta.append(el('p','古典原文 '+number(pool.classics.classical)+'節／故事・諺 '+number(pool.classics.proverbs)+'語／'+number(pool.classics.cards)+'枚（独自解説は校閲前）。','learn-note'));
  if(pool.formatExtra)meta.append(el('p','大問別の追加教材 '+number(pool.formatExtra.cards)+'枚（表外読み・音訓対・共通漢字・語選択、校閲前）。','learn-note'));
  if(pool.formatCompletion)meta.append(el('p','文章題の補充 '+number(pool.formatCompletion.passages)+'篇／故事・成語・諺 '+number(pool.formatCompletion.stories)+'語／'+number(pool.formatCompletion.cards)+'枚（校閲前）。','learn-note'));
+ if(pool.formatCompletion)meta.append(el('p','難読語の意味・逆引き '+number(pool.formatCompletion.passages)+'語、読み・書き取りと合わせて学べます（校閲前）。','learn-note'));
  if(error)meta.append(el('p',error,'error'));
  if(state){const p=el('progress',undefined,'learn-progress');p.max=metrics.total;p.value=metrics.seen;p.setAttribute('aria-label','自己確認したカード');meta.append(p);}
  host.append(meta);
@@ -64,6 +65,7 @@ function draw(){
  s.append(el('p','出典付きカードはKANJIDIC2・JMdict・常用漢字表付表の参照です。読みが複数ある語はすべての掲載読みを示します。書き取りは一字穴埋めの見本確認です。個々の級の出題範囲・許容字体は未確認。自己評価は合否・正答率ではありません。','hint'));
  if(pool.yojiContext&&!draft){const quick=btn('四字熟語の意味・用例を学ぶ（校閲前）',()=>{draft=true;field='yoji-meaning';mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="yoji-meaning"]')?.focus();},'learn-action');quick.dataset.yojiContext='';s.append(quick);}
  if(pool.relations&&!draft){const quick=btn('対義語・類義語・同音異義語を学ぶ（校閲前）',()=>{draft=true;field='rel-hom';mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="rel-hom"]')?.focus();},'learn-action');quick.dataset.relations='';s.append(quick);}
+ if(pool.formatCompletion&&!draft){const quick=btn('難読語の意味を学ぶ（校閲前）',()=>{draft=true;field='voc-meaning';mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="voc-meaning"]')?.focus();},'learn-action');quick.dataset.vocabMeaning='';s.append(quick);}
  if(pool.passages&&!draft){const quick=btn('文章語・故事成語を文章で学ぶ（校閲前）',()=>{draft=true;field='passage-read';mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="passage-read"]')?.focus();},'learn-action');quick.dataset.passages='';s.append(quick);}
  if(!draft){for(const [key,label,available] of [['correction','誤字訂正を練習する（校閲前）',pool.corrections],['glyph-compare','旧字体・字体を比較する（許容未確認）',pool.glyphStudy]]){if(!available)continue;const quick=btn(label,()=>{draft=true;field=key;mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="'+key+'"]')?.focus();},'learn-action');quick.dataset.quality=key;s.append(quick);}}
  if(pool.samekun&&!draft){const quick=btn('同訓異字を学ぶ（校閲前）',()=>{draft=true;field='rel-kun';mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="rel-kun"]')?.focus();},'learn-action');quick.dataset.samekun='';s.append(quick);}
