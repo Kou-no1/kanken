@@ -12,7 +12,7 @@ const before=assembleReview({...data,'format-completion-pre1':null,'format-compl
 const current=new Map(after.model.rows.map(r=>[r.key,r]));assert.ok(before.model.rows.every(r=>rowSnapshot(current.get(r.key))===rowSnapshot(r)));
 for(const g of ['pre1','one']){
  const old=before.pools[g],next=after.pools[g],pack=data['format-completion-'+g],out=completionCards(pack,data['vocab-'+g],g);
- assert.equal(out.metrics.passages,16);assert.ok(out.metrics.stories>=4);
+ assert.equal(out.metrics.passages,48);assert.equal(out.cards.filter(q=>q.field==='voc-meaning').length,48);assert.equal(out.cards.filter(q=>q.field==='voc-recall').length,48);assert.ok(out.metrics.stories>=4);
  assert.deepEqual(next.reference,old.reference);assert.deepEqual(next.byId,old.byId);
  assert.deepEqual(next.drafts.slice(0,old.drafts.length),old.drafts);
  assert.equal(next.drafts.length,old.drafts.length+out.cards.length);
@@ -20,6 +20,7 @@ for(const g of ['pre1','one']){
  const state=rateStudyCard(newState(g),old.byId,old.reference[0].id,'good',1700000000000);assert.deepEqual(parseState(JSON.stringify(state),g,next.byId),state);
  for(const q of out.cards){
   assert.ok(q.reviewStatus==='unreviewed'&&!next.byId.has(q.id));
+  if(q.field==='voc-recall')assert.ok(!q.prompt.includes(q.word));
   if(q.mode==='writing'){assert.ok(!(q.passage.before+q.passage.focus+q.passage.after).includes(q.answer));assert.ok(q.completedPassage.includes(q.answer));}
  }
  const fixed=buildFormatPlan(next,g,'fixed'),initial=buildFormatPlan(next,g,'initial');
