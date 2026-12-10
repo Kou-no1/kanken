@@ -1,4 +1,4 @@
-# 固定辞書で誤字訂正案を照合し、開発限定パックを生成する。
+# 固定辞書で誤字訂正案を照合し、開発限定パックを生成する（辞書掲載の置換2件を除外）。
 name: Advanced quality QA (development only)
 on:
   push:
