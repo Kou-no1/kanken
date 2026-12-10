@@ -1,27 +1,31 @@
-# 上位級教材の開発限定・読み取り専用検証。
-name: Advanced learning QA (development only)
+# 固定辞書で誤字訂正案を照合し、開発限定パックを生成する。
+name: Advanced quality QA (development only)
 on:
   push:
     branches: ['feature/upper-grades']
-    paths:
-      - 'tools/extended-preview/**'
-      - 'tools/test-extended-*.mjs'
-      - 'tools/build-extended-*.mjs'
-      - 'tools/qa-extended-*.mjs'
-      - '.github/workflows/advanced-yoji-qa.yml'
+    paths: ['.github/workflows/advanced-yoji-qa.yml']
 permissions:
-  contents: read
+  contents: write
 jobs:
-  validate:
+  validate-and-materialize:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
-          persist-credentials: false
+          ref: feature/upper-grades
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Verify checkout
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git branch --show-current)" = "feature/upper-grades"
+      - name: Generate and verify from pinned dictionary
+        run: |
+          node tools/build-extended-vocab.mjs --check --fetch
+          node tools/build-extended-correction.mjs --build
+          node tools/build-extended-correction.mjs --check
       - name: Validate materials and regression tests
         run: |
           node tools/validate.mjs
@@ -38,3 +42,12 @@ jobs:
           node tools/qa-extended-diagnostic.mjs
           node tools/qa-extended-mock.mjs
           node tools/qa-extended-final-review.mjs
+          node tools/qa-extended-quality.mjs
+      - name: Commit only generated development packs
+        run: |
+          git add tools/extended-preview/data/correction-pre1.json tools/extended-preview/data/correction-one.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: add dictionary-checked correction drafts"
+          git push origin HEAD:refs/heads/feature/upper-grades

@@ -9,3 +9,6 @@
 
 /* 直前集中対策。小画面でも日付、件数、分野、理由を読める表示。 */
 .final-review-panel{display:grid;gap:12px;min-width:0;scroll-margin-top:12px}.final-days{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}.final-day{display:grid;gap:5px;padding:10px;border:1px solid var(--line);border-radius:10px;min-width:0;overflow-wrap:anywhere}.final-day progress{width:100%;height:12px}.final-day small{line-height:1.6}.final-day:first-child{border-width:2px}.final-details summary{display:flex;align-items:center;min-height:44px;cursor:pointer;font-weight:bold}.final-details p{overflow-wrap:anywhere}.mock-final-link{display:block;margin:12px 0;padding:12px;border:1px solid var(--line);border-radius:8px;overflow-wrap:anywhere;font-weight:bold}
+
+/* 字体の比較は文字・符号位置・資料区分を並べる。端末のフォントの差を隠さない。 */
+.glyph-study-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}.glyph-study-pair div{display:grid;text-align:center;gap:6px;border:1px solid var(--line);padding:10px;border-radius:8px;min-width:0}.glyph-study-pair .learn-glyph{font-size:clamp(2.6rem,11vw,5rem)}.glyph-study-pair small{overflow-wrap:anywhere}
