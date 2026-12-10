@@ -43,7 +43,7 @@ export function compileRelations(drafts,words,scopes){
  if(missing.length)throw Error('固定辞書に表記・読みの一致なし '+JSON.stringify(missing));
  for(const g of ['pre1','one']){
   const pairs=drafts.grades[g].map(p=>({...p,terms:p.terms.map(t=>({...t,sourceIds:sorted(wanted.get(key(t.word,t.reading)))}))}));
-  const metrics={sourceEntries:entries.size,pairs:pairs.length,ant:pairs.filter(p=>p.kind==='ant').length,syn:pairs.filter(p=>p.kind==='syn').length,hom:pairs.filter(p=>p.kind==='hom').length,cards:pairs.length*3};
+  const metrics={sourceEntries:entries.size,pairs:pairs.length,ant:pairs.filter(p=>p.kind==='ant').length,syn:pairs.filter(p=>p.kind==='syn').length,hom:pairs.filter(p=>p.kind==='hom').length,cards:pairs.length*3+2*pairs.filter(p=>p.kind!=='hom').length};
   packs[g]={metadata:{...drafts.metadata,grade:g,source:SOURCE,glyphRevision:GLYPH_REVISION,license:SOURCE.license,answerEquivalenceVerified:false},metrics,pairs};
  }
  return packs;
@@ -70,6 +70,15 @@ export function relationCards(pack,grade){
    }else{
     cards.push({...shared,id:prefix+'recall-'+i,word:t.word,mode:'flashcard',prompt:'「'+other.word+'」と'+(p.kind==='ant'?'対照的な':'近い')+'意味を持つ語を思い出しましょう。読みの手掛かり：'+t.reading+'。',answer:t.word+'（'+t.reading+'）',explanation:explain+'　この関係は解答例で、他の適切な語を排除しません。'});
    }
+  }
+ }
+ // 対義・類義の文脈練習は、別解を排除しない読みヒント付き自己確認。
+ // 以前の比較・逆引きカードのID・内容を維持するため、別フィールド・新規IDで追加する。
+ for(const p of pack.pairs){
+  if(p.kind==='hom')continue;
+  for(const [i,t] of p.terms.entries()){
+   const other=p.terms[1-i];
+   cards.push({id:'extended-'+(grade==='pre1'?1.5:1)+'-relations-'+p.id+'-context-'+i,field:'rel-context',word:t.word,mode:'flashcard',prompt:t.example+'　□に合う語を思い出しましょう。読みの手掛かり：'+t.reading+'。',answer:t.word+'（'+t.reading+'）',explanation:'意味：'+t.meaning+'　用例：'+t.example.replace('□',t.word)+'　関連語：'+other.word+'（'+other.reading+'） '+other.meaning+'　比較：'+p.contrast+'　表記・読みの参照：JMdict ID '+t.sourceIds.join('、')+'。独自編集・校閲前。別の適切な語や表記を排除しません。',reviewStatus:'unreviewed',sourceEvidence:'editorial-draft',sourceIds:sorted(new Set([...t.sourceIds,...other.sourceIds])),gradeScopeVerified:false});
   }
  }
  if(pack.metrics.pairs!==seen.size||pack.metrics.cards!==cards.length||Object.keys(counts).some(k=>pack.metrics[k]!==counts[k]))throw Error('語彙関係集計不一致');
