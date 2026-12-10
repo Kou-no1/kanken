@@ -17,6 +17,13 @@ function checkJourneys(build,search){
  ok(search(r,{query:'一蓮'}).total===1,'kanji search');
  ok(search(r,{kind:'yoji'}).total===1,'kind filter');
  ok(search(r,{kind:'vocab'}).total===2,'vocab filter');
+ ok(ando.theme==='mind'&&vocab.theme===null&&yoji.theme===null,'grade-specific theme metadata');
+ ok(search(r,{theme:'mind'}).items[0].word==='安堵','theme filter');
+ ok(search(r,{theme:'mind',kind:'yoji'}).total===0,'theme and kind intersection');
+ ok(search(r,{theme:'mind',query:'アンド'}).total===1,'theme and kana search');
+ ok(search(r,{theme:'nature'}).total===0,'empty theme');
+ ok(search(r,{theme:'mind',page:99}).page===0,'theme pagination');
+ raises(()=>search(r,{theme:'unknown'}),'unknown theme rejected');
  ok(search(r,{query:'ない'}).total===0,'empty');
  ok(search(r,{pageSize:1,page:1}).items.length===1,'pagination');
  ok(search(r,{pageSize:1,page:99}).page===2,'page clamp');
