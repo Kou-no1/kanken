@@ -3,6 +3,7 @@ import {GRADE_LABELS,FIELD_LABELS,storageKey,buildStudyPool,parseState,newState,
 import {diagnosticPanel,appendDiagnosticResult} from './diagnostic-view.js';
 import {diagnosticResult} from './diagnostic-model.js';
 import {finalReviewPanel} from './final-review-view.js';
+import {wordJourneyPanel} from './word-journey-view.js';
 const host=document.querySelector('#learning'),el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
 const btn=(label,action,cls)=>{const e=el('button',label,cls);e.type='button';e.addEventListener('click',action);return e;};
 const cache=new Map(),get=path=>{if(!cache.has(path))cache.set(path,fetch('data/'+path).then(r=>{if(!r.ok)throw Error('資料取得失敗');return r.json();}).catch(e=>{cache.delete(path);throw e;}));return cache.get(path);};
@@ -13,7 +14,7 @@ const optionalCorrection=grade=>fetch('data/correction-'+grade+'.json').then(r=>
 const optionalKun=grade=>fetch('data/samekun-'+grade+'.json').then(r=>{if(r.status===404)return null;if(!r.ok)throw Error('同訓異字資料取得失敗');return r.json();});
 let grade='pre1',pool=null,state=null,error='',serial=0,field='all',mode='recommended',limit=10,draft=false,session=[],position=0,revealed=false,results=[],sessionSeen=new Set(),saved=true;
 let sessionKind='normal';const settingsCache=new Map();
-function startSession(cards,kind='normal'){if(!cards.length)return;session=cards;sessionKind=kind;position=0;revealed=false;results=[];saved=!!state&&!draft;question();}
+function startSession(cards,kind='normal'){if(!cards.length)return;session=cards;sessionKind=kind;position=0;revealed=false;results=[];saved=!!state&&!draft&&kind!=='word-journey';question();}
 const modes={recommended:['今日のおすすめ','期限が来た復習 → 未確認のカード'],review:['復習だけ','確認の期限が来たカード'],new:['新しいカード','まだ自己確認していないカード'],free:['自由に確認','確認済みも含めて学ぶ']};
 const number=n=>n.toLocaleString('ja-JP');
 function panel(title){const s=el('section',undefined,'panel'),h=el('h2',title);s.append(h);return s;}
@@ -57,6 +58,7 @@ function draw(){
   const begin=(cards,kind)=>{draft=false;field='all';sessionSeen.clear();startSession(cards,kind);};
   const finalPanel=()=>finalReviewPanel({grade,pool,state,onStart:begin});
   host.append(diagnosticPanel({grade,pool,state,settingsCache,onStart:begin,onSettingsSaved:()=>{host.querySelector('#final-review')?.replaceWith(finalPanel());}}),finalPanel());
+  host.append(wordJourneyPanel({pool,grade,onStart:row=>{draft=false;field='all';startSession(row.steps.map(s=>s.card),'word-journey');}}));
  }
  const s=panel('2. 学習内容を選ぶ');
  s.append(el('p','出典付きカードはKANJIDIC2・JMdict・常用漢字表付表の参照です。読みが複数ある語はすべての掲載読みを示します。書き取りは一字穴埋めの見本確認です。個々の級の出題範囲・許容字体は未確認。自己評価は合否・正答率ではありません。','hint'));
@@ -90,12 +92,14 @@ function question(){
   const s=panel('確認を終えました');
   s.append(el('p',results.length+'枚の見本を確認しました。'+(draft||!saved?'このセットは記録に反映していません。':'自己評価の記録を更新しました。')));
   if(!draft&&saved)s.append(el('p','思い出せた '+results.filter(x=>x==='good').length+'枚・もう一度 '+results.filter(x=>x==='again').length+'枚。合否判定ではありません。'));
+  if(sessionKind==='word-journey')s.append(el('p','一つの語の読み・書き・意味や用例を確認しました。校閲前教材を含むため、今回の学習は記録しません。','learn-note'));
   if(sessionKind==='diagnostic')appendDiagnosticResult(s,diagnosticResult(pool,session,results));
   if(sessionKind==='mock-review'||sessionKind==='final-review')s.append(el('p','練習検定の答案・参考点は変更しません。次の直前対策は最新の自己評価から再計算されます。','learn-note'));
   if(error)s.append(el('p',error,'error'));
   s.append(btn('次の練習を選ぶ',draw,'learn-action'));host.append(s);focusHeading();return;
  }
  const s=panel(GRADE_LABELS[grade]+'｜'+(position+1)+' / '+session.length+'枚');s.classList.add('learn-review');
+ if(sessionKind==='word-journey')s.append(el('p','関連学習｜同じ語を段階的に確認します。記録・採点は行いません。','learn-note'));
  s.append(el('p',(field!=='all'&&pool.specialGroups.has(field)?FIELD_LABELS[field]:FIELD_LABELS[q.field])+'｜'+(q.reviewStatus==='dictionary-matched'?'辞書参照':q.sourceEvidence==='jmdict'?'JMdict参照':q.sourceEvidence==='kanjipedia'?'漢字ペディア参照':q.reviewStatus==='source-matched'?'常用漢字表付表':q.sourceEvidence==='glyph-reference'?'常用漢字表参照・許容未確認':q.sourceEvidence==='editorial-draft'?'独自編集・意味と用例は校閲前':'校閲前・独自問題'),'eyebrow'));
  if(q.field.startsWith('dict-')||q.glyphQuestion)s.append(el('p',q.glyphQuestion||q.word,'learn-glyph'));
  if(q.passage){
@@ -126,7 +130,7 @@ function question(){
     localStorage.setItem(storageKey(grade),JSON.stringify(next));state=next;
    }catch(e){saved=false;state=null;error='記録を保存できませんでした。このセットの以後の評価は保存しません。既存記録は消していません。';}
   }
-  results.push(rating);sessionSeen.add(q.id);position++;revealed=false;question();
+  results.push(rating);if(sessionKind!=='word-journey')sessionSeen.add(q.id);position++;revealed=false;question();
  }
  if(draft||!saved)ratings.append(btn('見本を確認した',()=>advance('again'),'learn-action'));
  else ratings.append(btn('もう一度（復習へ）',()=>advance('again')),btn('思い出せた',()=>advance('good')));
