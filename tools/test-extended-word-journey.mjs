@@ -1,0 +1,35 @@
+import {buildWordJourneys,searchWordJourneys} from './extended-preview/word-journey.js';
+function checkJourneys(build,search){
+ let n=0;const ok=(v,m)=>{if(!v)throw Error(m);n++;};const raises=(f,m)=>{let x=false;try{f()}catch{x=true}ok(x,m);};
+ const q=(id,word,field,draft=false,ids=['1'],answer='しけん')=>({id:'extended-'+(draft?'1.5':'pre1')+'-'+id,word,field,prompt:'見本確認',answer,sourceIds:ids,reviewStatus:draft?'unreviewed':'source-matched',sourceEvidence:draft?'editorial-draft':'jmdict',gradeScopeVerified:false});
+ const cards=[q('a','試験','voc-read'),q('b','試験','voc-write'),q('c','一蓮托生','yoji-dict-read',false,['2'],'いちれんたくしょう'),q('d','一蓮托生','yoji-dict-write',false,['2']),q('e','未連携','voc-read',false,['3']),q('f','安堵','voc-read',false,['4'],'あんど'),q('g','試験','voc-read',false,['99'],'ためし')];
+ const drafts=[q('h','試験','passage-read',true),q('i','一蓮托生','yoji-meaning',true,['2']),q('j','一蓮托生','yoji-context',true,['2']),q('k','一蓮托生','yoji-recall',true,['2']),q('l','一蓮托生','yoji-origin',true,['2']),q('m','安堵','passage-read',true,['4']),q('n','安堵','passage-write',true,['4']),q('o','未連携','passage-read',true,['90']),q('p','試験','passage-read',true,['1','9']),q('z','一蓮托生','yoji-compare',true,['2','9'])];
+ const pool={reference:cards,drafts},before=JSON.stringify(pool),r=build(pool,'pre1');
+ ok(r.length===3,'only exact source link');const yoji=r.find(x=>x.kind==='yoji'),vocab=r.find(x=>x.word==='試験'),ando=r.find(x=>x.word==='安堵');
+ ok(yoji.steps.map(s=>s.id).join(',')==='read,write,meaning,context,recall,advanced','ordered six steps');
+ ok(vocab.steps.length===3&&vocab.steps.every(s=>s.card.sourceIds.join(',')==='1'),'no homograph or combined id link');
+ ok(ando.steps[1].card.field==='passage-write'&&ando.steps[1].card.reviewStatus==='unreviewed','writing fallback stays draft');
+ ok(!r.some(x=>x.word==='未連携'),'unmatched excluded');
+ ok(!yoji.steps.some(s=>s.card.field==='yoji-compare'),'no cross-word comparison');
+ ok(yoji.steps[0].card===cards[2],'original objects and ids');
+ ok(JSON.stringify(pool)===before,'immutable input');
+ ok(search(r,{query:'アンド'}).items[0].word==='安堵','katakana search');
+ ok(search(r,{query:'一蓮'}).total===1,'kanji search');
+ ok(search(r,{kind:'yoji'}).total===1,'kind filter');
+ ok(search(r,{kind:'vocab'}).total===2,'vocab filter');
+ ok(search(r,{query:'ない'}).total===0,'empty');
+ ok(search(r,{pageSize:1,page:1}).items.length===1,'pagination');
+ ok(search(r,{pageSize:1,page:99}).page===2,'page clamp');
+ raises(()=>build(pool,'one'),'grade isolation');
+ raises(()=>build({...pool,reference:[...cards,cards[0]]},'pre1'),'duplicate card');
+ raises(()=>build({...pool,drafts:[...drafts,{...q('bad','試験','passage-read',true),sourceIds:[]}]},'pre1'),'invalid evidence');
+ raises(()=>build({...pool,drafts:[{...drafts[0],reviewStatus:'source-matched'}]},'pre1'),'draft guard');
+ raises(()=>build({...pool,reference:[{...cards[0],gradeScopeVerified:true}]},'pre1'),'scope guard');
+ raises(()=>search(r,{pageSize:0}),'invalid page size');
+ raises(()=>search(r,{query:'あ'.repeat(61)}),'long query');
+ const one={reference:cards.map(q=>({...q,id:q.id.replace('extended-pre1-','extended-one-')})),drafts:drafts.map(q=>({...q,id:q.id.replace('extended-1.5-','extended-1-')}))};
+ ok(build(one,'one').length===3,'one grade');
+ ok(JSON.stringify(pool)===before,'no mutation after search');
+ return n;
+}
+console.log('WORD JOURNEY PASS: '+checkJourneys(buildWordJourneys,searchWordJourneys)+' checks');
