@@ -3,7 +3,7 @@ export function buildWordJourneys(pool,grade){
  if(!['pre1','one'].includes(grade)||!Array.isArray(pool?.reference)||!Array.isArray(pool?.drafts))throw Error('語彙学習の条件不正');
  const referencePrefix='extended-'+grade+'-',draftPrefix='extended-'+(grade==='pre1'?'1.5':'1')+'-';
  const referenceFields=['voc-read','voc-write','yoji-dict-read','yoji-dict-write'];
- const draftFields=['yoji-meaning','yoji-context','yoji-recall','yoji-structure','yoji-origin','passage-read','passage-write'];
+ const draftFields=['yoji-meaning','voc-meaning','yoji-context','yoji-recall','voc-recall','yoji-structure','yoji-origin','passage-read','passage-write'];
  const refs=new Map(),drafts=new Map(),seen=new Set();
  const order=(a,b)=>a<b?-1:a>b?1:0;
  const exactIds=ids=>Array.isArray(ids)&&ids.length&&ids.every(id=>typeof id==='string'&&/^\d+$/.test(id))&&new Set(ids).size===ids.length?[...ids].sort(order).join(','):null;
@@ -28,9 +28,9 @@ export function buildWordJourneys(pool,grade){
   const read=get(list,['yoji-dict-read','voc-read']);
   if(!read)continue;
   const write=get(list,['yoji-dict-write','voc-write'])||get(connected,['passage-write']);
-  const meaning=get(connected,['yoji-meaning']);
+  const meaning=get(connected,['yoji-meaning','voc-meaning']);
   const context=get(connected,['yoji-context','passage-read']);
-  const recall=get(connected,['yoji-recall']);
+  const recall=get(connected,['yoji-recall','voc-recall']);
   const advanced=get(connected,['yoji-origin','yoji-structure']);
   const steps=[['read','読み',read],['write','書き取り',write],['meaning','意味',meaning],['context','文脈・用例',context],['recall','意味から思い出す',recall],['advanced','故事・構成',advanced]].filter(x=>x[2]).map(([id,label,card])=>({id,label,card}));
   if(!steps.some(s=>s.card.reviewStatus==='unreviewed'))continue;
