@@ -32,4 +32,6 @@ jobs:
           done
           node tools/build-release.mjs --check
       - name: Browser regression
-        run: node tools/qa-extended-relations.mjs
+        run: |
+          node tools/qa-extended-relations.mjs
+          node tools/qa-extended-passages.mjs
