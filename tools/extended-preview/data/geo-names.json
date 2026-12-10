@@ -1,0 +1,379 @@
+{
+  "metadata": {
+    "version": 1,
+    "gradeScopeVerified": false,
+    "releaseStatus": "development-only",
+    "description": "既存JMdict当て字のうち地名・国名として選んだ表記。旧称・歴史的表記を含む。現在の正式名称や検定の出題範囲は保証しない。"
+  },
+  "grades": {
+    "pre1": [
+      {
+        "word": "亜富汗斯坦",
+        "readings": [
+          "アフガニスタン"
+        ],
+        "sourceIds": [
+          "2004830"
+        ]
+      },
+      {
+        "word": "亜爾然丁",
+        "readings": [
+          "アルゼンチン"
+        ],
+        "sourceIds": [
+          "1149730"
+        ]
+      },
+      {
+        "word": "仏蘭西",
+        "readings": [
+          "フランス"
+        ],
+        "sourceIds": [
+          "1652680"
+        ]
+      },
+      {
+        "word": "伊蘭",
+        "readings": [
+          "いらん",
+          "イラン"
+        ],
+        "sourceIds": [
+          "1021980",
+          "2826295"
+        ]
+      },
+      {
+        "word": "倫敦",
+        "readings": [
+          "ロンドン"
+        ],
+        "sourceIds": [
+          "1148230"
+        ]
+      },
+      {
+        "word": "加奈陀",
+        "readings": [
+          "カナダ"
+        ],
+        "sourceIds": [
+          "1037870"
+        ]
+      },
+      {
+        "word": "厄瓜多",
+        "readings": [
+          "エクアドル"
+        ],
+        "sourceIds": [
+          "1027900"
+        ]
+      },
+      {
+        "word": "和蘭",
+        "readings": [
+          "オランダ"
+        ],
+        "sourceIds": [
+          "1035520"
+        ]
+      },
+      {
+        "word": "土耳其",
+        "readings": [
+          "トルコ"
+        ],
+        "sourceIds": [
+          "1086880"
+        ]
+      },
+      {
+        "word": "塞爾維",
+        "readings": [
+          "セルビア"
+        ],
+        "sourceIds": [
+          "1074820"
+        ]
+      },
+      {
+        "word": "孟買",
+        "readings": [
+          "ボンベイ"
+        ],
+        "sourceIds": [
+          "2867500"
+        ]
+      },
+      {
+        "word": "宇克蘭",
+        "readings": [
+          "ウクライナ"
+        ],
+        "sourceIds": [
+          "1026740"
+        ]
+      },
+      {
+        "word": "巴基斯担",
+        "readings": [
+          "パキスタン"
+        ],
+        "sourceIds": [
+          "1101370"
+        ]
+      },
+      {
+        "word": "巴奈馬",
+        "readings": [
+          "パナマ"
+        ],
+        "sourceIds": [
+          "1102040"
+        ]
+      },
+      {
+        "word": "巴里",
+        "readings": [
+          "パリ"
+        ],
+        "sourceIds": [
+          "1102740"
+        ]
+      },
+      {
+        "word": "愛斯蘭",
+        "readings": [
+          "アイスランド"
+        ],
+        "sourceIds": [
+          "1648150"
+        ]
+      },
+      {
+        "word": "愛蘭",
+        "readings": [
+          "アイルランド"
+        ],
+        "sourceIds": [
+          "2004810"
+        ]
+      },
+      {
+        "word": "智利",
+        "readings": [
+          "チリ"
+        ],
+        "sourceIds": [
+          "1078320"
+        ]
+      },
+      {
+        "word": "波蘭",
+        "readings": [
+          "ポーランド"
+        ],
+        "sourceIds": [
+          "1124770"
+        ]
+      },
+      {
+        "word": "玖馬",
+        "readings": [
+          "キューバ"
+        ],
+        "sourceIds": [
+          "1042340"
+        ]
+      },
+      {
+        "word": "瑞西",
+        "readings": [
+          "スイス"
+        ],
+        "sourceIds": [
+          "1067190"
+        ]
+      },
+      {
+        "word": "葡萄牙",
+        "readings": [
+          "ポルトガル"
+        ],
+        "sourceIds": [
+          "1125940"
+        ]
+      },
+      {
+        "word": "蘇丹",
+        "readings": [
+          "スーダン"
+        ],
+        "sourceIds": [
+          "2745680"
+        ]
+      },
+      {
+        "word": "魯西亜",
+        "readings": [
+          "ロシア",
+          "ロシヤ"
+        ],
+        "sourceIds": [
+          "1775880"
+        ]
+      }
+    ],
+    "one": [
+      {
+        "word": "亜剌比亜",
+        "readings": [
+          "アラビア"
+        ],
+        "sourceIds": [
+          "1149970"
+        ]
+      },
+      {
+        "word": "伯剌西爾",
+        "readings": [
+          "ブラジル"
+        ],
+        "sourceIds": [
+          "1113730"
+        ]
+      },
+      {
+        "word": "匈牙利",
+        "readings": [
+          "ハンガリー"
+        ],
+        "sourceIds": [
+          "1096470"
+        ]
+      },
+      {
+        "word": "哥倫比亜",
+        "readings": [
+          "コロンビア"
+        ],
+        "sourceIds": [
+          "1051780"
+        ]
+      },
+      {
+        "word": "墨西哥",
+        "readings": [
+          "メキシコ"
+        ],
+        "sourceIds": [
+          "1133090"
+        ]
+      },
+      {
+        "word": "布哇",
+        "readings": [
+          "ハワイ"
+        ],
+        "sourceIds": [
+          "1096400"
+        ]
+      },
+      {
+        "word": "捏巴爾",
+        "readings": [
+          "ネパール"
+        ],
+        "sourceIds": [
+          "2006900"
+        ]
+      },
+      {
+        "word": "摩洛哥",
+        "readings": [
+          "モロッコ"
+        ],
+        "sourceIds": [
+          "1135990"
+        ]
+      },
+      {
+        "word": "摩納哥",
+        "readings": [
+          "モナコ"
+        ],
+        "sourceIds": [
+          "2007090"
+        ]
+      },
+      {
+        "word": "撒哈拉",
+        "readings": [
+          "サハラ"
+        ],
+        "sourceIds": [
+          "1056970"
+        ]
+      },
+      {
+        "word": "新加坡",
+        "readings": [
+          "シンガポール"
+        ],
+        "sourceIds": [
+          "1063410"
+        ]
+      },
+      {
+        "word": "晩香坡",
+        "readings": [
+          "バンクーバー"
+        ],
+        "sourceIds": [
+          "1100140"
+        ]
+      },
+      {
+        "word": "濠太剌利",
+        "readings": [
+          "オーストラリア"
+        ],
+        "sourceIds": [
+          "1031680"
+        ]
+      },
+      {
+        "word": "爪哇",
+        "readings": [
+          "ジャバ",
+          "ジャワ",
+          "ジャヴァ"
+        ],
+        "sourceIds": [
+          "2142130"
+        ]
+      },
+      {
+        "word": "芬蘭",
+        "readings": [
+          "フィンランド"
+        ],
+        "sourceIds": [
+          "1109460"
+        ]
+      },
+      {
+        "word": "黎巴嫩",
+        "readings": [
+          "レバノン"
+        ],
+        "sourceIds": [
+          "1145730"
+        ]
+      }
+    ]
+  }
+}

@@ -4,3 +4,5 @@
 - 2026-12-10に公式概要 https://www.kanken.or.jp/kanken/grades/overview/ を確認。主な分野・審査基準の領域と教材の対応を表にする。分野は重複可。出典付き・校閲前・独自検定で抽出可能な候補数は区別し、公式範囲の網羅・配点一致・合格を意味しない。古典原文、同訓異字、地名・国名の専用整理、熟語の異表記、要覧の許容字体は不足として明記。
 - 公式範囲・許容字体・人的校閲・公式検定形式・端末実機・公開承認をゲートとして表示。承認操作なし。公開許可リスト、通常級、保存データ、GAS、既存の学習・検定機能を変更しない。
 - 実装: review-expanded.js、review-coverage-view.js、review.js、review.html、review.css、review-queue.js、review-handoff.js。検証: test-extended-review-expanded.mjs、qa-extended-review-expanded.mjs、既存回帰。
+
+2026-12-10: Actions 48466577275で拡張直後の33,043件（旧1,672・辞書参照29,915・独自733・字体723）と旧引き継ぎ互換を確認。validateエラー0・警告0、Node39本、Chrome 4画面幅に合格。Phase 16Cで同訓異字を追加し、地名・国名索引を接続する。

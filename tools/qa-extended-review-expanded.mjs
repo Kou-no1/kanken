@@ -7,9 +7,9 @@ const click=async s=>{await wait('!!document.querySelector('+JSON.stringify(s)+'
 try{
  await send('Page.navigate',{url:base+'tools/extended-preview/review.html'});
  await wait("document.querySelector('#coverage')?.hidden===false");
- assert.ok(await ev("document.querySelector('#load-state').textContent.includes('33043')"));
+ assert.ok(await ev("document.querySelector('#load-state').textContent.includes('33079')"));
  await click('[data-coverage-grade="one"] summary');
- assert.ok(await ev("document.querySelector('[data-coverage-grade=\"one\"] [data-coverage-field=\"same-kun\"]').textContent.includes('専用教材未整備')"));
+ assert.ok(await ev("document.querySelector('[data-coverage-grade=\"one\"] [data-coverage-field=\"same-kun\"]').textContent.includes('校閲前 18枚')"));
  await click('#grade-options [data-filter="one"]');
  await click('#category-options [data-filter="extended-content"]');
  await ev("(()=>{const e=document.querySelector('#query');e.value='誤字訂正';document.querySelector('#search-form').dispatchEvent(new Event('submit',{cancelable:true}));})()");

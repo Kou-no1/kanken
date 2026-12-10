@@ -1,0 +1,244 @@
+{
+  "metadata": {
+    "version": 1,
+    "reviewStatus": "unreviewed",
+    "gradeScopeVerified": false,
+    "releaseStatus": "development-only",
+    "sameKun": true,
+    "description": "同じ訓の動詞を文脈で使い分ける独自教材。意味・例文は人的校閲前。"
+  },
+  "grades": {
+    "pre1": [
+      {
+        "id": "scatter-wind",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "撒く",
+            "reading": "まく",
+            "meaning": "あたりに散らすこと。",
+            "example": "庭の乾いた土に水を□。"
+          },
+          {
+            "word": "巻く",
+            "reading": "まく",
+            "meaning": "ものを芯や周囲にぐるぐる回すこと。",
+            "example": "糸を糸巻きに□。"
+          }
+        ],
+        "contrast": "散らす動作と、回して巻き付ける動作の違い。"
+      },
+      {
+        "id": "remember-endure",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "偲ぶ",
+            "reading": "しのぶ",
+            "meaning": "過ぎたことや人を懐かしく思い起こすこと。",
+            "example": "集まった友人たちが恩師を□。"
+          },
+          {
+            "word": "忍ぶ",
+            "reading": "しのぶ",
+            "meaning": "つらいことに耐えること。",
+            "example": "寒さを□日々が続いた。"
+          }
+        ],
+        "contrast": "懐かしむことと、耐えることの違い。"
+      },
+      {
+        "id": "scoop-save",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "掬う",
+            "reading": "すくう",
+            "meaning": "手や道具で水などを受け取って持ち上げること。",
+            "example": "両手で清らかな水を□。"
+          },
+          {
+            "word": "救う",
+            "reading": "すくう",
+            "meaning": "危険や苦しみから助けること。",
+            "example": "困っている人を□ために行動する。"
+          }
+        ],
+        "contrast": "液体などを持ち上げることと、助けることの違い。"
+      },
+      {
+        "id": "paper-plough",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "漉く",
+            "reading": "すく",
+            "meaning": "繊維を水に分散させて紙などにすること。",
+            "example": "職人が和紙を□。"
+          },
+          {
+            "word": "鋤く",
+            "reading": "すく",
+            "meaning": "農具などで土を掘り起こすこと。",
+            "example": "種をまく前に畑を□。"
+          }
+        ],
+        "contrast": "紙を作る工程と、土を耕す動作の違い。"
+      },
+      {
+        "id": "dwell-finish",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "棲む",
+            "reading": "すむ",
+            "meaning": "動物などがある場所で生活すること。",
+            "example": "湿地にはさまざまな生き物が□。"
+          },
+          {
+            "word": "済む",
+            "reading": "すむ",
+            "meaning": "仕事などが終わること。",
+            "example": "手続きが□まで待つ。"
+          }
+        ],
+        "contrast": "生活する場所に関わる語と、完了に関わる語。"
+      },
+      {
+        "id": "meet-match",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "逢う",
+            "reading": "あう",
+            "meaning": "人に出会うこと。",
+            "example": "長い旅の途中で旧友に□。"
+          },
+          {
+            "word": "合う",
+            "reading": "あう",
+            "meaning": "二つ以上のものが一致すること。",
+            "example": "答えと計算結果が□。"
+          }
+        ],
+        "contrast": "人との出会いと、一致することの違い。"
+      }
+    ],
+    "one": [
+      {
+        "id": "treat-pride",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "奢る",
+            "reading": "おごる",
+            "meaning": "ぜいたくをすること。また人にごちそうすること。",
+            "example": "今日は友人に食事を□。"
+          },
+          {
+            "word": "驕る",
+            "reading": "おごる",
+            "meaning": "自分の力や地位を誇り、思い上がること。",
+            "example": "成功しても□ことなく努力する。"
+          }
+        ],
+        "contrast": "費用やぜいたくに関わる語と、思い上がりに関わる語。"
+      },
+      {
+        "id": "redeem-buy",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "贖う",
+            "reading": "あがなう",
+            "meaning": "罪や過失の埋め合わせをすること。",
+            "example": "過去の罪を□ために償いを続ける。"
+          },
+          {
+            "word": "購う",
+            "reading": "あがなう",
+            "meaning": "代金を支払って物を手に入れること。",
+            "example": "古書店で珍しい書物を□。"
+          }
+        ],
+        "contrast": "罪の償いと、購入することの違い。"
+      },
+      {
+        "id": "hold-add",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "銜える",
+            "reading": "くわえる",
+            "meaning": "物を口に挟んで持つこと。",
+            "example": "鳥が小枝を□。"
+          },
+          {
+            "word": "加える",
+            "reading": "くわえる",
+            "meaning": "あるものに別のものを足すこと。",
+            "example": "生地に水を□。"
+          }
+        ],
+        "contrast": "口で物を保持する動作と、足し合わせる動作。"
+      },
+      {
+        "id": "sift-exert",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "篩う",
+            "reading": "ふるう",
+            "meaning": "網目を使って細かい粒と粗い粒を分けること。",
+            "example": "料理の前に小麦粉を□。"
+          },
+          {
+            "word": "振るう",
+            "reading": "ふるう",
+            "meaning": "持っている力や能力を発揮すること。",
+            "example": "得意な料理で腕を□。"
+          }
+        ],
+        "contrast": "粒を選り分けることと、能力を発揮すること。"
+      },
+      {
+        "id": "cease-ill",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "熄む",
+            "reading": "やむ",
+            "meaning": "火や活動などが止まること。",
+            "example": "炉の火が□のを待つ。"
+          },
+          {
+            "word": "病む",
+            "reading": "やむ",
+            "meaning": "病気になったり心を苦しめたりすること。",
+            "example": "長い間、心を□ことがあった。"
+          }
+        ],
+        "contrast": "火などが止まる意味と、病気や心の苦しみの意味。"
+      },
+      {
+        "id": "bird-cry",
+        "kind": "hom",
+        "terms": [
+          {
+            "word": "啼く",
+            "reading": "なく",
+            "meaning": "鳥や動物などが声を出すこと。",
+            "example": "夜明けに鳥が□。"
+          },
+          {
+            "word": "泣く",
+            "reading": "なく",
+            "meaning": "悲しみや痛みなどで涙を流すこと。",
+            "example": "悲しい知らせを聞いて□。"
+          }
+        ],
+        "contrast": "鳥などの声と、人が涙を流すことを区別する。"
+      }
+    ]
+  }
+}

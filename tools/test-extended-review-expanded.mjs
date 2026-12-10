@@ -10,11 +10,14 @@ const {base,pools,model,coverage}=assembleReview(data);
 assert.equal(base.rows.length,1672);
 assert.deepEqual(model.rows.slice(0,base.rows.length),base.rows);
 assert.equal(new Set(model.rows.map(r=>r.key)).size,model.rows.length);
-assert.equal(model.counts['extended-content'],733);
+assert.equal(model.counts['extended-content'],769);
 assert.equal(model.counts['extended-glyph'],723);
 assert.equal(model.counts['extended-scope'],29915);
-assert.equal(model.rows.length,33043);
+assert.equal(model.rows.length,33079);
 assert.equal(coverage.releaseAllowed,false);
+const older=assembleReview({...data,'samekun-pre1':null,'samekun-one':null,'geo-names':null});
+const currentRows=new Map(model.rows.map(r=>[r.key,r]));
+assert.ok(older.model.rows.every(r=>rowSnapshot(currentRows.get(r.key))===rowSnapshot(r)));
 for(const grade of ['pre1','one']){
  const pool=pools[grade],g=coverage.grades[grade];
  assert.equal(g.reference,pool.reference.length);assert.equal(g.drafts,pool.drafts.length);
@@ -24,7 +27,8 @@ for(const grade of ['pre1','one']){
  assert.ok(g.fields.every(r=>r.verified===false&&r.mockEligible<=r.reference));
  assert.equal(g.fields.find(r=>r.id==='same-kun').reference,0);
  assert.equal(g.fields.find(r=>r.id==='correction').drafts,16);
- assert.equal(g.fields.some(r=>r.id==='places'),grade==='one');
+ assert.equal(g.fields.find(r=>r.id==='places').reference,grade==='pre1'?24:16);
+ assert.equal(g.fields.find(r=>r.id==='same-kun').drafts,18);
  assert.equal(filterQueue(model.rows,{grade,category:'extended-glyph'}).length,grade==='pre1'?360:363);
 }
 const record={status:'memo',note:'=1+2',sourceTitle:'資料',sourceLocator:'p.1',proposal:''};
