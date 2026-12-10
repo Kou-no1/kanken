@@ -10,8 +10,10 @@ for(const grade of ['pre1','one']){
  const [index,dict,practice,vocabulary,yoji]=await Promise.all([json(grade+'.json'),json('dictionary-'+grade+'.json'),json(grade+'-practice.json'),json('vocab-'+grade+'.json'),json('yoji-'+grade+'.json')]);
  const base={index,dict,practice,summary,dictSummary,vocabulary,yoji};
  const old=buildStudyPool(grade,base),next=buildStudyPool(grade,{...base,yojiContext:data}),c=contextCards(data,yoji,grade);
- const expected=grade==='pre1'?192:208;
+ const expected=grade==='pre1'?208:263;
  assert.equal(c.words,expected);assert.equal(c.cards.length,expected*3);
+ assert.equal(yoji.items.length,expected);
+ assert.deepEqual(data.grades[grade].map(r=>r.word).sort(),yoji.items.map(r=>r.word).sort());
  assert.equal(next.drafts.length,old.drafts.length+expected*3);
  assert.deepEqual(next.reference,old.reference);assert.deepEqual(next.byId,old.byId);
  const rated=rateStudyCard(newState(grade),old.byId,old.reference[0].id,'good',1700000000000);
@@ -36,4 +38,4 @@ for(const grade of ['pre1','one']){
  assert.throws(()=>contextCards({...data,metadata:{...data.metadata,reviewStatus:'reviewed'}},yoji,grade));
  assert.throws(()=>contextCards({...data,grades:{...data.grades,[grade]:[first,first]}},yoji,grade));
 }
-console.log('YOJI CONTEXT: 400 words / 1200 draft cards; existing source-backed records unchanged');
+console.log('YOJI CONTEXT: 471 dictionary spellings / 1413 draft cards; existing source-backed records unchanged');
