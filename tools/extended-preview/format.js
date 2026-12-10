@@ -1,10 +1,12 @@
 // 大問別練習と60分通し練習。答案・自己評価は今回の画面のメモリだけに保持する。
 import {assembleReview,names} from './review-expanded.js';
 import {SOURCE,DURATION,blueprint,buildFormatPlan,summarize,answerOverview,nextPending} from './format-model.js';
+import {buildFormatRetry,retryRecovery} from './format-retry.js';
 const host=document.querySelector('#format'),el=(t,v,c)=>{const e=document.createElement(t);if(v!==undefined)e.textContent=v;if(c)e.className=c;return e;};
 const btn=(text,key,fn,cls)=>{const b=el('button',text,cls);b.type='button';b.dataset.formatAction=key;b.addEventListener('click',fn);return b;};
 const panel=t=>{const s=el('section',undefined,'panel');s.append(el('h2',t));return s;};
 const fmt=n=>n.toLocaleString('ja-JP'),gradeName=g=>g==='pre1'?'準1級':'1級';
+let originalRun=null,retrySelection={mode:'all',section:null};
 let pools=null,grade=new URLSearchParams(location.search).get('grade')==='one'?'one':'pre1',seed='initial',plan=null,run=null,timer=null,phase='home',error='';
 function clearTimer(){if(timer!==null){clearInterval(timer);timer=null;}}
 function link(label,url){const a=el('a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;}
@@ -28,6 +30,7 @@ function home(){
 }
 function start(p,timed){
  if(!p.questions.length)return;
+ if(!p.retry){originalRun=null;retrySelection={mode:'all',section:null};}
  run={plan:p,timed,deadline:timed?Date.now()+DURATION:null,position:0,responses:p.questions.map(()=>({text:'',paper:false,flag:false})),ratings:p.questions.map(()=>null),confirm:false,navigatorOpen:false};
  phase='taking';draw();
 }
@@ -85,8 +88,9 @@ function refreshNavigation(){
 function active(){
  if(expire())return;
  const i=run.position,entry=run.plan.questions[i],q=entry.card,r=run.responses[i],taking=phase==='taking';
- const s=panel(gradeName(grade)+'｜'+(taking?'解答中':'見本で自己確認'));
+ const s=panel(gradeName(grade)+'｜'+(run.plan.retry?'解き直し・':'')+(taking?'解答中':'見本で自己確認'));
  s.append(el('p','第 '+(i+1)+' / '+run.plan.questions.length+'枚｜大問 '+entry.section+' '+entry.label));
+ if(run.plan.retry)s.append(el('p','初回 第'+(entry.originalIndex+1)+'枚｜'+(entry.originalMark==='blank'?'未解答':'もう一度')+'。時間制限なし・別の練習記録です。','hint'));
  if(taking&&run.timed){const clock=el('p',undefined,'format-clock');clock.dataset.formatClock='';const tick=()=>{const n=Math.max(0,Math.ceil((run.deadline-Date.now())/1000));clock.textContent=Math.floor(n/60)+':'+String(n%60).padStart(2,'0');if(!n)expire();};s.append(clock);tick();if(phase!=='taking')return;timer=setInterval(tick,250);}
  s.append(el('p',q.reviewStatus==='unreviewed'?'独自教材・校閲前':'辞書・資料参照。公式範囲未確認。','eyebrow'));passage(s,q);s.append(el('p',q.prompt,'format-question'));
  if(taking){
@@ -107,15 +111,48 @@ function active(){
   if(run.confirm)s.append(el('p','解答済み '+counts+'枚。提出後は答案を編集できません。','learn-note'),btn('提出して見本確認へ','confirm-submit',submit,'learn-action'),btn('解答に戻る','cancel-submit',()=>{run.confirm=false;draw();}));
   else s.append(btn('提出する','submit',()=>{run.confirm=true;draw();}));
  }
- const exit=btn('今回の練習を中止','exit',()=>{if(window.confirm('今回の答案は保存されません。メニューに戻りますか？')){run=null;phase='home';draw();}});s.append(exit);host.append(s);refreshNavigation();
+ const exit=btn('今回の練習を中止','exit',()=>{if(window.confirm(run.plan.retry?'解き直しを中止し、初回結果に戻りますか？':'今回の答案は保存されません。メニューに戻りますか？')){if(run.plan.retry&&originalRun){run=originalRun;originalRun=null;phase='result';}else{run=null;originalRun=null;phase='home';}draw();}});s.append(exit);host.append(s);refreshNavigation();
 }
 function results(){
- const result=summarize(run.plan,run.ratings),s=panel('自己確認結果');
- s.append(el('p','思い出せた '+result.good+'枚／もう一度 '+result.again+'枚／未解答 '+result.blank+'枚（練習 '+result.total+'枚、不足 '+result.missing+'枠）','learn-note'),el('p','自己確認の枚数です。公式点数・合否判定・保存履歴ではありません。','hint'));
+ const result=summarize(run.plan,run.ratings),isRetry=!!run.plan.retry,s=panel(isRetry?'解き直しの自己確認結果':'自己確認結果');
+ s.append(el('p','思い出せた '+result.good+'枚／もう一度 '+result.again+'枚／未解答 '+result.blank+'枚（練習 '+result.total+'枚'+(isRetry?'、初回の不足 '+run.plan.retry.originalMissing+'枠は別扱い':'、不足 '+result.missing+'枠')+'）','learn-note'),el('p','自己確認の枚数です。公式点数・合否判定・保存履歴ではありません。','hint'));
  const rows=el('div',undefined,'format-result');
  for(const r of result.rows){const x=el('article');x.append(el('strong','大問 '+r.section+'｜'+r.label),el('p','確認 '+r.selected+'枚：思い出せた '+r.good+'・もう一度 '+r.again+'・未解答 '+r.blank+'／不足 '+r.missing+'枠'));rows.append(x);}
- s.append(rows);const review=el('div',undefined,'format-review-list');
- run.plan.questions.forEach((entry,i)=>{if(run.ratings[i]==='good')return;const d=el('details');d.append(el('summary','第'+(i+1)+'枚｜'+(run.ratings[i]==='blank'?'未解答':'もう一度')),el('p',entry.card.prompt));passage(d,entry.card);d.append(answerBox(entry.card,run.responses[i]));review.append(d);});s.append(review,btn('メニューへ','home',()=>{run=null;phase='home';draw();},'learn-action'));host.append(s);
+ s.append(rows);
+ if(isRetry){
+  const recovery=retryRecovery(run.plan,run.ratings);
+  const rec=el('div',undefined,'format-result');
+  for(const [key,label] of [['again','初回「もう一度」'],['blank','初回「未解答」']]){
+   const x=recovery[key];if(!x.total)continue;
+   const article=el('article');article.append(el('strong',label),el('p','今回思い出せた '+x.good+' / '+x.total+'枚・もう一度 '+x.again+'枚・未解答 '+x.blank+'枚'));
+   const progress=el('progress');progress.max=x.total;progress.value=x.good;progress.setAttribute('aria-label',label+'の再確認で思い出せた枚数');article.append(progress);rec.append(article);
+  }
+  s.append(rec,el('p','初回の自己評価・答案は上書きしていません。どちらも今回の画面だけの記録です。','learn-note'));
+  if(originalRun)s.append(btn('初回の結果に戻る','retry-back',()=>{run=originalRun;originalRun=null;phase='result';draw();},'learn-action'));
+ }else if(result.again+result.blank>0){
+  const focus=el('section',undefined,'format-section');focus.append(el('h3','できなかった問題を解き直す'),el('p','初回答案を残したまま、もう一度・未解答の問題だけを時間制限なしで練習します。出題不足の枠は追加しません。','hint'));
+  const modes=el('div',undefined,'buttons'),sections=el('div',undefined,'buttons'),status=el('p','','hint');status.setAttribute('role','status');
+  modes.setAttribute('role','group');modes.setAttribute('aria-label','解き直しの種類');sections.setAttribute('role','group');sections.setAttribute('aria-label','解き直す大問');
+  const sectionIds=[...new Set(run.plan.rows.map(r=>r.section))];
+  const modeOptions=[['all','すべて'],['again','もう一度'],['blank','未解答']];
+  for(const [key,label] of modeOptions){
+   const b=btn(label,'retry-mode-'+key,()=>{retrySelection.mode=key;refresh();});b.dataset.retryMode=key;modes.append(b);
+  }
+  for(const id of [null,...sectionIds]){
+   const key=id===null?'all':String(id),b=btn(id===null?'全大問':'大問 '+id,'retry-section-'+key,()=>{retrySelection.section=id;refresh();});b.dataset.retrySection=key;sections.append(b);
+  }
+  const launch=btn('','retry-start',()=>{const retry=buildFormatRetry(run.plan,run.ratings,retrySelection);if(retry.questions.length){originalRun=run;start(retry,false);}},'learn-action');
+  function refresh(){
+   for(const b of modes.children)b.setAttribute('aria-pressed',String(b.dataset.retryMode===retrySelection.mode));
+   for(const b of sections.children)b.setAttribute('aria-pressed',String(b.dataset.retrySection===(retrySelection.section===null?'all':String(retrySelection.section))));
+   const retry=buildFormatRetry(run.plan,run.ratings,retrySelection),count=retry.questions.length;
+   status.textContent=count?'対象 '+count+'枚。初回で「もう一度」または「未解答」とした問題です。':'この条件に該当する問題はありません。';
+   launch.textContent=count?count+'枚を解き直す':'対象の問題なし';launch.disabled=!count;
+  }
+  focus.append(el('p','対象を選ぶ'),modes,el('p','大問を選ぶ'),sections,status,launch);refresh();s.append(focus);
+ }
+ const review=el('div',undefined,'format-review-list');
+ run.plan.questions.forEach((entry,i)=>{if(run.ratings[i]==='good')return;const d=el('details');d.append(el('summary','第'+(i+1)+'枚｜'+(run.ratings[i]==='blank'?'未解答':'もう一度')),el('p',entry.card.prompt));passage(d,entry.card);d.append(answerBox(entry.card,run.responses[i]));review.append(d);});s.append(review,btn('メニューへ','home',()=>{run=null;originalRun=null;phase='home';draw();},'learn-action'));host.append(s);
 }
 function draw(){clearTimer();host.replaceChildren();if(phase==='home')home();else if(phase==='result')results();else active();}
 async function load(){error='';pools=null;draw();try{const data=Object.fromEntries(await Promise.all(names.map(async n=>{const r=await fetch('data/'+n+'.json');if(!r.ok)throw Error('資料取得失敗');return [n,await r.json()];})));pools=assembleReview(data).pools;}catch{error='教材を安全に読み込めません。'}draw();}
