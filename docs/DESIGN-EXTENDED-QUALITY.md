@@ -4,3 +4,5 @@
 - 上位級学習室に専用ボタン。校閲前の独自問題モードに隔離し、既存の出典付きカード30,159枚、復習・診断・模試・計画記録、通常級、GAS、本番配信を変更しない。
 - 生成: node tools/build-extended-vocab.mjs --check --fetch、node tools/build-extended-correction.mjs --build、同 --check。検証: node tools/test-extended-quality.mjs、node tools/validate.mjs、既存Node回帰、node tools/qa-extended-quality.mjs。
 - 教材校閲室の追加教材への拡張、全出題分野の網羅性監査、公式大問配点・出題範囲・許容字体、人的校閲、端末実機確認は別工程。公開許可リストに加えない。
+
+2026-12-10: Actions 48463489614で固定辞書219,426項目との照合・再生成一致、32問と363組（級別723枚）の検証、validateエラー0・警告0、Node回帰38本、Chrome 4画面幅・両級の操作・記録非変更を確認。初回の瀟酒・画竜点晴は辞書に収録されていたため保守的基準で除外し、朴納・憔粋に差し替えた。生成済み教材f8272a5を開発ブランチへ反映。配信候補323ファイル・21,156,550バイト・cache v29維持。生成用書き込み権限を廃止し読み取り専用QAへ戻す。人的校閲・実機・公式範囲は未確認。
