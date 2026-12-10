@@ -47,6 +47,7 @@ function draw(){
  if(pool.glyphStudy)meta.append(el('p','字体関係の比較 '+number(pool.glyphStudy.pairs)+'組（資料照合済み・許容字体は未確認）。','learn-note'));
  if(pool.samekun)meta.append(el('p','同訓異字 '+number(pool.samekun.pairs)+'組／'+number(pool.samekun.cards)+'枚（校閲前）。','learn-note'));
  if(pool.geo)meta.append(el('p','地名・国名の当て字 '+number(pool.geo.words)+'語。既存の辞書カードを共用（旧称・歴史的表記を含む）。','learn-note'));
+ if(pool.classics)meta.append(el('p','古典原文 '+number(pool.classics.classical)+'節／故事・諺 '+number(pool.classics.proverbs)+'語／'+number(pool.classics.cards)+'枚（独自解説は校閲前）。','learn-note'));
  if(error)meta.append(el('p',error,'error'));
  if(state){const p=el('progress',undefined,'learn-progress');p.max=metrics.total;p.value=metrics.seen;p.setAttribute('aria-label','自己確認したカード');meta.append(p);}
  host.append(meta);
@@ -62,6 +63,7 @@ function draw(){
  if(pool.passages&&!draft){const quick=btn('文章語・故事成語を文章で学ぶ（校閲前）',()=>{draft=true;field='passage-read';mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="passage-read"]')?.focus();},'learn-action');quick.dataset.passages='';s.append(quick);}
  if(!draft){for(const [key,label,available] of [['correction','誤字訂正を練習する（校閲前）',pool.corrections],['glyph-compare','旧字体・字体を比較する（許容未確認）',pool.glyphStudy]]){if(!available)continue;const quick=btn(label,()=>{draft=true;field=key;mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="'+key+'"]')?.focus();},'learn-action');quick.dataset.quality=key;s.append(quick);}}
  if(pool.samekun&&!draft){const quick=btn('同訓異字を学ぶ（校閲前）',()=>{draft=true;field='rel-kun';mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="rel-kun"]')?.focus();},'learn-action');quick.dataset.samekun='';s.append(quick);}
+ if(pool.classics&&!draft){for(const [key,label] of [['classic-read','古典原文を読む（校閲前）'],['story-origin','故事成語・諺を学ぶ（校閲前）']]){const quick=btn(label,()=>{draft=true;field=key;mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="'+key+'"]')?.focus();},'learn-action');quick.dataset.classics=key;s.append(quick);}}
  const toggle=btn(draft?'出典付きカードに戻る':'校閲前の独自問題も確認する',()=>{draft=!draft;field='all';mode=draft?'free':'recommended';sessionSeen.clear();draw();});toggle.dataset.draft='';toggle.setAttribute('aria-pressed',String(draft));s.append(toggle);
  if(draft)s.append(el('p','校閲前の問題 '+number(pool.drafts.length)+'件。正答・別解・級別範囲は確認中です。このモードでは評価を保存しません。','learn-note learn-draft'));
  else if(!state)s.append(el('p','記録を安全に読み込めないため、出典付きカードは記録なしの確認に限ります。既存記録は上書きしません。','error'));
@@ -95,7 +97,8 @@ function question(){
  s.append(el('p',(field!=='all'&&pool.specialGroups.has(field)?FIELD_LABELS[field]:FIELD_LABELS[q.field])+'｜'+(q.reviewStatus==='dictionary-matched'?'辞書参照':q.sourceEvidence==='jmdict'?'JMdict参照':q.sourceEvidence==='kanjipedia'?'漢字ペディア参照':q.reviewStatus==='source-matched'?'常用漢字表付表':q.sourceEvidence==='glyph-reference'?'常用漢字表参照・許容未確認':q.sourceEvidence==='editorial-draft'?'独自編集・意味と用例は校閲前':'校閲前・独自問題'),'eyebrow'));
  if(q.field.startsWith('dict-')||q.glyphQuestion)s.append(el('p',q.glyphQuestion||q.word,'learn-glyph'));
  if(q.passage){
-  const block=el('div',undefined,'learn-passage');block.append(el('h3',q.passageTitle),el('p',q.passageKind==='correction'?'一文字を意図的に置換した独自例文':q.passageKind==='idiom'?'故事・四字熟語を使った独自短文':'文章語を使った独自短文','learn-note'));
+  const block=el('div',undefined,'learn-passage');block.append(el('h3',q.passageTitle),el('p',q.passageKind==='classical-original'?'底本付き古典原文（抜粋）':q.passageKind==='correction'?'一文字を意図的に置換した独自例文':q.passageKind==='idiom'?'故事・四字熟語を使った独自短文':'文章語を使った独自短文','learn-note'));
+  if(q.classicSource)block.append(el('p',q.classicSource.author+'｜'+q.classicSource.edition+'｜'+q.classicSource.locator,'hint'));
   const line=el('p',undefined,'learn-passage-text');line.append(document.createTextNode(q.passage.before));if(q.passage.focus)line.append(el('mark',q.passage.focus,'learn-passage-target'));line.append(document.createTextNode(q.passage.after));block.append(line);s.append(block);
  }
  s.append(el('p',q.prompt));
@@ -103,6 +106,7 @@ function question(){
  const choiceGroup=el('div',undefined,'learn-grid');let selectedChoice=null;const feedback=el('p',undefined,'learn-note');
  const answer=el('div',undefined,'learn-answer');answer.hidden=!revealed;answer.append(el('h3','見本'),el('strong',q.answer),el('p',q.explanation||''));
  if(q.glyphPair){const comparison=el('div',undefined,'glyph-study-pair');for(const [label,char,cp] of [['康熙字典体',q.glyphPair.old,q.glyphPair.oldCodepoint],['通用字体',q.glyphPair.parent,q.glyphPair.parentCodepoint]]){const tile=el('div');tile.append(el('span',label),el('p',char,'learn-glyph'),el('small',cp));comparison.append(tile);}answer.append(comparison);const source=el('a','常用漢字表（文化庁）');source.href=q.sourceUrl;source.target='_blank';source.rel='noopener noreferrer';answer.append(source);}
+ if(q.classicSource){const s=q.classicSource,link=el('a','底本・原文（Wikisource）');link.href=s.url;link.target='_blank';link.rel='noopener noreferrer';answer.append(el('p',s.modification+'　原典の著作権保護期間満了。翻刻・編集情報の帰属：Wikisource寄稿者（CC BY-SA 4.0）。','hint'),link);}
  if(q.completedPassage){answer.append(el('h3','見本の文章'),el('p',q.completedPassage,'learn-passage-text'));}
  if(pool.specialGroups.get('geo-name')?.has(q.id))answer.append(el('p','地名・国名の当て字として選んだ辞書表記です。旧称・歴史的表記を含み、現代の正式名称とは限りません。','learn-note'));
  if(pool.specialNotes.has(q.id))answer.append(el('p',pool.specialNotes.get(q.id),'learn-note'));
@@ -135,9 +139,9 @@ function question(){
 async function load(key){
  const token=++serial;grade=key;pool=null;state=null;error='';field='all';mode='recommended';draft=false;sessionSeen.clear();draw();
  try{
-  const [index,dict,practice,summary,dictSummary,vocabulary,yoji,yojiContext,yojiDeep,special,kokuji,relations,passages,corrections,glyphAudit,samekun,geo]=await Promise.all([get(key+'.json'),get('dictionary-'+key+'.json'),get(key+'-practice.json'),get('summary.json'),get('dictionary-summary.json'),get('vocab-'+key+'.json'),optionalYoji(key),get('yoji-context-drafts.json'),get('yoji-deep-drafts.json'),optionalSpecial(key),get('kokuji-reference.json'),optionalRelations(key),get('passages-drafts.json'),optionalCorrection(key),get('glyph-audit.json'),optionalKun(key),get('geo-names.json')]);
+  const [index,dict,practice,summary,dictSummary,vocabulary,yoji,yojiContext,yojiDeep,special,kokuji,relations,passages,corrections,glyphAudit,samekun,geo,classics]=await Promise.all([get(key+'.json'),get('dictionary-'+key+'.json'),get(key+'-practice.json'),get('summary.json'),get('dictionary-summary.json'),get('vocab-'+key+'.json'),optionalYoji(key),get('yoji-context-drafts.json'),get('yoji-deep-drafts.json'),optionalSpecial(key),get('kokuji-reference.json'),optionalRelations(key),get('passages-drafts.json'),optionalCorrection(key),get('glyph-audit.json'),optionalKun(key),get('geo-names.json'),get('classics-drafts.json')]);
   if(token!==serial)return;
-  pool=buildStudyPool(key,{index,dict,practice,summary,dictSummary,vocabulary,yoji,yojiContext:yoji?yojiContext:null,yojiDeep:yoji?yojiDeep:null,special,kokuji,relations,passages:yoji?passages:null,corrections:yoji?corrections:null,glyphAudit,samekun,geo:special?geo:null});
+  pool=buildStudyPool(key,{index,dict,practice,summary,dictSummary,vocabulary,yoji,yojiContext:yoji?yojiContext:null,yojiDeep:yoji?yojiDeep:null,special,kokuji,relations,passages:yoji?passages:null,corrections:yoji?corrections:null,glyphAudit,samekun,geo:special?geo:null,classics});
   try{state=parseState(localStorage.getItem(storageKey(key)),key,pool.byId);}catch(e){error='保存済み記録の版または構造を確認できません。記録を変更せず、確認のみ利用できます。';mode='free';}
  }catch(e){if(token!==serial)return;pool=null;error='教材を確認できませんでした。再読み込みしてください。';}
  if(token===serial){draw();if(location.hash==='#final-review'){const section=host.querySelector('#final-review');if(section)section.scrollIntoView({block:'start'});}}

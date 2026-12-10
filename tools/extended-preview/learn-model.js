@@ -12,14 +12,15 @@ import {correctionCards} from './correction-model.js';
 import {glyphStudyCards} from './glyph-study-model.js';
 import {sameKunCards} from './samekun-model.js';
 import {geoIndex} from './geo-model.js';
+import {classicsCards} from './classics-model.js';
 export const VERSION='2026-12-09-fixed-1';
 export const DAY=86400000;
 export const GRADE_LABELS={pre1:'準1級',one:'1級'};
-export const FIELD_LABELS={'dict-on':'音読み','dict-kun':'訓読み','dict-strokes':'基本画数','dict-radical':'古典部首','voc-read':'辞書の難読語','voc-write':'辞書の一字書き取り','yoji-dict-read':'四字熟語の読み','yoji-dict-write':'四字熟語の一字書き取り','yoji-meaning':'四字熟語の意味','yoji-recall':'意味から四字熟語','yoji-context':'四字熟語の用例','yoji-compare':'似た熟語の比較','yoji-choice':'文脈から二択','yoji-structure':'四字熟語の構成','yoji-origin':'故事の由来','special-gikun':'義訓・熟字訓（辞書タグ）','special-ateji':'当て字（辞書タグ）','kokuji-read':'国字の読み','kokuji-write':'国字の書き取り','rel-ant':'対義語・対照語','rel-syn':'類義語・使い分け','rel-hom':'同音異義語','rel-kun':'同訓異字','geo-name':'地名・国名の当て字','passage-read':'文章の読み','passage-write':'文章の書き取り','passage-comprehension':'文章の内容理解','correction':'誤字訂正','glyph-compare':'旧字体・字体の比較',yomi:'難読語',kakitori:'書き取り',jukujikun:'付表・熟字訓候補',ateji:'当て字候補',kokuji:'国字候補',variant:'字体',kotowaza:'故事成語・諺',classical:'文語・文章語',yoji:'四字熟語'};
+export const FIELD_LABELS={'dict-on':'音読み','dict-kun':'訓読み','dict-strokes':'基本画数','dict-radical':'古典部首','voc-read':'辞書の難読語','voc-write':'辞書の一字書き取り','yoji-dict-read':'四字熟語の読み','yoji-dict-write':'四字熟語の一字書き取り','yoji-meaning':'四字熟語の意味','yoji-recall':'意味から四字熟語','yoji-context':'四字熟語の用例','yoji-compare':'似た熟語の比較','yoji-choice':'文脈から二択','yoji-structure':'四字熟語の構成','yoji-origin':'故事の由来','special-gikun':'義訓・熟字訓（辞書タグ）','special-ateji':'当て字（辞書タグ）','kokuji-read':'国字の読み','kokuji-write':'国字の書き取り','rel-ant':'対義語・対照語','rel-syn':'類義語・使い分け','rel-hom':'同音異義語','rel-kun':'同訓異字','geo-name':'地名・国名の当て字','classic-read':'古典原文の読み','classic-write':'古典原文の書き取り','classic-meaning':'古典原文の意味','story-read':'故事成語・諺の読み','story-origin':'故事成語・諺の由来','story-write':'故事成語・諺の書き取り','passage-read':'文章の読み','passage-write':'文章の書き取り','passage-comprehension':'文章の内容理解','correction':'誤字訂正','glyph-compare':'旧字体・字体の比較',yomi:'難読語',kakitori:'書き取り',jukujikun:'付表・熟字訓候補',ateji:'当て字候補',kokuji:'国字候補',variant:'字体',kotowaza:'故事成語・諺',classical:'文語・文章語',yoji:'四字熟語'};
 const obj=v=>!!v&&typeof v==='object'&&!Array.isArray(v);
 const owns=(v,k)=>Object.prototype.hasOwnProperty.call(v,k);
 export function storageKey(grade){if(!owns(GRADE_LABELS,grade))throw Error('級不正');return 'kanken_extended_'+grade+'_selfcheck_v1';}
-export function buildStudyPool(grade,{index,dict,practice,summary,dictSummary,vocabulary=null,yoji=null,yojiContext=null,yojiDeep=null,special=null,kokuji=null,relations=null,passages=null,corrections=null,glyphAudit=null,samekun=null,geo=null}){
+export function buildStudyPool(grade,{index,dict,practice,summary,dictSummary,vocabulary=null,yoji=null,yojiContext=null,yojiDeep=null,special=null,kokuji=null,relations=null,passages=null,corrections=null,glyphAudit=null,samekun=null,geo=null,classics=null}){
  storageKey(grade);
  const id=grade==='pre1'?1.5:1,expected=summary?.grades?.[id],coverage=dictSummary?.coverage?.[grade];
  if(index?.metadata?.grade!==id||practice?.metadata?.grade!==id||practice.metadata.gradeScopeVerified!==false||index.metadata.sourceStatus!=='candidate-not-official-scope'||summary?.metadata?.officialScopeVerified!==false||dictSummary?.metadata?.gradeScopeVerified!==false||dictSummary?.metadata?.exactMatchOnly!==true||!expected||!coverage)throw Error('資料の版・級・確認状態が不正');
@@ -40,7 +41,8 @@ export function buildStudyPool(grade,{index,dict,practice,summary,dictSummary,vo
  const correction=corrections?correctionCards(corrections,vocabulary,yoji,glyphAudit,grade):null;
  const glyph=glyphAudit?glyphStudyCards(glyphAudit,grade):null;
  const kun=samekun?sameKunCards(samekun,grade):null;
- for(const q of [...dictionary,...practice.questions,...vocab,...(yoji?yojiCards(yoji,grade):[]),...(context?context.cards:[]),...(deep?deep.cards:[]),...(tagged?tagged.cards:[]),...(national?national.cards:[]),...(relation?relation.cards:[]),...(passage?passage.cards:[]),...(correction?correction.cards:[]),...(glyph?glyph.cards:[]),...(kun?kun.cards:[])]){
+ const classic=classics?classicsCards(classics,index,dict,vocabulary,grade):null;
+ for(const q of [...dictionary,...practice.questions,...vocab,...(yoji?yojiCards(yoji,grade):[]),...(context?context.cards:[]),...(deep?deep.cards:[]),...(tagged?tagged.cards:[]),...(national?national.cards:[]),...(relation?relation.cards:[]),...(passage?passage.cards:[]),...(correction?correction.cards:[]),...(glyph?glyph.cards:[]),...(kun?kun.cards:[]),...(classic?classic.cards:[])]){
   if(typeof q.id!=='string'||!q.id.startsWith('extended-'+(q.reviewStatus==='dictionary-matched'||['jmdict','kanjipedia'].includes(q.sourceEvidence)?grade:id)+'-')||ids.has(q.id)||!owns(FIELD_LABELS,q.field)||typeof q.prompt!=='string'||!q.prompt.trim()||typeof q.answer!=='string'||!q.answer.trim()||q.gradeScopeVerified!==false)throw Error('カードの構造・IDが不正: '+q.id);
   ids.add(q.id);
   if(q.reviewStatus==='dictionary-matched'&&q.sourceEvidence==='kanjidic2'||q.reviewStatus==='source-matched'&&['joyo-appendix','jmdict','kanjipedia'].includes(q.sourceEvidence))reference.push(q);
@@ -49,7 +51,7 @@ export function buildStudyPool(grade,{index,dict,practice,summary,dictSummary,vo
  }
  const specialGroups=tagged?.groups||new Map();const places=geo?geoIndex(geo,special,reference,grade):null;
  if(places)specialGroups.set('geo-name',places.ids);
- return {reference,drafts,byId:new Map(reference.map(q=>[q.id,q])),parentRows:expected.parentRows,matched:coverage.matched,unresolved:expected.unresolvedGlyphs,vocabulary:vocabulary?.metrics||null,yoji:yoji?.metrics||null,yojiContext:context?{words:context.words,cards:context.cards.length}:null,yojiDeep:deep?{pairs:deep.pairs,stories:deep.stories,structures:deep.structures,cards:deep.cards.length}:null,special:tagged?.metrics||null,specialGroups,specialNotes:tagged?.notes||new Map(),kokuji:national?{characters:national.characters,cards:national.cards.length}:null,relations:relation?.metrics||null,passages:passage?.metrics||null,corrections:correction?.metrics||null,glyphStudy:glyph?.metrics||null,samekun:kun?.metrics||null,geo:places?.metrics||null};
+ return {reference,drafts,byId:new Map(reference.map(q=>[q.id,q])),parentRows:expected.parentRows,matched:coverage.matched,unresolved:expected.unresolvedGlyphs,vocabulary:vocabulary?.metrics||null,yoji:yoji?.metrics||null,yojiContext:context?{words:context.words,cards:context.cards.length}:null,yojiDeep:deep?{pairs:deep.pairs,stories:deep.stories,structures:deep.structures,cards:deep.cards.length}:null,special:tagged?.metrics||null,specialGroups,specialNotes:tagged?.notes||new Map(),kokuji:national?{characters:national.characters,cards:national.cards.length}:null,relations:relation?.metrics||null,passages:passage?.metrics||null,corrections:correction?.metrics||null,glyphStudy:glyph?.metrics||null,samekun:kun?.metrics||null,geo:places?.metrics||null,classics:classic?.metrics||null};
 }
 export function newState(grade){storageKey(grade);return {version:1,revision:VERSION,grade,ratings:{}};}
 export function parseState(raw,grade,byId){

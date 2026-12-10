@@ -41,3 +41,4 @@ jobs:
           node tools/qa-extended-quality.mjs
           node tools/qa-extended-review-expanded.mjs
           node tools/qa-extended-samekun-geo.mjs
+          node tools/qa-extended-classics.mjs

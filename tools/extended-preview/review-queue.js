@@ -72,7 +72,8 @@ export function gradeLabel(grade){return ({"pre1":"準1級","one":"1級","both":
 
 export function safeReference(value){return /^https:\/\/www\.kanjipedia\.jp\/kanji\/[0-9]+$/.test(value)?value:"";}
 
-export function safeReviewReference(value){return safeReference(value)||(/^https:\/\/www\.kanjipedia\.jp\/kotoba\/[0-9]+$/.test(value)?value:'')||(value==='https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/kanji/joyokanjisakuin/index.html'?value:'');}
+import {safeClassicSource} from './classics-model.js';
+export function safeReviewReference(value){return safeClassicSource(value)||safeReference(value)||(/^https:\/\/www\.kanjipedia\.jp\/kotoba\/[0-9]+$/.test(value)?value:'')||(value==='https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/kanji/joyokanjisakuin/index.html'?value:'');}
 
 export function csvCell(value){
   let s=String(value??"");

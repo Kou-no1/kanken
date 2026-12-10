@@ -1,0 +1,264 @@
+{
+  "metadata": {
+    "version": 1,
+    "releaseStatus": "development-only",
+    "reviewStatus": "unreviewed",
+    "gradeScopeVerified": false,
+    "checkedAt": "2026-12-10",
+    "rights": "原典の著作権保護期間は満了。Wikisourceの翻刻・書誌情報への帰属を保持し、編集部分にはサイトのCC BY-SA 4.0を明記。辞書の説明は独自に要約。"
+  },
+  "sources": {
+    "pillow": {
+      "author": "清少納言",
+      "title": "枕草紙",
+      "edition": "國文大觀 日記草子部",
+      "url": "https://ja.wikisource.org/wiki/枕草紙_(國文大觀)"
+    },
+    "oku": {
+      "author": "松尾芭蕉",
+      "title": "おくのほそ道",
+      "edition": "三宅邦吉『新釈奥の細道』籾山書店、1911年",
+      "url": "https://ja.wikisource.org/wiki/おくのほそ道"
+    },
+    "tsure": {
+      "author": "吉田兼好",
+      "title": "徒然草",
+      "edition": "國文大觀",
+      "url": "https://ja.wikisource.org/wiki/徒然草_(國文大觀)"
+    },
+    "tsureAnnotated": {
+      "author": "吉田兼好",
+      "title": "徒然草",
+      "edition": "校註日本文學大系3（國民圖書、1924年。山崎麓校訂）",
+      "url": "https://ja.wikisource.org/wiki/徒然草_(校註日本文學大系)"
+    }
+  },
+  "classical": {
+    "pre1": [
+      {
+        "id": "pillow-dawn",
+        "source": "pillow",
+        "locator": "冒頭・春",
+        "text": "春は曙、やうやう白くなりゆく山ぎはすこしあかりて紫だちたる雲の細くたなびきたる。",
+        "word": "曙",
+        "reading": "あけぼの",
+        "meaning": "夜が明け始めるころ。",
+        "paraphrase": "春は夜明けの、山の近くが次第に明るくなり、細い紫がかった雲が伸びる様子がよい。",
+        "kind": "kanji",
+        "modification": "本文の連続した部分を抜粋。"
+      },
+      {
+        "id": "pillow-geese",
+        "source": "pillow",
+        "locator": "冒頭・秋",
+        "text": "まいて雁などのつらねたるがいとちひさく見ゆるいとをかし。",
+        "word": "雁",
+        "reading": "かり",
+        "meaning": "ガンのこと。渡り鳥。",
+        "paraphrase": "まして、雁などが列をなして遠く小さく見えるのは、たいそう趣がある。",
+        "kind": "kanji",
+        "modification": "本文の連続した部分を抜粋。"
+      },
+      {
+        "id": "oku-character",
+        "source": "oku",
+        "locator": "日光山の麓・宿の主人",
+        "text": "剛毅木訥の仁に近きたぐひ氣稟の淸質尤尊ぶべし",
+        "word": "剛毅",
+        "reading": "ごうき",
+        "meaning": "意志が強く、容易にくじけないこと。",
+        "paraphrase": "人柄が意志堅固で飾り気がなく、仁に近い。生まれつきの清らかな性質は尊ぶべきだ。",
+        "kind": "vocab",
+        "modification": "本文の連続した部分を抜粋。"
+      },
+      {
+        "id": "oku-peace",
+        "source": "oku",
+        "locator": "卯月朔日・日光山",
+        "text": "國民安堵の栖穩かなり",
+        "word": "安堵",
+        "reading": "あんど",
+        "meaning": "安心すること。",
+        "paraphrase": "人々が安心して住むことができ、穏やかである。",
+        "kind": "vocab",
+        "modification": "本文の連続した部分を抜粋。"
+      }
+    ],
+    "one": [
+      {
+        "id": "oku-travel",
+        "source": "oku",
+        "locator": "曾良の紹介",
+        "text": "かつは羈旅の難をいたはらんとたびだつ曉",
+        "word": "羈旅",
+        "reading": "きりょ",
+        "meaning": "旅をすること。旅先に身を置くこと。",
+        "paraphrase": "また、旅の困難を気遣ってくれようと、出発する夜明けに、という場面。",
+        "kind": "vocab",
+        "modification": "本文の連続した部分を抜粋。"
+      },
+      {
+        "id": "oku-villa",
+        "source": "oku",
+        "locator": "出発前・住まいの移動",
+        "text": "住る方は人にゆづり杉風か別墅に移るに",
+        "word": "別墅",
+        "reading": "べっしょ",
+        "meaning": "別荘。本宅とは別の住まい。",
+        "paraphrase": "住んでいた所を人に譲り、杉風の別荘へ移るときに、という場面。",
+        "kind": "vocab",
+        "modification": "本文の連続した部分を抜粋。"
+      },
+      {
+        "id": "tsure-miso",
+        "source": "tsureAnnotated",
+        "locator": "第98段（冒頭の箇条書きの一節）",
+        "text": "一後世を思はむものは、糂汰瓶一つも持つまじきことなり。",
+        "word": "糂汰",
+        "reading": "じんだ",
+        "meaning": "糠味噌。",
+        "paraphrase": "来世を思って修行する者は、糠味噌を入れる瓶一つさえ持つべきでない、という教え。",
+        "kind": "vocab",
+        "modification": "原文に付された読み（じんだ）と割注（糠味噌）を本文から分離。読みは底本の注記を参照。"
+      },
+      {
+        "id": "tsure-robe",
+        "source": "tsure",
+        "locator": "第53段・仁和寺の法師",
+        "text": "三足なる角の上に帷子をうちかけて、手をひき杖をつかせて、京なる醫師のがりゐて行きける。",
+        "word": "帷子",
+        "reading": "かたびら",
+        "meaning": "裏地を付けないひとえの衣服。",
+        "paraphrase": "三本足のある器の上にひとえの衣服を掛け、手を引き杖をつかせて、都の医師のもとへ連れていった。",
+        "kind": "vocab",
+        "modification": "本文の連続した部分を抜粋。"
+      }
+    ]
+  },
+  "proverbs": {
+    "pre1": [
+      {
+        "id": "contradiction",
+        "word": "矛盾",
+        "reading": "むじゅん",
+        "origin": "韓非子",
+        "meaning": "二つの説明や考えが両立せず、つじつまが合わないこと。",
+        "story": "楚の商人が、どんな盾でも貫く矛とどんな矛も防ぐ盾を売ろうとした。その矛でその盾を突けばどうなるかと問われ、答えられなかった。",
+        "example": "二つの証言には□がある。",
+        "ref": "https://www.kanjipedia.jp/kotoba/0006634900"
+      },
+      {
+        "id": "snake",
+        "word": "蛇足",
+        "reading": "だそく",
+        "origin": "戦国策",
+        "meaning": "なくてもよいものを付け足すこと。",
+        "story": "蛇の絵を早く描いた者が酒を得る競争で、先に完成した者が余計な足を描き加え、勝ちを逃した。",
+        "example": "すでに十分な説明なので、これ以上の補足は□だ。",
+        "ref": "https://www.kanjipedia.jp/kotoba/0002997500"
+      },
+      {
+        "id": "fisher",
+        "word": "漁夫の利",
+        "reading": "ぎょふのり",
+        "origin": "戦国策",
+        "meaning": "争っている二者をよそに、第三者が利益を得ること。",
+        "story": "シギと貝が争っている間に、漁師が両方を捕らえたというたとえを、蘇代が争いを戒めるために語った。",
+        "example": "二社が争っている間に別の会社が市場を得た。まさに□だ。",
+        "ref": "https://www.kanjipedia.jp/kotoba/0001471800"
+      },
+      {
+        "id": "fifty",
+        "word": "五十歩百歩",
+        "reading": "ごじっぽひゃっぽ",
+        "origin": "孟子",
+        "meaning": "違いが少しあるだけで本質は変わらないこと。",
+        "story": "孟子は、戦場から五十歩逃げた者が百歩逃げた者を笑うたとえを用いて、政治のあり方を論じた。",
+        "example": "どちらの案も同じ問題を残しており、□だ。",
+        "ref": "https://www.kanjipedia.jp/kotoba/0002084200"
+      },
+      {
+        "id": "water",
+        "word": "覆水盆に返らず",
+        "reading": "ふくすいぼんにかえらず",
+        "origin": "通俗編（漢字ペディア記載の典拠）",
+        "meaning": "一度起こったことを元の状態へ戻せないこと。",
+        "story": "器からこぼれた水を元に戻せないという比喩で、取り返しのつかないことを表す。",
+        "example": "大切な書類を処分してしまった。□ということだ。",
+        "ref": "https://www.kanjipedia.jp/kotoba/0006124800"
+      },
+      {
+        "id": "tripod",
+        "word": "鼎の軽重を問う",
+        "reading": "かなえのけいちょうをとう",
+        "origin": "春秋左氏伝",
+        "meaning": "権力者の力を疑い、その権威を脅かすこと。",
+        "story": "楚の荘王が周の使者に、王権を象徴する宝器の大きさや重さを尋ねた。王位をうかがう振る舞いとされる。",
+        "example": "周の権威を軽んじた行いを、□という。",
+        "ref": "https://www.kanjipedia.jp/kotoba/0004983300"
+      }
+    ],
+    "one": [
+      {
+        "id": "worry",
+        "word": "杞憂",
+        "reading": "きゆう",
+        "origin": "列子",
+        "meaning": "必要のないことを心配すること。",
+        "story": "杞の国のある人が、天と地が崩れたら身の置き場がないと考え、寝食を忘れるほど悩んだ。",
+        "example": "準備を怠ったかと心配したが、確認すると□に終わった。",
+        "ref": "https://www.kanjipedia.jp/kotoba/0001199200"
+      },
+      {
+        "id": "revision",
+        "word": "推敲",
+        "reading": "すいこう",
+        "origin": "唐詩紀事",
+        "meaning": "文章や詩の言葉を何度も検討し、よりよい表現にすること。",
+        "story": "唐の詩人賈島が門を押す表現にするかたたく表現にするか迷い、韓愈から後者を勧められた。",
+        "example": "原稿を何度も□して読みやすくした。",
+        "ref": "https://www.kanjipedia.jp/kotoba/0003751300"
+      },
+      {
+        "id": "start-self",
+        "word": "隗より始めよ",
+        "reading": "かいよりはじめよ",
+        "origin": "戦国策",
+        "meaning": "物事を提案した本人や、身近なところから始めること。",
+        "story": "燕の昭王が賢人を集める方法を郭隗に尋ねると、まず自分を登用するよう勧めた。そうすればさらに優れた人も来るという考えだった。",
+        "example": "改善を提案したのだから、□の精神で自分が最初に取り組む。",
+        "ref": "https://www.kanjipedia.jp/kotoba/0000820200"
+      },
+      {
+        "id": "bird-shell",
+        "word": "鷸蚌の争い",
+        "reading": "いつぼうのあらそい",
+        "origin": "戦国策",
+        "meaning": "二者が争った結果、第三者に利益を奪われて共に損をすること。",
+        "story": "シギと貝が互いに譲らず争ううち、漁師に両方を捕らえられたという話。",
+        "example": "利益を奪い合って二者とも損をした。これは□だ。",
+        "ref": "https://www.kanjipedia.jp/kotoba/0000255200"
+      },
+      {
+        "id": "dream",
+        "word": "邯鄲の夢",
+        "reading": "かんたんのゆめ",
+        "origin": "枕中記",
+        "meaning": "栄華や人生の成功がはかないことのたとえ。",
+        "story": "邯鄲で若者が枕を借りて眠り、出世して一生を送る夢を見た。目覚めると、宿で炊いていた穀物さえまだ炊き上がっていなかった。",
+        "example": "かつての栄華も今では□のように思える。",
+        "ref": "https://www.kanjipedia.jp/kotoba/0001039800"
+      },
+      {
+        "id": "ant-dream",
+        "word": "南柯の夢",
+        "reading": "なんかのゆめ",
+        "origin": "異聞集（漢字ペディア記載の典拠）",
+        "meaning": "人生や栄華がはかないことを表すたとえ。",
+        "story": "唐の淳于棼が槐の木の下で眠り、夢の中で栄えた。目覚めて木の下を見ると、夢で訪ねた国はアリの巣だった。",
+        "example": "長く続くと思った華やかな生活も、振り返れば□だった。",
+        "ref": "https://www.kanjipedia.jp/kotoba/0005407900"
+      }
+    ]
+  }
+}
