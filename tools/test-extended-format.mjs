@@ -20,6 +20,7 @@ for(const g of ['pre1','one']){
  assert.throws(()=>summarize(p,['good']));
  for(const s of sections){const sub=buildFormatPlan(pool,g,'fixed',s.number);assert.ok(sub.questions.every(q=>q.section===s.number));assert.equal(sub.questions.length+sub.missing,sub.expected);}
  assert.equal(JSON.stringify(pool.reference),before);assert.deepEqual(selectMock(pool,'fixed'),old);
- const gap=buildFormatPlan(pool,g,'fixed',g==='pre1'?2:3);assert.equal(gap.questions.length,0);
+ const filled=buildFormatPlan(pool,g,'fixed',g==='pre1'?2:3);assert.equal(filled.missing,0);
+ const pair=p.rows.find(r=>r.id==='pair');assert.equal(pair.selected,10);for(let i=0;i<pair.cards.length;i+=2){assert.equal(pair.cards[i].formatPair,pair.cards[i+1].formatPair);assert.equal(pair.cards[i].formatPairPart,'on');assert.equal(pair.cards[i+1].formatPairPart,'kun');}
  console.log('FORMAT PASS '+g+' '+JSON.stringify({sections:sections.length,expected:p.expected,selected:p.questions.length,missing:p.missing,units:p.rows.map(r=>[r.id,r.selected,r.missing])}));
 }

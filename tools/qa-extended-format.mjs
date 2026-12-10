@@ -5,7 +5,7 @@ const b=await openHarness(process.argv[2]||'google-chrome'),{base,send,evaluate:
 const click=async k=>{const s='[data-format-action="'+k+'"]';await wait('!!document.querySelector('+JSON.stringify(s)+')');await ev('document.querySelector('+JSON.stringify(s)+').click()');};
 try{
  await send('Page.navigate',{url:base+'tools/extended-preview/format.html'});await wait("document.querySelectorAll('[data-section]').length===10");
- assert.equal(await ev("document.querySelector('[data-format-action=start-2]').disabled"),true);
+ assert.equal(await ev("document.querySelector('[data-format-action=start-2]').disabled"),false);
  await ev("localStorage.setItem('kanken_extended_pre1_selfcheck_v1','sentinel')");
  for(const width of [320,390,768,1440]){await send('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:false});await wait('innerWidth==='+width);assert.ok(await ev('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));}
  await click('start-6');await wait("!!document.querySelector('[data-format-answer]')");
@@ -13,7 +13,7 @@ try{
  await ev("(()=>{const e=document.querySelector('[data-format-answer]');e.value='試し';e.dispatchEvent(new Event('input'));})()");
  await click('submit');await click('confirm-submit');await click('mark-again');for(let i=0;i<4;i++)await click('mark-blank');
  await wait("!!document.querySelector('[data-format-action=home]')");assert.ok(await ev("document.querySelector('#format').textContent.includes('もう一度 1枚')"));await click('home');
- await click('grade-one');await wait("document.querySelectorAll('[data-section]').length===9");assert.equal(await ev("document.querySelector('[data-format-action=start-3]').disabled"),true);
+ await click('grade-one');await wait("document.querySelectorAll('[data-section]').length===9");assert.equal(await ev("document.querySelector('[data-format-action=start-3]').disabled"),false);
  await click('start-all');await wait("!!document.querySelector('[data-format-clock]')");assert.equal(await ev("document.querySelector('.format-answer')===null"),true);
  await ev("(()=>{const now=Date.now();Date.now=()=>now+3601000;})()");await wait("!!document.querySelector('.format-answer')");
  assert.equal(await ev("localStorage.getItem('kanken_extended_pre1_selfcheck_v1')"),'sentinel');assert.equal(await ev('localStorage.length'),1);

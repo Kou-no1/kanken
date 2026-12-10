@@ -9,8 +9,8 @@ const relation=n=>s(n,'対義語・類義語',[u('ant','対義語',5,2,['rel-ant
 const story=n=>s(n,'故事・成語・諺',[u('story','故事・成語・諺の書き取り',10,2,['story-write'],'全文の書き取り案。傍線部分の書き取りとは異なる。')]);
 const passage=(n,w)=>s(n,'文章題',[u('pass-write','文章の書き取り',w,2,['classic-write','passage-write'],'古典抜粋・独自短文を使用。長文の連続問題ではない。'),u('pass-read','文章の読み',10,1,['classic-read','passage-read'],'古典抜粋・独自短文を使用。長文の連続問題ではない。')]);
 export const BLUEPRINT={
- pre1:[read(),s(2,'表外の読み',[u('outside','常用漢字の表外読み',10,1,[],'常用漢字表との個別読み照合が必要。専用教材は未整備。')]),s(3,'熟語の読み・一字訓読み',[u('pair','熟語と訓読みの組',10,1,[],'同じ語義に対応する音訓の対を校閲する必要がある。')]),s(4,'共通の漢字',[u('common','二つの文に共通する漢字',5,2,[],'二文の穴埋めに対応する専用教材は未整備。')]),s(5,'書き取り',[u('write','漢字の書き取り',20,2,['voc-write'],'一字穴埋めの見本確認。全文脈書き取り・同音異字群は未再現。')]),s(6,'誤字訂正',[u('correct','誤字訂正',5,2,['correction'],'一字置換した熟語の訂正。公式例の誤字・正字の二欄ではない。')]),idiom(7),relation(8),story(9),passage(10,5)],
- one:[read(),s(2,'書き取り',[u('write','漢字の書き取り',18,2,['voc-write'],'一字穴埋めの見本確認。全文脈書き取り・同音異字群は未再現。'),u('national','国字の書き取り',2,2,['kokuji-write'],'国字指定の文脈書き取り。例文の人的校閲前。')]),s(3,'語選択・書き取り',[u('word-bank','意味から語を選び書く',5,2,[],'読みの語群と語義から書く専用教材が必要。')]),idiom(4),s(5,'熟字訓・当て字',[u('special','熟字訓・当て字の読み',10,1,['special-gikun','special-ateji','jukujikun'],'辞書タグ・付表から読みを確認。公式分類・出題範囲は未確認。')]),s(6,'熟語の読み・一字訓読み',[u('pair','熟語と訓読みの組',10,1,[],'同じ語義に対応する音訓の対を校閲する必要がある。')]),relation(7),story(8),passage(9,10)]
+ pre1:[read(),s(2,'表外の読み',[u('outside','常用漢字の表外読み',10,1,['format-outside'],'常用漢字表と辞書で照合した独自例文。')]),s(3,'熟語の読み・一字訓読み',[u('pair','熟語と訓読みの組',10,1,['format-pair'],'熟語の音読み・一字訓読みを5組10枠で出題。語義関係は校閲前。')]),s(4,'共通の漢字',[u('common','二つの文に共通する漢字',5,2,['format-common'],'二文共通の一字を読みの語群から考える独自例文。')]),s(5,'書き取り',[u('write','漢字の書き取り',20,2,['voc-write'],'一字穴埋めの見本確認。全文脈書き取り・同音異字群は未再現。')]),s(6,'誤字訂正',[u('correct','誤字訂正',5,2,['correction'],'一字置換した熟語の訂正。公式例の誤字・正字の二欄ではない。')]),idiom(7),relation(8),story(9),passage(10,5)],
+ one:[read(),s(2,'書き取り',[u('write','漢字の書き取り',18,2,['voc-write'],'一字穴埋めの見本確認。全文脈書き取り・同音異字群は未再現。'),u('national','国字の書き取り',2,2,['kokuji-write'],'国字指定の文脈書き取り。例文の人的校閲前。')]),s(3,'語選択・書き取り',[u('word-bank','意味から語を選び書く',5,2,['format-wordbank'],'語群と語義から漢字を書く独自問題。')]),idiom(4),s(5,'熟字訓・当て字',[u('special','熟字訓・当て字の読み',10,1,['special-gikun','special-ateji','jukujikun'],'辞書タグ・付表から読みを確認。公式分類・出題範囲は未確認。')]),s(6,'熟語の読み・一字訓読み',[u('pair','熟語と訓読みの組',10,1,['format-pair'],'熟語の音読み・一字訓読みを5組10枠で出題。語義関係は校閲前。')]),relation(7),story(8),passage(9,10)]
 };
 const order=(a,b)=>a<b?-1:a>b?1:0;
 const hash=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.codePointAt(0),16777619);return h>>>0;};
@@ -49,6 +49,16 @@ export function buildFormatPlan(pool,grade,seed,sectionNumber=null){
  function listsize(x){return x.count;}
  for(const unit of priority){
   const out=chosen.get(unit.id);
+  if(unit.id==='pair'){
+   const groups=new Map();for(const q of lists.get(unit.id)){if(!q.formatPair)continue;if(!groups.has(q.formatPair))groups.set(q.formatPair,[]);groups.get(q.formatPair).push(q);}
+   for(const group of groups.values()){
+    const pair=['on','kun'].map(part=>group.find(q=>q.formatPairPart===part));
+    if(pair.some(q=>!q)||new Set(pair.map(q=>q.word)).size!==2||pair.some(q=>words.has(q.word)||keys.has(dedupKey(q))||ids.has(q.id)))continue;
+    for(const q of pair){words.add(q.word);keys.add(dedupKey(q));ids.add(q.id);out.push(q);}
+    if(out.length===unit.count)break;
+   }
+   continue;
+  }
   for(const q of lists.get(unit.id)){
    if(words.has(q.word)||keys.has(dedupKey(q))||ids.has(q.id))continue;
    words.add(q.word);keys.add(dedupKey(q));ids.add(q.id);out.push(q);if(out.length===unit.count)break;

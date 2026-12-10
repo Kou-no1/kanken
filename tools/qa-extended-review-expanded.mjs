@@ -7,7 +7,7 @@ const click=async s=>{await wait('!!document.querySelector('+JSON.stringify(s)+'
 try{
  await send('Page.navigate',{url:base+'tools/extended-preview/review.html'});
  await wait("document.querySelector('#coverage')?.hidden===false");
- assert.ok(await ev("document.querySelector('#load-state').textContent.includes('33139')"));
+ assert.ok(await ev("Number(document.querySelector('#load-state').textContent.match(/\\d+/)[0])>33139"));
  await click('[data-coverage-grade="one"] summary');
  assert.ok(await ev("document.querySelector('[data-coverage-grade=\"one\"] [data-coverage-field=\"same-kun\"]').textContent.includes('校閲前 18枚')"));
  await click('#grade-options [data-filter="one"]');

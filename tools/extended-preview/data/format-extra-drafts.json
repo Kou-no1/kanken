@@ -1,0 +1,417 @@
+{
+  "metadata": {
+    "version": 1,
+    "gradeScopeVerified": false,
+    "reviewStatus": "unreviewed",
+    "releaseStatus": "development-only",
+    "description": "公式過去回の不足分野を補う独自編集案。表記と読みの根拠を固定資料に照合。文脈・語義・公式の採点と配当は未校閲。"
+  },
+  "grades": {
+    "pre1": {
+      "outside": [
+        {
+          "word": "愛でる",
+          "reading": "めでる",
+          "example": "庭に咲いた花を□。",
+          "meaning": "美しさなどを味わい、楽しむ。"
+        },
+        {
+          "word": "予め",
+          "reading": "あらかじめ",
+          "example": "必要な資料を□用意しておく。",
+          "meaning": "前もって。"
+        },
+        {
+          "word": "強ち",
+          "reading": "あながち",
+          "example": "その見通しも□誤りとはいえない。",
+          "meaning": "必ずしも。後に打ち消しの表現を伴うことが多い。"
+        },
+        {
+          "word": "漸く",
+          "reading": "ようやく",
+          "example": "長い準備を経て□完成した。",
+          "meaning": "時間や努力を経て、やっと。"
+        },
+        {
+          "word": "徐に",
+          "reading": "おもむろに",
+          "example": "老人は□立ち上がった。",
+          "meaning": "落ち着いて、ゆっくりと。"
+        },
+        {
+          "word": "慮る",
+          "reading": "おもんぱかる",
+          "example": "相手の事情を□ことが大切だ。",
+          "meaning": "よく考える。気を配る。"
+        },
+        {
+          "word": "具に",
+          "reading": "つぶさに",
+          "example": "当時の様子を□記録した。",
+          "meaning": "細部に至るまで詳しく。"
+        },
+        {
+          "word": "弁える",
+          "reading": "わきまえる",
+          "example": "場面に応じた礼儀を□。",
+          "meaning": "物事の道理や区別を心得る。"
+        },
+        {
+          "word": "認める",
+          "reading": "したためる",
+          "example": "恩師への手紙を□。",
+          "meaning": "文章などを書き記す。"
+        },
+        {
+          "word": "凡そ",
+          "reading": "およそ",
+          "example": "□一時間で目的地に着く。",
+          "meaning": "だいたい。"
+        },
+        {
+          "word": "概ね",
+          "reading": "おおむね",
+          "example": "計画は□順調に進んでいる。",
+          "meaning": "だいたい。全体として。"
+        },
+        {
+          "word": "労る",
+          "reading": "いたわる",
+          "example": "疲れている友人を□。",
+          "meaning": "相手を気遣い、大切に扱う。"
+        },
+        {
+          "word": "罷る",
+          "reading": "まかる",
+          "example": "使者として都へ□ことになった。",
+          "meaning": "行く、退出するなどのへりくだった表現。"
+        },
+        {
+          "word": "由る",
+          "reading": "よる",
+          "example": "結果は複数の要因に□。",
+          "meaning": "原因や根拠とする。"
+        }
+      ],
+      "pairs": [
+        {
+          "compound": "諫止",
+          "reading": "かんし",
+          "character": "諫",
+          "kun": "いさ.める",
+          "meaning": "過ちを指摘して思いとどまらせること。"
+        },
+        {
+          "compound": "歎息",
+          "reading": "たんそく",
+          "character": "歎",
+          "kun": "なげ.く",
+          "meaning": "悲しみ嘆いてため息をつくこと。"
+        },
+        {
+          "compound": "訣別",
+          "reading": "けつべつ",
+          "character": "訣",
+          "kun": "わかれ.る",
+          "meaning": "別れを告げること。"
+        },
+        {
+          "compound": "萌芽",
+          "reading": "ほうが",
+          "character": "萌",
+          "kun": "も.える",
+          "meaning": "植物の芽が出ること。転じて物事の始まり。"
+        },
+        {
+          "compound": "播種",
+          "reading": "はしゅ",
+          "character": "播",
+          "kun": "ま.く",
+          "meaning": "種をまくこと。"
+        },
+        {
+          "compound": "棲息",
+          "reading": "せいそく",
+          "character": "棲",
+          "kun": "す.む",
+          "meaning": "生き物がある場所で生活すること。"
+        },
+        {
+          "compound": "窺知",
+          "reading": "きち",
+          "character": "窺",
+          "kun": "うかが.う",
+          "meaning": "様子をうかがって知ること。"
+        }
+      ],
+      "common": [
+        {
+          "character": "訣",
+          "reading": "けつ",
+          "terms": [
+            {
+              "word": "訣別",
+              "reading": "けつべつ",
+              "example": "故郷との□別を惜しんだ。"
+            },
+            {
+              "word": "秘訣",
+              "reading": "ひけつ",
+              "example": "成功の秘□を尋ねた。"
+            }
+          ],
+          "meaning": "訣は別れを表す語や、秘訣などの熟語に使われる。"
+        },
+        {
+          "character": "萌",
+          "reading": "ほう",
+          "terms": [
+            {
+              "word": "萌芽",
+              "reading": "ほうが",
+              "example": "新しい発想の□芽が見られた。"
+            },
+            {
+              "word": "萌動",
+              "reading": "ほうどう",
+              "example": "草木が□動する季節となった。"
+            }
+          ],
+          "meaning": "萌は芽を出す、きざすという意味。"
+        },
+        {
+          "character": "棲",
+          "reading": "せい",
+          "terms": [
+            {
+              "word": "棲息",
+              "reading": "せいそく",
+              "example": "野鳥が湖畔に□息している。"
+            },
+            {
+              "word": "共棲",
+              "reading": "きょうせい",
+              "example": "二種の生物が同じ環境で共□する。"
+            }
+          ],
+          "meaning": "棲はすむこと。"
+        },
+        {
+          "character": "欽",
+          "reading": "きん",
+          "terms": [
+            {
+              "word": "欽慕",
+              "reading": "きんぼ",
+              "example": "師を□慕する気持ちは変わらなかった。"
+            },
+            {
+              "word": "欽定",
+              "reading": "きんてい",
+              "example": "君主が□定した法典を調べる。"
+            }
+          ],
+          "meaning": "欽慕は尊敬して慕うこと、欽定は君主が定めること。"
+        },
+        {
+          "character": "碧",
+          "reading": "へき",
+          "terms": [
+            {
+              "word": "碧水",
+              "reading": "へきすい",
+              "example": "湖の□水が朝日に光る。"
+            },
+            {
+              "word": "碧海",
+              "reading": "へきかい",
+              "example": "帆船が□海を進む。"
+            }
+          ],
+          "meaning": "碧は青緑色などを表す。"
+        },
+        {
+          "character": "歎",
+          "reading": "たん",
+          "terms": [
+            {
+              "word": "歎息",
+              "reading": "たんそく",
+              "example": "知らせを聞いて□息した。"
+            },
+            {
+              "word": "悲歎",
+              "reading": "ひたん",
+              "example": "別れを悲□する。"
+            }
+          ],
+          "meaning": "歎は嘆くこと。"
+        },
+        {
+          "character": "鞭",
+          "reading": "べん",
+          "terms": [
+            {
+              "word": "鞭打",
+              "reading": "べんだ",
+              "example": "馬への□打を禁じる規則を定めた。"
+            },
+            {
+              "word": "教鞭",
+              "reading": "きょうべん",
+              "example": "母校で教□を執る。"
+            }
+          ],
+          "meaning": "鞭はむち。教鞭を執るは教壇に立って教えること。"
+        },
+        {
+          "character": "諫",
+          "reading": "かん",
+          "terms": [
+            {
+              "word": "諫言",
+              "reading": "かんげん",
+              "example": "家臣が□言を述べる。"
+            },
+            {
+              "word": "直諫",
+              "reading": "ちょっかん",
+              "example": "危険を承知で君主に直□した。"
+            }
+          ],
+          "meaning": "諫は過ちをいさめること。"
+        }
+      ],
+      "wordbank": []
+    },
+    "one": {
+      "outside": [],
+      "common": [],
+      "pairs": [
+        {
+          "compound": "嗜好",
+          "reading": "しこう",
+          "character": "嗜",
+          "kun": "この.む",
+          "meaning": "ある物事を好むこと。"
+        },
+        {
+          "compound": "蒼穹",
+          "reading": "そうきゅう",
+          "character": "穹",
+          "kun": "そら",
+          "meaning": "青く広がる大空。"
+        },
+        {
+          "compound": "寂寥",
+          "reading": "せきりょう",
+          "character": "寥",
+          "kun": "さび.しい",
+          "meaning": "心細く寂しいこと。"
+        },
+        {
+          "compound": "静謐",
+          "reading": "せいひつ",
+          "character": "謐",
+          "kun": "しずか",
+          "meaning": "静かで穏やかなこと。"
+        },
+        {
+          "compound": "憔悴",
+          "reading": "しょうすい",
+          "character": "悴",
+          "kun": "やつ.れる",
+          "meaning": "心身が疲れ衰えること。"
+        },
+        {
+          "compound": "頽廃",
+          "reading": "たいはい",
+          "character": "頽",
+          "kun": "くず.れる",
+          "meaning": "衰えて崩れること。"
+        },
+        {
+          "compound": "咬傷",
+          "reading": "こうしょう",
+          "character": "咬",
+          "kun": "か.む",
+          "meaning": "動物などにかまれてできる傷。"
+        },
+        {
+          "compound": "咀嚼",
+          "reading": "そしゃく",
+          "character": "嚼",
+          "kun": "か.む",
+          "meaning": "食べ物をかみ砕くこと。"
+        },
+        {
+          "compound": "驕傲",
+          "reading": "きょうごう",
+          "character": "驕",
+          "kun": "おご.る",
+          "meaning": "思い上がること。"
+        },
+        {
+          "compound": "奢侈",
+          "reading": "しゃし",
+          "character": "奢",
+          "kun": "おご.る",
+          "meaning": "ぜいたくをすること。"
+        }
+      ],
+      "wordbank": [
+        {
+          "word": "蹉跌",
+          "reading": "さてつ",
+          "meaning": "つまずいて、計画や事業がうまくいかなくなること。"
+        },
+        {
+          "word": "僥倖",
+          "reading": "ぎょうこう",
+          "meaning": "思いがけない幸運。"
+        },
+        {
+          "word": "狡猾",
+          "reading": "こうかつ",
+          "meaning": "悪知恵が働き、ずる賢いこと。"
+        },
+        {
+          "word": "傀儡",
+          "reading": "かいらい",
+          "meaning": "他人に操られて思いのままに動かされる人。"
+        },
+        {
+          "word": "逡巡",
+          "reading": "しゅんじゅん",
+          "meaning": "決断できずにためらうこと。"
+        },
+        {
+          "word": "涵養",
+          "reading": "かんよう",
+          "meaning": "少しずつ養い育てること。"
+        },
+        {
+          "word": "敬虔",
+          "reading": "けいけん",
+          "meaning": "深く敬い、信仰などに真摯なこと。"
+        },
+        {
+          "word": "怯懦",
+          "reading": "きょうだ",
+          "meaning": "おくびょうで気が弱いこと。"
+        },
+        {
+          "word": "軋轢",
+          "reading": "あつれき",
+          "meaning": "人と人との関係に不和や摩擦が生じること。"
+        },
+        {
+          "word": "讒言",
+          "reading": "ざんげん",
+          "meaning": "人を陥れるために、事実を曲げて悪口を告げること。"
+        }
+      ]
+    }
+  }
+}

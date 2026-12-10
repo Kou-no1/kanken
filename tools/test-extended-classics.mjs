@@ -15,7 +15,7 @@ for(const grade of ['pre1','one']){
  const old=before.pools[grade],next=after.pools[grade],out=classicsCards(original,data[grade],data['dictionary-'+grade],data['vocab-'+grade],grade);
  assert.deepEqual(out.metrics,{classical:4,proverbs:6,cards:30});
  assert.deepEqual(next.reference,old.reference);assert.deepEqual(next.byId,old.byId);
- assert.deepEqual(next.drafts.slice(0,old.drafts.length),old.drafts);assert.equal(next.drafts.length,old.drafts.length+30);
+ assert.deepEqual(next.drafts.filter(q=>!q.id.includes('-classics-')),old.drafts);assert.equal(next.drafts.length,old.drafts.length+30);
  assert.deepEqual(selectMock(old,'fixed'),selectMock(next,'fixed'));
  const state=rateStudyCard(newState(grade),old.byId,old.reference[0].id,'good',1700000000000);
  assert.deepEqual(parseState(JSON.stringify(state),grade,next.byId),state);

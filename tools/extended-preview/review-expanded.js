@@ -5,6 +5,10 @@ import {sectionFor} from './mock-model.js';
 export const OFFICIAL_URL='https://www.kanken.or.jp/kanken/grades/overview/';
 export const COVERAGE=[
  {id:'read',label:'漢字の読み・音訓',fields:['dict-on','dict-kun','voc-read','yomi','passage-read'],note:'単字・熟語の辞書参照と独自短文。公式範囲は未確認。'},
+ {id:'outside',label:'常用漢字の表外読み',fields:['format-outside'],grades:['pre1'],note:'固定常用漢字表と辞書に照合した独自例文。公式出題級・別解は校閲前。'},
+ {id:'pair',label:'熟語と一字訓',fields:['format-pair'],note:'音訓対の辞書照合・意味関係は校閲前。'},
+ {id:'common',label:'二文に共通する漢字',fields:['format-common'],grades:['pre1'],note:'読みの語群から一字を選ぶ独自問題。'},
+ {id:'wordbank',label:'語選択・書き取り',fields:['format-wordbank'],grades:['one'],note:'意味と読みの語群から書く独自問題。'},
  {id:'write',label:'漢字の書き取り',fields:['voc-write','kakitori','passage-write'],note:'一字穴埋めと独自例文。全字の手書き・許容字体判定は未対応。'},
  {id:'special',label:'熟字訓・当て字',fields:['special-gikun','special-ateji','jukujikun','ateji'],note:'辞書タグと付表の参照。公式の分類・配当は未確認。'},
  {id:'national',label:'国字',fields:['kokuji-read','kokuji-write','kokuji'],note:'読み書き見本。全対象字の網羅は未確認。'},
@@ -21,12 +25,12 @@ export const COVERAGE=[
 ];
 const obj=v=>v&&typeof v==='object'&&!Array.isArray(v);
 const fmt=v=>typeof v==='string'?v:'';
-export const names=['pre1','one','variants','pre1-practice','one-practice','dictionary-summary','summary','dictionary-pre1','dictionary-one','vocab-pre1','vocab-one','yoji-pre1','yoji-one','yoji-context-drafts','yoji-deep-drafts','special-pre1','special-one','kokuji-reference','relations-pre1','relations-one','passages-drafts','correction-pre1','correction-one','glyph-audit','samekun-pre1','samekun-one','geo-names','classics-drafts'];
+export const names=['pre1','one','variants','pre1-practice','one-practice','dictionary-summary','summary','dictionary-pre1','dictionary-one','vocab-pre1','vocab-one','yoji-pre1','yoji-one','yoji-context-drafts','yoji-deep-drafts','special-pre1','special-one','kokuji-reference','relations-pre1','relations-one','passages-drafts','correction-pre1','correction-one','glyph-audit','samekun-pre1','samekun-one','geo-names','classics-drafts','format-extra-pre1','format-extra-one'];
 export function assembleReview(data){
  const b=buildQueue({pre1:data.pre1,one:data.one,variants:data.variants,pre1Practice:data['pre1-practice'],onePractice:data['one-practice'],dictionarySummary:data['dictionary-summary'],summary:data.summary});
  const pools={};
  for(const grade of ['pre1','one']){
-  pools[grade]=buildStudyPool(grade,{index:data[grade],dict:data['dictionary-'+grade],practice:data[grade+'-practice'],summary:data.summary,dictSummary:data['dictionary-summary'],vocabulary:data['vocab-'+grade],yoji:data['yoji-'+grade],yojiContext:data['yoji-context-drafts'],yojiDeep:data['yoji-deep-drafts'],special:data['special-'+grade],kokuji:data['kokuji-reference'],relations:data['relations-'+grade],passages:data['passages-drafts'],corrections:data['correction-'+grade],glyphAudit:data['glyph-audit'],samekun:data['samekun-'+grade]||null,geo:data['geo-names']||null,classics:data['classics-drafts']||null});
+  pools[grade]=buildStudyPool(grade,{index:data[grade],dict:data['dictionary-'+grade],practice:data[grade+'-practice'],summary:data.summary,dictSummary:data['dictionary-summary'],vocabulary:data['vocab-'+grade],yoji:data['yoji-'+grade],yojiContext:data['yoji-context-drafts'],yojiDeep:data['yoji-deep-drafts'],special:data['special-'+grade],kokuji:data['kokuji-reference'],relations:data['relations-'+grade],passages:data['passages-drafts'],corrections:data['correction-'+grade],glyphAudit:data['glyph-audit'],samekun:data['samekun-'+grade]||null,geo:data['geo-names']||null,classics:data['classics-drafts']||null,formatExtra:data['format-extra-'+grade]||null});
  }
  return {base:b,pools,model:expandQueue(b,pools),coverage:coverageReport(pools,data['glyph-audit'])};
 }
