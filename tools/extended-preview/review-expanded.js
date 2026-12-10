@@ -15,6 +15,7 @@ export const COVERAGE=[
  {id:'national',label:'国字',fields:['kokuji-read','kokuji-write','kokuji'],note:'読み書き見本。全対象字の網羅は未確認。'},
  {id:'ant',label:'対義語',fields:['rel-ant'],note:'独自の対照語を含む。正式な問題形式・別解は未校閲。'},
  {id:'syn',label:'類義語',fields:['rel-syn'],note:'独自の語義・使い分け。人的校閲前。'},
+ {id:'rel-context',label:'対義・類義語の文脈練習',fields:['rel-context'],note:'読みの手掛かり付き自己確認。別解・語義は校閲前。'},
  {id:'hom',label:'同音異字',fields:['rel-hom'],note:'同音異義語の文脈選択。正式な範囲は未確認。'},
  {id:'same-kun',label:'同訓異字',fields:['rel-kun'],note:'同じ訓を持つ動詞の比較と文脈二択。語義・例文・別解は校閲前。'},
  {id:'correction',label:'誤字訂正',fields:['correction'],note:'一字置換の独自案。誤字・別解の人的校閲前。'},
