@@ -1,31 +1,27 @@
-# 固定辞書で同訓異字を照合し、開発限定教材を生成する（送り仮名境界を語ごとに検証）。
-name: Advanced same-kun QA (development only)
+# 上位級教材の開発限定・読み取り専用検証。
+name: Advanced learning QA (development only)
 on:
   push:
     branches: ['feature/upper-grades']
-    paths: ['.github/workflows/advanced-yoji-qa.yml']
+    paths:
+      - 'tools/extended-preview/**'
+      - 'tools/test-extended-*.mjs'
+      - 'tools/build-extended-*.mjs'
+      - 'tools/qa-extended-*.mjs'
+      - '.github/workflows/advanced-yoji-qa.yml'
 permissions:
-  contents: write
+  contents: read
 jobs:
-  validate-and-materialize:
+  validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: feature/upper-grades
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Verify checkout
-        run: |
-          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-          test "$(git branch --show-current)" = "feature/upper-grades"
-      - name: Generate and verify
-        run: |
-          node tools/build-extended-vocab.mjs --check --fetch
-          node tools/build-extended-samekun.mjs --build
-          node tools/build-extended-samekun.mjs --check
       - name: Validate materials and regression tests
         run: |
           node tools/validate.mjs
@@ -45,11 +41,3 @@ jobs:
           node tools/qa-extended-quality.mjs
           node tools/qa-extended-review-expanded.mjs
           node tools/qa-extended-samekun-geo.mjs
-      - name: Commit only generated development packs
-        run: |
-          git add tools/extended-preview/data/samekun-pre1.json tools/extended-preview/data/samekun-one.json
-          if git diff --cached --quiet; then exit 0; fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "data: add dictionary-checked same-kun practice packs"
-          git push origin HEAD:refs/heads/feature/upper-grades
