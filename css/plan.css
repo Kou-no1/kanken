@@ -34,3 +34,40 @@
  .worksheet-route .worksheet-heading h2{font-size:19pt}.worksheet-route .worksheet-heading p,.worksheet-route .worksheet-heading div,.worksheet-route .worksheet-note,.worksheet-route .worksheet-self-mark{font-size:9pt}
  .worksheet-route .worksheet-problems li{break-inside:avoid;page-break-inside:avoid;margin-bottom:3mm;padding:1mm 0}.worksheet-route .worksheet-answer-space{height:10mm;width:80mm;margin:2mm 0}.worksheet-route .worksheet-key-list li{break-inside:avoid;page-break-inside:avoid}
 }
+
+/* v2.7: 読みの横書き・一字の中心線・語の記入欄。答えの文字数で枠を変えない。 */
+.worksheet-paper{font-family:"BIZ UDPGothic","Hiragino Sans","Yu Gothic",Meiryo,sans-serif}
+.worksheet-header-meta,.worksheet-person,.worksheet-key-heading{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 12px}
+.worksheet-person{font-size:.88rem;margin:10px 0}.worksheet-person span{display:flex;align-items:baseline;gap:5px}.worksheet-person i{display:inline-block;width:9em;border-bottom:1px solid #222}.worksheet-person span:last-child i{width:3em}
+.worksheet-instruction{font-size:.88rem;border-left:3px solid #333;padding:4px 8px;margin:8px 0;font-weight:600}
+.worksheet-problems,.worksheet-key-list{list-style:none;padding:0;margin:8px 0}
+.worksheet-task{display:grid;grid-template-columns:32px minmax(0,1fr);gap:8px;align-items:start}
+.worksheet-number{display:grid;place-items:center;min-height:30px;border:1px solid #333;border-radius:3px;font-weight:700;font-variant-numeric:tabular-nums}
+.worksheet-task-body{min-width:0}.worksheet-question{font-size:1rem;line-height:1.5}.worksheet-context{margin:2px 0;font-size:.9rem}
+.worksheet-response,.worksheet-retry{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:4px 0}
+.worksheet-response-label,.worksheet-retry>span{font-size:.76rem;font-weight:600}
+.worksheet-answer-space{box-sizing:border-box;position:relative;margin:0;max-width:100%;flex:0 1 auto;border:1.5px solid #333}
+.worksheet-space-reading{width:280px;height:34px;border-width:0 0 1.5px}
+.worksheet-space-single{width:48px;height:48px;flex:0 0 auto}
+.worksheet-space-single::before,.worksheet-space-single::after{content:"";position:absolute;pointer-events:none}
+.worksheet-space-single::before{top:0;bottom:0;left:50%;border-left:1px dashed #999}.worksheet-space-single::after{left:0;right:0;top:50%;border-top:1px dashed #999}
+.worksheet-space-writing{width:280px;height:44px;border:1.5px solid #333}
+.worksheet-key-heading{justify-content:flex-start}.worksheet-key-heading strong{font-size:1.25rem}.worksheet-key-list p{font-size:.95rem;line-height:1.4}
+.worksheet-self-mark{display:block}.worksheet-note{line-height:1.4}
+@media(max-width:420px){.worksheet-task{grid-template-columns:26px minmax(0,1fr);gap:6px}.worksheet-person i{width:6em}.worksheet-response,.worksheet-retry{align-items:flex-start;flex-direction:column}}
+@media print{
+ .worksheet-route .worksheet-paper{font-size:11pt;line-height:1.35}
+ .worksheet-route .worksheet-person{margin:2mm 0}.worksheet-route .worksheet-instruction{margin:2mm 0;padding:1mm 2mm}
+ .worksheet-route .worksheet-task{grid-template-columns:8mm minmax(0,1fr);gap:3mm}
+ .worksheet-route .worksheet-number{min-height:7mm}
+ .worksheet-route .worksheet-question{font-size:11pt;line-height:1.4}
+ .worksheet-route .worksheet-response,.worksheet-route .worksheet-retry{flex-direction:row;align-items:center;gap:3mm;margin:1mm 0}
+ .worksheet-route .worksheet-response-label,.worksheet-route .worksheet-retry>span{font-size:9pt}
+ .worksheet-route .worksheet-answer-space{margin:0}
+ .worksheet-route .worksheet-space-reading{height:9mm;width:78mm}
+ .worksheet-route .worksheet-space-single{height:12mm;width:12mm}
+ .worksheet-route .worksheet-space-writing{height:11mm;width:78mm}
+ .worksheet-route .worksheet-problems li,.worksheet-route .worksheet-key-list li{margin:0 0 2mm;padding:1mm 0;break-inside:avoid}
+ .worksheet-route .worksheet-key-list p{font-size:10pt;margin:1mm 0}
+ .worksheet-route .worksheet-note{font-size:8.5pt}
+}

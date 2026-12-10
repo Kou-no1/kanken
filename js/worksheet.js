@@ -42,3 +42,10 @@ export function dailyPracticeOrder(questions, day) {
   }
   return out;
 }
+
+// v2.7：解答の長さや正字を使わず、問題の指示に応じて記入欄を決める。
+export function worksheetAnswerStyle(q) {
+  if(q.field==='yomi')return 'reading';
+  // Use the instruction, never the answer length, to choose the pupil's writing area.
+  return /(?:□に入る漢字|漢字一字|漢字1字|一字で|1字で)/u.test(q.prompt)?'single':'writing';
+}

@@ -4,22 +4,26 @@ import {getGradeProfile} from '../grade-runtime.js';
 import {getFocusCandidates,localDay} from '../focus-training.js';
 import {resolveLearningItems} from '../item-resolver.js';
 import {loadQuestions,loadExamConfig} from '../data.js';
-import {prepareWorksheet,splitWorksheet,dailyPracticeOrder} from '../worksheet.js';
+import {prepareWorksheet,splitWorksheet,dailyPracticeOrder,worksheetAnswerStyle} from '../worksheet.js';
 
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const labels={yomi:'読み',kakitori:'書き取り'};
-function sheetHeader(title,grade,date,page,total,count){
-  return '<header class="worksheet-heading"><p>まなびたね｜漢検まなび帖・'+esc(grade)+'</p><h2>'+esc(title)+'</h2><div>'+esc(date)+'　／　全'+count+'問　／　'+page+' / '+total+'ページ</div></header>';
+function sheetHeader(title,grade,date,page,total,count,kind){
+  return '<header class="worksheet-heading"><p>まなびたね｜漢検まなび帖・'+esc(grade)+'</p><h2>'+esc(title)+'</h2><div class="worksheet-header-meta"><span>'+esc(date)+'　／　全'+count+'問</span><strong>'+esc(kind)+' '+page+' / '+total+'</strong></div></header>';
+}
+function answerSpace(q){
+  const kind=worksheetAnswerStyle(q),label=kind==='reading'?'ひらがなで書く':kind==='single'?'漢字を書く（1字）':'漢字・送りがなを書く';
+  return '<div class="worksheet-response"><span class="worksheet-response-label">'+label+'</span><div class="worksheet-answer-space worksheet-space-'+kind+'" aria-label="解答欄"></div></div>';
 }
 function problemPage(rows,index,total,grade,date,count,title){
-  return '<section class="worksheet-paper">'+sheetHeader(title,grade,date,index+1,total,count)
-    +'<p class="worksheet-name">名前（任意）____________________　　得点 ______ / '+count+'</p><p>答えは解答欄へ。書き取りは丁寧な字で書きましょう。</p>'
-    +'<ol class="worksheet-problems" start="'+(index*5+1)+'">'+rows.map(q=>'<li><div class="worksheet-question"><span class="worksheet-field">'+labels[q.field]+'</span><span>'+esc(q.prompt)+'</span></div>'+(q.context?'<p>'+esc(q.context)+'</p>':'')+'<div class="worksheet-answer-space" aria-label="解答欄"></div><span class="worksheet-self-mark">□ できた　□ もう一度</span></li>').join('')+'</ol>'
-    +'<p class="worksheet-note">自主学習用の独自練習プリント。公式問題ではありません。級別の読み範囲・採点基準は確認中の場合があります。</p></section>';
+  return '<section class="worksheet-paper">'+sheetHeader(title,grade,date,index+1,total,count,'問題')
+    +'<div class="worksheet-person"><span>名前（任意）<i></i></span><span>できた数 <i></i> / '+count+'</span></div><p class="worksheet-instruction">① 問題を読む　② 鉛筆で書く　③ 解答を見て確かめる</p>'
+    +'<ol class="worksheet-problems" start="'+(index*5+1)+'">'+rows.map((q,i)=>'<li><div class="worksheet-task"><span class="worksheet-number" aria-hidden="true">'+(index*5+i+1)+'</span><div class="worksheet-task-body"><div class="worksheet-question"><span class="worksheet-field">'+labels[q.field]+'</span><span>'+esc(q.prompt)+'</span></div>'+(q.context?'<p class="worksheet-context">'+esc(q.context)+'</p>':'')+answerSpace(q)+'<span class="worksheet-self-mark">□ できた　□ もう一度</span></div></div></li>').join('')+'</ol>'
+    +'<p class="worksheet-note">自主学習用の独自練習。公式問題ではありません。級別の読み範囲・採点基準は確認中の場合があります。</p></section>';
 }
 function answerPage(rows,index,total,grade,date,count,title){
-  return '<section class="worksheet-paper worksheet-key">'+sheetHeader(title+'｜解答',grade,date,index+1,total,count)
-    +'<p>問題番号を合わせて、答えを確かめましょう。別解は「／」で表示します。</p><ol class="worksheet-key-list" start="'+(index*5+1)+'">'+rows.map(q=>'<li><strong>'+q.answers.map(esc).join('／')+'</strong>'+(q.explanation?'<p>'+esc(q.explanation)+'</p>':'')+'</li>').join('')+'</ol><p class="worksheet-note">自己採点用。プリント結果はアプリの学習記録・模試得点には反映されません。</p></section>';
+  return '<section class="worksheet-paper worksheet-key">'+sheetHeader(title+'｜解答・復習',grade,date,index+1,total,count,'解答')
+    +'<p class="worksheet-instruction">① 番号を合わせる　② 見本と比べる　③ もう一度書く</p><ol class="worksheet-key-list" start="'+(index*5+1)+'">'+rows.map((q,i)=>'<li><div class="worksheet-task"><span class="worksheet-number" aria-hidden="true">'+(index*5+i+1)+'</span><div class="worksheet-task-body"><div class="worksheet-key-heading"><span class="worksheet-field">'+labels[q.field]+'</span><strong>'+q.answers.map(esc).join('／')+'</strong></div>'+(q.explanation?'<p>'+esc(q.explanation)+'</p>':'')+'<div class="worksheet-retry"><span>もう一度</span><div class="worksheet-answer-space worksheet-space-'+worksheetAnswerStyle(q)+'" aria-label="もう一度書く欄"></div></div></div></div></li>').join('')+'</ol><p class="worksheet-note">別解は「／」で表示。紙の自己採点はアプリの学習記録・模試得点に反映されません。アプリの苦手特訓・分野別ドリルで続けて学べます。</p></section>';
 }
 export async function renderWorksheet({outlet,signal}){
   outlet.innerHTML='<section class="loading-card" role="status">プリント用の教材を集めています</section>';

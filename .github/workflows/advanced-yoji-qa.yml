@@ -8,6 +8,11 @@ on:
       - 'tools/test-extended-*.mjs'
       - 'tools/build-extended-*.mjs'
       - 'tools/qa-extended-*.mjs'
+      - 'tools/qa-worksheet.mjs'
+      - 'js/worksheet.js'
+      - 'js/views/worksheet.js'
+      - 'css/plan.css'
+      - 'sw.js'
       - '.github/workflows/advanced-yoji-qa.yml'
 permissions:
   contents: read
@@ -46,3 +51,4 @@ jobs:
           node tools/qa-extended-format.mjs
           node tools/qa-extended-format-extra.mjs
           node tools/qa-extended-format-completion.mjs
+          node tools/qa-worksheet.mjs

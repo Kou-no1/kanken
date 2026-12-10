@@ -1,6 +1,6 @@
 // 復習プリントと出題選択の検査。
 import assert from 'node:assert/strict';
-import {eligibleQuestion,prepareWorksheet,splitWorksheet,dailyPracticeOrder} from '../js/worksheet.js';
+import {eligibleQuestion,prepareWorksheet,splitWorksheet,dailyPracticeOrder,worksheetAnswerStyle} from '../js/worksheet.js';
 const q=(id,field='yomi',extra={})=>({id,field,prompt:'問題 '+id,answer:'こたえ',sourceConfidence:'high',...extra});
 const input=Object.freeze([q('a'),q('b','kakitori'),q('c','yomi',{sourceEvidence:'original-reading-draft'}),q('d','yomi',{needsReview:true}),q('e','yomi',{sourceConfidence:'check'}),q('f','yomi',{answer:['あ','い']}),q('a'),q('g','yomi',{prompt:'問題 a'}),q('h','bushu'),q('i','yomi',{answer:[]})]);
 const before=JSON.stringify(input);
@@ -21,3 +21,8 @@ assert.equal(dailyPracticeOrder(input,'2026-12-08')[1].field,'kakitori');
 assert.deepEqual(dailyPracticeOrder(input,'2026-12-08'),dailyPracticeOrder(input,'2026-12-08'));
 assert.equal(JSON.stringify(input),before);
 process.stdout.write('worksheet tests passed\n');
+
+assert.equal(worksheetAnswerStyle({field:'yomi',prompt:'【海】の読み',answers:['うみ']}),'reading');
+assert.equal(worksheetAnswerStyle({field:'kakitori',prompt:'「□つ」の□に入る漢字を書きなさい。',answers:['一']}),'single');
+assert.equal(worksheetAnswerStyle({field:'kakitori',prompt:'漢字と送りがなで書きなさい。',answers:['漢']}),'writing');
+assert.equal(worksheetAnswerStyle({field:'kakitori',prompt:'漢字と送りがなで書きなさい。',answers:['漢字','かんじ']}),'writing');
