@@ -2,6 +2,7 @@
 import {mockKey,parseBook} from './mock-model.js';
 import {parseSettings,planSettingsKey,defaultSettings} from './diagnostic-model.js';
 import {finalReviewPlan} from './final-review-model.js';
+import {openFinalReviewPaper} from './final-review-print.js';
 const el=(tag,value,cls)=>{const e=document.createElement(tag);if(value!==undefined)e.textContent=value;if(cls)e.className=cls;return e;};
 const button=(label,action)=>{const b=el('button',label,'learn-action');b.type='button';b.addEventListener('click',action);return b;};
 const n=v=>v.toLocaleString('ja-JP');
@@ -45,5 +46,13 @@ export function finalReviewPanel({grade,pool,state,onStart}){
  if(!plan.todayRows.length)details.append(el('p','今日の対象カードはありません。'));
  // 一部の書き取りカードの提示には読みや語の一部が含まれるため、答案は一覧に出さない。
  s.append(details,el('p','復習の自己評価は学習室の通常記録に反映されます。練習検定の過去の得点・答案は変わりません。公式の合否・合格可能性は判定しません。','hint'));
+ const printStatus=el('p','','hint');printStatus.setAttribute('role','status');
+ const printPlan=button('直前計画を印刷・PDF保存（別画面）',()=>{
+  printStatus.textContent='';
+  try{openFinalReviewPaper(plan,grade);}
+  catch(error){printStatus.textContent=error instanceof Error?error.message:'印刷用ページを開けませんでした。';}
+ });
+ printPlan.dataset.finalPrint='';
+ s.append(printPlan,el('p','日別の予定・分野・実施枚数の記入欄を印刷できます。問題や解答、学習履歴そのものは印刷しません。','hint'),printStatus);
  return s;
 }
