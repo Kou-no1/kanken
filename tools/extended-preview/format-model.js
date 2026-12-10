@@ -74,3 +74,20 @@ export function summarize(plan,ratings){
  plan.questions.forEach((q,i)=>byUnit.get(q.unit)[ratings[i]]++);
  return {rows:[...byUnit.values()],good:ratings.filter(r=>r==='good').length,again:ratings.filter(r=>r==='again').length,blank:ratings.filter(r=>r==='blank').length,total:ratings.length,missing:plan.missing};
 }
+
+// Phase 19A: 純粋な答案・確認状態の集計。
+export function answerOverview(responses,ratings){
+ if(!Array.isArray(responses)||!Array.isArray(ratings)||responses.length!==ratings.length)throw Error('答案・確認数不一致');
+ const items=responses.map((r,i)=>{
+  if(!r||typeof r.text!=='string'||typeof r.paper!=='boolean'||typeof r.flag!=='boolean')throw Error('答案形式不正');
+  const answered=!!r.text.trim()||r.paper,mark=ratings[i];
+  if(mark!==null&&!(answered?['good','again'].includes(mark):mark==='blank'))throw Error('確認結果不正');
+  return {answered,flagged:r.flag,marked:mark!==null,mark};
+ });
+ return {items,total:items.length,answered:items.filter(x=>x.answered).length,flagged:items.filter(x=>x.flagged).length,marked:items.filter(x=>x.marked).length,unanswered:items.filter(x=>!x.answered).length,pending:items.filter(x=>!x.marked).length};
+}
+export function nextPending(ratings,position){
+ if(!Array.isArray(ratings)||!Number.isInteger(position)||position<0||position>=ratings.length)throw Error('確認位置不正');
+ const next=ratings.findIndex((v,i)=>v===null&&i>position);
+ return next>=0?next:ratings.indexOf(null);
+}

@@ -11,6 +11,11 @@ try{
  await click('start-6');await wait("!!document.querySelector('[data-format-answer]')");
  assert.equal(await ev("document.querySelector('.format-answer')===null"),true);
  await ev("(()=>{const e=document.querySelector('[data-format-answer]');e.value='試し';e.dispatchEvent(new Event('input'));})()");
+ await ev("(()=>{const f=document.querySelector('[data-format-flag]');f.checked=true;f.dispatchEvent(new Event('change'));const d=document.querySelector('.format-navigator');d.open=true;})()");
+ assert.ok(await ev("document.querySelector('[data-format-progress]').textContent.includes('解答済み 1 / 5')"));
+ await click('jump-4');await click('jump-0');
+ assert.equal(await ev("document.querySelector('[data-format-answer]').value"),'試し');
+ assert.equal(await ev("document.querySelector('[data-format-flag]').checked"),true);
  await click('submit');await click('confirm-submit');await click('mark-again');for(let i=0;i<4;i++)await click('mark-blank');
  await wait("!!document.querySelector('[data-format-action=home]')");assert.ok(await ev("document.querySelector('#format').textContent.includes('もう一度 1枚')"));await click('home');
  await click('grade-one');await wait("document.querySelectorAll('[data-section]').length===9");assert.equal(await ev("document.querySelector('[data-format-action=start-3]').disabled"),false);

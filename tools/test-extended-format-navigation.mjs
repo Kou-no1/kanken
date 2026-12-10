@@ -1,0 +1,24 @@
+// Phase 19A: 答案一覧・見直しフラグ・自己確認の集計。
+import assert from 'node:assert/strict';
+import {answerOverview,nextPending} from './extended-preview/format-model.js';
+const answer=(text='',paper=false,flag=false)=>({text,paper,flag});
+const responses=[answer(' 答 '),answer(' ',false,true),answer('',true,true),answer()];
+const before=JSON.stringify(responses);
+let o=answerOverview(responses,[null,null,null,null]);
+assert.deepEqual([o.answered,o.unanswered,o.flagged,o.marked,o.pending],[2,2,2,0,4]);
+o=answerOverview(responses,['good','blank',null,'blank']);
+assert.deepEqual([o.answered,o.unanswered,o.flagged,o.marked,o.pending],[2,2,2,3,1]);
+assert.equal(o.items[1].answered,false);assert.equal(o.items[1].flagged,true);
+assert.equal(o.items[2].answered,true);assert.equal(o.items[2].marked,false);
+assert.equal(nextPending(['good',null,'blank',null],1),3);
+assert.equal(nextPending(['good',null,'blank',null],3),1);
+assert.equal(nextPending(['good','again','blank'],1),-1);
+assert.throws(()=>answerOverview(responses,['good','good',null,'blank']));
+assert.throws(()=>answerOverview(responses,[]));
+assert.throws(()=>nextPending([null],-1));
+assert.equal(JSON.stringify(responses),before);
+const all=Array.from({length:130},(_,i)=>answer(i%3===0?'答':'',i%3===1,i%5===0));
+const full=answerOverview(all,all.map(()=>null));
+assert.equal(full.total,130);assert.equal(full.answered,87);assert.equal(full.flagged,26);
+assert.equal(full.pending,130);
+console.log('FORMAT NAVIGATION PASS: 130 slots, paper, whitespace, flags, marking, wraparound, no mutation');

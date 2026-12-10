@@ -1,6 +1,6 @@
 // 大問別練習と60分通し練習。答案・自己評価は今回の画面のメモリだけに保持する。
 import {assembleReview,names} from './review-expanded.js';
-import {SOURCE,DURATION,blueprint,buildFormatPlan,summarize} from './format-model.js';
+import {SOURCE,DURATION,blueprint,buildFormatPlan,summarize,answerOverview,nextPending} from './format-model.js';
 const host=document.querySelector('#format'),el=(t,v,c)=>{const e=document.createElement(t);if(v!==undefined)e.textContent=v;if(c)e.className=c;return e;};
 const btn=(text,key,fn,cls)=>{const b=el('button',text,cls);b.type='button';b.dataset.formatAction=key;b.addEventListener('click',fn);return b;};
 const panel=t=>{const s=el('section',undefined,'panel');s.append(el('h2',t));return s;};
@@ -28,13 +28,13 @@ function home(){
 }
 function start(p,timed){
  if(!p.questions.length)return;
- run={plan:p,timed,deadline:timed?Date.now()+DURATION:null,position:0,responses:p.questions.map(()=>({text:'',paper:false})),ratings:p.questions.map(()=>null),confirm:false};
+ run={plan:p,timed,deadline:timed?Date.now()+DURATION:null,position:0,responses:p.questions.map(()=>({text:'',paper:false,flag:false})),ratings:p.questions.map(()=>null),confirm:false,navigatorOpen:false};
  phase='taking';draw();
 }
 const attempted=r=>!!r.text.trim()||r.paper;
-function submit(){phase='marking';run.position=0;run.confirm=false;draw();}
+function submit(){if(phase!=='taking'||!run)return;phase='marking';run.position=0;run.confirm=false;draw();}
 function expire(){if(phase==='taking'&&run.timed&&Date.now()>=run.deadline){submit();return true;}return false;}
-function move(i){if(expire())return;run.position=i;run.confirm=false;draw();}
+function move(i){if(expire()||!run||!Number.isInteger(i)||i<0||i>=run.plan.questions.length)return;run.position=i;run.confirm=false;draw();}
 function passage(s,q){
  if(!q.passage)return;
  const b=el('div',undefined,'learn-passage');b.append(el('h3',q.passageTitle||'本文'));
@@ -48,30 +48,66 @@ function answerBox(q,r){
  if(q.classicSource)b.append(link('底本・原文（Wikisource）',q.classicSource.url),el('p','原文・翻刻の帰属はWikisource寄稿者（CC BY-SA 4.0）。','hint'));
  return b;
 }
+
+function navigation(){
+ const d=el('details',undefined,'format-navigator');d.open=run.navigatorOpen;
+ d.addEventListener('toggle',()=>{if(run&&d.isConnected)run.navigatorOpen=d.open;});
+ const title=el('summary','答案一覧・見直し');title.dataset.formatNavTitle='';d.append(title);
+ const status=el('p',undefined,'hint');status.dataset.formatProgress='';status.setAttribute('role','status');d.append(status);
+ const map=new Map();run.plan.questions.forEach((entry,i)=>{
+  if(!map.has(entry.section))map.set(entry.section,[]);
+  map.get(entry.section).push(i);
+ });
+ for(const [section,indices] of map){
+  const heading=el('h3','大問 '+section);const grid=el('div',undefined,'format-jump-grid');grid.setAttribute('role','group');grid.setAttribute('aria-label','大問 '+section);
+  for(const i of indices){
+   const b=btn(String(i+1),'jump-'+i,()=>move(i));b.dataset.formatJump=String(i);
+   b.setAttribute('aria-current',i===run.position?'step':'false');grid.append(b);
+  }
+  d.append(heading,grid);
+ }
+ return d;
+}
+function refreshNavigation(){
+ if(!run)return;
+ const o=answerOverview(run.responses,run.ratings),taking=phase==='taking';
+ const p=host.querySelector('[data-format-progress]'),summary=host.querySelector('[data-format-nav-title]');
+ const progress=taking?'解答済み '+o.answered+' / '+o.total+'・未解答 '+o.unanswered+'・見直し '+o.flagged:'確認済み '+o.marked+' / '+o.total+'・未確認 '+o.pending;
+ if(p)p.textContent=progress;if(summary)summary.textContent='答案一覧・見直し｜'+(taking?o.answered:o.marked)+' / '+o.total;
+ for(const b of host.querySelectorAll('[data-format-jump]')){
+  const i=Number(b.dataset.formatJump),x=o.items[i],state=taking?(x.answered?'解答済み':'未解答'):(x.marked?'確認済み':'未確認');
+  b.textContent=String(i+1)+(taking?x.answered?' ✓':'':x.marked?' ✓':'')+(x.flagged?' ★':'');
+  b.dataset.done=String(taking?x.answered:x.marked);b.dataset.flag=String(x.flagged);
+  b.setAttribute('aria-label','第 '+(i+1)+' 枚・'+state+(x.flagged?'・見直し':''));
+ }
+}
+
 function active(){
  if(expire())return;
  const i=run.position,entry=run.plan.questions[i],q=entry.card,r=run.responses[i],taking=phase==='taking';
  const s=panel(gradeName(grade)+'｜'+(taking?'解答中':'見本で自己確認'));
  s.append(el('p','第 '+(i+1)+' / '+run.plan.questions.length+'枚｜大問 '+entry.section+' '+entry.label));
- if(taking&&run.timed){const clock=el('p',undefined,'format-clock');clock.dataset.formatClock='';const tick=()=>{const n=Math.max(0,Math.ceil((run.deadline-Date.now())/1000));clock.textContent=Math.floor(n/60)+':'+String(n%60).padStart(2,'0');if(!n)expire();};s.append(clock);tick();timer=setInterval(tick,250);}
+ if(taking&&run.timed){const clock=el('p',undefined,'format-clock');clock.dataset.formatClock='';const tick=()=>{const n=Math.max(0,Math.ceil((run.deadline-Date.now())/1000));clock.textContent=Math.floor(n/60)+':'+String(n%60).padStart(2,'0');if(!n)expire();};s.append(clock);tick();if(phase!=='taking')return;timer=setInterval(tick,250);}
  s.append(el('p',q.reviewStatus==='unreviewed'?'独自教材・校閲前':'辞書・資料参照。公式範囲未確認。','eyebrow'));passage(s,q);s.append(el('p',q.prompt,'format-question'));
  if(taking){
   const input=el('input',undefined,'format-input');input.type='text';input.value=r.text;input.maxLength=160;input.autocomplete='off';input.setAttribute('aria-label','解答');input.dataset.formatAnswer='';
   const label=el('label',undefined,'format-paper'),check=el('input');check.type='checkbox';check.checked=r.paper;check.dataset.formatPaper='';label.append(check,el('span','紙に解答を書いた'));
-  input.addEventListener('input',()=>{if(!expire())r.text=input.value;});check.addEventListener('change',()=>{if(!expire())r.paper=check.checked;});s.append(input,label);
+  const flagLabel=el('label',undefined,'format-paper'),flag=el('input');flag.type='checkbox';flag.checked=r.flag;flag.dataset.formatFlag='';flagLabel.append(flag,el('span','あとで見直す'));
+  input.spellcheck=false;
+  input.addEventListener('input',()=>{if(!expire()){r.text=input.value;refreshNavigation();}});check.addEventListener('change',()=>{if(!expire()){r.paper=check.checked;refreshNavigation();}});flag.addEventListener('change',()=>{if(!expire()){r.flag=flag.checked;refreshNavigation();}});s.append(input,label,flagLabel);
  }else{
   s.append(answerBox(q,r));const marks=el('div',undefined,'format-nav');
   for(const [key,label] of [['good','思い出せた'],['again','もう一度'],['blank','未解答']]){
-   const b=btn(label,'mark-'+key,()=>{run.ratings[i]=key;const next=run.ratings.findIndex((v,j)=>v===null&&j>i),first=run.ratings.indexOf(null);if(first<0){phase='result';draw();}else move(next>=0?next:first);});b.disabled=key==='blank'?attempted(r):!attempted(r);b.setAttribute('aria-pressed',String(run.ratings[i]===key));marks.append(b);
+   const b=btn(label,'mark-'+key,()=>{run.ratings[i]=key;const next=nextPending(run.ratings,i);if(next<0){phase='result';draw();}else move(next);});b.disabled=key==='blank'?attempted(r):!attempted(r);b.setAttribute('aria-pressed',String(run.ratings[i]===key));marks.append(b);
   }s.append(marks);
  }
- const nav=el('div',undefined,'format-nav'),prev=btn('前の問題','prev',()=>move(i-1)),next=btn('次の問題','next',()=>move(i+1));prev.disabled=i===0;next.disabled=i===run.plan.questions.length-1;nav.append(prev,next);s.append(nav);
+ const nav=el('div',undefined,'format-nav'),prev=btn('前の問題','prev',()=>move(i-1)),next=btn('次の問題','next',()=>move(i+1));prev.disabled=i===0;next.disabled=i===run.plan.questions.length-1;nav.append(prev,next);s.append(nav,navigation());
  if(taking){
   const counts=run.responses.filter(attempted).length;
   if(run.confirm)s.append(el('p','解答済み '+counts+'枚。提出後は答案を編集できません。','learn-note'),btn('提出して見本確認へ','confirm-submit',submit,'learn-action'),btn('解答に戻る','cancel-submit',()=>{run.confirm=false;draw();}));
   else s.append(btn('提出する','submit',()=>{run.confirm=true;draw();}));
  }
- const exit=btn('今回の練習を中止','exit',()=>{if(window.confirm('今回の答案は保存されません。メニューに戻りますか？')){run=null;phase='home';draw();}});s.append(exit);host.append(s);
+ const exit=btn('今回の練習を中止','exit',()=>{if(window.confirm('今回の答案は保存されません。メニューに戻りますか？')){run=null;phase='home';draw();}});s.append(exit);host.append(s);refreshNavigation();
 }
 function results(){
  const result=summarize(run.plan,run.ratings),s=panel('自己確認結果');
