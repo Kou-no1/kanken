@@ -44,7 +44,7 @@ export function compileCompletion(drafts,rawWords,vocab){
    if(!p.idiom.size||!t.ids.size){rejected.push({id:r.id,phrase:r.phrase,reason:!p.idiom.size?'諺・四字熟語タグと適用表記・読みの一致なし':'書き取り対象の表記・読み一致なし'});continue;}
    stories.push({...r,sourceIds:sorted(p.idiom),targetSourceIds:sorted(t.ids)});
   }
-  result[g]={metadata:{...drafts.metadata,grade:g,source:SOURCE,glyphRevision:GLYPH_REVISION,answerEquivalenceVerified:false},metrics:{sourceEntries:seen.size,passages:passages.length,stories:stories.length,cards:passages.length*2+stories.length,rejected:rejected.length},passages,stories,rejected};
+  result[g]={metadata:{...drafts.metadata,grade:g,source:SOURCE,glyphRevision:GLYPH_REVISION,answerEquivalenceVerified:false},metrics:{sourceEntries:seen.size,passages:passages.length,stories:stories.length,cards:passages.length*4+stories.length,rejected:rejected.length},passages,stories,rejected};
  }
  return result;
 }
@@ -73,6 +73,13 @@ export function completionCards(pack,vocabulary,grade){
   const focus='〔'+r.targetReading+'〕',[before,after]=modified.split(focus);
   if(modified.split(focus).length!==2)throw Error('故事の強調位置不正 '+r.phrase);
   add('story-'+r.id,{field:'story-write',word:r.phrase,mode:'writing',sourceIds:sorted(new Set([...r.sourceIds,...r.targetSourceIds])),passageTitle:'故事・成語・諺',passageKind:'format-story',passage:{before,focus,after},prompt:'強調部分を漢字（必要なら送り仮名も）で書きましょう。',answer:r.target,completedPassage:completed,explanation:'成語・諺：'+r.phrase+'（'+r.reading+'）。意味：'+r.meaning+'。固定JMdictの諺・四字熟語タグ付き項目ID '+r.sourceIds.join('、')+'／書き取り対象の項目ID '+r.targetSourceIds.join('、')+'。独自例文・意味は人的校閲前。由来や公式の許容表記は断定しません。'});
+ }
+ // 意味・逆引きは新規ID。以前の読み・書き・故事カードは変更しない。
+ for(const r of pack.passages){
+  const base={word:r.word,sourceIds:r.sourceIds,mode:'flashcard'};
+  const explanation='読み：'+r.reading+'。用例：'+r.body+'　JMdict ID '+r.sourceIds.join('、')+'。語義・例文は独自編集、人的校閲前。';
+  add(r.id+'-meaning',{...base,field:'voc-meaning',prompt:'「'+r.word+'」は、どのような意味でしょうか。',answer:r.meaning,explanation});
+  add(r.id+'-recall',{...base,field:'voc-recall',prompt:r.meaning+'　この意味を表す語を思い出しましょう。',answer:r.word+'（'+r.reading+'）',explanation:'これは解答例であり、類義語や別表記を排除しません。'+explanation});
  }
  const metrics={passages:pack.passages.length,stories:pack.stories.length,cards:cards.length,rejected:pack.rejected.length};
  if(Object.keys(metrics).some(k=>metrics[k]!==pack.metrics[k]))throw Error('補充教材集計不一致');
