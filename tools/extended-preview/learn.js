@@ -64,7 +64,16 @@ function draw(){
  const s=panel('2. 学習内容を選ぶ');
  s.append(el('p','出典付きカードはKANJIDIC2・JMdict・常用漢字表付表の参照です。読みが複数ある語はすべての掲載読みを示します。書き取りは一字穴埋めの見本確認です。個々の級の出題範囲・許容字体は未確認。自己評価は合否・正答率ではありません。','hint'));
  if(pool.yojiContext&&!draft){const quick=btn('四字熟語の意味・用例を学ぶ（校閲前）',()=>{draft=true;field='yoji-meaning';mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="yoji-meaning"]')?.focus();},'learn-action');quick.dataset.yojiContext='';s.append(quick);}
- if(pool.relations&&!draft){const quick=btn('対義語・類義語・同音異義語を学ぶ（校閲前）',()=>{draft=true;field='rel-hom';mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="rel-hom"]')?.focus();},'learn-action');quick.dataset.relations='';s.append(quick);}
+ if(pool.relations&&!draft){
+  s.append(el('h3','似た言葉・反対の言葉を比べる'),el('p','意味の違いと使われる場面を学びます。独自教材・校閲前。類義語の別解は排除しません。','hint'));
+  const compare=el('div',undefined,'learn-grid');
+  for(const [key,label,hint] of [['rel-ant','対義・対照語','反対の意味や状態を比較'],['rel-syn','類義語','似た意味と使い分けを比較'],['rel-hom','同音異義語','同じ読みを文脈から選ぶ'],['rel-context','文脈で使い分け','読みのヒントから語を思い出す']]){
+   const count=pool.drafts.filter(card=>card.field===key).length;if(!count)continue;
+   const quick=chooseButton(label,hint+'・'+number(count)+'枚',false,()=>{draft=true;field=key;mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="'+key+'"]')?.focus();});
+   quick.dataset.relationField=key;if(key==='rel-hom')quick.dataset.relations='';compare.append(quick);
+  }
+  s.append(compare);
+ }
  if(pool.formatCompletion&&!draft){const quick=btn('難読語の意味を学ぶ（校閲前）',()=>{draft=true;field='voc-meaning';mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="voc-meaning"]')?.focus();},'learn-action');quick.dataset.vocabMeaning='';s.append(quick);}
  if(pool.passages&&!draft){const quick=btn('文章語・故事成語を文章で学ぶ（校閲前）',()=>{draft=true;field='passage-read';mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="passage-read"]')?.focus();},'learn-action');quick.dataset.passages='';s.append(quick);}
  if(!draft){for(const [key,label,available] of [['correction','誤字訂正を練習する（校閲前）',pool.corrections],['glyph-compare','旧字体・字体を比較する（許容未確認）',pool.glyphStudy]]){if(!available)continue;const quick=btn(label,()=>{draft=true;field=key;mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="'+key+'"]')?.focus();},'learn-action');quick.dataset.quality=key;s.append(quick);}}
