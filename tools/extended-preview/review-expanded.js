@@ -9,6 +9,7 @@ export const COVERAGE=[
  {id:'pair',label:'熟語と一字訓',fields:['format-pair'],note:'音訓対の辞書照合・意味関係は校閲前。'},
  {id:'common',label:'二文に共通する漢字',fields:['format-common'],grades:['pre1'],note:'読みの語群から一字を選ぶ独自問題。'},
  {id:'wordbank',label:'語選択・書き取り',fields:['format-wordbank'],grades:['one'],note:'意味と読みの語群から書く独自問題。'},
+ {id:'vocab-meaning',label:'難読語の意味・逆引き',fields:['voc-meaning','voc-recall'],note:'辞書の表記・読みと独自語義を接続。語義・別解は校閲前。'},
  {id:'write',label:'漢字の書き取り',fields:['voc-write','kakitori','passage-write'],note:'一字穴埋めと独自例文。全字の手書き・許容字体判定は未対応。'},
  {id:'special',label:'熟字訓・当て字',fields:['special-gikun','special-ateji','jukujikun','ateji'],note:'辞書タグと付表の参照。公式の分類・配当は未確認。'},
  {id:'national',label:'国字',fields:['kokuji-read','kokuji-write','kokuji'],note:'読み書き見本。全対象字の網羅は未確認。'},
