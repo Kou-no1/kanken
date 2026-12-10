@@ -10,7 +10,7 @@ const {base,pools,model,coverage}=assembleReview(data);
 assert.equal(base.rows.length,1672);
 assert.deepEqual(model.rows.slice(0,base.rows.length),base.rows);
 assert.equal(new Set(model.rows.map(r=>r.key)).size,model.rows.length);
-const extraCount=['pre1','one'].reduce((n,g)=>n+data['format-extra-'+g].metrics.cards,0);
+const extraCount=['pre1','one'].reduce((n,g)=>n+data['format-extra-'+g].metrics.cards+data['format-completion-'+g].metrics.cards,0);
 assert.equal(model.counts['extended-content'],829+extraCount);
 assert.equal(model.counts['extended-glyph'],723);
 assert.equal(model.counts['extended-scope'],29915);

@@ -25,12 +25,12 @@ export const COVERAGE=[
 ];
 const obj=v=>v&&typeof v==='object'&&!Array.isArray(v);
 const fmt=v=>typeof v==='string'?v:'';
-export const names=['pre1','one','variants','pre1-practice','one-practice','dictionary-summary','summary','dictionary-pre1','dictionary-one','vocab-pre1','vocab-one','yoji-pre1','yoji-one','yoji-context-drafts','yoji-deep-drafts','special-pre1','special-one','kokuji-reference','relations-pre1','relations-one','passages-drafts','correction-pre1','correction-one','glyph-audit','samekun-pre1','samekun-one','geo-names','classics-drafts','format-extra-pre1','format-extra-one'];
+export const names=['pre1','one','variants','pre1-practice','one-practice','dictionary-summary','summary','dictionary-pre1','dictionary-one','vocab-pre1','vocab-one','yoji-pre1','yoji-one','yoji-context-drafts','yoji-deep-drafts','special-pre1','special-one','kokuji-reference','relations-pre1','relations-one','passages-drafts','correction-pre1','correction-one','glyph-audit','samekun-pre1','samekun-one','geo-names','classics-drafts','format-extra-pre1','format-extra-one','format-completion-pre1','format-completion-one'];
 export function assembleReview(data){
  const b=buildQueue({pre1:data.pre1,one:data.one,variants:data.variants,pre1Practice:data['pre1-practice'],onePractice:data['one-practice'],dictionarySummary:data['dictionary-summary'],summary:data.summary});
  const pools={};
  for(const grade of ['pre1','one']){
-  pools[grade]=buildStudyPool(grade,{index:data[grade],dict:data['dictionary-'+grade],practice:data[grade+'-practice'],summary:data.summary,dictSummary:data['dictionary-summary'],vocabulary:data['vocab-'+grade],yoji:data['yoji-'+grade],yojiContext:data['yoji-context-drafts'],yojiDeep:data['yoji-deep-drafts'],special:data['special-'+grade],kokuji:data['kokuji-reference'],relations:data['relations-'+grade],passages:data['passages-drafts'],corrections:data['correction-'+grade],glyphAudit:data['glyph-audit'],samekun:data['samekun-'+grade]||null,geo:data['geo-names']||null,classics:data['classics-drafts']||null,formatExtra:data['format-extra-'+grade]||null});
+  pools[grade]=buildStudyPool(grade,{index:data[grade],dict:data['dictionary-'+grade],practice:data[grade+'-practice'],summary:data.summary,dictSummary:data['dictionary-summary'],vocabulary:data['vocab-'+grade],yoji:data['yoji-'+grade],yojiContext:data['yoji-context-drafts'],yojiDeep:data['yoji-deep-drafts'],special:data['special-'+grade],kokuji:data['kokuji-reference'],relations:data['relations-'+grade],passages:data['passages-drafts'],corrections:data['correction-'+grade],glyphAudit:data['glyph-audit'],samekun:data['samekun-'+grade]||null,geo:data['geo-names']||null,classics:data['classics-drafts']||null,formatExtra:data['format-extra-'+grade]||null,formatCompletion:data['format-completion-'+grade]||null});
  }
  return {base:b,pools,model:expandQueue(b,pools),coverage:coverageReport(pools,data['glyph-audit'])};
 }
