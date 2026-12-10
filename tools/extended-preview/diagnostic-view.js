@@ -1,5 +1,6 @@
 // 自己評価の分野別ダッシュボード。既存学習記録は読むだけで、計画設定のみ別キーに保存する。
-import {DOMAINS,MIN_SAMPLE,BUDGETS,GOALS,domainStats,diagnosticSample,dailyPlan,localDate,planSettingsKey,parseSettings,scheduleEstimate} from './diagnostic-model.js';
+import {DOMAINS,MIN_SAMPLE,BUDGETS,GOALS,domainBuckets,domainStats,diagnosticSample,dailyPlan,localDate,planSettingsKey,parseSettings,scheduleEstimate} from './diagnostic-model.js';
+import {focusAdvice,selectDomainFocus} from './domain-focus.js';
 const el=(tag,value,cls)=>{const e=document.createElement(tag);if(value!==undefined)e.textContent=value;if(cls)e.className=cls;return e;};
 const btn=(text,action,cls)=>{const b=el('button',text,cls);b.type='button';b.addEventListener('click',action);return b;};
 const fmt=n=>n.toLocaleString('ja-JP');
@@ -24,16 +25,48 @@ export function diagnosticPanel({grade,pool,state,onStart,onSettingsChanged,onSe
  if(!state){section.append(el('p','既存記録を安全に読めないため、診断・計画からの記録更新はできません。','error'));return section;}
  const now=Date.now(),rows=domainStats(pool,state,now),seen=rows.reduce((n,r)=>n+r.seen,0),newCount=rows.reduce((n,r)=>n+r.newCount,0);
  const start=btn('6分野の自己確認診断を始める（最大30枚）',()=>{const cards=diagnosticSample(pool,grade+'|'+Date.now(),5);if(cards.length)onStart(cards,'diagnostic');},'learn-action');start.dataset.diagnosticStart='';section.append(start,el('p','各分野から最大5枚を抽出し、見本を見て「思い出せた／もう一度」で評価します。通常の自己確認記録に反映されます。未校閲問題は含めません。','hint'));
- const details=el('details',undefined,'diagnostic-details');details.append(el('summary','分野別の状況を見る'));
+ const details=el('details',undefined,'diagnostic-details');details.append(el('summary','分野別の状況・重点練習'));
  details.append(radar(rows),el('p','レーダーは各分野で確認済みのカードのうち、最後の自己評価が「思い出せた」の割合。'+MIN_SAMPLE+'枚未満の分野は記録不足として点を表示しません。','hint'));
+ const buckets=domainBuckets(pool);
+ let focusLimit=10;
+ const focusButtons=[],countControls=el('div',undefined,'buttons');
+ countControls.setAttribute('role','group');countControls.setAttribute('aria-label','重点練習の枚数');
+ const focusStatus=el('p','','hint');focusStatus.setAttribute('role','status');
+ function updateFocusButtons(){
+  for(const {button,row,mode} of focusButtons){
+   const available=mode==='review'?row.due:row.newCount;
+   button.textContent=(mode==='review'?'期限到来の復習':'未確認のカード')+' '+Math.min(available,focusLimit)+'枚';
+   button.disabled=available===0;
+  }
+ }
+ for(const n of [5,10,20]){
+  const b=btn(n+'枚',()=>{focusLimit=n;for(const other of countControls.children)other.setAttribute('aria-pressed',String(other===b));updateFocusButtons();});
+  b.dataset.focusLimit=String(n);b.setAttribute('aria-pressed',String(n===focusLimit));countControls.append(b);
+ }
+ details.append(el('h3','分野別に重点練習'),el('p','要再確認のカードを優先して復習します。未確認のカードは別に選べます。記録不足は苦手と決めつけません。','hint'),countControls,focusStatus);
  const list=el('div',undefined,'diagnostic-rows');
  for(const r of rows){
   const item=el('article',undefined,'diagnostic-row');item.dataset.domain=r.id;
   const label=el('strong',r.label),status=el('span',r.recall===null?'記録不足（'+fmt(r.seen)+'枚）':'直近自己評価 '+r.recall+'%','diagnostic-status');
   const progress=el('progress');progress.max=r.total||1;progress.value=r.seen;progress.setAttribute('aria-label',r.label+'の確認済み枚数');
-  item.append(label,status,progress,el('small','確認済み '+fmt(r.seen)+' / '+fmt(r.total)+'枚 ・ 要再確認 '+fmt(r.again)+'枚 ・ 復習期限到来 '+fmt(r.due)+'枚'));list.append(item);
+  const advice=focusAdvice(r);
+  item.append(label,status,progress,el('small','確認済み '+fmt(r.seen)+' / '+fmt(r.total)+'枚 ・ 要再確認 '+fmt(r.again)+'枚 ・ 復習期限到来 '+fmt(r.due)+'枚'));
+  item.append(el('strong',advice.label),el('p',advice.hint,'hint'));
+  for(const mode of ['review','new']){
+   const b=btn('',()=>{
+    focusStatus.textContent='';
+    try{
+     const next=selectDomainFocus(buckets.get(r.id),state.ratings,{mode,limit:focusLimit,now:Date.now()});
+     if(next.cards.length)onStart(next.cards,'domain-focus');
+     else focusStatus.textContent='現在、この条件で練習できるカードはありません。';
+    }catch{focusStatus.textContent='重点練習を開始できません。画面を再読み込みしてお試しください。';}
+   },'learn-action');
+   b.dataset.domainFocus=mode;
+   focusButtons.push({button:b,row:r,mode});item.append(b);
+  }
+  list.append(item);
  }
- details.append(list);section.append(details);
+ updateFocusButtons();details.append(list);section.append(details);
  let entry=settingsCache.get(grade);
  if(!entry){try{entry={settings:parseSettings(localStorage.getItem(planSettingsKey(grade)),grade),error:''};}catch{entry={settings:parseSettings(null,grade),error:'保存済みの計画を読めません。既存の計画は上書きしません。'};}settingsCache.set(grade,entry);}
  const settings=entry.settings;
