@@ -14,7 +14,7 @@ const before=assembleReview({...data,'format-extra-pre1':null,'format-extra-one'
 assert.ok(before.model.rows.every(r=>rowSnapshot(newRows.get(r.key))===rowSnapshot(r)));
 for(const g of ['pre1','one']){
  const pack=data['format-extra-'+g],old=before.pools[g],next=after.pools[g],out=extraCards(pack,data['dictionary-'+g],g);
- assert.deepEqual(old.reference,next.reference);assert.deepEqual(old.byId,next.byId);assert.deepEqual(old.drafts,next.drafts.filter(q=>!q.id.includes('-format-extra-')));assert.equal(next.drafts.length,old.drafts.length+out.cards.length);
+ assert.deepEqual(old.reference,next.reference);assert.deepEqual(old.byId,next.byId);assert.deepEqual(old.drafts,next.drafts.filter(q=>!q.id.includes('-format-extra-')));assert.equal(next.drafts.length,old.drafts.length+out.cards.length+next.formatReserve.cards);
  assert.deepEqual(selectMock(old,'fixed'),selectMock(next,'fixed'));
  assert.ok(out.cards.every(q=>!next.byId.has(q.id)&&q.reviewStatus==='unreviewed'));
  for(const r of pack.items.outside){assert.deepEqual(r.officialReadings,map.get(Array.from(r.word)[0]));assert.ok(!r.officialReadings.includes(r.reading));}

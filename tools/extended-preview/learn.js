@@ -56,6 +56,7 @@ function draw(){
  if(pool.geo)meta.append(el('p','地名・国名の当て字 '+number(pool.geo.words)+'語。既存の辞書カードを共用（旧称・歴史的表記を含む）。','learn-note'));
  if(pool.classics)meta.append(el('p','古典原文 '+number(pool.classics.classical)+'節／故事・諺 '+number(pool.classics.proverbs)+'語／'+number(pool.classics.cards)+'枚（独自解説は校閲前）。','learn-note'));
  if(pool.formatExtra)meta.append(el('p','大問別の追加教材 '+number(pool.formatExtra.cards)+'枚（表外読み・音訓対・共通漢字・語選択、校閲前）。','learn-note'));
+ if(pool.formatReserve)meta.append(el('p','大問別の補強教材 '+number(pool.formatReserve.cards)+'枚（既存の固定辞書照合・独自編集、校閲前）。','learn-note'));
  if(pool.formatCompletion)meta.append(el('p','文章題の補充 '+number(pool.formatCompletion.passages)+'篇／故事・成語・諺 '+number(pool.formatCompletion.stories)+'語／'+number(pool.formatCompletion.cards)+'枚（校閲前）。','learn-note'));
  if(pool.formatCompletion)meta.append(el('p','難読語の意味・逆引き '+number(pool.formatCompletion.passages)+'語、読み・書き取りと合わせて学べます（校閲前）。','learn-note'));
  if(error)meta.append(el('p',error,'error'));

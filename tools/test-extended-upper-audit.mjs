@@ -16,6 +16,7 @@ for(const grade of ['pre1','one']){
  assert.ok(a.runs.every(r=>r.formatCount+r.formatMissing===130&&r.formatDrafts<=r.formatCount));
  assert.ok(a.units.every(u=>u.minSelected+u.maxMissing===u.required&&u.minReferenceSelected<=u.minSelected&&u.priority.match(/^P[1-4]$/)));
  assert.ok(a.units.filter(u=>u.referenceWords===0).every(u=>u.maxDraftSelected>=u.minSelected));
+ assert.equal(a.gaps.lowReserveUnits,a.units.filter(u=>u.capacity<u.required*2).length);
  assert.equal(a.officialScopeVerified,false);assert.equal(a.releaseAllowed,false);assert.ok(a.gates.every(g=>g.status!=='合格'));
  assert.equal(a.storage.roundTrip,'synthetic-only');assert.equal(a.storage.studyKey,'kanken_extended_'+grade+'_selfcheck_v1');
  assert.equal(JSON.stringify([p.reference,p.drafts,[...p.byId.keys()]]),before);
@@ -23,6 +24,6 @@ for(const grade of ['pre1','one']){
  const minimal={...p,reference:p.reference.slice(0,1),drafts:[],byId:new Map([[p.reference[0].id,p.reference[0]]]),specialGroups:new Map()};
  const shortage=auditUpperGrade(minimal,grade,{seeds:['shortage']});
  assert.ok(shortage.gaps.missingUnits>0&&shortage.gaps.mockFailures===1&&shortage.runs[0].formatMissing>0);
- reports[grade]={reference:a.reference,drafts:a.drafts,parentRows:a.parentRows,matched:a.matched,unresolved:a.unresolved,paper:a.paper,gaps:a.gaps,runs:a.runs,priority:a.units.filter(u=>u.priority!=='P4').map(u=>({id:u.id,priority:u.priority,required:u.required,referenceWords:u.referenceWords,draftWords:u.draftWords,uniqueWords:u.uniqueWords,completePairs:u.completePairs,maxMissing:u.maxMissing}))};
+ reports[grade]={reference:a.reference,drafts:a.drafts,parentRows:a.parentRows,matched:a.matched,unresolved:a.unresolved,paper:a.paper,gaps:a.gaps,runs:a.runs,priority:a.units.filter(u=>u.priority!=='P4'||u.lowReserve).map(u=>({id:u.id,priority:u.priority,required:u.required,referenceWords:u.referenceWords,draftWords:u.draftWords,uniqueWords:u.uniqueWords,completePairs:u.completePairs,capacity:u.capacity,lowReserve:u.lowReserve,maxMissing:u.maxMissing}))};
 }
 console.log('UPPER AUDIT PASS '+JSON.stringify(reports));

@@ -47,7 +47,8 @@ export function auditUpperGrade(pool,grade,{seeds=AUDIT_SEEDS}={}){
  // 課題の優先順位は実装内の不足・校閲依存・候補余裕度。公式網羅率ではない。
  for(const u of units){
   const capacity=u.completePairs===null?u.uniqueWords:u.completePairs*2;
-  u.priority=u.maxMissing>0||capacity<u.required?'P1':u.referenceWords===0?'P2':capacity<u.required*2?'P3':'P4';
+  u.capacity=capacity;u.lowReserve=capacity<u.required*2;
+  u.priority=u.maxMissing>0||capacity<u.required?'P1':u.referenceWords===0?'P2':u.lowReserve?'P3':'P4';
  }
  const ranked=[...units].sort((a,b)=>order(a.priority,b.priority)||b.maxMissing-a.maxMissing||a.section-b.section||order(a.id,b.id));
  // 現行の版と保存キーで往復できることを確認。実利用者の保存領域は参照・変更しない。
@@ -60,7 +61,7 @@ export function auditUpperGrade(pool,grade,{seeds=AUDIT_SEEDS}={}){
   const book=startMock(newBook(grade),pool,now,sampleMock.seed);
   assert(JSON.stringify(parseBook(JSON.stringify(book),grade,pool))===JSON.stringify(book),'検定の保存互換性不正');
  }
- return {grade,reference:reference.length,drafts:drafts.length,officialScopeVerified:false,releaseAllowed:false,parentRows:pool.parentRows,matched:pool.matched,unresolved:pool.unresolved,fields,units:ranked,mock,runs,paper:{cards:paper.length,uniqueWords:distinct(paper),pocketWords:cards.available},storage:{revision:VERSION,studyKey:storageKey(grade),mockKey:mockKey(grade),roundTrip:'synthetic-only'},gaps:{missingUnits:ranked.filter(u=>u.priority==='P1').length,draftOnlyUnits:ranked.filter(u=>u.referenceWords===0).length,lowReserveUnits:ranked.filter(u=>u.priority==='P3').length,mockFailures:runs.filter(r=>r.mockError).length},gates:[
+ return {grade,reference:reference.length,drafts:drafts.length,officialScopeVerified:false,releaseAllowed:false,parentRows:pool.parentRows,matched:pool.matched,unresolved:pool.unresolved,fields,units:ranked,mock,runs,paper:{cards:paper.length,uniqueWords:distinct(paper),pocketWords:cards.available},storage:{revision:VERSION,studyKey:storageKey(grade),mockKey:mockKey(grade),roundTrip:'synthetic-only'},gaps:{missingUnits:ranked.filter(u=>u.priority==='P1').length,draftOnlyUnits:ranked.filter(u=>u.referenceWords===0).length,lowReserveUnits:ranked.filter(u=>u.lowReserve).length,mockFailures:runs.filter(r=>r.mockError).length},gates:[
   {id:'scope',label:'公式の級別範囲・読みの網羅',status:'未確認'},
   {id:'content',label:'独自語義・例文・別解の人的校閲',status:'未完了'},
   {id:'glyph',label:'許容字体・字形の確認',status:'未確認'},

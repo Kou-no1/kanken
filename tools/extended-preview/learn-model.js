@@ -14,6 +14,7 @@ import {sameKunCards} from './samekun-model.js';
 import {geoIndex} from './geo-model.js';
 import {classicsCards} from './classics-model.js';
 import {extraCards} from './format-extra-model.js';
+import {reserveCards} from './format-reserve-model.js';
 import {completionCards} from './format-completion-model.js';
 export const VERSION='2026-12-09-fixed-1';
 export const DAY=86400000;
@@ -45,8 +46,9 @@ export function buildStudyPool(grade,{index,dict,practice,summary,dictSummary,vo
  const kun=samekun?sameKunCards(samekun,grade):null;
  const classic=classics?classicsCards(classics,index,dict,vocabulary,grade):null;
  const extra=formatExtra?extraCards(formatExtra,dict,grade):null;
+ const reserve=extra&&vocabulary?reserveCards(vocabulary,dict,grade):null;
  const completion=formatCompletion?completionCards(formatCompletion,vocabulary,grade):null;
- for(const q of [...dictionary,...practice.questions,...vocab,...(yoji?yojiCards(yoji,grade):[]),...(context?context.cards:[]),...(deep?deep.cards:[]),...(tagged?tagged.cards:[]),...(national?national.cards:[]),...(relation?relation.cards:[]),...(passage?passage.cards:[]),...(correction?correction.cards:[]),...(glyph?glyph.cards:[]),...(kun?kun.cards:[]),...(classic?classic.cards:[]),...(extra?extra.cards:[]),...(completion?completion.cards:[])]){
+ for(const q of [...dictionary,...practice.questions,...vocab,...(yoji?yojiCards(yoji,grade):[]),...(context?context.cards:[]),...(deep?deep.cards:[]),...(tagged?tagged.cards:[]),...(national?national.cards:[]),...(relation?relation.cards:[]),...(passage?passage.cards:[]),...(correction?correction.cards:[]),...(glyph?glyph.cards:[]),...(kun?kun.cards:[]),...(classic?classic.cards:[]),...(extra?extra.cards:[]),...(reserve?reserve.cards:[]),...(completion?completion.cards:[])]){
   if(typeof q.id!=='string'||!q.id.startsWith('extended-'+(q.reviewStatus==='dictionary-matched'||['jmdict','kanjipedia'].includes(q.sourceEvidence)?grade:id)+'-')||ids.has(q.id)||!owns(FIELD_LABELS,q.field)||typeof q.prompt!=='string'||!q.prompt.trim()||typeof q.answer!=='string'||!q.answer.trim()||q.gradeScopeVerified!==false)throw Error('カードの構造・IDが不正: '+q.id);
   ids.add(q.id);
   if(q.reviewStatus==='dictionary-matched'&&q.sourceEvidence==='kanjidic2'||q.reviewStatus==='source-matched'&&['joyo-appendix','jmdict','kanjipedia'].includes(q.sourceEvidence))reference.push(q);
@@ -55,7 +57,7 @@ export function buildStudyPool(grade,{index,dict,practice,summary,dictSummary,vo
  }
  const specialGroups=tagged?.groups||new Map();const places=geo?geoIndex(geo,special,reference,grade):null;
  if(places)specialGroups.set('geo-name',places.ids);
- return {reference,drafts,byId:new Map(reference.map(q=>[q.id,q])),parentRows:expected.parentRows,matched:coverage.matched,unresolved:expected.unresolvedGlyphs,vocabulary:vocabulary?.metrics||null,yoji:yoji?.metrics||null,yojiContext:context?{words:context.words,cards:context.cards.length}:null,yojiDeep:deep?{pairs:deep.pairs,stories:deep.stories,structures:deep.structures,cards:deep.cards.length}:null,special:tagged?.metrics||null,specialGroups,specialNotes:tagged?.notes||new Map(),kokuji:national?{characters:national.characters,cards:national.cards.length}:null,relations:relation?.metrics||null,passages:passage?.metrics||null,corrections:correction?.metrics||null,glyphStudy:glyph?.metrics||null,samekun:kun?.metrics||null,geo:places?.metrics||null,classics:classic?.metrics||null,formatExtra:extra?.metrics||null,formatCompletion:completion?.metrics||null};
+ return {reference,drafts,byId:new Map(reference.map(q=>[q.id,q])),parentRows:expected.parentRows,matched:coverage.matched,unresolved:expected.unresolvedGlyphs,vocabulary:vocabulary?.metrics||null,yoji:yoji?.metrics||null,yojiContext:context?{words:context.words,cards:context.cards.length}:null,yojiDeep:deep?{pairs:deep.pairs,stories:deep.stories,structures:deep.structures,cards:deep.cards.length}:null,special:tagged?.metrics||null,specialGroups,specialNotes:tagged?.notes||new Map(),kokuji:national?{characters:national.characters,cards:national.cards.length}:null,relations:relation?.metrics||null,passages:passage?.metrics||null,corrections:correction?.metrics||null,glyphStudy:glyph?.metrics||null,samekun:kun?.metrics||null,geo:places?.metrics||null,classics:classic?.metrics||null,formatExtra:extra?.metrics||null,formatReserve:reserve?.metrics||null,formatCompletion:completion?.metrics||null};
 }
 export function newState(grade){storageKey(grade);return {version:1,revision:VERSION,grade,ratings:{}};}
 export function parseState(raw,grade,byId){
