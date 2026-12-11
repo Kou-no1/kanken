@@ -1,3 +1,4 @@
+// 優先校閲台帳とUnicode対応の回帰検証。
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {assembleReview,names} from './extended-preview/review-expanded.js';

@@ -1,4 +1,5 @@
 // 受検中は見本を表示せず、提出後に自己採点して独立した履歴を保存する。
+import {readingContextNote} from './upper-reading-context.js';
 import {appendixMockNotice} from './upper-appendix-review.js';
 // 受検中は見本をDOMへ挿入しない。提出後に自己採点し、通常学習と独立した履歴を保存する。
 import {GRADE_LABELS} from './learn-state.js';
@@ -63,6 +64,7 @@ function active(){
   s.append(el('p',q.mode==='writing'?'漢字を書きましょう。紙での書き取りも可能です。':'読みを記入しましょう。','hint'),input,wrap(paper,'紙に解答を書いた'),wrap(flag,'あとで見直す'));
  }else{
   const answer=el('div',undefined,'learn-answer');answer.append(el('h3','自分の答案'),el('p',response.text|| (response.paper?'紙に記入':'未解答')),el('h3','見本'),el('strong',q.answer),el('p',q.explanation||''));
+  const contextNote=readingContextNote(q,grade);if(contextNote)answer.append(contextNote);
   if(pool.specialNotes?.has(id))answer.append(el('p',pool.specialNotes.get(id)));
   if(q.referenceUrl){const link=el('a','参照先（漢字ペディア）');link.href=q.referenceUrl;link.target='_blank';link.rel='noopener noreferrer';answer.append(link);}
   s.append(answer);

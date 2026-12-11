@@ -141,6 +141,18 @@ try{
  assert.equal(await ev('document.querySelector("[data-mock-target-start]").disabled'),true);
  assert.ok(await ev('document.querySelector("[data-mock-retry]").textContent.includes("99")'));
  assert.equal(await ev('localStorage.getItem('+JSON.stringify(mockStorage)+')'),completedRaw);
+ // 読み分けの実カードを各級の自己評価復習から開く。合成記録を保存・復元する。
+ for(const [grade,word,id] of [["pre1","芥子","extended-pre1-vocab-read-82a5-5b50"],["one","躑躅","extended-one-vocab-read-8e91-8e85"]]){
+  const key='kanken_extended_'+grade+'_selfcheck_v1',old=await ev('localStorage.getItem('+JSON.stringify(key)+')');
+  const state={version:1,revision:'2026-12-09-fixed-1',grade,ratings:{[id]:{rating:'again',seen:1,streak:0,lastAt:1700000000000,dueAt:1700000000000}}},raw=JSON.stringify(state);
+  await ev('localStorage.setItem('+JSON.stringify(key)+','+JSON.stringify(raw)+')');
+  await send('Page.navigate',{url:base+'learn.html?grade='+grade});await wait('document.readyState==="complete"&&!!document.querySelector("[data-home-action=review]")&&document.querySelector("[data-grade='+grade+']")?.getAttribute("aria-pressed")==="true"');
+  await click('[data-home-action=review]');assert.equal(await ev('document.querySelector(".learn-answer").hidden'),true);
+  await click('[data-reveal]');assert.ok(await ev('document.querySelector("[data-reading-context]")?.textContent.includes('+JSON.stringify(word)+')'));
+  assert.equal(await ev('document.querySelectorAll("[data-reading-context] a").length'),2);
+  assert.equal(await ev('localStorage.getItem('+JSON.stringify(key)+')'),raw);
+  await ev(old===null?'localStorage.removeItem('+JSON.stringify(key)+')':'localStorage.setItem('+JSON.stringify(key)+','+JSON.stringify(old)+')');
+ }
  await send('Page.navigate',{url:base+'sources.html'});await wait('document.title.includes("出典・利用条件")');
  assert.ok(await ev('document.querySelector("[data-candidate-guide-faq]").textContent.includes("10,510枚")&&document.querySelector("[data-candidate-guide-faq]").textContent.includes("19,649枚")'));
  for(const grade of ['pre1','one']){
