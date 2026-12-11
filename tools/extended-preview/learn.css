@@ -30,3 +30,6 @@
 
 /* 目標・達成バッジは色だけに依存せず、文字と進捗数値で伝える。 */
 .upper-daily progress{width:100%;height:18px}.upper-daily [data-daily-count]{font-size:clamp(1.4rem,5vw,2rem)}.upper-milestones{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:8px}.upper-milestone{border:1px solid var(--line);border-radius:12px;min-width:0;padding:12px;display:grid;gap:4px;overflow-wrap:anywhere}.upper-milestone[data-earned=true]{border:2px solid #32775a}.upper-milestone-status{font-size:.85rem;font-weight:700}.upper-milestone p{margin:0}
+
+/* 完了検定の比較・選択した分野の復習。数値と文字を併用する。 */
+.mock-analysis,.mock-analysis article,[data-mock-target-review]{min-width:0;overflow-wrap:anywhere}.mock-analysis .mock-final-link{display:inline-flex;align-items:center;min-height:44px;max-width:100%;white-space:normal}.mock-analysis progress{width:100%}[data-mock-target-review] .buttons{flex-wrap:wrap}[data-mock-target-review] h4{margin:.45em 0}[data-mock-target-count]{font-weight:700}

@@ -111,6 +111,19 @@ try{
   await send('Page.navigate',{url:base+'mock.html?grade='+grade});await wait('!!document.querySelector("[data-mock-action=resume]")');
   assert.deepEqual(await Promise.all([key,otherKey,mock,otherMock].map(readKey)),originals);
  }
+ // 配信候補でも完了検定から分野別の復習へ遷移できる。
+ const targetGrade='pre1',mockStorage='kanken_extended_pre1_mock_v1';
+ await send('Page.navigate',{url:base+'mock.html?grade='+targetGrade});await wait('!!document.querySelector("[data-mock-action=resume]")');
+ await click('[data-mock-action=resume]');await wait('!!document.querySelector("[data-mock-answer]")');
+ await ev('(()=>{const e=document.querySelector("[data-mock-answer]");e.value="ためし";e.dispatchEvent(new Event("input"));})()');
+ await click('[data-mock-action=submit]');await click('[data-mock-action=confirm-submit]');await click('[data-mock-action=mark-again]');await click('[data-mock-action=complete]');
+ await wait('!!document.querySelector("[data-mock-analysis]")');assert.equal(await ev('document.querySelectorAll("[data-mock-analysis-section]").length'),8);
+ const completedRaw=await ev('localStorage.getItem('+JSON.stringify(mockStorage)+')');
+ await click('[data-mock-section-link=read]');await wait('!!document.querySelector("[data-mock-target-start]")');
+ assert.equal(await ev('document.querySelector("[data-mock-target-details]").open'),true);
+ await click('[data-mock-target-reason=wrong]');assert.ok(await ev('document.querySelector("[data-mock-target-count]").textContent.includes("未解消 1問")'));
+ await click('[data-mock-target-start]');await click('[data-reveal]');await clickText('思い出せた');
+ assert.equal(await ev('localStorage.getItem('+JSON.stringify(mockStorage)+')'),completedRaw);
  await send('Page.navigate',{url:base+'sources.html'});await wait('document.title.includes("出典・利用条件")');
  assert.ok(await ev('document.body.textContent.includes("CC BY-SA 4.0") && document.body.textContent.includes("未確認")'));
  assert.equal(await ev('document.querySelector("meta[name=robots]").content'),'noindex,nofollow');

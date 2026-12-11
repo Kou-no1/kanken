@@ -5,6 +5,7 @@ import {buildStudyPool,newState,rateStudyCard,parseState} from './extended-previ
 import {startMock,newBook,setResponse,submitMock,markMock,completeMock,parseBook} from './extended-preview/mock-model.js';
 import {finalReviewPlan,reviewWindow} from './extended-preview/final-review-model.js';
 import {localDate} from './extended-preview/diagnostic-model.js';
+import {mockResultAnalysis,mockReviewFilter,mockReviewLink,filterMockReview} from './extended-preview/mock-analysis-model.js';
 const dir=new URL('./extended-preview/data/',import.meta.url),json=async p=>JSON.parse(await readFile(new URL(p,dir),'utf8'));
 const [summary,dictSummary,kokuji]=await Promise.all([json('summary.json'),json('dictionary-summary.json'),json('kokuji-reference.json')]);
 const now=new Date(2027,1,1,12).getTime(),today=localDate(new Date(now)),day=86400000;
@@ -29,6 +30,18 @@ for(const grade of ['pre1','one']){
  state=rateStudyCard(state,pool.byId,extra[2].id,'good',now+10*day);
  const plan=finalReviewPlan(pool,state,book,{now,today,examDate:'2027-02-04',budget:10});
  assert.equal(plan.window.days,3);assert.equal(plan.counts.wrong,1);assert.equal(plan.counts.blank,98);assert.equal(plan.counts.again,1);assert.equal(plan.counts.future,1);
+ const comparison=mockResultAnalysis(book,book.history[0].id);
+ assert.equal(comparison.number,1);assert.equal(comparison.delta,null);assert.equal(comparison.score,2);
+ assert.equal(comparison.rows.reduce((n,r)=>n+r.review,0),99);
+ assert.equal(filterMockReview(plan.mock,pool,{section:'read',reason:'wrong',limit:5}).available,1);
+ assert.deepEqual(filterMockReview(plan.mock,pool,{section:'read',reason:'wrong',limit:5}).cards,[pool.byId.get(wrong)]);
+ assert.equal(filterMockReview(plan.mock,pool,{section:'read',reason:'blank',limit:5}).available,28);
+ assert.equal(filterMockReview(plan.mock,pool,{section:'read',reason:'blank',limit:5}).cards.length,5);
+ assert.deepEqual(mockReviewFilter('?grade='+grade+'&reviewSection=read&reviewReason=blank',grade),{section:'read',reason:'blank'});
+ assert.deepEqual(mockReviewFilter('?grade='+grade+'&reviewSection=bad&reviewReason=bad',grade),{section:'all',reason:'all'});
+ assert.deepEqual(mockReviewFilter('?grade='+(grade==='one'?'pre1':'one')+'&reviewSection=read',grade),{section:'all',reason:'all'});
+ assert.match(mockReviewLink(grade,'read','wrong'),/reviewSection=read&reviewReason=wrong#final-review$/);
+ assert.throws(()=>mockResultAnalysis(active,active.active.id));assert.throws(()=>filterMockReview([...plan.mock,plan.mock[0]],pool));
  assert.equal(plan.mock.length,99);assert.equal(plan.todayRows[0].id,wrong);assert.equal(plan.todayRows[1].id,extra[0].id);
  assert.ok(!plan.rows.some(r=>r.id===good||r.id===extra[2].id));
  assert.deepEqual(plan.schedule.map(d=>d.date),['2027-02-01','2027-02-02','2027-02-03']);
@@ -43,6 +56,8 @@ for(const grade of ['pre1','one']){
  assert.equal(JSON.stringify(book),original);
  // 同じカードの後の検定結果が良好なら、過去の要復習から外す。
  const newer={...book,history:[...book.history,{...book.history[0],id:'second',completedAt:now-1,marks:{...book.history[0].marks,[wrong]:'good'}}]};
+ const improved=mockResultAnalysis(newer,'second');assert.equal(improved.previousNumber,1);assert.equal(improved.delta,2);assert.equal(improved.rows[0].delta,1);
+ assert.equal(filterMockReview(cleared.mock,pool,{reason:'wrong'}).available,0);
  assert.ok(!finalReviewPlan(pool,empty,newer,{now,today}).mock.some(r=>r.id===wrong));
  const futureOnly=finalReviewPlan(pool,rateStudyCard(empty,pool.byId,extra[1].id,'good',now),newBook(grade),{now,today,examDate:'2027-02-04',budget:20});
  assert.equal(futureOnly.todayRows.length,0);assert.equal(futureOnly.schedule[1].cards[0].id,extra[1].id);

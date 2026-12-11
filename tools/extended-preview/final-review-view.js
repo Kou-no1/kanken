@@ -3,6 +3,7 @@ import {mockKey,parseBook} from './mock-model.js';
 import {parseSettings,planSettingsKey,defaultSettings} from './diagnostic-model.js';
 import {finalReviewPlan} from './final-review-model.js';
 import {openFinalReviewPaper} from './final-review-print.js';
+import {mockTargetReviewPanel} from './mock-analysis-view.js';
 const el=(tag,value,cls)=>{const e=document.createElement(tag);if(value!==undefined)e.textContent=value;if(cls)e.className=cls;return e;};
 const button=(label,action)=>{const b=el('button',label,'learn-action');b.type='button';b.addEventListener('click',action);return b;};
 const n=v=>v.toLocaleString('ja-JP');
@@ -27,7 +28,7 @@ export function finalReviewPanel({grade,pool,state,onStart}){
  if(!mockError&&!book.history.length)s.append(el('p','まだ完了した練習検定はありません。学習室の記録だけで対策できます。','hint'));
  if(book?.active)s.append(el('p','進行中の検定は集計していません。完了後の履歴のみ使用します。','hint'));
  const retry=button('練習検定の未解消 '+n(plan.mock.length)+'枚から最大'+settings.budget+'枚を復習',()=>onStart(plan.mock.slice(0,settings.budget).map(r=>r.card),'mock-review'));
- retry.dataset.mockRetry='';retry.disabled=!plan.mock.length;s.append(retry);
+ retry.dataset.mockRetry='';retry.disabled=!plan.mock.length;s.append(retry,mockTargetReviewPanel({pool,grade,rows:plan.mock,budget:settings.budget,onStart,search:location.search,unavailable:mockError}));
  const table=el('div',undefined,'final-days');table.dataset.finalDays='';
  for(const [i,day] of plan.schedule.entries()){
   const row=el('article',undefined,'final-day');row.dataset.finalDay=String(i);

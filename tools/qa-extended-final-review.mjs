@@ -16,10 +16,20 @@ try{
  const before=await ev("localStorage.getItem('"+key+"')");
  const wrong=JSON.parse(before).history[0].ids[0];
  assert.ok(await ev("document.querySelector('[data-mock-final]').getAttribute('href').includes('grade=one')"));
- await click('[data-mock-final]');await wait("!!document.querySelector('[data-mock-retry]')");
+ assert.ok(await ev('document.querySelector("[data-mock-comparison]").textContent.includes("初回")'));
+ assert.equal(await ev('document.querySelectorAll("[data-mock-analysis-section]").length'),8);
+ await click('[data-mock-section-link=read]');await wait("!!document.querySelector('[data-mock-retry]')");
  assert.equal(await ev("document.querySelector('[data-grade=\"one\"]').getAttribute('aria-pressed')"),'true');
  assert.ok(await ev("document.querySelector('[data-mock-retry]').textContent.includes('100')"));
  assert.equal(await ev("document.querySelectorAll('[data-final-day]').length"),7);
+ assert.equal(await ev('document.querySelector("[data-mock-target-details]").open'),true);
+ assert.equal(await ev('document.querySelector("[data-mock-target-section=read]").getAttribute("aria-pressed")'),'true');
+ await click('[data-mock-target-reason=wrong]');
+ assert.ok(await ev('document.querySelector("[data-mock-target-count]").textContent.includes("未解消 1問")'));
+ await click('[data-mock-target-section=character]');assert.equal(await ev('document.querySelector("[data-mock-target-start]").disabled'),true);
+ await click('[data-mock-target-section=read]');await click('[data-mock-target-reason=blank]');
+ assert.ok(await ev('document.querySelector("[data-mock-target-count]").textContent.includes("未解消 29問")'));
+ await click('[data-mock-target-reason=wrong]');
  for(const width of [320,390,768,1440]){
   await send('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:false});await wait('innerWidth==='+width);
   assert.ok(await ev('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
@@ -27,12 +37,13 @@ try{
  await click('[data-plan-budget="10"]');
  await ev("(()=>{const date=new Date();date.setDate(date.getDate()+3);const s=[date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-');const d=document.querySelector('[data-plan-date]');d.value=s;d.dispatchEvent(new Event('change'));})()");
  await click('[data-plan-save]');await wait("document.querySelectorAll('[data-final-day]').length===3");
- await click('[data-mock-retry]');await click('[data-reveal]');await click('.learn-ratings button:nth-child(2)');
+ await click('[data-mock-target-reason=wrong]');await click('[data-mock-target-start]');await click('[data-reveal]');await click('.learn-ratings button:nth-child(2)');
  assert.ok(await ev("JSON.parse(localStorage.getItem('kanken_extended_one_selfcheck_v1')).ratings["+JSON.stringify(wrong)+"].rating==='good'"));
  assert.equal(await ev("localStorage.getItem('"+key+"')"),before);
  await ev("Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='学習内容を選び直す').click()");
  await wait("!!document.querySelector('[data-mock-retry]')");
- assert.ok(await ev("document.querySelector('[data-mock-retry]').textContent.includes('99')")); // 99件の未解答のみ
+ assert.ok(await ev("document.querySelector('[data-mock-retry]').textContent.includes('99')"));
+ await click('[data-mock-target-reason=wrong]');assert.equal(await ev('document.querySelector("[data-mock-target-start]").disabled'),true); // 99件の未解答のみ
  await click('[data-grade="pre1"]');await wait("!!document.querySelector('[data-mock-retry]')");
  assert.equal(await ev("document.querySelector('[data-mock-retry]').disabled"),true);
  assert.equal(await ev("localStorage.getItem('kanken_extended_pre1_selfcheck_v1')"),null);
