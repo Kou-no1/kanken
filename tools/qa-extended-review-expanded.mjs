@@ -8,6 +8,12 @@ try{
  await send('Page.navigate',{url:base+'tools/extended-preview/review.html'});
  await wait("document.querySelector('#coverage')?.hidden===false");
  assert.ok(await ev("Number(document.querySelector('#load-state').textContent.match(/\\d+/)[0])>33139"));
+ await click('[data-audit-run]');
+ await wait('document.querySelectorAll("[data-audit-grade]").length===2',60000);
+ assert.equal(await ev('document.querySelector("[data-audit-download]").disabled'),false);
+ assert.ok(await ev('document.querySelector("[data-upper-audit]").textContent.includes("公開判定：未承認")'));
+ await click('[data-audit-grade=one] summary');
+ assert.ok(await ev('!!document.querySelector("[data-audit-grade=one] [data-audit-unit=pair]")'));
  await click('[data-coverage-grade="one"] summary');
  assert.ok(await ev("document.querySelector('[data-coverage-grade=\"one\"] [data-coverage-field=\"same-kun\"]').textContent.includes('校閲前 18枚')"));
  await click('#grade-options [data-filter="one"]');

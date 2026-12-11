@@ -3,6 +3,7 @@ import {glyphInfo,hasRecord,cleanRecord,makeHandoff,mergeHandoff,qualitySummary}
 import {categories,decisions,filterQueue,pageOf,gradeLabel,safeReviewReference,reviewCsv} from './review-queue.js';
 import {assembleReview,names} from './review-expanded.js';
 import {renderCoverage} from './review-coverage-view.js';
+import {renderUpperAudit} from './upper-audit-view.js';
 function startReview(){
   const $=id=>document.getElementById(id);
   const el=(tag,text,cls)=>{const node=document.createElement(tag);if(text!==undefined)node.textContent=text;if(cls)node.className=cls;return node;};
@@ -142,7 +143,7 @@ function startReview(){
     try{
       const loaded=await Promise.all(names.map(async n=>{const r=await fetch("./data/"+n+".json");if(!r.ok)throw Error("HTTP "+r.status);return [n,await r.json()];}));
       const data=Object.fromEntries(loaded),expanded=assembleReview(data);model=expanded.model;
-      renderCoverage($("coverage"),expanded.coverage);$("coverage").hidden=false;
+      renderCoverage($("coverage"),expanded.coverage);renderUpperAudit($("coverage"),expanded.pools);$("coverage").hidden=false;
       const quality=qualitySummary(data.variants,data["pre1-practice"],data["one-practice"],data["dictionary-summary"]);
       $("quality").textContent="機械検査：字体の正規化で親字と一致する候補 "+quality.normalizationCandidates+"件（辞書未照合内 "+quality.missingNormalizationCandidates+"件）。準1級：同一問題文 "+quality.practice.pre1.duplicatePrompts.length+"組、読み候補の相違 "+quality.practice.pre1.readingConflicts.length+"組。1級：同一問題文 "+quality.practice.one.duplicatePrompts.length+"組、読み候補の相違 "+quality.practice.one.readingConflicts.length+"組。教材の正しさを保証する検査ではありません。";
       $("load-state").textContent=`${model.rows.length}件の確認作業を整理しました。複数の確認種別に同一の文字が含まれます。`;

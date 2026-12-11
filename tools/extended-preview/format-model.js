@@ -91,3 +91,15 @@ export function nextPending(ratings,position){
  const next=ratings.findIndex((v,i)=>v===null&&i>position);
  return next>=0?next:ratings.indexOf(null);
 }
+
+// 公開前監査用。同じ適格条件を使うが、候補数は採点可能性・公式範囲を意味しない。
+export function formatInventory(pool,grade){
+ return blueprint(grade).flatMap(section=>section.units.map(unit=>{
+  const refs=pool.reference.filter(q=>eligible(q,unit,pool)),drafts=pool.drafts.filter(q=>eligible(q,unit,pool)),all=[...refs,...drafts];
+  const words=qs=>new Set(qs.map(q=>q.word)).size;
+  const pairs=new Map();
+  if(unit.id==='pair')for(const q of all){if(!q.formatPair)continue;if(!pairs.has(q.formatPair))pairs.set(q.formatPair,[]);pairs.get(q.formatPair).push(q);}
+  const completePairs=unit.id==='pair'?[...pairs.values()].filter(qs=>{const on=qs.find(q=>q.formatPairPart==='on'),kun=qs.find(q=>q.formatPairPart==='kun');return on&&kun&&on.word!==kun.word;}).length:null;
+  return {section:section.number,sectionLabel:section.label,id:unit.id,label:unit.label,required:unit.count,points:unit.points,reference:refs.length,drafts:drafts.length,referenceWords:words(refs),draftWords:words(drafts),uniqueWords:words(all),completePairs,note:unit.note};
+ }));
+}
