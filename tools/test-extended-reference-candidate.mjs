@@ -1,0 +1,20 @@
+// 公開候補の出典区分・保存キーと改変時の拒否、元データとの一致を確認する。
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {assembleReview,names} from './extended-preview/review-expanded.js';
+import {serializeReferencePool,hydrateReferencePool,CANDIDATE_COUNTS} from './extended-preview/upper-candidate-pool.js';
+import {VERSION,storageKey,parseState,newState,rateStudyCard} from './extended-preview/learn-model.js';
+import {selectMock} from './extended-preview/mock-model.js';
+const dir=new URL('./extended-preview/data/',import.meta.url),data=Object.fromEntries(await Promise.all(names.map(async n=>[n,JSON.parse(await readFile(new URL(n+'.json',dir),'utf8'))])));
+const {pools}=assembleReview(data);
+for(const grade of ['pre1','one']){
+ const p=pools[grade],raw=serializeReferencePool(p,grade),hydrated=hydrateReferencePool(JSON.parse(JSON.stringify(raw)),grade),ids=new Set(hydrated.reference.map(q=>q.id));
+ assert.equal(ids.size,CANDIDATE_COUNTS[grade]);assert.ok(p.drafts.every(q=>!ids.has(q.id)));assert.equal(raw.metadata.revision,VERSION);assert.equal(storageKey(grade),'kanken_extended_'+grade+'_selfcheck_v1');
+ assert.deepEqual(hydrated.reference,p.reference);assert.deepEqual(selectMock(hydrated,'candidate'),selectMock(p,'candidate'));
+ assert.deepEqual(parseState(JSON.stringify(rateStudyCard(newState(grade),p.byId,p.reference[0].id,'good',1700000000000)),grade,hydrated.byId).grade,grade);
+ assert.throws(()=>hydrateReferencePool({...raw,drafts:[]},grade));
+ assert.throws(()=>hydrateReferencePool(raw,grade==='pre1'?'one':'pre1'));
+ assert.throws(()=>hydrateReferencePool({...raw,metadata:{...raw.metadata,officialScopeVerified:true}},grade));
+ const bad={...raw,reference:[{...raw.reference[0],reviewStatus:'unreviewed'},...raw.reference.slice(1)]};assert.throws(()=>hydrateReferencePool(bad,grade));
+}
+console.log('UPPER REFERENCE SNAPSHOT PASS: both grades, all IDs, original references, mock selection, draft rejection');
