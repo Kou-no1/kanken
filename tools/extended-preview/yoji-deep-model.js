@@ -1,4 +1,5 @@
 // 意味の比較、文脈選択、構成、故事の独自編集カード。通常採点から隔離する。
+import {yojiDictionaryReview} from './yoji-context-model.js';
 const text=v=>typeof v==='string'&&v.trim()===v&&v.length>0&&v.length<=240;
 export const DEEP_FIELDS=['yoji-compare','yoji-choice','yoji-structure','yoji-origin'];
 export function deepCards(data,context,pack,grade){
@@ -13,7 +14,9 @@ export function deepCards(data,context,pack,grade){
  for(const p of part.pairs){
   const a=word(p.a),b=word(p.b);
   if(!/^[a-z-]+$/.test(p.id)||p.a===p.b||sources.get(p.a).sourceIds.some(id=>sources.get(p.b).sourceIds.includes(id))||![p.contrast,p.caseA,p.caseB].every(text)||p.caseA===p.caseB||[p.caseA,p.caseB].some(v=>v.includes(p.a)||v.includes(p.b)))throw Error('比較資料不正 '+p.id);
-  const explanation=p.contrast+'　'+p.a+'：'+a.meaning+'　'+p.b+'：'+b.meaning+'　独自編集・校閲前。';
+  const reviews=[a,b].map(yojiDictionaryReview);
+  const evidence=reviews.every(Boolean)?'　語義の追加参照：'+p.a+' '+reviews[0].url+'、'+p.b+' '+reviews[1].url+'。公式の許容解答は未確認。':'';
+  const explanation=p.contrast+'　'+p.a+'：'+a.meaning+'　'+p.b+'：'+b.meaning+'　独自編集・校閲前。'+evidence;
   add(p.id+'-compare','yoji-compare',p.a,p.a+' と '+p.b+' は、どんな点が違うでしょうか。',p.contrast,explanation);
   for(const [suffix,w,prompt] of [['a',p.a,p.caseA],['b',p.b,p.caseB]]){
    // 同じ二語で、想定する選択肢の位置が両カードで異なるようにする。

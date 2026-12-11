@@ -16,6 +16,11 @@ try{
    assert.ok(await ev('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'),grade+' overflow '+width);
    assert.ok(await ev('Array.from(document.querySelectorAll("[data-yoji-studio-filter]")).every(e=>e.getBoundingClientRect().height>=44)'));
   }
+  const reviewed=grade==='pre1'?'捲土重来':'一攫千金';await search(reviewed);
+  await click('[data-yoji-studio-word="'+reviewed+'"] details summary');
+  assert.ok(await ev('document.querySelector("[data-yoji-dictionary-note]").textContent.includes("公式の許容解答は未確認")'));
+  assert.ok(await ev('document.querySelector("[data-yoji-dictionary-link]").href.startsWith("https://www.kanjipedia.jp/kotoba/")'));
+  await search('');
   const word=await ev('document.querySelector("[data-yoji-studio-word]").dataset.yojiStudioWord');await search(word);
   assert.ok(await ev('Array.from(document.querySelectorAll("[data-yoji-studio-word]")).some(e=>e.dataset.yojiStudioWord==='+JSON.stringify(word)+')'));
   await search('NO_SUCH_WORD');assert.ok(await ev('document.querySelector("[data-yoji-studio-status]").textContent.includes("該当する語はありません")'));await search('');

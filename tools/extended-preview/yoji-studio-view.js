@@ -38,6 +38,12 @@ export function yojiStudioPanel({pool,grade,onStart}){
    for(const p of row.pairs)add('compare',p.words.find(w=>w!==row.word)+' と使い分ける',p.id);
    card.append(guide);
    const preview=el('details',undefined,'diagnostic-details');preview.append(el('summary','読み・意味の見本を確認（校閲前）'),el('p',row.reading,'yoji-studio-reading'),el('p',row.cards.meaning.answer),el('small','辞書掲載の読み／意味は独自編集・校閲前'));
+   const review=row.cards.meaning.dictionaryReview;
+   if(review){
+    const p=el('p',review.note+'（公式の許容解答は未確認）','hint');p.dataset.yojiDictionaryNote='';
+    const a=el('a','語義の参照：漢字ペディア');a.href=review.url;a.target='_blank';a.rel='noopener noreferrer';a.dataset.yojiDictionaryLink='';
+    preview.append(p,a);
+   }
    card.append(preview);grid.append(card);
   }
   prev.disabled=page===0;next.disabled=page+1>=r.pages;

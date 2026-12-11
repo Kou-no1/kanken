@@ -1,7 +1,7 @@
 // 四字熟語の編集案と辞書照合、旧カード・保存記録・校閲前の隔離を検証する。
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {contextCards,CONTEXT_FIELDS} from './extended-preview/yoji-context-model.js';
+import {contextCards,CONTEXT_FIELDS,yojiDictionaryReview} from './extended-preview/yoji-context-model.js';
 import {buildStudyPool,newState,rateStudyCard,parseState,selectStudyCards} from './extended-preview/learn-model.js';
 const dir=new URL('./extended-preview/data/',import.meta.url),json=async p=>JSON.parse(await readFile(new URL(p,dir),'utf8'));
 const [data,summary,dictSummary]=await Promise.all([json('yoji-context-drafts.json'),json('summary.json'),json('dictionary-summary.json')]);
@@ -30,8 +30,17 @@ for(const grade of ['pre1','one']){
   const s=selectStudyCards(next.drafts,rated,{field,mode:'free',limit:5});
   assert.equal(s.length,5);assert.ok(s.every(q=>q.field===field));
  }
+ const checked=data.grades[grade].filter(r=>r.dictionaryReview);
+ assert.equal(checked.length,grade==='pre1'?3:5);
+ for(const row of checked){
+  const review=yojiDictionaryReview(row),cards=c.cards.filter(q=>q.word===row.word);
+  assert.equal(cards.length,3);assert.ok(cards.every(q=>q.dictionaryReview.url===review.url&&q.explanation.includes(review.url)&&q.explanation.includes('公式の許容解答は未確認')&&q.reviewStatus==='unreviewed'));
+  assert.ok(cards.every(q=>!next.byId.has(q.id)));
+ }
  const bad=row=>({...data,grades:{...data.grades,[grade]:[row]}});
  const first=data.grades[grade][0];
+ assert.throws(()=>contextCards(bad({...first,dictionaryReview:{url:'https://example.org',checkedAt:'2026-12-12',note:'外部確認用'}}),yoji,grade));
+ assert.throws(()=>contextCards(bad({...first,dictionaryReview:{url:'https://www.kanjipedia.jp/kotoba/0001927000',checkedAt:'2026-12-12',note:''}}),yoji,grade));
  assert.throws(()=>contextCards(bad({...first,word:'存在しない'}),yoji,grade));
  assert.throws(()=>contextCards(bad({...first,context:first.word+'□'}),yoji,grade));
  assert.throws(()=>contextCards(bad({...first,context:'空欄が二個ある文□と□'}),yoji,grade));

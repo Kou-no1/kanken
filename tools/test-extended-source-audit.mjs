@@ -1,3 +1,4 @@
+// 上位級の固定出典監査と付表補正・合成改変の回帰検証。
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {assembleReview,names} from './extended-preview/review-expanded.js';
