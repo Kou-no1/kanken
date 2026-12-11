@@ -1,3 +1,4 @@
+import {upperUnicodeNote} from './upper-unicode-note.js';
 // 出典付き自己確認版。校閲前教材の画面・データを読み込まない。
 import {appendixReviewPanel} from './upper-appendix-review.js';
 // 出典付き自己確認版。校閲前教材のUI・データは読み込まない。
@@ -69,6 +70,7 @@ function question(){
  s.append(el('p',q.prompt));if(q.mode==='writing')s.append(el('p','紙に書いてから見本を見ましょう。','hint'));
  const answer=el('div',undefined,'learn-answer'),ratings=el('div',undefined,'learn-ratings');
  answer.hidden=true;ratings.hidden=true;answer.append(el('h3','見本'),el('strong',q.answer),el('p',q.explanation||''));
+ const unicodeNote=upperUnicodeNote(q,grade);if(unicodeNote)answer.append(unicodeNote);
  if(pool.specialNotes.has(q.id))answer.append(el('p',pool.specialNotes.get(q.id),'learn-note'));
  if(pool.specialGroups.get('geo-name')?.has(q.id))answer.append(el('p','旧称・歴史的表記を含む辞書掲載の地名・国名です。','hint'));
  if(q.referenceUrl){const a=el('a','出典を確認する');a.href=q.referenceUrl;a.target='_blank';a.rel='noopener noreferrer';answer.append(a);}

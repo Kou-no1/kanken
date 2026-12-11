@@ -14,6 +14,7 @@ on:
       - 'tools/lib/extended-index.mjs'
       - 'tools/lib/extended-appendix.mjs'
       - 'tools/lib/upper-source-audit.mjs'
+      - 'tools/lib/upper-priority-review.mjs'
       - 'tools/qa-worksheet.mjs'
       - 'tools/qa-glyph-audit.mjs'
       - 'tools/test-glyph-audit.mjs'
