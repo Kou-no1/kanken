@@ -17,7 +17,7 @@ export function hydrateReferencePool(data,grade){
  if(m?.version!==1||m.grade!==grade||m.revision!==VERSION||m.releaseStatus!=='reference-only-candidate'||m.officialScopeVerified!==false||m.acceptedAnswerVerified!==false||m.license!=='CC BY-SA 4.0'||m.referenceCount!==EXPECTED[grade]||!Array.isArray(data.reference)||data.reference.length!==EXPECTED[grade]||!Array.isArray(data.specialGroups)||!Array.isArray(data.specialNotes)||Object.keys(data).some(k=>!['metadata','reference','specialGroups','specialNotes'].includes(k)))throw Error('公開候補の資料版・級・件数不正');
  const byId=new Map();
  for(const q of data.reference){
-  if(!obj(q)||!str(q.id)||byId.has(q.id)||!allowedFields.has(q.field)||!Object.hasOwn(FIELD_LABELS,q.field)||!str(q.word)||!str(q.prompt)||!str(q.answer)||!['flashcard','kana','writing'].includes(q.mode)||q.gradeScopeVerified!==false||!['source-matched','dictionary-matched'].includes(q.reviewStatus))throw Error('出典付きカード不正');
+  if(!obj(q)||!str(q.id)||byId.has(q.id)||!allowedFields.has(q.field)||!Object.prototype.hasOwnProperty.call(FIELD_LABELS,q.field)||!str(q.word)||!str(q.prompt)||!str(q.answer)||!['flashcard','kana','writing'].includes(q.mode)||q.gradeScopeVerified!==false||!['source-matched','dictionary-matched'].includes(q.reviewStatus))throw Error('出典付きカード不正');
   const source=q.sourceEvidence,legacy=source==='joyo-appendix';
   if(!q.id.startsWith('extended-'+(legacy?(grade==='pre1'?'1.5':'1'):grade)+'-'))throw Error('級混入 '+q.id);
   if(source==='kanjidic2'){if(q.reviewStatus!=='dictionary-matched'||!q.field.startsWith('dict-'))throw Error('辞書区分不正');}

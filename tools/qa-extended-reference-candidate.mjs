@@ -20,7 +20,48 @@ try{
   await send('Page.navigate',{url:base+'mock.html?grade='+grade});await wait('!!document.querySelector("[data-mock-action=resume]")');assert.ok(await ev('document.querySelector("[data-back-to-learn]").href.endsWith("grade='+grade+'")'));
   assert.equal(await ev('localStorage.getItem("candidate-qa-normal-sentinel")'),sentinel);
  }
+ // 正常な保存値を退避し、破損・級違い・復旧時の挙動を実ブラウザで確認する。
+ for(const [grade,other,count] of [['pre1','one','10,510'],['one','pre1','19,649']]){
+  const key='kanken_extended_'+grade+'_selfcheck_v1',otherKey='kanken_extended_'+other+'_selfcheck_v1',mock='kanken_extended_'+grade+'_mock_v1',otherMock='kanken_extended_'+other+'_mock_v1';
+  const readKey=k=>ev('localStorage.getItem('+JSON.stringify(k)+')');
+  const setKey=(k,v)=>ev('localStorage.setItem('+JSON.stringify(k)+','+JSON.stringify(v)+')');
+  const originals=await Promise.all([key,otherKey,mock,otherMock].map(readKey));
+  assert.ok(originals.every(v=>typeof v==='string'&&v.length>0));
+  for(const invalid of ['{broken-json',originals[1]]){
+   await setKey(key,invalid);
+   await send('Page.navigate',{url:base+'learn.html?grade='+grade});
+   await wait('document.querySelector("#learning").textContent.includes("保存済み記録を安全に読み込めない")');
+   assert.equal(await ev('document.querySelector("[data-mode=recommended]")'),null);
+   await click('[data-field=yoji-dict-read]');await click('[data-start]');await click('[data-reveal]');await clickText('見本を確認した');
+   assert.equal(await readKey(key),invalid);assert.equal(await readKey(otherKey),originals[1]);
+  }
+  await setKey(key,originals[0]);
+  await send('Page.navigate',{url:base+'learn.html?grade='+grade});
+  await wait('!!document.querySelector("[data-mode=recommended]")');
+  assert.ok(await ev('document.querySelector("#learning").textContent.includes("'+count+'")'));
+  // 画面上の級切替でも別級の記録は変化しない。
+  await click('[data-grade='+other+']');
+  await wait('document.querySelector("[data-candidate-mock]").href.endsWith("grade='+other+'") && !!document.querySelector("[data-mode=recommended]")');
+  await click('[data-grade='+grade+']');
+  await wait('document.querySelector("[data-candidate-mock]").href.endsWith("grade='+grade+'") && !!document.querySelector("[data-mode=recommended]")');
+  assert.equal(await readKey(key),originals[0]);assert.equal(await readKey(otherKey),originals[1]);
+  for(const invalid of ['{broken-json',originals[3]]){
+   await setKey(mock,invalid);
+   await send('Page.navigate',{url:base+'mock.html?grade='+grade});
+   await wait('!!document.querySelector("[data-mock-action=reload]")');
+   assert.equal(await ev('document.querySelector("[data-mock-action=start]")'),null);
+   assert.equal(await ev('document.querySelector("[data-mock-action=resume]")'),null);
+   assert.equal(await readKey(mock),invalid);assert.equal(await readKey(otherMock),originals[3]);
+  }
+  await setKey(mock,originals[2]);
+  await send('Page.navigate',{url:base+'mock.html?grade='+grade});await wait('!!document.querySelector("[data-mock-action=resume]")');
+  assert.deepEqual(await Promise.all([key,otherKey,mock,otherMock].map(readKey)),originals);
+ }
+ await send('Page.navigate',{url:base+'sources.html'});await wait('document.title.includes("出典・利用条件")');
+ assert.ok(await ev('document.body.textContent.includes("CC BY-SA 4.0") && document.body.textContent.includes("未確認")'));
+ assert.equal(await ev('document.querySelector("meta[name=robots]").content'),'noindex,nofollow');
+ assert.equal(await ev('navigator.serviceWorker.getRegistrations().then(r=>r.length)'),0);
  for(const path of ['review.html','format.html','data/yoji-context-drafts.json','data/format-extra-pre1.json','learn-model.js','format-reserve-model.js','sw.js','../../index.html'])assert.equal((await fetch(base+path)).status,404,path);
  assert.deepEqual(errors,[]);
- console.log('UPPER REFERENCE CANDIDATE BROWSER PASS: isolated mount, both grades, widths, study and mock storage, pack, draft files 404');
+ console.log('UPPER REFERENCE CANDIDATE BROWSER PASS: isolated mount, both grades, widths, study and mock storage, pack, corrupted and wrong-grade records, recovery, grade switching, sources, no SW, draft files 404');
 }finally{await b.close();}

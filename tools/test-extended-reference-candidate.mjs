@@ -15,6 +15,8 @@ for(const grade of ['pre1','one']){
  assert.throws(()=>hydrateReferencePool({...raw,drafts:[]},grade));
  assert.throws(()=>hydrateReferencePool(raw,grade==='pre1'?'one':'pre1'));
  assert.throws(()=>hydrateReferencePool({...raw,metadata:{...raw.metadata,officialScopeVerified:true}},grade));
+ // Safari 15.0等、Object.hasOwnが存在しない環境でも読めること。
+ const hasOwn=Object.hasOwn;try{Object.hasOwn=undefined;assert.equal(hydrateReferencePool(raw,grade).reference.length,CANDIDATE_COUNTS[grade]);}finally{Object.hasOwn=hasOwn;}
  const bad={...raw,reference:[{...raw.reference[0],reviewStatus:'unreviewed'},...raw.reference.slice(1)]};assert.throws(()=>hydrateReferencePool(bad,grade));
 }
 console.log('UPPER REFERENCE SNAPSHOT PASS: both grades, all IDs, original references, mock selection, draft rejection');
