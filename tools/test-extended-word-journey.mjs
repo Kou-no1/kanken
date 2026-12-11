@@ -1,3 +1,4 @@
+// 語の学習ステップと検索結果の対応を検証する。
 import {buildWordJourneys,searchWordJourneys} from './extended-preview/word-journey.js';
 function checkJourneys(build,search){
  let n=0;const ok=(v,m)=>{if(!v)throw Error(m);n++;};const raises=(f,m)=>{let x=false;try{f()}catch{x=true}ok(x,m);};

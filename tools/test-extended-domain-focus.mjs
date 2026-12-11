@@ -1,3 +1,4 @@
+// 分野別の学習提案と対象カードの選択を検証する。
 import {focusAdvice,selectDomainFocus} from './extended-preview/domain-focus.js';
 function focusTests(advice,select){
  let n=0;const ok=(v,msg)=>{if(!v)throw Error(msg);n++;};const throws=(f,msg)=>{let error=false;try{f();}catch{error=true;}ok(error,msg);};

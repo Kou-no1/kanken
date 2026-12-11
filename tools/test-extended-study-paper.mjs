@@ -1,3 +1,4 @@
+// 学習プリントの出典条件と問題選択を検証する。
 import {paperCandidates,makeStudyPaper} from './extended-preview/study-paper-model.js';
 function paperModelTests(candidates,make){
  let n=0;const ok=(x,m)=>{if(!x)throw Error(m);n++},throws=(f,m)=>{let b=false;try{f()}catch{b=true}ok(b,m)};

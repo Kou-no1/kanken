@@ -1,3 +1,4 @@
+// 集中学習冊子の印刷構造と問題・解答の対応を検証する。
 import {buildStudyBookletHtml,openStudyBooklet} from './extended-preview/study-paper-print.js';
 function bookletPrintTests(build,open){
  let n=0;const ok=(x,m)=>{if(!x)throw Error(m);n++},throws=(f,m)=>{let b=false;try{f()}catch{b=true}ok(b,m)};

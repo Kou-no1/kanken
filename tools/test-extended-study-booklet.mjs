@@ -1,3 +1,4 @@
+// 集中学習冊子の日別配分と重複防止を検証する。
 import {makeStudyBooklet} from './extended-preview/study-booklet-model.js';
 function bookletTests(make){
  let n=0;const ok=(x,m)=>{if(!x)throw Error(m);n++},throws=(f,m)=>{let b=false;try{f()}catch{b=true}ok(b,m)};

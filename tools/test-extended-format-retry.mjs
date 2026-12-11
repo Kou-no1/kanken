@@ -1,3 +1,4 @@
+// 大問別の再挑戦と復習対象の抽出を検証する。
 import {buildFormatRetry,retryRecovery} from './extended-preview/format-retry.js';
 function runTests(build,recover){
  let n=0;const ok=(v,msg)=>{if(!v)throw Error(msg);n++;};const raises=(f,msg)=>{let x=false;try{f()}catch{x=true}ok(x,msg);};

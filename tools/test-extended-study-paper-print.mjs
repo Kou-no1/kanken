@@ -1,3 +1,4 @@
+// 学習プリントの印刷構造と解答の分離を検証する。
 import {buildStudyPaperHtml,openStudyPaper} from './extended-preview/study-paper-print.js';
 function printTests(build,open){
  let n=0;const ok=(x,m)=>{if(!x)throw Error(m);n++},throws=(f,m)=>{let b=false;try{f()}catch{b=true}ok(b,m)};

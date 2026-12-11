@@ -1,3 +1,4 @@
+// 直前対策の印刷ページと出力条件を検証する。
 import {buildFinalReviewPaper,openFinalReviewPaper} from './extended-preview/final-review-print.js';
 function checkPaper(build,open){
   let checks=0;
