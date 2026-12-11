@@ -5,6 +5,7 @@ import {diagnosticResult} from './diagnostic-model.js';
 import {finalReviewPanel} from './final-review-view.js';
 import {wordJourneyPanel} from './word-journey-view.js';
 import {studyPaperPanel} from './study-paper-view.js';
+import {studyBookletPanel} from './study-booklet-view.js';
 const host=document.querySelector('#learning'),el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
 const btn=(label,action,cls)=>{const e=el('button',label,cls);e.type='button';e.addEventListener('click',action);return e;};
 const cache=new Map(),get=path=>{if(!cache.has(path))cache.set(path,fetch('data/'+path).then(r=>{if(!r.ok)throw Error('資料取得失敗');return r.json();}).catch(e=>{cache.delete(path);throw e;}));return cache.get(path);};
@@ -62,6 +63,7 @@ function draw(){
   host.append(diagnosticPanel({grade,pool,state,settingsCache,onStart:begin,onSettingsSaved:()=>{host.querySelector('#final-review')?.replaceWith(finalPanel());}}),finalPanel());
   host.append(wordJourneyPanel({pool,grade,onStart:row=>{draft=false;field='all';startSession(row.steps.map(s=>s.card),'word-journey');}}));
   host.append(studyPaperPanel({pool,grade,state}));
+  host.append(studyBookletPanel({pool,grade}));
  }
  const s=panel('2. 学習内容を選ぶ');
  s.append(el('p','出典付きカードはKANJIDIC2・JMdict・常用漢字表付表の参照です。読みが複数ある語はすべての掲載読みを示します。書き取りは一字穴埋めの見本確認です。個々の級の出題範囲・許容字体は未確認。自己評価は合否・正答率ではありません。','hint'));
