@@ -10,6 +10,7 @@ import {pocketCardPanel} from './pocket-card-view.js';
 import {studyPackPanel} from './study-pack-view.js';
 import {upperScopePanel} from './upper-scope-view.js';
 import {upperHomePanel} from './upper-home-view.js';
+import {upperProgressPanel} from './upper-progress-view.js';
 const host=document.querySelector('#learning'),el=(tag,t,cls)=>{const e=document.createElement(tag);if(t!==undefined)e.textContent=t;if(cls)e.className=cls;return e;};
 const button=(t,fn,cls)=>{const b=el('button',t,cls);b.type='button';b.addEventListener('click',fn);return b;};
 const panel=t=>{const s=el('section',undefined,'panel');s.append(el('h2',t));return s;};
@@ -26,13 +27,15 @@ function draw(){
  picker.append(g);host.replaceChildren(picker);
  if(!pool){const p=panel('教材の読み込み');p.append(el('p',error||'教材を確認しています。'));if(error)p.append(button('再試行',()=>load(grade)));host.append(p);return;}
  const m=studyMetrics(pool.reference,state||newState(grade),Date.now()),meta=panel(GRADE_LABELS[grade]+'の学習状況'),tiles=el('div',undefined,'learn-metrics');
- for(const [label,n] of [['出典付きカード',m.total],['自己確認済み',m.seen],['復習期限到来',m.due],['未確認',m.newCount]]){const t=el('div');t.append(el('strong',fmt(n)),el('span',label));tiles.append(t);}
+ for(const [label,n] of [['出典付きカード',m.total],['自己確認済み',m.seen],['復習期限到来',m.due],['未確認',m.newCount]]){const t=el('div');t.append(el('strong',!state&&label!=='出典付きカード'?'—':fmt(n)),el('span',label));tiles.append(t);}
  meta.append(tiles,el('p','この試用候補は公式の級別範囲・別解・採点を保証しません。意味・用例の校閲前カード、大問別の編集教材、校閲作業画面は含みません。国字の読み・表記は出典参照ですが、説明・例文は独自編集です。','learn-note'));
  if(error)meta.append(el('p',error,'error'));
  const begin=(cards,type)=>{field='all';sessionSeen.clear();start(cards,type);};
  const final=()=>finalReviewPanel({grade,pool,state,onStart:begin});
+ const progress=()=>upperProgressPanel({pool,grade,state,onStart:cards=>{field='all';mode='review';sessionSeen.clear();start(cards);},onPlan:()=>{const t=host.querySelector('[data-diagnostic]');t?.scrollIntoView({block:'start'});t?.querySelector('[data-plan-date]')?.focus();}});
+ const onSettingsSaved=()=>{host.querySelector('#final-review')?.replaceWith(final());host.querySelector('[data-upper-progress]')?.replaceWith(progress());};
  host.append(upperHomePanel({pool,grade,state,host,onStart:(cards,nextMode)=>{field='all';mode=nextMode;limit=10;sessionSeen.clear();start(cards);}}));
- host.append(studyPackPanel({pool,grade,state,host,referenceOnly:true}),meta,upperScopePanel({pool,grade,onChoose:id=>{field=id;sessionSeen.clear();draw();const target=host.querySelector('[data-field="'+id+'"]');target?.focus();target?.scrollIntoView({block:'center'});}}),diagnosticPanel({grade,pool,state,settingsCache,onStart:begin,onSettingsSaved:()=>host.querySelector('#final-review')?.replaceWith(final())}),final(),studyPaperPanel({pool,grade,state}),studyBookletPanel({pool,grade}),pocketCardPanel({pool,grade,state}));
+ host.append(progress(),studyPackPanel({pool,grade,state,host,referenceOnly:true}),meta,upperScopePanel({pool,grade,onChoose:id=>{field=id;sessionSeen.clear();draw();const target=host.querySelector('[data-field="'+id+'"]');target?.focus();target?.scrollIntoView({block:'center'});}}),diagnosticPanel({grade,pool,state,settingsCache,onStart:begin,onSettingsSaved}),final(),studyPaperPanel({pool,grade,state}),studyBookletPanel({pool,grade}),pocketCardPanel({pool,grade,state}));
  const choose=panel('2. 分野を選ぶ'),fields=el('div',undefined,'learn-grid');
  for(const id of ['all',...Object.keys(FIELD_LABELS).filter(f=>pool.reference.some(q=>matchesStudyField(q,f,pool.specialGroups)))]){
   const n=pool.reference.filter(q=>matchesStudyField(q,id,pool.specialGroups)).length,b=choice(id==='all'?'すべて':FIELD_LABELS[id],fmt(n)+'枚',field===id,()=>{field=id;sessionSeen.clear();draw();host.querySelector('[data-field="'+id+'"]')?.focus();});b.dataset.field=id;fields.append(b);

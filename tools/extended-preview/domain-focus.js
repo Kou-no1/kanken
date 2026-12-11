@@ -13,7 +13,7 @@ export function selectDomainFocus(cards,ratings,{mode='review',limit=10,now=Date
  for(const q of cards){
   if(!q||typeof q.id!=='string'||!q.id||seen.has(q.id)||q.gradeScopeVerified!==false||!(q.reviewStatus==='dictionary-matched'&&q.sourceEvidence==='kanjidic2'||q.reviewStatus==='source-matched'&&['joyo-appendix','jmdict','kanjipedia'].includes(q.sourceEvidence)))throw Error('重点練習対象外');
   seen.add(q.id);
-  const r=Object.hasOwn(ratings,q.id)?ratings[q.id]:null;
+  const r=Object.prototype.hasOwnProperty.call(ratings,q.id)?ratings[q.id]:null;
   if(!r){fresh.push(q);continue;}
   if(!['again','good'].includes(r.rating)||!Number.isSafeInteger(r.dueAt)||r.dueAt<0)throw Error('評価記録不正');
   if(r.dueAt<=now)due.push(q);

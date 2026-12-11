@@ -10,6 +10,7 @@ import {pocketCardPanel} from './pocket-card-view.js';
 import {yojiStudioPanel} from './yoji-studio-view.js';
 import {studyPackPanel} from './study-pack-view.js';
 import {upperHomePanel} from './upper-home-view.js';
+import {upperProgressPanel} from './upper-progress-view.js';
 import {makeStoryAtlas} from './story-atlas-model.js';
 import {storyAtlasPanel} from './story-atlas-view.js';
 import {correctionCompare,glyphFinder} from './character-compare-view.js';
@@ -42,9 +43,10 @@ function gradePicker(){
 function draw(){
  host.replaceChildren(gradePicker());
  if(!pool){const s=panel('教材の読み込み');s.append(el('p',error||'教材を確認しています。'));if(error)s.append(btn('再試行',()=>load(grade)));host.append(s);return;}
- if(!draft)host.append(upperHomePanel({pool,grade,state,host,onStart:(cards,nextMode)=>{draft=false;field='all';mode=nextMode;limit=10;sessionSeen.clear();startSession(cards);}}),studyPackPanel({pool,grade,state,host}));
+ const progress=()=>upperProgressPanel({pool,grade,state,onStart:cards=>{draft=false;field='all';mode='review';sessionSeen.clear();startSession(cards);},onPlan:()=>{const t=host.querySelector('[data-diagnostic]');t?.scrollIntoView({block:'start'});t?.querySelector('[data-plan-date]')?.focus();}});
+ if(!draft)host.append(upperHomePanel({pool,grade,state,host,onStart:(cards,nextMode)=>{draft=false;field='all';mode=nextMode;limit=10;sessionSeen.clear();startSession(cards);}}),progress(),studyPackPanel({pool,grade,state,host}));
  const meta=panel(GRADE_LABELS[grade]+'の学習状況'),metrics=studyMetrics(pool.reference,state||newState(grade),Date.now()),grid=el('div',undefined,'learn-metrics');
- for(const [label,n] of [['出典付きカード',metrics.total],['自己確認済み',metrics.seen],['今日の復習',metrics.due],['未確認',metrics.newCount]]){const c=el('div');c.append(el('strong',number(n)),el('span',label));grid.append(c);}
+ for(const [label,n] of [['出典付きカード',metrics.total],['自己確認済み',metrics.seen],['今日の復習',metrics.due],['未確認',metrics.newCount]]){const c=el('div');c.append(el('strong',!state&&label!=='出典付きカード'?'—':number(n)),el('span',label));grid.append(c);}
  meta.append(grid,el('p','候補親字 '+number(pool.parentRows)+'件・辞書照合 '+number(pool.matched)+'件・未解決字形 '+number(pool.unresolved)+'件。公式の対象字数とは異なります。','learn-note'));
  if(pool.vocabulary)meta.append(el('p','新しい辞書語彙：'+number(pool.vocabulary.words)+'語／一字書き取り '+number(pool.vocabulary.writing)+'枚。候補字の語彙収録 '+number(pool.vocabulary.covered)+' / '+number(pool.vocabulary.focusTotal)+'字。','learn-note'));
  if(pool.yoji)meta.append(el('p','四字熟語：'+number(pool.yoji.words)+'語／一字書き取り '+number(pool.yoji.writing)+'枚。辞書参照・語義と出題級は未確認。','learn-note'));
@@ -71,7 +73,7 @@ function draw(){
  if(!draft){
   const begin=(cards,kind)=>{draft=false;field='all';sessionSeen.clear();startSession(cards,kind);};
   const finalPanel=()=>finalReviewPanel({grade,pool,state,onStart:begin});
-  host.append(diagnosticPanel({grade,pool,state,settingsCache,onStart:begin,onSettingsSaved:()=>{host.querySelector('#final-review')?.replaceWith(finalPanel());}}),finalPanel());
+  host.append(diagnosticPanel({grade,pool,state,settingsCache,onStart:begin,onSettingsSaved:()=>{host.querySelector('#final-review')?.replaceWith(finalPanel());host.querySelector('[data-upper-progress]')?.replaceWith(progress());}}),finalPanel());
   host.append(wordJourneyPanel({pool,grade,onStart:row=>{draft=false;field='all';startSession(row.steps.map(s=>s.card),'word-journey');}}));
   host.append(yojiStudioPanel({pool,grade,onStart:cards=>{draft=false;field='all';startSession(cards,'word-journey');}}));
   host.append(studyPaperPanel({pool,grade,state}));
