@@ -27,3 +27,6 @@
 
 /* 最新確認日別の集計。色だけでなく数値を必ず表示する。 */
 .upper-progress-days{display:grid;gap:8px;margin:.75em 0}.upper-progress-day{display:grid;grid-template-columns:3.8em minmax(0,1fr) minmax(3.7em,auto);align-items:center;gap:8px;font-size:.95rem}.upper-progress-day progress{width:100%;height:14px}.upper-progress-day strong{text-align:right;overflow-wrap:anywhere}[data-upper-progress] .buttons{flex-wrap:wrap}[data-upper-progress] h4{margin:.4em 0}
+
+/* 目標・達成バッジは色だけに依存せず、文字と進捗数値で伝える。 */
+.upper-daily progress{width:100%;height:18px}.upper-daily [data-daily-count]{font-size:clamp(1.4rem,5vw,2rem)}.upper-milestones{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:8px}.upper-milestone{border:1px solid var(--line);border-radius:12px;min-width:0;padding:12px;display:grid;gap:4px;overflow-wrap:anywhere}.upper-milestone[data-earned=true]{border:2px solid #32775a}.upper-milestone-status{font-size:.85rem;font-weight:700}.upper-milestone p{margin:0}

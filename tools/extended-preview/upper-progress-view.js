@@ -17,6 +17,27 @@ export function upperProgressPanel({pool,grade,state,onStart,onPlan}){
   const tile=el('div');tile.dataset.progressMetric=key;tile.append(el('strong',fmt(n)+'枚'),el('span',label));grid.append(tile);
  }
  s.append(grid,el('p','カードごとの最新の自己評価です。「もう一度」と「復習期限到来」は重なる場合があります。正答率・公式合格率ではありません。','hint'));
+ // 目標の表示は既存の計画と、今日が最終確認日である異なるカードの枚数から計算する。
+ const daily=el('section',undefined,'diagnostic-row upper-daily');daily.dataset.dailyGoal='';
+ daily.append(el('h3','今日の学習目標'));
+ if(report.goal){
+  const goal=report.goal,progress=el('progress');progress.max=goal.target;progress.value=Math.min(goal.count,goal.target);progress.setAttribute('aria-label','今日の確認カード数の目標');
+  const amount=el('strong',fmt(goal.count)+' / '+goal.target+'枚');amount.dataset.dailyCount='';
+  const status=el('p',goal.complete?'今日の目標を達成！':goal.cards.length?'あと '+goal.remaining+'枚で達成':'今すぐ確認できる期限到来・未確認カードがありません。自由練習も選べます。','hint');status.dataset.dailyStatus='';
+  daily.append(amount,progress,status,el('p','今日が最終確認日の異なるカードを数えます。同じカードは1枚。目標は計画設定の1日枚数（未設定時20枚）です。','hint'));
+  const launch=btn(goal.complete?'今日の目標達成':goal.cards.length?'目標に向けて '+goal.cards.length+'枚を始める':'対象カードなし',()=>{if(goal.cards.length)onStart(goal.cards,'goal');},'learn-action');launch.dataset.dailyStart='';launch.disabled=!goal.cards.length;daily.append(launch);
+ }else daily.append(el('p','保存済み計画を安全に読み込めないため、目標を表示しません。','hint'));
+ const edit=btn('1日の目標を設定',onPlan);edit.dataset.dailySettings='';daily.append(edit);s.append(daily);
+ const badges=el('details',undefined,'diagnostic-details');badges.dataset.studyMilestones='';
+ const earned=report.milestones.filter(m=>m.earned).length,next=report.milestones.find(m=>!m.earned);
+ badges.append(el('summary','学習達成バッジ（'+earned+' / '+report.milestones.length+'）'));
+ badges.append(el('p',next?'次の目標：'+next.label+'まであと '+fmt(next.target-next.current)+'枚':'現在の達成目標をすべて確認しました。','hint'));
+ const badgeGrid=el('div',undefined,'upper-milestones');
+ for(const m of report.milestones){
+  const item=el('article',undefined,'upper-milestone');item.dataset.milestone=m.id;item.dataset.earned=String(m.earned);
+  item.append(el('span',m.earned?'達成':'未達成','upper-milestone-status'),el('strong',m.label),el('p',fmt(m.current)+' / '+fmt(m.target)+'枚'));badgeGrid.append(item);
+ }
+ badges.append(badgeGrid,el('p','累計の異なる確認カード数から級別に判定します。学力・正答率・合格を保証するものではありません。別の保存領域や報酬は作りません。','hint'));s.append(badges);
  const quick=el('div',undefined,'diagnostic-row');quick.append(el('h3','「もう一度」を集中復習'));
  const note=el('p','','hint');note.dataset.againCount='';
  let domain='all',limit=10;

@@ -32,7 +32,7 @@ function draw(){
  if(error)meta.append(el('p',error,'error'));
  const begin=(cards,type)=>{field='all';sessionSeen.clear();start(cards,type);};
  const final=()=>finalReviewPanel({grade,pool,state,onStart:begin});
- const progress=()=>upperProgressPanel({pool,grade,state,onStart:cards=>{field='all';mode='review';sessionSeen.clear();start(cards);},onPlan:()=>{const t=host.querySelector('[data-diagnostic]');t?.scrollIntoView({block:'start'});t?.querySelector('[data-plan-date]')?.focus();}});
+ const progress=()=>upperProgressPanel({pool,grade,state,onStart:(cards,type)=>{field='all';mode=type==='goal'?'recommended':'review';sessionSeen.clear();start(cards);},onPlan:()=>{const t=host.querySelector('[data-diagnostic]');t?.scrollIntoView({block:'start'});t?.querySelector('[data-plan-date]')?.focus();}});
  const onSettingsSaved=()=>{host.querySelector('#final-review')?.replaceWith(final());host.querySelector('[data-upper-progress]')?.replaceWith(progress());};
  host.append(upperHomePanel({pool,grade,state,host,onStart:(cards,nextMode)=>{field='all';mode=nextMode;limit=10;sessionSeen.clear();start(cards);}}));
  host.append(progress(),studyPackPanel({pool,grade,state,host,referenceOnly:true}),meta,upperScopePanel({pool,grade,onChoose:id=>{field=id;sessionSeen.clear();draw();const target=host.querySelector('[data-field="'+id+'"]');target?.focus();target?.scrollIntoView({block:'center'});}}),diagnosticPanel({grade,pool,state,settingsCache,onStart:begin,onSettingsSaved}),final(),studyPaperPanel({pool,grade,state}),studyBookletPanel({pool,grade}),pocketCardPanel({pool,grade,state}));

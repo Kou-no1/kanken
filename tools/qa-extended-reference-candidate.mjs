@@ -11,6 +11,15 @@ try{
   assert.equal(await ev('document.querySelectorAll("[data-home-action]").length'),7);
   assert.equal(await ev('document.querySelector("[data-again-start]").disabled'),true);
   assert.equal(await ev('document.querySelector("[data-progress-metric=seen] strong").textContent'),'0枚');
+  assert.equal(await ev('document.querySelector("[data-daily-count]").textContent'),'0 / 20枚');
+  assert.equal(await ev('document.querySelectorAll("[data-milestone][data-earned=true]").length'),0);
+  await click('[data-daily-start]');assert.ok(await ev('document.querySelector("#learning h2").textContent.includes("1 / 20枚")'));
+  await clickText('学習内容を選び直す');
+  assert.equal(await ev('localStorage.getItem("kanken_extended_'+grade+'_selfcheck_v1")'),null);
+  await click('[data-daily-settings]');await click('[data-plan-budget="10"]');await click('[data-plan-save]');
+  await wait('document.querySelector("[data-daily-count]").textContent==="0 / 10枚"');
+  await click('[data-plan-budget="20"]');await click('[data-plan-save]');
+  await wait('document.querySelector("[data-daily-count]").textContent==="0 / 20枚"');
   await ev('document.querySelector("[data-upper-progress] details").open=true');
   assert.equal(await ev('document.querySelectorAll("[data-progress-domain]").length'),6);
   assert.equal(await ev('document.querySelectorAll("[data-progress-date]").length'),7);
@@ -41,6 +50,9 @@ try{
   assert.equal(await ev('Object.keys(JSON.parse(localStorage.getItem("kanken_extended_'+grade+'_selfcheck_v1")).ratings).length'),1);
   assert.equal(await ev('document.querySelector("[data-home-action=review]").disabled'),false);
   assert.equal(await ev('document.querySelector("[data-progress-metric=again] strong").textContent'),'1枚');
+  assert.equal(await ev('document.querySelector("[data-daily-count]").textContent'),'1 / 20枚');
+  assert.equal(await ev('document.querySelector("[data-milestone=first]").dataset.earned'),'true');
+  assert.equal(await ev('document.querySelector("[data-milestone=ten]").dataset.earned'),'false');
   assert.equal(await ev('document.querySelector("[data-progress-metric=seen] strong").textContent'),'1枚');
   await click('[data-again-domain=radical]');assert.equal(await ev('document.querySelector("[data-again-start]").disabled'),true);
   await click('[data-again-domain=all]');await click('[data-again-limit="5"]');await click('[data-again-start]');
@@ -68,6 +80,8 @@ try{
    await wait('document.querySelector("#learning").textContent.includes("保存済み記録を安全に読み込めない")');
    assert.equal(await ev('document.querySelector("[data-mode=recommended]")'),null);
    assert.equal(await ev('document.querySelector("[data-again-start]")'),null);
+   assert.equal(await ev('document.querySelector("[data-daily-goal]")'),null);
+   assert.equal(await ev('document.querySelector("[data-study-milestones]")'),null);
    assert.ok(await ev('document.querySelector("[data-upper-progress]").textContent.includes("記録を安全に読み込めない")'));
    for(const action of ['review','diagnostic','final'])assert.equal(await ev('document.querySelector("[data-home-action='+action+']").disabled'),true);
    await click('[data-home-action=today]');await click('[data-reveal]');await clickText('学習内容を選び直す');

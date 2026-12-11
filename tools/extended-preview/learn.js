@@ -43,7 +43,7 @@ function gradePicker(){
 function draw(){
  host.replaceChildren(gradePicker());
  if(!pool){const s=panel('教材の読み込み');s.append(el('p',error||'教材を確認しています。'));if(error)s.append(btn('再試行',()=>load(grade)));host.append(s);return;}
- const progress=()=>upperProgressPanel({pool,grade,state,onStart:cards=>{draft=false;field='all';mode='review';sessionSeen.clear();startSession(cards);},onPlan:()=>{const t=host.querySelector('[data-diagnostic]');t?.scrollIntoView({block:'start'});t?.querySelector('[data-plan-date]')?.focus();}});
+ const progress=()=>upperProgressPanel({pool,grade,state,onStart:(cards,type)=>{draft=false;field='all';mode=type==='goal'?'recommended':'review';sessionSeen.clear();startSession(cards);},onPlan:()=>{const t=host.querySelector('[data-diagnostic]');t?.scrollIntoView({block:'start'});t?.querySelector('[data-plan-date]')?.focus();}});
  if(!draft)host.append(upperHomePanel({pool,grade,state,host,onStart:(cards,nextMode)=>{draft=false;field='all';mode=nextMode;limit=10;sessionSeen.clear();startSession(cards);}}),progress(),studyPackPanel({pool,grade,state,host}));
  const meta=panel(GRADE_LABELS[grade]+'の学習状況'),metrics=studyMetrics(pool.reference,state||newState(grade),Date.now()),grid=el('div',undefined,'learn-metrics');
  for(const [label,n] of [['出典付きカード',metrics.total],['自己確認済み',metrics.seen],['今日の復習',metrics.due],['未確認',metrics.newCount]]){const c=el('div');c.append(el('strong',!state&&label!=='出典付きカード'?'—':number(n)),el('span',label));grid.append(c);}
