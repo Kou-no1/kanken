@@ -31,7 +31,7 @@ for(const grade of ['pre1','one']){
   assert.equal(s.length,5);assert.ok(s.every(q=>q.field===field));
  }
  const checked=data.grades[grade].filter(r=>r.dictionaryReview);
- assert.equal(checked.length,9);
+ assert.equal(checked.length,grade==='pre1'?17:18);
  for(const row of checked){
   const review=yojiDictionaryReview(row),cards=c.cards.filter(q=>q.word===row.word);
   assert.equal(cards.length,3);assert.ok(cards.every(q=>q.dictionaryReview.url===review.url&&q.explanation.includes(review.url)&&q.explanation.includes('公式の許容解答は未確認')&&q.reviewStatus==='unreviewed'));
@@ -43,6 +43,10 @@ for(const grade of ['pre1','one']){
   assert.ok(checked.find(r=>r.word==='鳩首協議').dictionaryReview.note.includes('見出しは鳩首凝議'));
   assert.ok(checked.find(r=>r.word==='自家撞着').dictionaryReview.note.includes('撞著'));
  }else assert.ok(checked.find(r=>r.word==='喧喧囂囂').dictionaryReview.note.includes('討論に限らない'));
+ const newlyChecked=grade==='pre1'?['呆然自失','周章狼狽','獅子奮迅','猪突猛進','曖昧模糊','暗中摸索','意気軒昂','欣喜雀躍']:['一気呵成','勇往邁進','慇懃無礼','旁若無人','紆余曲折','波瀾万丈','意気沮喪','疲労困憊','茫然自失'];
+ assert.ok(newlyChecked.every(w=>checked.some(r=>r.word===w)));
+ if(grade==='pre1')assert.ok(checked.find(r=>r.word==='呆然自失').dictionaryReview.note.includes('見出しは茫然自失'));
+ else assert.ok(checked.find(r=>r.word==='旁若無人').dictionaryReview.note.includes('見出しは傍若無人'));
  const bad=row=>({...data,grades:{...data.grades,[grade]:[row]}});
  const first=data.grades[grade][0];
  assert.throws(()=>contextCards(bad({...first,dictionaryReview:{url:'https://example.org',checkedAt:'2026-12-12',note:'外部確認用'}}),yoji,grade));

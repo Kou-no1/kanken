@@ -23,7 +23,8 @@ for(const grade of ['pre1','one']){
   if(q.field==='yoji-origin')assert.match(q.referenceUrl,/^https:\/\/www\.kanjipedia\.jp\/kotoba\/\d+$/);
  }
  for(const field of DEEP_FIELDS)assert.ok(selectStudyCards(next.drafts,rated,{field,mode:'free',limit:5}).every(q=>q.field===field));
- const checkedIds=grade==='pre1'?['retry','reason','discussion','rules']:['money','mix','debate','action'];
+ const checkedIds=yojiDeep.grades[grade].pairs.map(p=>p.id);
+ assert.equal(checkedIds.length,8);
  for(const id of checkedIds){
   const cards=pack.cards.filter(q=>q.id.includes('-yoji-deep-'+id+'-'));
   assert.equal(cards.length,3);
@@ -32,6 +33,10 @@ for(const grade of ['pre1','one']){
  for(const id of (grade==='pre1'?['reason','discussion','rules']:['debate','action'])){
   const comparison=pack.cards.find(q=>q.id.endsWith('-'+id+'-compare'));
   assert.ok(comparison&&/両方|重なる/.test(comparison.answer));
+ }
+ for(const id of (grade==='pre1'?['surprise','energy','clarity','feeling']:['drive','manners','path','exhaust'])){
+  const comparison=pack.cards.find(q=>q.id.endsWith('-'+id+'-compare'));
+  assert.ok(comparison&&/両方|どちらも/.test(comparison.answer));
  }
  const part=yojiDeep.grades[grade],bad=changes=>({...yojiDeep,grades:{...yojiDeep.grades,[grade]:{...part,...changes}}});
  assert.throws(()=>deepCards(bad({pairs:[{...part.pairs[0],b:part.pairs[0].a}]}),yojiContext,yoji,grade));
