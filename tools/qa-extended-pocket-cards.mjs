@@ -22,7 +22,7 @@ async function printCheck(name,html,count){
  await send('Page.setDocumentContent',{frameId:frame,html});
  await wait('!!document.querySelector(".sheet")');await ev('document.fonts.ready.then(()=>true)');
  const expected=Math.ceil(count/4);
- const sheets=await ev('Array.from(document.querySelectorAll(".sheet"),s=>Array.from(s.querySelectorAll(".card"),c=>({number:c.dataset.cardNo,labels:Array.from(c.querySelectorAll(".label span:last-child"),e=>e.textContent),word:c.querySelector(".word").textContent,reading:c.querySelector(".reading").textContent})))');
+ const sheets=await ev('Array.from(document.querySelectorAll(".sheet"),s=>{const top=s.getBoundingClientRect().top;const rect=e=>{const r=e.getBoundingClientRect();return {left:r.left,top:r.top-top,width:r.width,height:r.height};};return Array.from(s.querySelectorAll(".card"),c=>({number:c.dataset.cardNo,labels:Array.from(c.querySelectorAll(".label span:last-child"),e=>e.textContent),word:c.querySelector(".word").textContent,reading:c.querySelector(".reading").textContent,wordRect:rect(c.querySelector(".word")),readingRect:rect(c.querySelector(".reading"))}));})');
  assert.equal(sheets.length,expected,name+' sheet count');
  assert.equal(sheets.flat().length,count,name+' card count');
  assert.ok(sheets.every((s,i)=>s.length===Math.min(4,count-4*i)),name+' page allocation');
@@ -44,13 +44,14 @@ async function printCheck(name,html,count){
  for(let i=1;i<=expected;i++){
   const text=compact(execFileSync('pdftotext',['-f',String(i),'-l',String(i),'-layout',file,'-'],{encoding:'utf8'}));
   assert.ok(text.length>30,name+' blank page '+i);
-  const half=right=>compact(execFileSync('pdftotext',['-f',String(i),'-l',String(i),'-layout','-r','72','-x',right?'298':'0','-y','0','-W','298','-H','842',file,'-'],{encoding:'utf8'}));
-  const leftText=half(false),rightText=half(true);
+  const crop=(r,layout)=>{const x=Math.max(0,Math.floor(34.02+r.left*.75-2)),y=Math.max(0,Math.floor(34.02+r.top*.75-2)),w=Math.ceil(r.width*.75+4),h=Math.ceil(r.height*.75+4);return compact(execFileSync('pdftotext',['-f',String(i),'-l',String(i),layout,'-r','72','-x',String(x),'-y',String(y),'-W',String(w),'-H',String(h),file,'-'],{encoding:'utf8'}));};
   for(const c of sheets[i-1]){
    assert.equal(text.split(c.labels[0]).length-1,2,name+' paired card code '+c.number);
-   // PDFの文字列として表の語と裏の読みが失われていないことも確認。
-   assert.ok(leftText.includes(compact(c.word)),name+' missing word '+c.number);
-   assert.ok(rightText.includes(compact(c.reading)),name+' missing reading '+c.number);
+   // 各カードの語／読み欄だけを矩形で切り出す。複数行を原文順でも照合。
+   for(const [key,r] of [['word',c.wordRect],['reading',c.readingRect]]){
+    const raw=crop(r,'-raw'),layout=crop(r,'-layout'),expectedText=compact(c[key]);
+    assert.ok(raw.includes(expectedText)||layout.includes(expectedText),name+' missing '+key+' '+c.number+' expected '+JSON.stringify(expectedText)+' raw '+JSON.stringify(raw)+' layout '+JSON.stringify(layout));
+   }
   }
  }
  for(const mode of ['color','gray']){

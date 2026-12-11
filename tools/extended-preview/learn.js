@@ -65,7 +65,7 @@ function draw(){
   host.append(wordJourneyPanel({pool,grade,onStart:row=>{draft=false;field='all';startSession(row.steps.map(s=>s.card),'word-journey');}}));
   host.append(studyPaperPanel({pool,grade,state}));
   host.append(studyBookletPanel({pool,grade}));
-  host.append(pocketCardPanel({pool,grade}));
+  host.append(pocketCardPanel({pool,grade,state}));
  }
  const s=panel('2. 学習内容を選ぶ');
  s.append(el('p','出典付きカードはKANJIDIC2・JMdict・常用漢字表付表の参照です。読みが複数ある語はすべての掲載読みを示します。書き取りは一字穴埋めの見本確認です。個々の級の出題範囲・許容字体は未確認。自己評価は合否・正答率ではありません。','hint'));
