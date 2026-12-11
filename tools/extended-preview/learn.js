@@ -1,3 +1,4 @@
+import {appendixReviewPanel} from './upper-appendix-review.js';
 // 出典付きカードの自己評価・級別の復習計画。通常アプリの保存キーは使わない。
 import {GRADE_LABELS,FIELD_LABELS,storageKey,buildStudyPool,parseState,newState,studyMetrics,selectStudyCards,matchesStudyField,rateStudyCard} from './learn-model.js';
 import {diagnosticPanel,appendDiagnosticResult} from './diagnostic-view.js';
@@ -44,7 +45,7 @@ function draw(){
  host.replaceChildren(gradePicker());
  if(!pool){const s=panel('教材の読み込み');s.append(el('p',error||'教材を確認しています。'));if(error)s.append(btn('再試行',()=>load(grade)));host.append(s);return;}
  const progress=()=>upperProgressPanel({pool,grade,state,onStart:(cards,type)=>{draft=false;field='all';mode=type==='goal'?'recommended':'review';sessionSeen.clear();startSession(cards);},onPlan:()=>{const t=host.querySelector('[data-diagnostic]');t?.scrollIntoView({block:'start'});t?.querySelector('[data-plan-date]')?.focus();}});
- if(!draft)host.append(upperHomePanel({pool,grade,state,host,onStart:(cards,nextMode)=>{draft=false;field='all';mode=nextMode;limit=10;sessionSeen.clear();startSession(cards);}}),progress(),studyPackPanel({pool,grade,state,host}));
+ if(!draft)host.append(upperHomePanel({pool,grade,state,host,onStart:(cards,nextMode)=>{draft=false;field='all';mode=nextMode;limit=10;sessionSeen.clear();startSession(cards);}}),appendixReviewPanel({pool,grade,state,onStart:cards=>{draft=false;field='all';mode='free';sessionSeen.clear();startSession(cards,'appendix-review');}}),progress(),studyPackPanel({pool,grade,state,host}));
  const meta=panel(GRADE_LABELS[grade]+'の学習状況'),metrics=studyMetrics(pool.reference,state||newState(grade),Date.now()),grid=el('div',undefined,'learn-metrics');
  for(const [label,n] of [['出典付きカード',metrics.total],['自己確認済み',metrics.seen],['今日の復習',metrics.due],['未確認',metrics.newCount]]){const c=el('div');c.append(el('strong',!state&&label!=='出典付きカード'?'—':number(n)),el('span',label));grid.append(c);}
  meta.append(grid,el('p','候補親字 '+number(pool.parentRows)+'件・辞書照合 '+number(pool.matched)+'件・未解決字形 '+number(pool.unresolved)+'件。公式の対象字数とは異なります。','learn-note'));
@@ -199,6 +200,6 @@ async function load(key){
   if(classics)storyAtlas=makeStoryAtlas(classics,yojiDeep,yojiContext,yoji,key,pool);
   try{state=parseState(localStorage.getItem(storageKey(key)),key,pool.byId);}catch(e){error='保存済み記録の版または構造を確認できません。記録を変更せず、確認のみ利用できます。';mode='free';}
  }catch(e){if(token!==serial)return;pool=null;error='教材を確認できませんでした。再読み込みしてください。';}
- if(token===serial){draw();if(location.hash==='#final-review'){const section=host.querySelector('#final-review');if(section)section.scrollIntoView({block:'start'});}}
+ if(token===serial){draw();if(location.hash==='#corrected-appendix')host.querySelector('#corrected-appendix')?.scrollIntoView({block:'start'});if(location.hash==='#final-review'){const section=host.querySelector('#final-review');if(section)section.scrollIntoView({block:'start'});}}
 }
 load(new URLSearchParams(location.search).get('grade')==='one'?'one':'pre1');

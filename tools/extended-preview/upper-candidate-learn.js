@@ -1,3 +1,4 @@
+import {appendixReviewPanel} from './upper-appendix-review.js';
 // 出典付き自己確認版。校閲前教材のUI・データは読み込まない。
 import {GRADE_LABELS,FIELD_LABELS,storageKey,parseState,newState,studyMetrics,selectStudyCards,matchesStudyField,rateStudyCard} from './learn-state.js';
 import {loadReferenceCandidate} from './upper-candidate-pool.js';
@@ -35,7 +36,7 @@ function draw(){
  const progress=()=>upperProgressPanel({pool,grade,state,onStart:(cards,type)=>{field='all';mode=type==='goal'?'recommended':'review';sessionSeen.clear();start(cards);},onPlan:()=>{const t=host.querySelector('[data-diagnostic]');t?.scrollIntoView({block:'start'});t?.querySelector('[data-plan-date]')?.focus();}});
  const onSettingsSaved=()=>{host.querySelector('#final-review')?.replaceWith(final());host.querySelector('[data-upper-progress]')?.replaceWith(progress());};
  host.append(upperHomePanel({pool,grade,state,host,onStart:(cards,nextMode)=>{field='all';mode=nextMode;limit=10;sessionSeen.clear();start(cards);}}));
- host.append(upperScopePanel({pool,grade,onChoose:id=>{field=id;sessionSeen.clear();draw();const target=host.querySelector('[data-field="'+id+'"]');target?.focus();target?.scrollIntoView({block:'center'});}}),progress(),studyPackPanel({pool,grade,state,host,referenceOnly:true}),meta,diagnosticPanel({grade,pool,state,settingsCache,onStart:begin,onSettingsSaved}),final(),studyPaperPanel({pool,grade,state}),studyBookletPanel({pool,grade}),pocketCardPanel({pool,grade,state}));
+ host.append(appendixReviewPanel({pool,grade,state,onStart:cards=>{field='all';mode='free';sessionSeen.clear();start(cards,'appendix-review');}}),upperScopePanel({pool,grade,onChoose:id=>{field=id;sessionSeen.clear();draw();const target=host.querySelector('[data-field="'+id+'"]');target?.focus();target?.scrollIntoView({block:'center'});}}),progress(),studyPackPanel({pool,grade,state,host,referenceOnly:true}),meta,diagnosticPanel({grade,pool,state,settingsCache,onStart:begin,onSettingsSaved}),final(),studyPaperPanel({pool,grade,state}),studyBookletPanel({pool,grade}),pocketCardPanel({pool,grade,state}));
  const choose=panel('2. 分野を選ぶ'),fields=el('div',undefined,'learn-grid');
  for(const id of ['all',...Object.keys(FIELD_LABELS).filter(f=>pool.reference.some(q=>matchesStudyField(q,f,pool.specialGroups)))]){
   const n=pool.reference.filter(q=>matchesStudyField(q,id,pool.specialGroups)).length,b=choice(id==='all'?'すべて':FIELD_LABELS[id],fmt(n)+'枚',field===id,()=>{field=id;sessionSeen.clear();draw();host.querySelector('[data-field="'+id+'"]')?.focus();});b.dataset.field=id;fields.append(b);
@@ -85,6 +86,6 @@ async function load(key){
  document.querySelector('[data-candidate-mock]').href='mock.html?grade='+key;draw();
  try{const loaded=await loadReferenceCandidate(key);if(token!==serial)return;pool=loaded;try{state=parseState(localStorage.getItem(storageKey(key)),key,pool.byId);}catch{error='保存済み記録を安全に読み込めないため、記録なしの確認だけ利用できます。既存記録は変更しません。';}}
  catch{if(token!==serial)return;error='教材を安全に読み込めませんでした。';}
- if(token===serial){draw();if(location.hash==='#final-review')host.querySelector('#final-review')?.scrollIntoView({block:'start'});if(location.hash==='#upper-scope'){const target=host.querySelector('#upper-scope'),d=target?.querySelector('details');if(d)d.open=true;target?.scrollIntoView({block:'start'});}}
+ if(token===serial){draw();if(location.hash==='#final-review')host.querySelector('#final-review')?.scrollIntoView({block:'start'});if(location.hash==='#corrected-appendix')host.querySelector('#corrected-appendix')?.scrollIntoView({block:'start'});if(location.hash==='#upper-scope'){const target=host.querySelector('#upper-scope'),d=target?.querySelector('details');if(d)d.open=true;target?.scrollIntoView({block:'start'});}}
 }
 load(new URLSearchParams(location.search).get('grade')==='one'?'one':'pre1');

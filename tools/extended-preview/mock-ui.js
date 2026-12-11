@@ -1,3 +1,4 @@
+import {appendixMockNotice} from './upper-appendix-review.js';
 // 受検中は見本をDOMへ挿入しない。提出後に自己採点し、通常学習と独立した履歴を保存する。
 import {GRADE_LABELS} from './learn-state.js';
 import {mockAnalysisPanel} from './mock-analysis-view.js';
@@ -78,6 +79,7 @@ function resultScreen(){
  const r=book.history.find(x=>x.id===selectedHistory);if(!r){screen='home';home();return;}
  const result=resultFor(r),s=panel(GRADE_LABELS[grade]+'｜自己採点結果');
  s.append(stats([['参考換算点',result.score+' / 200'],['合っていた',result.good+'問'],['要復習',result.again+'問'],['未解答',result.blank+'問']]),el('p','100問を1問2点で換算した自己採点の参考値。公式の採点・合否とは無関係です。','learn-note'));
+ const correction=appendixMockNotice(pool,grade,r);if(correction)s.append(correction);
  s.append(mockAnalysisPanel(book,r.id));
  const review=el('details',undefined,'mock-detail');review.dataset.mockReview='';review.append(el('summary','要復習・未解答 '+(result.again+result.blank)+'問の解説を見る'));
  r.ids.forEach((id,i)=>{if(r.marks[id]==='good')return;const q=pool.byId.get(id),c=el('article',undefined,'learn-answer');c.append(el('h3','第'+(i+1)+'問｜'+(attempted(r.responses[id])?'要復習':'未解答')),el('p',q.prompt),el('p','自分の答案：'+(r.responses[id]?.text||(r.responses[id]?.paper?'紙に記入':'未解答'))),el('strong',q.answer),el('p',q.explanation||''));review.append(c);});const retry=el('a','学習室で練習検定の未解消問題を復習','mock-final-link');retry.href='learn.html?grade='+grade+'#final-review';retry.dataset.mockFinal='';s.append(review,retry,action('検定メニューへ','home',()=>{screen='home';draw();},'learn-action'));host.append(s);

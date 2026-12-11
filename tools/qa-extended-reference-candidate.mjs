@@ -9,6 +9,11 @@ try{
   await send('Page.navigate',{url:base+'learn.html?grade='+grade});await wait('!!document.querySelector("[data-study-pack] details")');
   assert.ok(await ev('document.querySelector("#learning").textContent.includes("'+count+'")'));
   assert.equal(await ev('document.querySelectorAll("[data-home-action]").length'),7);
+  assert.ok(await ev('!!document.querySelector("[data-appendix-review]")'));
+  await click('[data-appendix-details] summary');assert.ok(await ev('document.querySelector("[data-appendix-details]").textContent.includes("かぐら")&&document.querySelector("[data-appendix-details]").textContent.includes("鍛冶")&&document.querySelector("[data-appendix-details]").textContent.includes("くろうと")&&document.querySelector("[data-appendix-details]").textContent.includes("ことし")'));
+  await click('[data-appendix-start]');assert.ok(await ev('document.querySelector("#learning h2").textContent.includes("1 / 4枚")'));
+  assert.equal(await ev('document.querySelector(".learn-answer").hidden'),true);await click('[data-reveal]');assert.equal(await ev('document.querySelector(".learn-answer strong").textContent'),'かぐら');
+  await clickText('学習内容を選び直す');assert.equal(await ev('localStorage.getItem("kanken_extended_'+grade+'_selfcheck_v1")'),null);
   await click('[data-candidate-guide] summary');assert.equal(await ev('document.querySelector("[data-candidate-guide]").open'),true);
   assert.ok(await ev('document.querySelector("[data-candidate-guide]").textContent.includes("オンライン")&&document.querySelector("[data-candidate-guide]").textContent.includes("未収録")'));
   assert.equal(await ev('localStorage.getItem("kanken_extended_'+grade+'_selfcheck_v1")'),null);
