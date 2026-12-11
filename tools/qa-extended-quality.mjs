@@ -9,6 +9,10 @@ try{
  await send('Page.navigate',{url:base+'tools/extended-preview/learn.html'});await wait("!!document.querySelector('[data-quality=\"correction\"]')");
  for(const grade of ['pre1','one']){
   if(grade==='one'){await click('[data-grade="one"]');await wait("!!document.querySelector('[data-quality=\"correction\"]')");}
+  assert.equal(await ev('document.querySelectorAll("[data-home-action]").length'),7);
+  await click('[data-home-action=fields]');assert.ok(await ev('document.activeElement.closest("[data-home-fields]")!==null'));
+  await click('[data-home-action=today]');assert.ok(await ev('document.querySelector("#learning h2").textContent.includes("1 / 10枚")'));
+  await back();assert.equal(await ev('localStorage.length'),0);
   await click('[data-glyph-finder] summary');await wait('!!document.querySelector("[data-glyph-query]")');
   assert.ok(await ev('document.querySelector("[data-glyph-result]").textContent.includes("'+(grade==='pre1'?360:363)+'組")'));
   await ev('document.querySelector("[data-glyph-query]").value="U+4E9E"');await click('[data-glyph-search]');

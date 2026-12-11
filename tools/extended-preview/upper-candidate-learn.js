@@ -9,6 +9,7 @@ import {studyBookletPanel} from './study-booklet-view.js';
 import {pocketCardPanel} from './pocket-card-view.js';
 import {studyPackPanel} from './study-pack-view.js';
 import {upperScopePanel} from './upper-scope-view.js';
+import {upperHomePanel} from './upper-home-view.js';
 const host=document.querySelector('#learning'),el=(tag,t,cls)=>{const e=document.createElement(tag);if(t!==undefined)e.textContent=t;if(cls)e.className=cls;return e;};
 const button=(t,fn,cls)=>{const b=el('button',t,cls);b.type='button';b.addEventListener('click',fn);return b;};
 const panel=t=>{const s=el('section',undefined,'panel');s.append(el('h2',t));return s;};
@@ -30,12 +31,13 @@ function draw(){
  if(error)meta.append(el('p',error,'error'));
  const begin=(cards,type)=>{field='all';sessionSeen.clear();start(cards,type);};
  const final=()=>finalReviewPanel({grade,pool,state,onStart:begin});
+ host.append(upperHomePanel({pool,grade,state,host,onStart:(cards,nextMode)=>{field='all';mode=nextMode;limit=10;sessionSeen.clear();start(cards);}}));
  host.append(studyPackPanel({pool,grade,state,host,referenceOnly:true}),meta,upperScopePanel({pool,grade,onChoose:id=>{field=id;sessionSeen.clear();draw();const target=host.querySelector('[data-field="'+id+'"]');target?.focus();target?.scrollIntoView({block:'center'});}}),diagnosticPanel({grade,pool,state,settingsCache,onStart:begin,onSettingsSaved:()=>host.querySelector('#final-review')?.replaceWith(final())}),final(),studyPaperPanel({pool,grade,state}),studyBookletPanel({pool,grade}),pocketCardPanel({pool,grade,state}));
  const choose=panel('2. 分野を選ぶ'),fields=el('div',undefined,'learn-grid');
  for(const id of ['all',...Object.keys(FIELD_LABELS).filter(f=>pool.reference.some(q=>matchesStudyField(q,f,pool.specialGroups)))]){
   const n=pool.reference.filter(q=>matchesStudyField(q,id,pool.specialGroups)).length,b=choice(id==='all'?'すべて':FIELD_LABELS[id],fmt(n)+'枚',field===id,()=>{field=id;sessionSeen.clear();draw();host.querySelector('[data-field="'+id+'"]')?.focus();});b.dataset.field=id;fields.append(b);
  }
- choose.append(fields);
+ choose.dataset.homeFields='';choose.append(fields);
  const plan=panel('3. 今日の練習');
  if(state){const row=el('div',undefined,'learn-grid');for(const [id,[name,desc]] of Object.entries(modes)){const b=choice(name,desc,mode===id,()=>{mode=id;sessionSeen.clear();draw();});b.dataset.mode=id;row.append(b);}plan.append(row);}
  const sizes=el('div',undefined,'buttons');for(const n of [5,10,20,30]){const b=button(n+'枚',()=>{limit=n;draw();});b.dataset.size=String(n);b.setAttribute('aria-pressed',String(limit===n));sizes.append(b);}plan.append(sizes);

@@ -9,6 +9,7 @@ import {studyBookletPanel} from './study-booklet-view.js';
 import {pocketCardPanel} from './pocket-card-view.js';
 import {yojiStudioPanel} from './yoji-studio-view.js';
 import {studyPackPanel} from './study-pack-view.js';
+import {upperHomePanel} from './upper-home-view.js';
 import {makeStoryAtlas} from './story-atlas-model.js';
 import {storyAtlasPanel} from './story-atlas-view.js';
 import {correctionCompare,glyphFinder} from './character-compare-view.js';
@@ -41,7 +42,7 @@ function gradePicker(){
 function draw(){
  host.replaceChildren(gradePicker());
  if(!pool){const s=panel('教材の読み込み');s.append(el('p',error||'教材を確認しています。'));if(error)s.append(btn('再試行',()=>load(grade)));host.append(s);return;}
- if(!draft)host.append(studyPackPanel({pool,grade,state,host}));
+ if(!draft)host.append(upperHomePanel({pool,grade,state,host,onStart:(cards,nextMode)=>{draft=false;field='all';mode=nextMode;limit=10;sessionSeen.clear();startSession(cards);}}),studyPackPanel({pool,grade,state,host}));
  const meta=panel(GRADE_LABELS[grade]+'の学習状況'),metrics=studyMetrics(pool.reference,state||newState(grade),Date.now()),grid=el('div',undefined,'learn-metrics');
  for(const [label,n] of [['出典付きカード',metrics.total],['自己確認済み',metrics.seen],['今日の復習',metrics.due],['未確認',metrics.newCount]]){const c=el('div');c.append(el('strong',number(n)),el('span',label));grid.append(c);}
  meta.append(grid,el('p','候補親字 '+number(pool.parentRows)+'件・辞書照合 '+number(pool.matched)+'件・未解決字形 '+number(pool.unresolved)+'件。公式の対象字数とは異なります。','learn-note'));
@@ -77,7 +78,7 @@ function draw(){
   host.append(studyBookletPanel({pool,grade}));
   host.append(pocketCardPanel({pool,grade,state}));
  }
- const s=panel('2. 学習内容を選ぶ');
+ const s=panel('2. 学習内容を選ぶ');s.dataset.homeFields='';
  s.append(el('p','出典付きカードはKANJIDIC2・JMdict・常用漢字表付表の参照です。読みが複数ある語はすべての掲載読みを示します。書き取りは一字穴埋めの見本確認です。個々の級の出題範囲・許容字体は未確認。自己評価は合否・正答率ではありません。','hint'));
  if(pool.yojiContext&&!draft){const quick=btn('四字熟語の意味・用例を学ぶ（校閲前）',()=>{draft=true;field='yoji-meaning';mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="yoji-meaning"]')?.focus();},'learn-action');quick.dataset.yojiContext='';s.append(quick);}
  if(pool.relations&&!draft){
