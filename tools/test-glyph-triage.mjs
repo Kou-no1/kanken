@@ -1,0 +1,22 @@
+// 全383項目の根拠と分類・正答許容の非確定を固定資料で検証。
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {buildGlyphTriage,filterGlyphTriage} from './extended-preview/glyph-triage-model.js';
+const data=JSON.parse(await readFile(new URL('./extended-preview/data/glyph-audit.json',import.meta.url),'utf8')),before=JSON.stringify(data),report=buildGlyphTriage(data);
+assert.deepEqual(report.counts,{alias:5,joyo:26,collision:263,hint:59,none:18,dictionary:12});
+assert.equal(report.rows.length,383);assert.equal(report.unresolved,371);assert.equal(report.knownDictionaryMissing,12);
+assert.equal(new Set(report.rows.map(r=>r.id)).size,383);assert.equal(Object.values(report.relations).reduce((a,b)=>a+b,0),26);
+assert.ok(report.rows.every(r=>r.officialScopeVerified===false&&r.acceptedAnswerVerified===false));
+assert.ok(report.rows.filter(r=>r.glyphUnresolved).every(r=>r.knownChar===null));
+assert.equal(report.releaseAllowed,false);assert.equal(report.acceptedAnswerVerified,false);
+assert.equal(filterGlyphTriage(report,{category:'alias',grade:'準1級'}).length,5);
+assert.equal(filterGlyphTriage(report,{category:'dictionary'}).length,12);
+const conflict=filterGlyphTriage(report,{query:'CE-001034'})[0];
+assert.equal(conflict.parent,'既');assert.equal(conflict.hint,'聢');assert.deepEqual(conflict.joyoForms,['既']);assert.equal(conflict.relation,'different-hint');assert.equal(conflict.knownChar,null);
+const bent=filterGlyphTriage(report,{query:'CE-005704'})[0];assert.equal(bent.parent,'弁');assert.deepEqual(bent.joyoForms,['辨','瓣','辯']);assert.equal(bent.relation,'exact-hint');assert.equal(bent.knownChar,null);
+assert.equal(filterGlyphTriage(report,{query:'CE-000208'})[0].knownChar,'羽');
+assert.equal(filterGlyphTriage(report,{query:'not-a-row'}).length,0);
+assert.throws(()=>filterGlyphTriage(report,{category:'approved'}));
+assert.throws(()=>buildGlyphTriage({...data,rows:[{...data.rows[0],acceptedAnswerVerified:true},...data.rows.slice(1)]}));
+assert.equal(JSON.stringify(data),before);
+console.log('GLYPH TRIAGE PASS '+JSON.stringify({rows:report.rows.length,counts:report.counts,relations:report.relations}));

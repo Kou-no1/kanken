@@ -28,6 +28,18 @@ try{
  await click('[data-category="collision"]');assert.equal(await ev("document.querySelectorAll('.audit-entry').length"),24);
  await ev("Array.from(document.querySelectorAll('.audit-pager button')).find(b=>b.textContent==='次のページ').click()");
  assert.ok(await ev("document.querySelector('#glyph-audit').textContent.includes('2 / 12ページ')"));
+ await click('[data-mode="triage"]');
+ await wait(v('[data-glyph-triage]'));
+ assert.ok(await ev("document.querySelector('[data-triage-status]').textContent.includes('383件')"));
+ await click('[data-triage-category=joyo]');
+ assert.ok(await ev("document.querySelector('[data-triage-status]').textContent.includes('26件')"));
+ await ev("(()=>{const i=document.querySelector('[data-triage-search]');i.value='CE-001034';i.form.dispatchEvent(new Event('submit',{bubbles:true,cancelable:true}));})()");
+ assert.equal(await ev("document.querySelectorAll('[data-triage-row]').length"),1);
+ await click('[data-triage-row] summary');
+ assert.ok(await ev("document.querySelector('[data-triage-row]').textContent.includes('聢')&&document.querySelector('[data-triage-row]').textContent.includes('未確定')"));
+ assert.ok(await ev("document.querySelector('[data-triage-row] a[href^=\"review.html?q=\"]').getAttribute('href').includes('CE-001034')"));
+ for(const w of [320,390,768,1440]){await send('Emulation.setDeviceMetricsOverride',{width:w,height:844,deviceScaleFactor:1,mobile:false});await wait('innerWidth==='+w);assert.ok(await ev('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));}
+ assert.equal(await ev('localStorage.length'),0);
  assert.deepEqual(errors,[]);
  console.log('GLYPH BROWSER PASS: reference pairs, unresolved details, grade and category filtering, pagination, no image copy or stored data');
 }finally{await b.close();}

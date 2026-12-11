@@ -1,5 +1,6 @@
 // 字体照合の検索と参照比較。正誤の保存・外部画像取得は行わない。
 import {CATEGORIES,verifyGlyphAudit,filterGlyphAudit} from './glyph-audit-model.js';
+import {renderGlyphTriage} from './glyph-triage-view.js';
 const host=document.querySelector('#glyph-audit'),el=(tag,t,cls)=>{const e=document.createElement(tag);if(t!==undefined)e.textContent=t;if(cls)e.className=cls;return e;};
 const btn=(label,fn,cls)=>{const b=el('button',label,cls);b.type='button';b.addEventListener('click',fn);return b;};
 const panel=title=>{const p=el('section',undefined,'panel');p.append(el('h2',title));return p;};
@@ -53,8 +54,8 @@ function auditView(){
 function draw(){
  host.replaceChildren(summary());
  const p=panel('見たい内容を選ぶ');
- p.append(group({pairs:'字体比較カード',audit:'根拠照合台帳'},mode,k=>{mode=k;query='';page=0;pairIndex=0;reveal=false;},'mode'),group({all:'全級','準1級':'準1級','1級':'1級'},grade,k=>{grade=k;page=0;pairIndex=0;reveal=false;},'grade'));
- const form=el('form',undefined,'audit-search'),input=el('input');input.type='search';input.placeholder='文字・CE-ID・U+番号';input.setAttribute('aria-label','漢字またはIDで検索');input.value=query;const go=el('button','検索');go.type='submit';form.append(input,go);form.addEventListener('submit',e=>{e.preventDefault();query=input.value.trim();page=0;pairIndex=0;reveal=false;draw();host.querySelector('input[type=search]')?.focus();});p.append(form);host.append(p,mode==='pairs'?pairsView():auditView());
+ p.append(group({pairs:'字体比較カード',audit:'根拠照合台帳',triage:'公開前の精査台帳'},mode,k=>{mode=k;query='';page=0;pairIndex=0;reveal=false;},'mode'),group({all:'全級','準1級':'準1級','1級':'1級'},grade,k=>{grade=k;page=0;pairIndex=0;reveal=false;},'grade'));
+ const form=el('form',undefined,'audit-search'),input=el('input');input.type='search';input.placeholder='文字・CE-ID・U+番号';input.setAttribute('aria-label','漢字またはIDで検索');input.value=query;const go=el('button','検索');go.type='submit';form.append(input,go);form.addEventListener('submit',e=>{e.preventDefault();query=input.value.trim();page=0;pairIndex=0;reveal=false;draw();host.querySelector('input[type=search]')?.focus();});p.append(form);host.append(p,mode==='pairs'?pairsView():mode==='triage'?renderGlyphTriage(data):auditView());
 }
 async function load(){try{const r=await fetch('data/glyph-audit.json');if(!r.ok)throw Error('HTTP');data=verifyGlyphAudit(await r.json());draw();}catch(e){host.replaceChildren(el('p','照合台帳を開けませんでした。再生成・版の確認が必要です。'),btn('再試行',load));}}
 load();

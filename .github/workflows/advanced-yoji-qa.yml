@@ -9,6 +9,9 @@ on:
       - 'tools/build-extended-*.mjs'
       - 'tools/qa-extended-*.mjs'
       - 'tools/qa-worksheet.mjs'
+      - 'tools/qa-glyph-audit.mjs'
+      - 'tools/test-glyph-audit.mjs'
+      - 'tools/test-glyph-triage.mjs'
       - 'js/worksheet.js'
       - 'js/views/worksheet.js'
       - 'css/plan.css'
@@ -51,6 +54,7 @@ jobs:
           node tools/qa-extended-final-review.mjs
           node tools/qa-extended-quality.mjs
           node tools/qa-extended-review-expanded.mjs
+          node tools/qa-glyph-audit.mjs
           node tools/qa-extended-samekun-geo.mjs
           node tools/qa-extended-classics.mjs
           node tools/qa-extended-spellings.mjs

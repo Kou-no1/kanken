@@ -9,7 +9,8 @@ function startReview(){
   const el=(tag,text,cls)=>{const node=document.createElement(tag);if(text!==undefined)node.textContent=text;if(cls)node.className=cls;return node;};
   const label=(node,caption,value)=>{node.append(el("dt",caption),el("dd",value||"—"));};
   const records=new Map();
-  let model=null,page=0,selected=null,criteria={grade:"all",category:"all",status:"all",query:""};
+  let model=null,page=0,selected=null,criteria={grade:"all",category:"all",status:"all",query:(new URLSearchParams(location.search).get("q")||"").slice(0,120)};
+  $("query").value=criteria.query;
   let matches=[];
   let dirty=false;
   const empty=()=>({status:'pending',note:'',sourceTitle:'',sourceLocator:'',proposal:''});
