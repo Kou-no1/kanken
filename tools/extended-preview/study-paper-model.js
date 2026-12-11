@@ -21,7 +21,7 @@ export function paperCandidates(pool,grade){
    if(q.mode!=='writing'||q.answer!==q.word||q.prompt.includes(q.word))continue;
    const match=q.prompt.match(/「([^」]+)」/u);if(!match)continue;
    const mask=Array.from(match[1]),letters=Array.from(q.word),pos=mask.indexOf('□');
-   if(pos<0||mask.lastIndexOf('□')!==pos||mask.length!==letters.length||mask.some((c,i)=>i!==pos&&c!==letters[i])||!/^\p{Script=Han}$/u.test(letters[pos])||mask.includes(letters[pos]))continue;
+   if(pos<0||mask.lastIndexOf('□')!==pos||mask.length!==letters.length||mask.some((c,i)=>i!==pos&&c!==letters[i])||!/^\p{Script=Han}$/u.test(letters[pos])||mask.includes(letters[pos])||q.prompt.includes(letters[pos]))continue;
    solution=letters[pos];fullAnswer=q.word;
   }else if(!['flashcard','kana'].includes(q.mode)||q.prompt.includes(q.answer))continue;
   let domain=domains[q.field];
