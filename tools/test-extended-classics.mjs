@@ -10,12 +10,12 @@ const dir=new URL('./extended-preview/data/',import.meta.url),data=Object.fromEn
 const before=assembleReview({...data,'classics-drafts':null}),after=assembleReview(data),original=data['classics-drafts'];
 const byKey=new Map(after.model.rows.map(r=>[r.key,r]));
 assert.ok(before.model.rows.every(r=>rowSnapshot(byKey.get(r.key))===rowSnapshot(r)));
-assert.equal(after.model.rows.length,before.model.rows.length+60);
+assert.equal(after.model.rows.length,before.model.rows.length+120);
 for(const grade of ['pre1','one']){
  const old=before.pools[grade],next=after.pools[grade],out=classicsCards(original,data[grade],data['dictionary-'+grade],data['vocab-'+grade],grade);
- assert.deepEqual(out.metrics,{classical:4,proverbs:6,cards:30});
+ assert.deepEqual(out.metrics,{classical:8,proverbs:12,cards:60});
  assert.deepEqual(next.reference,old.reference);assert.deepEqual(next.byId,old.byId);
- assert.deepEqual(next.drafts.filter(q=>!q.id.includes('-classics-')),old.drafts);assert.equal(next.drafts.length,old.drafts.length+30);
+ assert.deepEqual(next.drafts.filter(q=>!q.id.includes('-classics-')),old.drafts);assert.equal(next.drafts.length,old.drafts.length+60);
  assert.deepEqual(selectMock(old,'fixed'),selectMock(next,'fixed'));
  const state=rateStudyCard(newState(grade),old.byId,old.reference[0].id,'good',1700000000000);
  assert.deepEqual(parseState(JSON.stringify(state),grade,next.byId),state);
@@ -26,8 +26,8 @@ for(const grade of ['pre1','one']){
  }
  const first=original.classical[grade][0],bad={...original,classical:{...original.classical,[grade]:[{...first,reading:'ちがう'}]}};
  assert.throws(()=>classicsCards(bad,data[grade],data['dictionary-'+grade],data['vocab-'+grade],grade));
- assert.equal(after.coverage.grades[grade].fields.find(r=>r.id==='classical').drafts,before.coverage.grades[grade].fields.find(r=>r.id==='classical').drafts+12);
- assert.equal(after.coverage.grades[grade].fields.find(r=>r.id==='proverb').drafts,before.coverage.grades[grade].fields.find(r=>r.id==='proverb').drafts+18);
+ assert.equal(after.coverage.grades[grade].fields.find(r=>r.id==='classical').drafts,before.coverage.grades[grade].fields.find(r=>r.id==='classical').drafts+24);
+ assert.equal(after.coverage.grades[grade].fields.find(r=>r.id==='proverb').drafts,before.coverage.grades[grade].fields.find(r=>r.id==='proverb').drafts+36);
 }
 assert.equal(safeClassicSource('https://ja.wikisource.org.evil.example/wiki/おくのほそ道'),'');
-console.log('CLASSICS PASS: 8 classical excerpts, 12 proverbs, 60 isolated draft cards; existing records and mock selection unchanged');
+console.log('CLASSICS PASS: 16 classical excerpts, 24 proverbs, 120 isolated draft cards; existing records and mock selection unchanged');
