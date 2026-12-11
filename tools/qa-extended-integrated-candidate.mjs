@@ -16,23 +16,38 @@ for(const relative of ['upper/','upper/learn.html','upper/data/reference-pre1.js
   let intercepted=false;handlers.fetch({request:{method:'GET',url:scope+relative,mode},respondWith:()=>intercepted=true});assert.equal(intercepted,false,relative);
  }
 }
-let work;
-const notification=()=>handlers.notificationclick({notification:{close:()=>{},data:{route:'?grade=10#/review'}},waitUntil:p=>work=p});
+let work,focused=0;
+const notification=(route='?grade=10#/review')=>handlers.notificationclick({notification:{close:()=>{},data:{route}},waitUntil:p=>work=p});
 notification();await work;assert.equal(opened,scope+'?grade=10#/review');
-clients.matchAll=async()=>[{url:scope+'upper/mock.html',navigate:()=>{throw Error('上位級画面の置換禁止');}},{url:scope+'index.html?grade=10',navigate:async url=>{navigated=url;return {focus:async()=>{}};}}];
-notification();await work;assert.equal(navigated,scope+'?grade=10#/review');
+const upperClient={url:scope+'upper/mock.html',navigate:()=>{throw Error('上位級画面の置換禁止');}};
+const normalClient={url:scope+'index.html?grade=10',focus:()=>{throw Error('遷移前のClientをフォーカスしない');}};
+const setNormal=navigate=>{clients.matchAll=async()=>[upperClient,{...normalClient,navigate}];opened='';navigated='';};
+setNormal(async url=>{navigated=url;return {focus:async()=>{focused++;}};});
+notification();await work;assert.equal(navigated,scope+'?grade=10#/review');assert.equal(focused,1);assert.equal(opened,'');
+setNormal(async()=>null);notification();await work;assert.equal(opened,scope+'?grade=10#/review');
+setNormal(async()=>{throw Error('遷移失敗の合成ケース');});notification('?grade=2.5#/review');await work;assert.equal(opened,scope+'?grade=2.5#/review');
+clients.matchAll=async()=>[upperClient,{url:scope+'other-app/index.html',navigate:()=>{throw Error('他アプリ画面の置換禁止');}}];
+for(const route of ['../other-app/','upper/learn.html?grade=one','?grade=1#/review','?grade=2.5#/settings']){
+ opened='';notification(route);await work;assert.equal(opened,scope+'#/review');
+}
+console.log('INTEGRATED SW VM PASS: scope, navigation result, null/rejection fallback, allowed routes');
 const b=await openHarness(process.argv[2]||'google-chrome',{siteRoot:'tools/out/integrated-candidate',mount:'/kanken/'}),{base,send,evaluate:ev,wait,errors}=b;
 const click=async s=>{await wait('!!document.querySelector('+JSON.stringify(s)+')');await ev('document.querySelector('+JSON.stringify(s)+').click()');};
 const read=k=>ev('localStorage.getItem('+JSON.stringify(k)+')');
 const normalKey='kanken10_progress_v2',pre1Key='kanken_extended_pre1_selfcheck_v1',oneKey='kanken_extended_one_selfcheck_v1';
 const widths=async()=>{for(const width of [320,390,768,1440]){await send('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:false});await wait('innerWidth==='+width);assert.ok(await ev('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));}};
 try{
+ // 通常級SWの初回登録前に合成キャッシュを用意。旧版だけを削除し、別アプリを保護する。
+ const legacyCache='kanken-manabicho-'+new URL(base).pathname+'-v29',foreignCache='kanken-manabicho-/other-app/-v29',otherCache='unrelated-app-test';
+ await send('Page.navigate',{url:base+'upper/sources.html'});await wait('document.title.includes("出典・利用条件")');
+ await ev('Promise.all('+JSON.stringify([legacyCache,foreignCache,otherCache])+'.map(k=>caches.open(k).then(()=>true)))');
  await send('Page.navigate',{url:base});await wait('!!document.querySelector(".grade-guide")');
  assert.equal(await ev('localStorage.length'),0);assert.equal(await ev('document.querySelectorAll("[data-grade-choice]").length'),6);
  await click('[data-grade-mode=exam]');assert.equal(await ev('document.querySelectorAll("[data-grade-choice]").length'),10);assert.equal(await ev('document.querySelectorAll("[data-upper-grade-choice]").length'),2);
  await widths();
  await click('[data-grade-choice="10"]');await wait('!!document.querySelector("#home-title")');assert.equal(await read('kanken_selected_grade'),'10');
  await wait('!!navigator.serviceWorker.controller',90000);
+ assert.ok(await ev('caches.keys().then(keys=>!keys.includes('+JSON.stringify(legacyCache)+')&&keys.includes('+JSON.stringify(foreignCache)+')&&keys.includes('+JSON.stringify(otherCache)+'))'));
  await ev('import("./js/store.js").then(m=>m.saveState(m.loadState()))');
  await send('Page.navigate',{url:base+'?grade=10#/grades'});await wait('!!document.querySelector(".grade-guide")');await click('[data-grade-mode=exam]');
  const normalRaw=await read(normalKey);assert.ok(normalRaw);
@@ -62,6 +77,8 @@ try{
   }
   assert.equal(await ev('fetch("./upper/data/reference-pre1.json",{cache:"no-store"}).then(r=>r.ok).catch(()=>false)'),false);
  }finally{await send('Network.emulateNetworkConditions',{offline:false,latency:0,downloadThroughput:-1,uploadThroughput:-1});}
- assert.equal(await read(pre1Key),pre1Raw);assert.equal(await read(oneKey),oneRaw);assert.deepEqual(errors,[]);
+ assert.equal(await read(pre1Key),pre1Raw);assert.equal(await read(oneKey),oneRaw);
+ assert.ok(await ev('caches.keys().then(keys=>keys.includes('+JSON.stringify(foreignCache)+')&&keys.includes('+JSON.stringify(otherCache)+'))'));
+ assert.deepEqual(errors,[]);
  console.log('INTEGRATED CANDIDATE BROWSER PASS: 12 grade entry, both upper grades, ordinary records, scoped SW, notification protection, offline normal, 4 widths, draft exclusion');
 }finally{await b.close();}

@@ -67,6 +67,17 @@ patch('sw.js','const existing = clients.find((client) => client.url && client.ur
  '        } catch (_error) { return false; }',
  '      });'
 ].join('\n'));
+// 通知の遷移先は通常級の復習ルートだけに限定する。失敗時も上位級の画面は置換しない。
+patch('sw.js',"const route = event.notification.data?.route || '#/review';",[
+ "const suppliedRoute = event.notification.data?.route;",
+ "  const route = typeof suppliedRoute === 'string' && /^(?:\\?grade=(?:10|[2-9]|2\\.5))?#\\/review$/.test(suppliedRoute) ? suppliedRoute : '#/review';"
+].join('\n'));
+patch('sw.js','if (existing) return existing.navigate(targetUrl).then(() => existing.focus());',[
+ 'if (existing) return existing.navigate(targetUrl).then(',
+ '        (navigated) => navigated ? navigated.focus() : self.clients.openWindow(targetUrl),',
+ '        () => self.clients.openWindow(targetUrl)',
+ '      );'
+].join('\n'));
 files.set('robots.txt',Buffer.from('User-agent: *\nDisallow: /\n'));
 files.set('.nojekyll',Buffer.from(''));
 const patched=new Set(changed.map(r=>r.path));
