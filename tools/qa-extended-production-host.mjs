@@ -1,0 +1,21 @@
+// オーナーが公開ホストを確認する時だけ実行。通常CIではネットワーク照合しない。
+import assert from 'node:assert/strict';
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {resolve} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {execFileSync} from 'node:child_process';
+import {PRODUCTION_COMMIT,pinnedManifest,probeProduction} from './lib/production-host-probe.mjs';
+const args=process.argv.slice(2);
+if(args.length!==1||!['--sample','--all'].includes(args[0]))throw Error('usage: node tools/qa-extended-production-host.mjs --sample|--all (read-only HTTPS GET)');
+const root=fileURLToPath(new URL('../',import.meta.url)),out=resolve(root,'tools/out'),checkout=resolve(root,'tools/.cache/production-v29-checkout');
+assert.equal(execFileSync('git',['-C',checkout,'rev-parse','HEAD'],{encoding:'utf8'}).trim(),PRODUCTION_COMMIT);
+const manifestBytes=execFileSync('git',['-C',checkout,'show',PRODUCTION_COMMIT+':release-manifest.json'],{maxBuffer:1024*1024});
+assert.deepEqual(await readFile(resolve(out,'production-v29/release-manifest.json')),manifestBytes);
+const {manifest,rows}=pinnedManifest(manifestBytes);
+assert.equal(rows.size,323);assert.equal(manifest.totalBytes,21156550);
+const report=await probeProduction({manifestBytes,mode:args[0]==='--all'?'all':'sample'});
+await mkdir(out,{recursive:true});
+const file=resolve(out,'production-host-probe-'+report.mode+'.json');
+await writeFile(file,JSON.stringify(report,null,2)+'\n',{flag:'wx'});
+console.log('PRODUCTION HOST PROBE '+JSON.stringify({status:report.status,checked:report.files.length,matched:report.files.filter(r=>r.status==='match').length,expected:report.expectedFiles,manifest:report.manifest.status,excluded:report.excluded.map(r=>({path:r.path,status:r.status})),releaseAllowed:false,reason:report.reason||null,report:'tools/out/production-host-probe-'+report.mode+'.json'}));
+if(report.status==='blocked')process.exitCode=1;

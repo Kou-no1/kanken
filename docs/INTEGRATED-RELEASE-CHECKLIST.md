@@ -37,3 +37,12 @@
 - `node tools/qa-extended-visual-evidence.mjs`：上記のPDF22件・A4計51ページ・カラー/白黒102枚・画面16枚の整合性とハッシュを確認し、`tools/out/visual-evidence/index.html` と記入用CSVを生成する。
 
 生成物は配信ツリー外に限定し、CI内の合成記録・ローカル出力だけを使用する。GitHubへの検査資料アップロードは行わないため、CI終了後にダウンロードできる資料ではない。ローカルの開発作業コピーで同じ検証を実行して確認する。すべての目視・実寸印刷・実機・人的校閲・権利確認の状態は未確認のまま。スクリーンショットの撮影・ファイル検査は目視合格とは別である。
+
+## 公開ホストの読み取り専用照合（Phase 19J）
+2026-12-11。リポジトリのhomepageは http://manabitane.jp/kanken/。HTTPSのページ・台帳・SWの外部取得はこのセッションではできず、公開先の現状は未確認。GitHub Pages設定・実際の公開コミットの一致も未確認。
+
+固定v29のcheckoutと展開先を、既存のCIと同様に用意して検証済みにしたローカル作業コピーで、次を実行できる。
+- `node tools/qa-extended-production-host.mjs --sample`：公開台帳と重要11ファイル、および未配信パス3件を確認する。
+- `node tools/qa-extended-production-host.mjs --all`：公開台帳と323ファイル全件、同じ未配信パスを確認する。公開前に全件照合を推奨する。
+
+HTTPSの固定URLへのGETのみ。認証・Cookie・個人の学習記録は送らず、リダイレクトを追わない。実レスポンスのバイト数とSHA-256を固定mainの台帳と比較し、不一致・取得不能なら終了コード1。固定台帳が異なる場合は多数の追加要求を送らない。結果は配信外の `tools/out/production-host-probe-sample.json` または `production-host-probe-all.json` に新規作成する（上書き不可）。sample-matchは全件照合ではなく、full-matchもその時点の台帳記載ファイルと代表的な未配信パスの確認に限る。ホストの全ファイル列挙、CDN・ブラウザキャッシュ、公開承認、権利・人的校閲の代替にはしない。通常のCIは合成HTTP応答のみで回帰を実行し、実ホストへアクセスしない。

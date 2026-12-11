@@ -10,6 +10,7 @@ on:
       - 'tools/qa-extended-*.mjs'
       - 'tools/lib/chrome-harness.mjs'
       - 'tools/lib/visual-evidence.mjs'
+      - 'tools/lib/production-host-probe.mjs'
       - 'tools/qa-worksheet.mjs'
       - 'tools/qa-glyph-audit.mjs'
       - 'tools/test-glyph-audit.mjs'
