@@ -10,12 +10,14 @@ export function buildStudyPaperHtml(plan,part='both'){
   if(q.writing){
    if(!['voc-write','yoji-dict-write'].includes(q.field)||!/^\p{Script=Han}$/u.test(q.solution)||q.fullAnswer!==q.word||q.prompt.includes(q.fullAnswer))throw Error('書き取りの解答形式不正');
    const mask=Array.from(q.prompt.match(/「([^」]+)」/u)?.[1]||''),word=Array.from(q.fullAnswer),i=mask.indexOf('□');
-   if(i<0||mask.lastIndexOf('□')!==i||mask.length!==word.length||mask.some((c,j)=>j!==i&&c!==word[j])||word[i]!==q.solution||mask.includes(q.solution))throw Error('伏字と一字解答の不一致');
+   if(i<0||mask.lastIndexOf('□')!==i||mask.length!==word.length||mask.some((c,j)=>j!==i&&c!==word[j])||word[i]!==q.solution||mask.includes(q.solution)||q.prompt.includes(q.solution))throw Error('伏字と一字解答の不一致');
   }else if(q.fullAnswer!==null||q.prompt.includes(q.solution))throw Error('解答の混入');
   seen.add(q.id);words.add(q.word);
  }
+ let setHash=2166136261;for(const ch of JSON.stringify([plan.grade,plan.domain,plan.mode,plan.rows.map(q=>[q.id,q.prompt,q.solution])]))setHash=Math.imul(setHash^ch.codePointAt(0),16777619);
+ const setCode=(setHash>>>0).toString(16).toUpperCase().padStart(8,'0');
  const split=[];for(let i=0;i<plan.rows.length;i+=5)split.push(plan.rows.slice(i,i+5));
- const heading=(kind,page)=>`<header><div class="eyebrow">まなびたね｜漢検まなび帖　開発版・自己確認教材</div><h1>${grades[plan.grade]}　${kind==='questions'?'学習プリント':'解答・見本'}</h1><div class="meta">${esc(domains[plan.domain])} ／ ${esc(modes[plan.mode])} ／ 全${plan.rows.length}問　${page+1} / ${split.length} ページ</div><p class="guide">${kind==='questions'?'読みや画数は解答線へ、一字書き取りは枠内へ。複数の辞書掲載読みがある場合は一つを思い出しましょう。':'見本と照らし合わせて自己確認しましょう。別の適切な表記や読みを誤りと断定するものではありません。'}</p>${plan.missing?`<p class="shortage">対象不足：希望${plan.count}問のうち${plan.rows.length}問を収録（不足${plan.missing}問）。重複で補っていません。</p>`:''}</header>`;
+ const heading=(kind,page)=>`<header><div class="eyebrow">まなびたね｜漢検まなび帖　開発版・自己確認教材</div><h1>${grades[plan.grade]}　${kind==='questions'?'学習プリント':'解答・見本'}</h1><div class="meta">${esc(domains[plan.domain])} ／ ${esc(modes[plan.mode])} ／ 全${plan.rows.length}問　${page+1} / ${split.length} ページ　・　セット ${setCode}</div><p class="guide">${kind==='questions'?'読みや画数は解答線へ、一字書き取りは枠内へ。複数の辞書掲載読みがある場合は一つを思い出しましょう。':'見本と照らし合わせて自己確認しましょう。別の適切な表記や読みを誤りと断定するものではありません。'}</p>${plan.missing?`<p class="shortage">対象不足：希望${plan.count}問のうち${plan.rows.length}問を収録（不足${plan.missing}問）。重複で補っていません。</p>`:''}</header>`;
  const footer=`<footer>漢検協会の公式教材ではありません。出題級・許容字体・採点基準との一致は未確認。紙の結果は保存されません。<br>出典：KANJIDIC2 / JMdict（EDRDG、CC BY-SA 4.0、JMdict固定版 2026-12-07）・文化庁「常用漢字表」付表。<br><span class="url">www.edrdg.org/edrdg/licence.html ／ creativecommons.org/licenses/by-sa/4.0/ ／ www.bunka.go.jp</span></footer>`;
  const sections=[];
  for(const kind of part==='both'?['questions','answers']:[part]){
