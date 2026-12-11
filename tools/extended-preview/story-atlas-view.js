@@ -9,12 +9,12 @@ export function storyAtlasPanel(atlas){
  const entries=[];
  function button(t,fn,cls){const b=el('button',t,cls);b.type='button';b.addEventListener('click',fn);return b;}
  function part(host,title,text){host.append(el('h4',title),el('p',text));}
- function source(host,r){const a=el('a','漢字ペディアの参照項目');a.href=r.url;a.target='_blank';a.rel='noopener noreferrer';host.append(el('p','伝えられる典拠：'+r.origin,'hint'),a);}
+ function source(host,r){const a=el('a','漢字ペディアの参照項目');a.href=r.url;a.target='_blank';a.rel='noopener noreferrer';host.append(el('p','伝えられる典拠：'+r.origin,'hint'),a);if(r.supplementalRef){const extra=el('a','関連項目の参照');extra.href=r.supplementalRef;extra.target='_blank';extra.rel='noopener noreferrer';const p=el('p');p.append(extra);host.append(p);}}
  function choose(r){
   for(const [id,b] of entries)b.setAttribute('aria-pressed',String(id===r.id));
   const card=el('article',undefined,'diagnostic-row');card.append(el('h3',r.word),el('p',r.reading));
   const answer=el('div');answer.hidden=true;answer.dataset.storyAnswer='';
-  part(answer,'今の意味',r.meaning);if(r.lesson&&r.lesson!==r.meaning)part(answer,'故事とのつながり',r.lesson);part(answer,'由来・たとえ（独自要約）',r.story);part(answer,'使い方の例',r.example);source(answer,r);
+  part(answer,'今の意味',r.meaning);if(r.lesson&&r.lesson!==r.meaning)part(answer,'故事とのつながり',r.lesson);part(answer,'由来・たとえ（独自要約）',r.story);part(answer,'使い方の例',r.example);if(r.usageNote)part(answer,'辞書の関連表記・語句',r.usageNote+'（公式の許容解答は未確認）');source(answer,r);
   answer.append(el('p','辞書の参照項目に基づく独自編集案です。原典の直接校合、別解、公式出題級は未確認です。','hint'));
   const b=button('意味・由来・例文を見る',()=>{answer.hidden=!answer.hidden;b.setAttribute('aria-expanded',String(!answer.hidden));b.textContent=answer.hidden?'意味・由来・例文を見る':'説明を閉じる';},'learn-action');b.dataset.storyReveal='';b.setAttribute('aria-expanded','false');
   card.append(b,answer);show.replaceChildren(card);

@@ -11,3 +11,37 @@
 - 漁夫の利・鷸蚌の争い（同一故事・視点差）、邯鄲の夢・南柯の夢（似た意味・別の故事）を比較。参照先：漢字ペディア https://www.kanjipedia.jp/kotoba/0001471800 https://www.kanjipedia.jp/kotoba/0000255200 https://www.kanjipedia.jp/kotoba/0001039800 https://www.kanjipedia.jp/kotoba/0005407900 。独自の比較説明。別級の語は補助比較として明示する。
 - 鶏鳴狗盗の語義に、人を指す用法を追加。参照：https://www.kanjipedia.jp/kotoba/0001826900 。対象カードIDは維持、校閲前のまま。変更対象の旧校閲メモは既存のスナップショット照合で再確認が必要。
 - 図鑑・比較は採点や保存を行わず、出典付き公開候補にも含めない。通常級・保存キー・main・Pages・本番は変更しない。新CI、人的校閲、実機、原典直接校合は未確認。
+
+## Phase 19K｜故事成語・諺24語の辞書再照合
+2026-12-11。19J (48780626553) 全CI合格。既存の故事成語・諺24語の漢字ペディア見出し・掲載読み・語義・典拠の記載を確認した。南柯の夢は個別URLの直接取得に失敗したが、同URLの検索取得本文を確認。鴻鵠の志は見出しからの関連項目も確認。原典との直接校合や人による校閲、公式級・許容解答の確認ではない。
+
+| 級側 | 教材ID | 語 | 見本読み | 出典 | 対応 |
+|---|---|---|---|---|---|
+| 準1級側 | contradiction | 矛盾 | むじゅん | [参照](https://www.kanjipedia.jp/kotoba/0006634900) | 変更なし |
+| 準1級側 | snake | 蛇足 | だそく | [参照](https://www.kanjipedia.jp/kotoba/0002997500) | 変更なし |
+| 準1級側 | fisher | 漁夫の利 | ぎょふのり | [参照](https://www.kanjipedia.jp/kotoba/0001471800) | 修正・補足 |
+| 準1級側 | fifty | 五十歩百歩 | ごじっぽひゃっぽ | [参照](https://www.kanjipedia.jp/kotoba/0002084200) | 変更なし |
+| 準1級側 | water | 覆水盆に返らず | ふくすいぼんにかえらず | [参照](https://www.kanjipedia.jp/kotoba/0006124800) | 修正・補足 |
+| 準1級側 | tripod | 鼎の軽重を問う | かなえのけいちょうをとう | [参照](https://www.kanjipedia.jp/kotoba/0004983300) | 修正・補足 |
+| 準1級側 | tiger-fox | 虎の威を仮る狐 | とらのいをかるきつね | [参照](https://www.kanjipedia.jp/kotoba/0002041300) | 修正・補足 |
+| 準1級側 | bamboo | 破竹の勢い | はちくのいきおい | [参照](https://www.kanjipedia.jp/kotoba/0005534300) | 変更なし |
+| 準1級側 | other-stone | 他山の石 | たざんのいし | [参照](https://www.kanjipedia.jp/kotoba/0004394600) | 変更なし |
+| 準1級側 | dragon-gate | 登竜門 | とうりゅうもん | [参照](https://www.kanjipedia.jp/kotoba/0005207200) | 変更なし |
+| 準1級側 | fortune-horse | 人間万事塞翁が馬 | にんげんばんじさいおうがうま | [参照](https://www.kanjipedia.jp/kotoba/0003685300) | 変更なし |
+| 準1級側 | stump-rabbit | 株を守って兎を待つ | かぶをまもってうさぎをまつ | [参照](https://www.kanjipedia.jp/kotoba/0000994100) | 修正・補足 |
+| 1級側 | worry | 杞憂 | きゆう | [参照](https://www.kanjipedia.jp/kotoba/0001199200) | 変更なし |
+| 1級側 | revision | 推敲 | すいこう | [参照](https://www.kanjipedia.jp/kotoba/0003751300) | 変更なし |
+| 1級側 | start-self | 隗より始めよ | かいよりはじめよ | [参照](https://www.kanjipedia.jp/kotoba/0000820200) | 変更なし |
+| 1級側 | bird-shell | 鷸蚌の争い | いつぼうのあらそい | [参照](https://www.kanjipedia.jp/kotoba/0000255200) | 修正・補足 |
+| 1級側 | dream | 邯鄲の夢 | かんたんのゆめ | [参照](https://www.kanjipedia.jp/kotoba/0001039800) | 修正・補足 |
+| 1級側 | ant-dream | 南柯の夢 | なんかのゆめ | [参照](https://www.kanjipedia.jp/kotoba/0005407900) | 修正・補足 |
+| 1級側 | dragon-scale | 逆鱗 | げきりん | [参照](https://www.kanjipedia.jp/kotoba/0001357500) | 変更なし |
+| 1級側 | friendship | 管鮑の交わり | かんぽうのまじわり | [参照](https://www.kanjipedia.jp/kotoba/0001107100) | 変更なし |
+| 1級側 | great-ambition | 鴻鵠の志 | こうこくのこころざし | [参照](https://www.kanjipedia.jp/kotoba/0002328600)・[関連](https://www.kanjipedia.jp/kotoba/0000487600) | 修正・補足 |
+| 1級側 | mantis-axe | 蟷螂の斧 | とうろうのおの | [参照](https://www.kanjipedia.jp/kotoba/0005247300) | 修正・補足 |
+| 1級側 | chicken-dog | 鶏鳴狗盗 | けいめいくとう | [参照](https://www.kanjipedia.jp/kotoba/0001826900) | 変更なし |
+| 1級側 | chicken-head | 鶏口と為るも牛後と為る無かれ | けいこうとなるもぎゅうごとなるなかれ | [参照](https://www.kanjipedia.jp/kotoba/0001826600) | 変更なし |
+
+- 語義や故事を修正：漁夫の利、覆水盆に返らず、鼎の軽重を問う、南柯の夢、鴻鵠の志。鷸蚌の争いは第三者に利益を奪われる状況を例文に加えた。
+- 辞書記載の別表記・関連呼称：虎の威を仮る狐、蟷螂の斧、株を守って兎を待つ、邯鄲の夢、南柯の夢。別表記・同故事の関連語は説明欄にのみ表示し、採点用別解として扱わない。鴻鵠の志は関連辞書項目への出典を追加した。
+- 変更10語・30枚（読み・由来・書き取り）に限定し、全24語72枚のIDと見本読み・見本表記は維持。既存の校閲メモはスナップショットの変更を再確認する必要がある。全件はunreviewed・開発限定のまま。公開候補の出典付き30,159枚、通常級、保存キー、main・Pages・本番は変更しない。新CI・人的校閲・公式範囲・権利確認は未完了。

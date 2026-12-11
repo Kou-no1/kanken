@@ -12,7 +12,11 @@ for(const g of ['pre1','one']){
  for(const r of a.rows){assert.equal(r.reviewStatus,'unreviewed');assert.ok(r.example.includes(r.word));assert.ok(r.cards.every(id=>p.drafts.some(q=>q.id===id)&&!p.byId.has(id)));assert.equal(r.primaryTextVerified,false);}
  assert.ok(a.related.some(c=>c.id==='fisher'&&c.rows[0].grade==='pre1'&&c.rows[1].grade==='one'));
  assert.equal(a.related.some(c=>c.id==='dream'),g==='one');
- if(g==='one')assert.ok(a.rows.find(r=>r.word==='鶏鳴狗盗').meaning.includes('人を指す'));
+ if(g==='one'){
+  assert.ok(a.rows.find(r=>r.word==='鶏鳴狗盗').meaning.includes('人を指す'));
+  assert.ok(a.rows.find(r=>r.word==='蟷螂の斧').usageNote.includes('螳螂'));
+  assert.ok(a.rows.find(r=>r.word==='鴻鵠の志').supplementalRef.endsWith('0000487600'));
+ }else assert.ok(a.rows.find(r=>r.word==='虎の威を仮る狐').usageNote.includes('藉る'));
  assert.throws(()=>makeStoryAtlas(classics,deep,context,data['yoji-'+g],g,{...p,drafts:[]}));
 }
 console.log('STORY ATLAS PASS: 24 proverbs, 5 idiom origins, 77 isolated cards, related stories');

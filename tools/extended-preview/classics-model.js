@@ -10,6 +10,13 @@ export function safeClassicSource(url){return Object.values(approvedSources).inc
 const text=(s,max=240)=>typeof s==='string'&&s.trim()===s&&s.length>0&&Array.from(s).length<=max;
 const kana=s=>typeof s==='string'&&/^[ぁ-ゖー]+$/u.test(s);
 const word=s=>typeof s==='string'&&/^[\p{Script=Han}ぁ-ゖ]+$/u.test(s)&&/\p{Script=Han}/u.test(s);
+export function storyReferenceNotes(r){
+ const note=r.usageNote;
+ if(note!==undefined&&!text(note,180))throw Error('故事の補足不正 '+r.id);
+ const extra=r.supplementalRef;
+ if(extra!==undefined&&(typeof extra!=='string'||!/^https:\/\/www\.kanjipedia\.jp\/kotoba\/\d+$/.test(extra)||extra===r.ref))throw Error('故事の追加参照不正 '+r.id);
+ return {note:note||'',extra:extra||''};
+}
 const validMeta=m=>m?.version===1&&m.reviewStatus==='unreviewed'&&m.gradeScopeVerified===false&&m.releaseStatus==='development-only'&&m.checkedAt==='2026-12-10';
 export function classicsCards(data,index,dict,vocab,grade){
  if(!['pre1','one'].includes(grade)||!validMeta(data?.metadata)||!Array.isArray(data.classical?.[grade])||!Array.isArray(data.proverbs?.[grade])||!data.sources||index?.metadata?.grade!==(grade==='pre1'?1.5:1))throw Error('古典資料不正');
@@ -35,8 +42,9 @@ export function classicsCards(data,index,dict,vocab,grade){
  const classicCount=data.classical[grade].length;
  for(const r of data.proverbs[grade]){
   if(!r||!/^[a-z][a-z-]+$/.test(r.id)||!word(r.word)||!kana(r.reading)||![r.origin,r.meaning,r.story,r.example].every(v=>text(v))||r.example.split('□').length!==2||r.example.includes(r.word)||r.meaning.includes(r.word)||!/^https:\/\/www\.kanjipedia\.jp\/kotoba\/\d+$/.test(r.ref))throw Error('故事成語資料不正 '+r.id);
+  const {note,extra}=storyReferenceNotes(r);
   const shared={word:r.word,referenceUrl:r.ref};
-  const explanation='意味：'+r.meaning+'　由来・たとえ：'+r.story+'　典拠：『'+r.origin+'』。漢字ペディアの表記・読み・由来を参照した独自要約。人的校閲前・出題級未確認。';
+  const explanation='意味：'+r.meaning+'　由来・たとえ：'+r.story+'　典拠：『'+r.origin+'』。漢字ペディアの表記・読み・由来を参照した独自要約。人的校閲前・出題級未確認。'+(note?'　辞書の関連表記・語句：'+note+'　公式の許容解答を示すものではありません。':'')+(extra?'　追加参照：'+extra+'。':'');
   add('story-'+r.id+'-read',{...shared,field:'story-read',mode:'flashcard',prompt:'「'+r.word+'」の読みを思い出しましょう。',answer:r.reading,explanation});
   add('story-'+r.id+'-origin',{...shared,field:'story-origin',mode:'flashcard',prompt:'「'+r.word+'」はどんな由来・たとえから生まれ、どんな意味で使われるでしょうか。',answer:r.meaning,explanation});
   add('story-'+r.id+'-write',{...shared,field:'story-write',mode:'writing',prompt:'読み：'+r.reading+'　'+r.example+'　□に入る故事成語・諺を書きましょう。',answer:r.word,explanation:explanation+'　別の適切な表記を誤りとしません。'});

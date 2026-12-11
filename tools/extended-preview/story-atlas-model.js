@@ -1,4 +1,5 @@
 // 故事・意味・用例・参照先を分離して学ぶ。既存の校閲前カードだけを案内する。
+import {storyReferenceNotes} from './classics-model.js';
 const storyRef=url=>typeof url==='string'&&/^https:\/\/www\.kanjipedia\.jp\/kotoba\/\d+$/.test(url);
 const validMeta=m=>m?.version===1&&m.reviewStatus==='unreviewed'&&m.gradeScopeVerified===false&&m.releaseStatus==='development-only';
 const ownText=t=>typeof t==='string'&&t.trim().length>0;
@@ -20,7 +21,8 @@ export function makeStoryAtlas(classics,deep,context,yoji,grade,pool){
   if(!Array.isArray(classics.proverbs?.[g]))throw Error('故事の級不正');
   for(const r of classics.proverbs[g]){
    if(!storyRef(r.ref)||![r.word,r.reading,r.origin,r.meaning,r.story,r.example].every(ownText)||r.example.split('□').length!==2||lookup.has(r.word))throw Error('故事一覧不正');
-   const row={id:'proverb-'+r.id,word:r.word,reading:r.reading,origin:r.origin,meaning:r.meaning,story:r.story,example:r.example.replace('□',r.word),url:r.ref,kind:'proverb'};
+   const {note,extra}=storyReferenceNotes(r);
+   const row={usageNote:note,supplementalRef:extra,id:'proverb-'+r.id,word:r.word,reading:r.reading,origin:r.origin,meaning:r.meaning,story:r.story,example:r.example.replace('□',r.word),url:r.ref,kind:'proverb'};
    lookup.set(r.word,{...row,grade:g});
    if(g===grade)add(row,['read','origin','write'].map(s=>prefix+'classics-story-'+r.id+'-'+s));
   }
