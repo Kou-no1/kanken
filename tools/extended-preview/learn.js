@@ -7,6 +7,7 @@ import {wordJourneyPanel} from './word-journey-view.js';
 import {studyPaperPanel} from './study-paper-view.js';
 import {studyBookletPanel} from './study-booklet-view.js';
 import {pocketCardPanel} from './pocket-card-view.js';
+import {yojiStudioPanel} from './yoji-studio-view.js';
 const host=document.querySelector('#learning'),el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
 const btn=(label,action,cls)=>{const e=el('button',label,cls);e.type='button';e.addEventListener('click',action);return e;};
 const cache=new Map(),get=path=>{if(!cache.has(path))cache.set(path,fetch('data/'+path).then(r=>{if(!r.ok)throw Error('資料取得失敗');return r.json();}).catch(e=>{cache.delete(path);throw e;}));return cache.get(path);};
@@ -63,6 +64,7 @@ function draw(){
   const finalPanel=()=>finalReviewPanel({grade,pool,state,onStart:begin});
   host.append(diagnosticPanel({grade,pool,state,settingsCache,onStart:begin,onSettingsSaved:()=>{host.querySelector('#final-review')?.replaceWith(finalPanel());}}),finalPanel());
   host.append(wordJourneyPanel({pool,grade,onStart:row=>{draft=false;field='all';startSession(row.steps.map(s=>s.card),'word-journey');}}));
+  host.append(yojiStudioPanel({pool,grade,onStart:cards=>{draft=false;field='all';startSession(cards,'word-journey');}}));
   host.append(studyPaperPanel({pool,grade,state}));
   host.append(studyBookletPanel({pool,grade}));
   host.append(pocketCardPanel({pool,grade,state}));

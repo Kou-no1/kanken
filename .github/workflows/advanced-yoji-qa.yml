@@ -57,6 +57,7 @@ jobs:
           node tools/qa-extended-format.mjs
           node tools/qa-extended-format-extra.mjs
           node tools/qa-extended-format-completion.mjs
+          node tools/qa-extended-yoji-studio.mjs
           node tools/qa-extended-personal-pocket-cards.mjs
           node tools/qa-extended-pocket-cards.mjs
           node tools/qa-worksheet.mjs

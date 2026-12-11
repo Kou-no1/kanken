@@ -12,3 +12,6 @@
 
 /* 字体の比較は文字・符号位置・資料区分を並べる。端末のフォントの差を隠さない。 */
 .glyph-study-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}.glyph-study-pair div{display:grid;text-align:center;gap:6px;border:1px solid var(--line);padding:10px;border-radius:8px;min-width:0}.glyph-study-pair .learn-glyph{font-size:clamp(2.6rem,11vw,5rem)}.glyph-study-pair small{overflow-wrap:anywhere}
+
+/* 四字熟語研究室。語の大きな表記、目的別ボタンと見本を分離する。 */
+.yoji-studio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:12px}.yoji-studio-card{align-content:start;gap:10px}.yoji-studio-word{font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif;font-size:clamp(1.6rem,5vw,2.2rem);letter-spacing:.03em;line-height:1.4;margin:0;overflow-wrap:anywhere}.yoji-studio-actions{display:grid;gap:7px}.yoji-studio-actions button{min-height:48px;white-space:normal;overflow-wrap:anywhere;text-align:left}.yoji-studio label{display:grid;gap:6px}.yoji-studio input{font:inherit;min-height:44px;max-width:100%;min-width:0;width:100%;box-sizing:border-box}.yoji-studio-reading{font-size:1.1rem;font-weight:700;overflow-wrap:anywhere}
