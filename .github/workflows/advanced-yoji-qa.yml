@@ -8,6 +8,7 @@ on:
       - 'tools/test-extended-*.mjs'
       - 'tools/build-extended-*.mjs'
       - 'tools/qa-extended-*.mjs'
+      - 'tools/lib/chrome-harness.mjs'
       - 'tools/qa-worksheet.mjs'
       - 'tools/qa-glyph-audit.mjs'
       - 'tools/test-glyph-audit.mjs'
@@ -49,6 +50,8 @@ jobs:
           fi
       - name: Integrated candidate regression
         run: node tools/qa-extended-integrated-candidate.mjs
+      - name: Integrated upgrade regression
+        run: node tools/qa-extended-integrated-upgrade.mjs
       - name: Browser regression
         run: |
           node tools/qa-extended-relations.mjs

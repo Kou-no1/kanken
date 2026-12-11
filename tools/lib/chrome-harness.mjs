@@ -8,8 +8,11 @@ const root=fileURLToPath(new URL('../../',import.meta.url));
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.md':'text/plain; charset=utf-8','.webmanifest':'application/manifest+json'};
 export async function openHarness(executable, options={}){
- const servedRoot=options.siteRoot?resolve(root,options.siteRoot):root;
- if(servedRoot!==root&&!servedRoot.startsWith(root.endsWith(sep)?root:root+sep))throw Error('検証用サイトはリポジトリ内に限定');
+ const checkedRoot=path=>{const target=resolve(root,path);if(target!==root&&!target.startsWith(root.endsWith(sep)?root:root+sep))throw Error('検証用サイトはリポジトリ内に限定');return target;};
+ let servedRoot=options.siteRoot?checkedRoot(options.siteRoot):root;
+ const alternateRoot=options.alternateSiteRoot?checkedRoot(options.alternateSiteRoot):null;
+ // 同じオリジン・サブパスで配信切替を再現する。設定済みの候補以外に切り替えない。
+ const activateAlternateSite=()=>{if(!alternateRoot)throw Error('切替先の指定なし');servedRoot=alternateRoot;};
  const mount=options.mount||'/';
  if(!/^\/(?:[A-Za-z0-9_-]+\/)*$/.test(mount))throw Error('検証用パスが不正');
  const server=createServer(async(req,res)=>{
@@ -54,6 +57,6 @@ export async function openHarness(executable, options={}){
    while(Date.now()<until){try{const x=await evaluate(expression);if(x)return x;}catch(e){last=e.message;}await sleep(80);}
    throw Error('wait timeout '+expression.slice(0,200)+' '+last);
   }
-  return {base,send,evaluate,wait,errors,close:async()=>{ws.close();await close();}};
+  return {base,send,evaluate,wait,errors,activateAlternateSite,close:async()=>{ws.close();await close();}};
  }catch(e){await close();throw e;}
 }
