@@ -1,0 +1,67 @@
+// 同じサブパス・同じオリジンで通常級と上位級を検証する。実端末・公開サイトは使わない。
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import vm from 'node:vm';
+import {openHarness} from './lib/chrome-harness.mjs';
+const site=new URL('./out/integrated-candidate/',import.meta.url),manifest=JSON.parse(await readFile(new URL('integrated-manifest.json',site),'utf8'));
+assert.equal(manifest.releaseAllowed,false);assert.equal(manifest.normalGrades.length,10);assert.equal(manifest.upperGrades.length,2);
+const handlers={},scope='https://example.test/kanken/';let opened='',navigated='';
+const clients={
+ matchAll:async()=>[{url:scope+'upper/learn.html?grade=one',navigate:()=>{throw Error('上位級画面の置換禁止');}}],
+ openWindow:async url=>{opened=url;}
+};
+vm.runInNewContext(await readFile(new URL('sw.js',site),'utf8'),{self:{registration:{scope},clients,addEventListener:(type,handler)=>handlers[type]=handler},URL,Response,Promise,Set},{filename:'integrated-sw.js'});
+for(const relative of ['upper/','upper/learn.html','upper/data/reference-pre1.json','upper/upper-candidate-learn.js']){
+ for(const mode of ['navigate','same-origin']){
+  let intercepted=false;handlers.fetch({request:{method:'GET',url:scope+relative,mode},respondWith:()=>intercepted=true});assert.equal(intercepted,false,relative);
+ }
+}
+let work;
+const notification=()=>handlers.notificationclick({notification:{close:()=>{},data:{route:'?grade=10#/review'}},waitUntil:p=>work=p});
+notification();await work;assert.equal(opened,scope+'?grade=10#/review');
+clients.matchAll=async()=>[{url:scope+'upper/mock.html',navigate:()=>{throw Error('上位級画面の置換禁止');}},{url:scope+'index.html?grade=10',navigate:async url=>{navigated=url;return {focus:async()=>{}};}}];
+notification();await work;assert.equal(navigated,scope+'?grade=10#/review');
+const b=await openHarness(process.argv[2]||'google-chrome',{siteRoot:'tools/out/integrated-candidate',mount:'/kanken/'}),{base,send,evaluate:ev,wait,errors}=b;
+const click=async s=>{await wait('!!document.querySelector('+JSON.stringify(s)+')');await ev('document.querySelector('+JSON.stringify(s)+').click()');};
+const read=k=>ev('localStorage.getItem('+JSON.stringify(k)+')');
+const normalKey='kanken10_progress_v2',pre1Key='kanken_extended_pre1_selfcheck_v1',oneKey='kanken_extended_one_selfcheck_v1';
+const widths=async()=>{for(const width of [320,390,768,1440]){await send('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:false});await wait('innerWidth==='+width);assert.ok(await ev('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));}};
+try{
+ await send('Page.navigate',{url:base});await wait('!!document.querySelector(".grade-guide")');
+ assert.equal(await ev('localStorage.length'),0);assert.equal(await ev('document.querySelectorAll("[data-grade-choice]").length'),6);
+ await click('[data-grade-mode=exam]');assert.equal(await ev('document.querySelectorAll("[data-grade-choice]").length'),10);assert.equal(await ev('document.querySelectorAll("[data-upper-grade-choice]").length'),2);
+ await widths();
+ await click('[data-grade-choice="10"]');await wait('!!document.querySelector("#home-title")');assert.equal(await read('kanken_selected_grade'),'10');
+ await wait('!!navigator.serviceWorker.controller',90000);
+ await ev('import("./js/store.js").then(m=>m.saveState(m.loadState()))');
+ await send('Page.navigate',{url:base+'?grade=10#/grades'});await wait('!!document.querySelector(".grade-guide")');await click('[data-grade-mode=exam]');
+ const normalRaw=await read(normalKey);assert.ok(normalRaw);
+ await click('[data-upper-grade-choice=pre1]');await wait('!!document.querySelector("[data-upper-home]")');
+ assert.ok(await ev('location.pathname.endsWith("/upper/learn.html")&&location.search==="?grade=pre1"'));
+ assert.equal(await read('kanken_selected_grade'),'10');assert.equal(await read(normalKey),normalRaw);assert.equal(await read(pre1Key),null);
+ await widths();
+ await click('[data-home-action=today]');await click('[data-reveal]');await click('.learn-ratings button:first-child');
+ const pre1Raw=await read(pre1Key);assert.equal(Object.keys(JSON.parse(pre1Raw).ratings).length,1);
+ assert.equal(await read(normalKey),normalRaw);assert.equal(await read(oneKey),null);
+ await click('[data-normal-grades]');await wait('!!document.querySelector(".grade-guide")');await click('[data-grade-mode=exam]');
+ const normalRaw2=await read(normalKey);assert.ok(normalRaw2);
+ await click('[data-upper-grade-choice=one]');await wait('!!document.querySelector("[data-upper-home]")');
+ assert.ok(await ev('location.search==="?grade=one"'));assert.equal(await read(pre1Key),pre1Raw);
+ await click('[data-home-action=today]');await click('[data-reveal]');await click('.learn-ratings button:nth-child(2)');
+ const oneRaw=await read(oneKey);assert.equal(Object.keys(JSON.parse(oneRaw).ratings).length,1);assert.equal(await read(pre1Key),pre1Raw);assert.equal(await read(normalKey),normalRaw2);
+ const registrations=await ev('navigator.serviceWorker.getRegistrations().then(rs=>rs.map(r=>r.scope))');assert.deepEqual(registrations,[base]);
+ const cached=await ev('caches.keys().then(keys=>Promise.all(keys.map(k=>caches.open(k).then(c=>c.keys().then(reqs=>reqs.map(r=>r.url)))))).then(xs=>xs.flat())');
+ assert.ok(cached.some(url=>url.endsWith('/js/main.js')));assert.ok(cached.every(url=>!new URL(url).pathname.includes('/upper/')));
+ for(const path of ['upper/review.html','upper/format.html','upper/data/yoji-context-drafts.json','upper/sw.js','tools/extended-preview/index.html','gas/Code.gs'])assert.equal((await fetch(base+path)).status,404,path);
+ await click('[data-normal-grades]');await wait('!!document.querySelector(".grade-guide")');
+ assert.equal(await read(pre1Key),pre1Raw);assert.equal(await read(oneKey),oneRaw);
+ await send('Network.emulateNetworkConditions',{offline:true,latency:0,downloadThroughput:0,uploadThroughput:0});
+ try{
+  for(const grade of [10,2]){
+   await send('Page.navigate',{url:base+'?grade='+grade+'#/home'});await wait('!!document.querySelector("#home-title")&&document.querySelector("[data-grade-label]").textContent==="漢検'+grade+'級"',60000);
+  }
+  assert.equal(await ev('fetch("./upper/data/reference-pre1.json",{cache:"no-store"}).then(r=>r.ok).catch(()=>false)'),false);
+ }finally{await send('Network.emulateNetworkConditions',{offline:false,latency:0,downloadThroughput:-1,uploadThroughput:-1});}
+ assert.equal(await read(pre1Key),pre1Raw);assert.equal(await read(oneKey),oneRaw);assert.deepEqual(errors,[]);
+ console.log('INTEGRATED CANDIDATE BROWSER PASS: 12 grade entry, both upper grades, ordinary records, scoped SW, notification protection, offline normal, 4 widths, draft exclusion');
+}finally{await b.close();}

@@ -38,8 +38,9 @@ jobs:
             echo "=== $f ==="
             node "$f"
           done
-          node tools/build-release.mjs --check
+          node tools/build-release.mjs --build
           node tools/build-extended-reference-candidate.mjs --build
+          node tools/build-extended-integrated-candidate.mjs --build
       - name: Print QA dependencies
         run: |
           if ! command -v pdfinfo >/dev/null || ! command -v pdftoppm >/dev/null || ! command -v pdftotext >/dev/null || ! fc-list :lang=ja | grep -q .; then
@@ -68,3 +69,4 @@ jobs:
           node tools/qa-extended-pocket-cards.mjs
           node tools/qa-worksheet.mjs
           node tools/qa-extended-reference-candidate.mjs
+          node tools/qa-extended-integrated-candidate.mjs
