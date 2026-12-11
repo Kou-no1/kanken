@@ -34,6 +34,11 @@ console.log('INTEGRATED SW VM PASS: scope, navigation result, null/rejection fal
 const b=await openHarness(process.argv[2]||'google-chrome',{siteRoot:'tools/out/integrated-candidate',mount:'/kanken/'}),{base,send,evaluate:ev,wait,errors}=b;
 const click=async s=>{await wait('!!document.querySelector('+JSON.stringify(s)+')');await ev('document.querySelector('+JSON.stringify(s)+').click()');};
 const read=k=>ev('localStorage.getItem('+JSON.stringify(k)+')');
+const gradeReady=async(grade,selector='#home-title')=>wait('document.readyState==="complete"&&!!document.querySelector('+JSON.stringify(selector)+')&&!document.querySelector("#app-main[aria-busy]")&&document.querySelector("[data-grade-label]")?.textContent==='+JSON.stringify('漢検'+(grade===2.5?'準2':grade)+'級'),60000);
+const returnToGrades=async()=>{
+ await click('[data-normal-grades]');
+ await wait('location.hash==="#/grades?mode=exam"&&!!document.querySelector(".grade-guide")&&document.querySelector("[data-grade-mode=exam]")?.getAttribute("aria-pressed")==="true"&&!document.querySelector("#app-main[aria-busy]")',60000);
+};
 const normalKey='kanken10_progress_v2',pre1Key='kanken_extended_pre1_selfcheck_v1',oneKey='kanken_extended_one_selfcheck_v1';
 const widths=async()=>{for(const width of [320,390,768,1440]){await send('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:false});await wait('innerWidth==='+width);assert.ok(await ev('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));}};
 try{
@@ -45,11 +50,17 @@ try{
  assert.equal(await ev('localStorage.length'),0);assert.equal(await ev('document.querySelectorAll("[data-grade-choice]").length'),6);
  await click('[data-grade-mode=exam]');assert.equal(await ev('document.querySelectorAll("[data-grade-choice]").length'),10);assert.equal(await ev('document.querySelectorAll("[data-upper-grade-choice]").length'),2);
  await widths();
- await click('[data-grade-choice="10"]');await wait('!!document.querySelector("#home-title")');assert.equal(await read('kanken_selected_grade'),'10');
+ // 初回の端末で上位級へ直接入っても、通常級の選択・記録を初期化しない。
+ await click('[data-upper-grade-choice=one]');await wait('location.search==="?grade=one"&&!!document.querySelector("[data-upper-home]")');
+ assert.equal(await ev('localStorage.length'),0);
+ await returnToGrades();assert.equal(await ev('localStorage.length'),0);
+ assert.equal(await ev('document.querySelectorAll("[data-grade-choice]").length'),10);
+ await click('[data-grade-choice="10"]');await gradeReady(10);assert.equal(await read('kanken_selected_grade'),'10');
  await wait('!!navigator.serviceWorker.controller',90000);
  assert.ok(await ev('caches.keys().then(keys=>!keys.includes('+JSON.stringify(legacyCache)+')&&keys.includes('+JSON.stringify(foreignCache)+')&&keys.includes('+JSON.stringify(otherCache)+'))'));
  await ev('import("./js/store.js").then(m=>m.saveState(m.loadState()))');
- await send('Page.navigate',{url:base+'?grade=10#/grades'});await wait('!!document.querySelector(".grade-guide")');await click('[data-grade-mode=exam]');
+ await send('Page.navigate',{url:base+'?grade=10#/grades?mode=exam'});await gradeReady(10,'.grade-guide');
+ await wait('document.querySelector("[data-grade-mode=exam]").getAttribute("aria-pressed")==="true"');
  const normalRaw=await read(normalKey);assert.ok(normalRaw);
  await click('[data-upper-grade-choice=pre1]');await wait('!!document.querySelector("[data-upper-home]")');
  assert.ok(await ev('location.pathname.endsWith("/upper/learn.html")&&location.search==="?grade=pre1"'));
@@ -58,22 +69,23 @@ try{
  await click('[data-home-action=today]');await click('[data-reveal]');await click('.learn-ratings button:first-child');
  const pre1Raw=await read(pre1Key);assert.equal(Object.keys(JSON.parse(pre1Raw).ratings).length,1);
  assert.equal(await read(normalKey),normalRaw);assert.equal(await read(oneKey),null);
- await click('[data-normal-grades]');await wait('!!document.querySelector(".grade-guide")');await click('[data-grade-mode=exam]');
+ await returnToGrades();
  const normalRaw2=await read(normalKey);assert.ok(normalRaw2);
  await click('[data-upper-grade-choice=one]');await wait('!!document.querySelector("[data-upper-home]")');
  assert.ok(await ev('location.search==="?grade=one"'));assert.equal(await read(pre1Key),pre1Raw);
  await click('[data-home-action=today]');await click('[data-reveal]');await click('.learn-ratings button:nth-child(2)');
  const oneRaw=await read(oneKey);assert.equal(Object.keys(JSON.parse(oneRaw).ratings).length,1);assert.equal(await read(pre1Key),pre1Raw);assert.equal(await read(normalKey),normalRaw2);
+ assert.equal(await ev('navigator.serviceWorker.controller?.scriptURL'),base+'sw.js');
  const registrations=await ev('navigator.serviceWorker.getRegistrations().then(rs=>rs.map(r=>r.scope))');assert.deepEqual(registrations,[base]);
  const cached=await ev('caches.keys().then(keys=>Promise.all(keys.map(k=>caches.open(k).then(c=>c.keys().then(reqs=>reqs.map(r=>r.url)))))).then(xs=>xs.flat())');
  assert.ok(cached.some(url=>url.endsWith('/js/main.js')));assert.ok(cached.every(url=>!new URL(url).pathname.includes('/upper/')));
  for(const path of ['upper/review.html','upper/format.html','upper/data/yoji-context-drafts.json','upper/sw.js','tools/extended-preview/index.html','gas/Code.gs'])assert.equal((await fetch(base+path)).status,404,path);
- await click('[data-normal-grades]');await wait('!!document.querySelector(".grade-guide")');
+ await returnToGrades();
  assert.equal(await read(pre1Key),pre1Raw);assert.equal(await read(oneKey),oneRaw);
  await send('Network.emulateNetworkConditions',{offline:true,latency:0,downloadThroughput:0,uploadThroughput:0});
  try{
-  for(const grade of [10,2]){
-   await send('Page.navigate',{url:base+'?grade='+grade+'#/home'});await wait('!!document.querySelector("#home-title")&&document.querySelector("[data-grade-label]").textContent==="漢検'+grade+'級"',60000);
+  for(const grade of [10,9,8,7,6,5,4,3,2.5,2]){
+   await send('Page.navigate',{url:base+'?grade='+grade+'#/home'});await gradeReady(grade);
   }
   assert.equal(await ev('fetch("./upper/data/reference-pre1.json",{cache:"no-store"}).then(r=>r.ok).catch(()=>false)'),false);
  }finally{await send('Network.emulateNetworkConditions',{offline:false,latency:0,downloadThroughput:-1,uploadThroughput:-1});}

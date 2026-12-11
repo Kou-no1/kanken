@@ -52,9 +52,10 @@ patch('js/views/grades.js',"results.append(el('h2','教材整備中の級'));","
 patch('js/views/grades.js',"const card=el('article',undefined,'card grade-card is-planned'),seal=el('span',p.mark,'grade-seal'),d=el('div');","const card=el('a',undefined,'card grade-card'),seal=el('span',p.mark,'grade-seal'),d=el('div');\n    const key=p.grade===1.5?'pre1':'one';card.href='./upper/learn.html?grade='+key;card.dataset.upperGradeChoice=key;");
 patch('js/views/grades.js',"el('small','通常学習・採点は準備中')","el('small','出典付き自己確認・公式範囲は未確認')");
 patch('js/views/grades.js',"card.append(seal,d,el('strong','準備中'));","card.append(seal,d,el('strong','試用版へ ›'));");
+patch('js/views/grades.js','let mode=initialChoiceMode(current,initial);',"let mode=location.hash==='#/grades?mode=exam'?'exam':initialChoiceMode(current,initial);");
 patch('index.html','<meta charset="utf-8">','<meta charset="utf-8">\n    <meta name="robots" content="noindex,nofollow">');
 for(const path of ['upper/index.html','upper/learn.html','upper/mock.html','upper/sources.html']){
- patch(path,'</nav>','<a data-normal-grades href="../index.html#/grades">10級〜2級・級選択へ</a></nav>');
+ patch(path,'</nav>','<a data-normal-grades href="../index.html#/grades?mode=exam">10級〜2級・級選択へ</a></nav>');
 }
 patch('sw.js','v30','v31');
 patch('sw.js','const existing = clients.find((client) => client.url && client.url.startsWith(self.registration.scope));',[
@@ -87,8 +88,10 @@ for(const path of files.keys())assert.ok(path==='.nojekyll'||safe(path));
 const sw=files.get('sw.js').toString('utf8');
 const shell=sw.match(/const APP_SHELL\s*=\s*\[([\s\S]*?)\];/);assert.ok(shell&&!shell[1].includes('upper/'));
 assert.ok(!files.has('upper/sw.js')&&!files.has('upper/review.html')&&!files.has('upper/format.html'));
+// 同じファイルの複数変換を一行に集約。入力と最終出力のハッシュを保持する。
+const finalChanges=[...patched].sort().map(path=>({path,before:changed.find(r=>r.path===path).before,after:hash(files.get(path))}));
 const entries=[...files].sort(([a],[b])=>a<b?-1:a>b?1:0).map(([path,b])=>({path,bytes:b.length,sha256:hash(b)}));
-const manifest={version:1,releaseAllowed:false,releaseStatus:'integration-staging-only',normalGrades:grades.grades.map(p=>p.grade),upperGrades:['pre1','one'],referenceCounts:upper.manifest.metadata.referenceCounts,normalCache:'31',upperServiceWorker:false,normalSourceManifestSha256:normal.manifestSha256,upperSourceManifestSha256:upper.manifestSha256,normalSourceFiles:normal.files.size,upperSourceFiles:upper.files.size,changes:changed,files:entries,totalBytes:entries.reduce((n,e)=>n+e.bytes,0)};
+const manifest={version:1,releaseAllowed:false,releaseStatus:'integration-staging-only',normalGrades:grades.grades.map(p=>p.grade),upperGrades:['pre1','one'],referenceCounts:upper.manifest.metadata.referenceCounts,normalCache:'31',upperServiceWorker:false,normalSourceManifestSha256:normal.manifestSha256,upperSourceManifestSha256:upper.manifestSha256,normalSourceFiles:normal.files.size,upperSourceFiles:upper.files.size,changes:finalChanges,files:entries,totalBytes:entries.reduce((n,e)=>n+e.bytes,0)};
 await mkdir(target);
 for(const [path,bytes] of files){const p=resolve(target,path);await mkdir(dirname(p),{recursive:true});await writeFile(p,bytes,{flag:'wx'});}
 await writeFile(resolve(target,'integrated-manifest.json'),JSON.stringify(manifest,null,2)+'\n',{flag:'wx'});

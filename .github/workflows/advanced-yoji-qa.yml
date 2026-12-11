@@ -47,6 +47,8 @@ jobs:
             sudo apt-get update
             sudo apt-get install -y poppler-utils fonts-noto-cjk
           fi
+      - name: Integrated candidate regression
+        run: node tools/qa-extended-integrated-candidate.mjs
       - name: Browser regression
         run: |
           node tools/qa-extended-relations.mjs
@@ -69,4 +71,3 @@ jobs:
           node tools/qa-extended-pocket-cards.mjs
           node tools/qa-worksheet.mjs
           node tools/qa-extended-reference-candidate.mjs
-          node tools/qa-extended-integrated-candidate.mjs
