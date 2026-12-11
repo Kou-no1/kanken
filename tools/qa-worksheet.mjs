@@ -1,6 +1,7 @@
 // 印刷用PDFの全ページを検査・ラスタライズ。出力は一時ディレクトリだけに保持する。
 import assert from 'node:assert/strict';
 import {openHarness} from './lib/chrome-harness.mjs';
+import {keepPrintEvidence} from './lib/visual-evidence.mjs';
 import {mkdtemp,writeFile,readdir,stat,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
@@ -62,5 +63,6 @@ try{
  await wait("document.querySelectorAll('.worksheet-problems .worksheet-space-single').length===5");
  await printCheck('grade10-writing-5',2);
  assert.deepEqual(errors,[]);
+ await keepPrintEvidence('worksheet',dir);
  console.log('WORKSHEET QA PASS: 5/10/20, grade 4 and 10, 4 widths, A4 and no blank pages, all PDF pages rendered');
 }finally{await b.close();await rm(dir,{recursive:true,force:true});}

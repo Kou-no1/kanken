@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import vm from 'node:vm';
 import {openHarness} from './lib/chrome-harness.mjs';
+import {openVisualGroup,keepScreenEvidence} from './lib/visual-evidence.mjs';
 const site=new URL('./out/integrated-candidate/',import.meta.url),manifest=JSON.parse(await readFile(new URL('integrated-manifest.json',site),'utf8'));
 assert.equal(manifest.releaseAllowed,false);assert.equal(manifest.normalGrades.length,10);assert.equal(manifest.upperGrades.length,2);
 const handlers={},scope='https://example.test/kanken/';let opened='',navigated='';
@@ -40,8 +41,24 @@ const returnToGrades=async()=>{
  await wait('location.hash==="#/grades?mode=exam"&&!!document.querySelector(".grade-guide")&&document.querySelector("[data-grade-mode=exam]")?.getAttribute("aria-pressed")==="true"&&!document.querySelector("#app-main[aria-busy]")',60000);
 };
 const normalKey='kanken10_progress_v2',pre1Key='kanken_extended_pre1_selfcheck_v1',oneKey='kanken_extended_one_selfcheck_v1';
-const widths=async()=>{for(const width of [320,390,768,1440]){await send('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:false});await wait('innerWidth==='+width);assert.ok(await ev('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));}};
+let evidence=null;
+const widths=async(label,lowerSelector=null)=>{
+ for(const width of [320,390,768,1440]){
+  await send('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:false});await wait('innerWidth==='+width);
+  assert.ok(await ev('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));
+  if(evidence&&label){
+   await ev('window.scrollTo(0,0)');
+   await keepScreenEvidence(evidence,label+'-'+width+'.png',send,ev,width,844);
+   if(lowerSelector){
+    await ev('document.querySelector('+JSON.stringify(lowerSelector)+').scrollIntoView({block:"start",behavior:"instant"})');
+    await keepScreenEvidence(evidence,label+'-upper-'+width+'.png',send,ev,width,844);
+    await ev('window.scrollTo(0,0)');
+   }
+  }
+ }
+};
 try{
+ evidence=await openVisualGroup('integrated-ui');
  // 通常級SWの初回登録前に合成キャッシュを用意。旧版だけを削除し、別アプリを保護する。
  const legacyCache='kanken-manabicho-'+new URL(base).pathname+'-v29',foreignCache='kanken-manabicho-/other-app/-v29',otherCache='unrelated-app-test';
  await send('Page.navigate',{url:base+'upper/sources.html'});await wait('document.title.includes("出典・利用条件")');
@@ -49,7 +66,7 @@ try{
  await send('Page.navigate',{url:base});await wait('!!document.querySelector(".grade-guide")');
  assert.equal(await ev('localStorage.length'),0);assert.equal(await ev('document.querySelectorAll("[data-grade-choice]").length'),6);
  await click('[data-grade-mode=exam]');assert.equal(await ev('document.querySelectorAll("[data-grade-choice]").length'),10);assert.equal(await ev('document.querySelectorAll("[data-upper-grade-choice]").length'),2);
- await widths();
+ await widths('grade-menu','[data-upper-grade-choice=pre1]');
  // 初回の端末で上位級へ直接入っても、通常級の選択・記録を初期化しない。
  await click('[data-upper-grade-choice=one]');await wait('location.search==="?grade=one"&&!!document.querySelector("[data-upper-home]")');
  assert.equal(await ev('localStorage.length'),0);
@@ -65,7 +82,7 @@ try{
  await click('[data-upper-grade-choice=pre1]');await wait('!!document.querySelector("[data-upper-home]")');
  assert.ok(await ev('location.pathname.endsWith("/upper/learn.html")&&location.search==="?grade=pre1"'));
  assert.equal(await read('kanken_selected_grade'),'10');assert.equal(await read(normalKey),normalRaw);assert.equal(await read(pre1Key),null);
- await widths();
+ await widths('pre1-home');
  await click('[data-home-action=today]');await click('[data-reveal]');await click('.learn-ratings button:first-child');
  const pre1Raw=await read(pre1Key);assert.equal(Object.keys(JSON.parse(pre1Raw).ratings).length,1);
  assert.equal(await read(normalKey),normalRaw);assert.equal(await read(oneKey),null);
@@ -73,6 +90,7 @@ try{
  const normalRaw2=await read(normalKey);assert.ok(normalRaw2);
  await click('[data-upper-grade-choice=one]');await wait('!!document.querySelector("[data-upper-home]")');
  assert.ok(await ev('location.search==="?grade=one"'));assert.equal(await read(pre1Key),pre1Raw);
+ await widths('one-home');
  await click('[data-home-action=today]');await click('[data-reveal]');await click('.learn-ratings button:nth-child(2)');
  const oneRaw=await read(oneKey);assert.equal(Object.keys(JSON.parse(oneRaw).ratings).length,1);assert.equal(await read(pre1Key),pre1Raw);assert.equal(await read(normalKey),normalRaw2);
  assert.equal(await ev('navigator.serviceWorker.controller?.scriptURL'),base+'sw.js');

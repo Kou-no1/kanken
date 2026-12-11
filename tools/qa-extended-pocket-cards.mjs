@@ -1,6 +1,7 @@
 // Chrome実機相当の画面とA4 PDFを検証。カラー・白黒の全ページを画像化する。
 import assert from 'node:assert/strict';
 import {openHarness} from './lib/chrome-harness.mjs';
+import {keepPrintEvidence} from './lib/visual-evidence.mjs';
 import {mkdtemp,writeFile,readdir,stat,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
@@ -103,5 +104,6 @@ try{
  assert.equal(stress.missing,8);assert.equal(stress.rows.length,4);
  await printCheck('boundary-shortage',buildPocketCardsHtml(stress),4);
  assert.deepEqual(errors,[]);
+ await keepPrintEvidence('pocket-cards',dir);
  console.log('POCKET CARDS BROWSER PASS:',totalSets,'sets,',totalPages,'A4 pages; all rasterized twice; human visual check pending');
 }finally{await b.close();await rm(dir,{recursive:true,force:true});}

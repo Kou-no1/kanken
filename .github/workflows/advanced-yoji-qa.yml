@@ -9,6 +9,7 @@ on:
       - 'tools/build-extended-*.mjs'
       - 'tools/qa-extended-*.mjs'
       - 'tools/lib/chrome-harness.mjs'
+      - 'tools/lib/visual-evidence.mjs'
       - 'tools/qa-worksheet.mjs'
       - 'tools/qa-glyph-audit.mjs'
       - 'tools/test-glyph-audit.mjs'
@@ -62,12 +63,16 @@ jobs:
             sudo apt-get install -y poppler-utils fonts-noto-cjk
           fi
       - name: Integrated candidate regression
+        env:
+          KANKEN_VISUAL_EVIDENCE: '1'
         run: node tools/qa-extended-integrated-candidate.mjs
       - name: Integrated upgrade regression
         run: node tools/qa-extended-integrated-upgrade.mjs
       - name: Production v29 upgrade, rollback and redeploy regression
         run: node tools/qa-extended-integrated-upgrade.mjs --from-production-v29 --rollback
       - name: Browser regression
+        env:
+          KANKEN_VISUAL_EVIDENCE: '1'
         run: |
           node tools/qa-extended-relations.mjs
           node tools/qa-extended-passages.mjs
@@ -89,3 +94,5 @@ jobs:
           node tools/qa-extended-pocket-cards.mjs
           node tools/qa-worksheet.mjs
           node tools/qa-extended-reference-candidate.mjs
+      - name: Visual review evidence inventory (local CI only)
+        run: node tools/qa-extended-visual-evidence.mjs

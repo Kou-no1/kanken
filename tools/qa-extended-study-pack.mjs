@@ -1,6 +1,7 @@
 // 攻略ナビの画面・実PDFガイド・セット番号・保存不変性を両級で検証する。
 import assert from 'node:assert/strict';
 import {openHarness} from './lib/chrome-harness.mjs';
+import {keepPrintEvidence} from './lib/visual-evidence.mjs';
 import {mkdtemp,writeFile,readdir,stat,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
@@ -49,5 +50,6 @@ try{
   await pdfGuide(grade+'-7',guide,7);await pdfGuide(grade+'-30',long,30);
  }
  assert.deepEqual(errors,[]);
+ await keepPrintEvidence('study-pack',dir);
  console.log('STUDY PACK BROWSER PASS: both grades, 4 widths, linked print sets, empty review, four A4 guides rendered, storage unchanged; visual check pending');
 }finally{await b.close();await rm(dir,{recursive:true,force:true});}
