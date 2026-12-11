@@ -8,6 +8,8 @@ try{
  await send('Page.navigate',{url:base+'tools/extended-preview/learn.html'});
  for(const grade of ['pre1','one']){
   if(grade==='one')await click('[data-grade="one"]');
+  await wait("document.querySelectorAll('[data-classics]').length===6");
+  assert.ok(await ev("Array.from(document.querySelectorAll('[data-classics]')).every(b=>b.querySelector('small')?.textContent.includes('枚'))"));
   await click('[data-classics="classic-read"]');await click('[data-size="5"]');await click('[data-start]');
   assert.ok(await ev("document.querySelector('.learn-passage').textContent.includes('底本付き古典原文')"));
   assert.equal(await ev("document.querySelector('mark').textContent"),grade==='pre1'?'曙':'羈旅');
@@ -15,6 +17,9 @@ try{
   await click('[data-reveal]');assert.ok(await ev("document.querySelector('.learn-answer a').href.includes('wikisource.org')"));
   await click('.learn-ratings button');await back();await click('[data-field="classic-write"]');await click('[data-start]');
   assert.ok(await ev("document.querySelector('mark').textContent.startsWith('〔')"));await click('[data-reveal]');assert.ok(await ev("document.querySelector('.learn-answer').textContent.includes('見本の文章')"));await click('.learn-ratings button');await back();
+  await click('[data-field="classic-meaning"]');await click('[data-start]');await click('[data-reveal]');
+  assert.ok(await ev("document.querySelector('.learn-answer').textContent.includes('現代語の説明')"));
+  await click('.learn-ratings button');await back();
   await click('[data-field="story-origin"]');await click('[data-start]');await click('[data-reveal]');
   assert.ok(await ev("document.querySelector('.learn-answer').textContent.includes('典拠')"));assert.ok(await ev("document.querySelector('.learn-answer a').href.includes('kanjipedia.jp')"));
   await click('.learn-ratings button');await back();assert.equal(await ev('localStorage.length'),0);
