@@ -78,7 +78,15 @@ function draw(){
  if(pool.passages&&!draft){const quick=btn('文章語・故事成語を文章で学ぶ（校閲前）',()=>{draft=true;field='passage-read';mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="passage-read"]')?.focus();},'learn-action');quick.dataset.passages='';s.append(quick);}
  if(!draft){for(const [key,label,available] of [['correction','誤字訂正を練習する（校閲前）',pool.corrections],['glyph-compare','旧字体・字体を比較する（許容未確認）',pool.glyphStudy]]){if(!available)continue;const quick=btn(label,()=>{draft=true;field=key;mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="'+key+'"]')?.focus();},'learn-action');quick.dataset.quality=key;s.append(quick);}}
  if(pool.samekun&&!draft){const quick=btn('同訓異字を学ぶ（校閲前）',()=>{draft=true;field='rel-kun';mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="rel-kun"]')?.focus();},'learn-action');quick.dataset.samekun='';s.append(quick);}
- if(pool.classics&&!draft){for(const [key,label] of [['classic-read','古典原文を読む（校閲前）'],['story-origin','故事成語・諺を学ぶ（校閲前）']]){const quick=btn(label,()=>{draft=true;field=key;mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="'+key+'"]')?.focus();},'learn-action');quick.dataset.classics=key;s.append(quick);}}
+ if(pool.classics&&!draft){
+  s.append(el('h3','古典・故事成語を深く学ぶ'),el('p','底本付き原文と典拠を確認しながら学びます。現代語の説明・故事の要約は独自編集、校閲前です。','hint'));
+  const classicGrid=el('div',undefined,'learn-grid');
+  for(const [key,label,hint] of [['classic-read','古典原文の読み','本文中の漢字・語を読む'],['classic-write','古典原文の書き取り','底本の表記を思い出す'],['classic-meaning','古典原文の現代語理解','情景や筆者の考えを理解する'],['story-read','故事成語の読み','難しい熟語・慣用表現を読む'],['story-origin','故事成語の由来','故事と意味をつなぐ'],['story-write','故事成語の書き取り','読みと文脈から漢字を思い出す']]){
+   const count=pool.drafts.filter(card=>card.field===key).length;if(!count)continue;
+   const quick=chooseButton(label,hint+'・'+number(count)+'枚',false,()=>{draft=true;field=key;mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="'+key+'"]')?.focus();});quick.dataset.classics=key;classicGrid.append(quick);
+  }
+  s.append(classicGrid);
+ }
  const toggle=btn(draft?'出典付きカードに戻る':'校閲前の独自問題も確認する',()=>{draft=!draft;field='all';mode=draft?'free':'recommended';sessionSeen.clear();draw();});toggle.dataset.draft='';toggle.setAttribute('aria-pressed',String(draft));s.append(toggle);
  if(draft)s.append(el('p','校閲前の問題 '+number(pool.drafts.length)+'件。正答・別解・級別範囲は確認中です。このモードでは評価を保存しません。','learn-note learn-draft'));
  else if(!state)s.append(el('p','記録を安全に読み込めないため、出典付きカードは記録なしの確認に限ります。既存記録は上書きしません。','error'));
