@@ -39,17 +39,29 @@ try{
  activateAlternateSite();
  assert.equal((await fetch(base+'upper/learn.html')).status,200);
  await ev('navigator.serviceWorker.getRegistration().then(r=>r.update()).then(()=>true)');
- await wait('navigator.serviceWorker.getRegistration().then(r=>!!r.active&&r.active.state==="activated"&&!r.installing&&!r.waiting)&&true',90000);
+ await wait('navigator.serviceWorker.getRegistration().then(r=>!!r.active&&r.active.state==="activated"&&!r.installing&&!r.waiting)',90000);
  await wait('caches.keys().then(keys=>keys.includes('+quote(newCache)+')&&!keys.includes('+quote(oldCache)+')&&keys.includes('+quote(foreign)+'))',90000);
  assert.equal(await raw(gradeKey(4)),four);assert.equal(await raw(gradeKey(10)),beforeRaw);
+ // Service Workerの更新は既に動作中のページのES Modulesを置き換えない。
+ // キャッシュ内の新しい級選択モジュールを確認し、明示的な再読み込みで実行中の文書を更新する。
+ await wait('caches.open('+quote(newCache)+').then(c=>c.match('+quote(base+'js/views/grades.js')+')).then(r=>r?r.text():null).then(t=>!!t&&t.includes("dataset.upperGradeChoice"))',60000);
  await nav(10,'grades?mode=exam','.grade-guide');
+ // 同じパス・検索条件でのハッシュ遷移だけでは旧モジュールが残る。通常の再読み込みを再現。
+ const oldDocument=await ev('performance.timeOrigin');
+ await send('Page.reload',{ignoreCache:false});
+ await wait('performance.timeOrigin!=='+oldDocument,60000);
+ await ready(10,'.grade-guide');
+ assert.ok(await ev('location.hash==="#/grades?mode=exam"'));
  await wait('document.querySelectorAll("[data-upper-grade-choice]").length===2',60000);
+ assert.equal(await raw(gradeKey(4)),four);
  preserved(before,JSON.parse(await raw(gradeKey(10))));
  await click('[data-upper-grade-choice=pre1]');await wait('location.search==="?grade=pre1"&&!!document.querySelector("[data-upper-home]")',60000);
  assert.equal(await raw(gradeKey(4)),four);preserved(before,JSON.parse(await raw(gradeKey(10))));
  await click('[data-home-action=today]');await click('[data-reveal]');await click('.learn-ratings button:first-child');
  const upper=await raw(upperKeys[0]);assert.equal(Object.keys(JSON.parse(upper).ratings).length,1);assert.equal(await raw(upperKeys[1]),null);
  await click('[data-normal-grades]');await ready(10,'.grade-guide');
+ assert.equal(await ev('location.hash'), '#/grades?mode=exam');
+ assert.equal(await ev('document.querySelectorAll("[data-upper-grade-choice]").length'),2);
  await send('Network.emulateNetworkConditions',{offline:true,latency:0,downloadThroughput:0,uploadThroughput:0});
  try{
   await nav(10,'mock','#mock-title');await click('[data-resume]');await wait(visible('[data-mock-next]'));
