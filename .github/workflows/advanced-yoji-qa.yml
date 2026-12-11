@@ -53,6 +53,8 @@ jobs:
           mkdir tools/out/production-v29
           git -C tools/.cache/production-v29-checkout archive HEAD | tar -x -C tools/out/production-v29
           node tools/qa-extended-production-v29.mjs
+      - name: Independent integration and rollback package audit
+        run: node tools/qa-extended-final-package.mjs
       - name: Print QA dependencies
         run: |
           if ! command -v pdfinfo >/dev/null || ! command -v pdftoppm >/dev/null || ! command -v pdftotext >/dev/null || ! fc-list :lang=ja | grep -q .; then
