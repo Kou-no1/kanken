@@ -10,6 +10,15 @@ try{
   if(grade==='one')await click('[data-grade="one"]');
   await wait("document.querySelectorAll('[data-classics]').length===6");
   assert.ok(await ev("Array.from(document.querySelectorAll('[data-classics]')).every(b=>b.querySelector('small')?.textContent.includes('枚'))"));
+  await click('[data-story-atlas] summary');await wait('document.querySelectorAll("[data-story-word]").length==='+(grade==='pre1'?15:14));
+  await click('[data-story-word="'+(grade==='pre1'?'漁夫の利':'邯鄲の夢')+'"]');
+  assert.equal(await ev('document.querySelector("[data-story-answer]").hidden'),true);
+  await click('[data-story-reveal]');assert.equal(await ev('document.querySelector("[data-story-answer]").hidden'),false);
+  assert.ok(await ev('document.querySelector("[data-story-answer]").textContent.includes("原典の直接校合")'));
+  assert.ok(await ev('document.querySelector("[data-story-answer] a").href.startsWith("https://www.kanjipedia.jp/kotoba/")'));
+  await click('[data-story-compare=fisher] summary');
+  assert.ok(await ev('document.querySelector("[data-story-compare=fisher]").textContent.includes("鷸蚌の争い")'));
+  for(const width of [320,390,768,1440]){await send('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:false});await wait('innerWidth==='+width);assert.ok(await ev('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));}
   await click('[data-classics="classic-read"]');await click('[data-size="5"]');await click('[data-start]');
   assert.ok(await ev("document.querySelector('.learn-passage').textContent.includes('底本付き古典原文')"));
   assert.equal(await ev("document.querySelector('mark').textContent"),grade==='pre1'?'曙':'羈旅');

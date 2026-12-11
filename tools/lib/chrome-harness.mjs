@@ -28,11 +28,12 @@ export async function openHarness(executable, options={}){
  const dir=resolve(root,'tools/.cache');await mkdir(dir,{recursive:true});
  const profile=await mkdtemp(resolve(dir,'chrome-qa-'));
  const child=spawn(executable,['--headless=new','--no-sandbox','--disable-dev-shm-usage','--disable-background-networking','--disable-component-update','--no-first-run','--no-default-browser-check','--remote-debugging-port=0','--user-data-dir='+profile,'--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1, EXCLUDE localhost','about:blank'],{stdio:['ignore','ignore','pipe']});
- let stderr='';child.stderr.on('data',b=>{stderr=(stderr+b).slice(-16000)});
+ let stderr='',spawnError=null;child.stderr.on('data',b=>{stderr=(stderr+b).slice(-16000)});child.on('error',e=>{spawnError=e;});
  const close=async()=>{if(child.exitCode===null){child.kill();await Promise.race([new Promise(r=>child.once('exit',r)),sleep(2000)]);}await new Promise(r=>server.close(r));await rm(profile,{recursive:true,force:true}).catch(()=>{});};
  try{
   let port;
-  for(let i=0;i<150;i++){if(child.exitCode!==null)throw Error('Chrome終了: '+stderr);const data=await readFile(resolve(profile,'DevToolsActivePort'),'utf8').catch(()=>null);if(data){port=Number(data.split('\n')[0]);break;}await sleep(100);}
+  const startupDeadline=Date.now()+45000;
+  while(Date.now()<startupDeadline){if(spawnError)throw spawnError;if(child.exitCode!==null||child.signalCode!==null)throw Error('Chrome終了: '+stderr);const data=await readFile(resolve(profile,'DevToolsActivePort'),'utf8').catch(()=>null);const candidate=Number(data?.split('\n')[0]);if(Number.isInteger(candidate)&&candidate>0&&candidate<=65535){port=candidate;break;}await sleep(150);}
   if(!port)throw Error('Chromeの接続先が見つかりません: '+stderr);
   const target=await fetch('http://127.0.0.1:'+port+'/json/new?about:blank',{method:'PUT'}).then(r=>r.json());
   const ws=new WebSocket(target.webSocketDebuggerUrl);

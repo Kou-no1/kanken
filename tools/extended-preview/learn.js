@@ -9,6 +9,9 @@ import {studyBookletPanel} from './study-booklet-view.js';
 import {pocketCardPanel} from './pocket-card-view.js';
 import {yojiStudioPanel} from './yoji-studio-view.js';
 import {studyPackPanel} from './study-pack-view.js';
+import {makeStoryAtlas} from './story-atlas-model.js';
+import {storyAtlasPanel} from './story-atlas-view.js';
+let storyAtlas=null;
 const host=document.querySelector('#learning'),el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
 const btn=(label,action,cls)=>{const e=el('button',label,cls);e.type='button';e.addEventListener('click',action);return e;};
 const cache=new Map(),get=path=>{if(!cache.has(path))cache.set(path,fetch('data/'+path).then(r=>{if(!r.ok)throw Error('資料取得失敗');return r.json();}).catch(e=>{cache.delete(path);throw e;}));return cache.get(path);};
@@ -97,7 +100,7 @@ function draw(){
    const count=pool.drafts.filter(card=>card.field===key).length;if(!count)continue;
    const quick=chooseButton(label,hint+'・'+number(count)+'枚',false,()=>{draft=true;field=key;mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="'+key+'"]')?.focus();});quick.dataset.classics=key;classicGrid.append(quick);
   }
-  s.append(classicGrid);
+  s.append(classicGrid);if(storyAtlas)s.append(storyAtlasPanel(storyAtlas));
  }
  const toggle=btn(draft?'出典付きカードに戻る':'校閲前の独自問題も確認する',()=>{draft=!draft;field='all';mode=draft?'free':'recommended';sessionSeen.clear();draw();});toggle.dataset.draft='';toggle.setAttribute('aria-pressed',String(draft));s.append(toggle);
  if(draft)s.append(el('p','校閲前の問題 '+number(pool.drafts.length)+'件。正答・別解・級別範囲は確認中です。このモードでは評価を保存しません。','learn-note learn-draft'));
@@ -175,11 +178,12 @@ function question(){
  host.append(s);focusHeading();
 }
 async function load(key){
- const token=++serial;grade=key;pool=null;state=null;error='';field='all';mode='recommended';draft=false;sessionSeen.clear();draw();
+ const token=++serial;grade=key;pool=null;storyAtlas=null;state=null;error='';field='all';mode='recommended';draft=false;sessionSeen.clear();draw();
  try{
   const [index,dict,practice,summary,dictSummary,vocabulary,yoji,yojiContext,yojiDeep,special,kokuji,relations,passages,corrections,glyphAudit,samekun,geo,classics,formatExtra,formatCompletion]=await Promise.all([get(key+'.json'),get('dictionary-'+key+'.json'),get(key+'-practice.json'),get('summary.json'),get('dictionary-summary.json'),get('vocab-'+key+'.json'),optionalYoji(key),get('yoji-context-drafts.json'),get('yoji-deep-drafts.json'),optionalSpecial(key),get('kokuji-reference.json'),optionalRelations(key),get('passages-drafts.json'),optionalCorrection(key),get('glyph-audit.json'),optionalKun(key),get('geo-names.json'),get('classics-drafts.json'),get('format-extra-'+key+'.json'),get('format-completion-'+key+'.json')]);
   if(token!==serial)return;
   pool=buildStudyPool(key,{index,dict,practice,summary,dictSummary,vocabulary,yoji,yojiContext:yoji?yojiContext:null,yojiDeep:yoji?yojiDeep:null,special,kokuji,relations,passages:yoji?passages:null,corrections:yoji?corrections:null,glyphAudit,samekun,geo:special?geo:null,classics,formatExtra,formatCompletion});
+  if(classics)storyAtlas=makeStoryAtlas(classics,yojiDeep,yojiContext,yoji,key,pool);
   try{state=parseState(localStorage.getItem(storageKey(key)),key,pool.byId);}catch(e){error='保存済み記録の版または構造を確認できません。記録を変更せず、確認のみ利用できます。';mode='free';}
  }catch(e){if(token!==serial)return;pool=null;error='教材を確認できませんでした。再読み込みしてください。';}
  if(token===serial){draw();if(location.hash==='#final-review'){const section=host.querySelector('#final-review');if(section)section.scrollIntoView({block:'start'});}}
