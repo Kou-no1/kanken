@@ -37,7 +37,8 @@ const m=integrated.manifest;
 assert.equal(m.releaseStatus,'integration-staging-only');assert.equal(m.releaseAllowed,false);assert.equal(m.normalCache,'31');assert.equal(m.upperServiceWorker,false);
 assert.equal(m.normalSourceManifestSha256,normal.digest);assert.equal(m.upperSourceManifestSha256,upper.digest);
 assert.equal(m.normalSourceFiles,normal.rows.size);assert.equal(m.upperSourceFiles,upper.rows.size);
-assert.deepEqual(m.normalGrades,[10,9,8,7,6,5,4,3,2.5,2]);assert.deepEqual(m.upperGrades,['pre1','one']);
+const registry=JSON.parse(await normal.read('data/grades.json'));
+assert.deepEqual(m.normalGrades,registry.grades.map(g=>g.grade));assert.deepEqual([...m.normalGrades].sort((a,b)=>b-a),[10,9,8,7,6,5,4,3,2.5,2]);assert.deepEqual(m.upperGrades,['pre1','one']);
 assert.deepEqual(m.referenceCounts,{pre1:10510,one:19649});
 const inputs=new Map(normal.rows);
 for(const [p,row] of upper.rows){assert.ok(!inputs.has('upper/'+p));inputs.set('upper/'+p,row);}
