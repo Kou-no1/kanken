@@ -2,8 +2,10 @@
 import assert from 'node:assert/strict';
 import {openHarness} from './lib/chrome-harness.mjs';
 const args=process.argv.slice(2),fromProduction=args.includes('--from-production-v29'),oldVersion=fromProduction?'29':'30';
-const executable=args.find(a=>a!=='--from-production-v29')||'google-chrome';
-const b=await openHarness(executable,{siteRoot:fromProduction?'tools/out/production-v29':'tools/out/release-site',alternateSiteRoot:'tools/out/integrated-candidate',mount:'/kanken/'}),{base,send,evaluate:ev,wait,errors,activateAlternateSite}=b;
+const roundTrip=args.includes('--rollback');
+if(roundTrip&&!fromProduction)throw Error('--rollback requires --from-production-v29');
+const executable=args.find(a=>!['--from-production-v29','--rollback'].includes(a))||'google-chrome';
+const b=await openHarness(executable,{siteRoot:fromProduction?'tools/out/production-v29':'tools/out/release-site',alternateSiteRoot:'tools/out/integrated-candidate',mount:'/kanken/'}),{base,send,evaluate:ev,wait,errors,activateAlternateSite,activatePrimarySite}=b;
 const quote=s=>JSON.stringify(s);
 const visible=s=>'(()=>{const e=document.querySelector('+quote(s)+');return !!e&&e.getClientRects().length>0&&!e.closest("[hidden]")})()';
 const click=async s=>{await wait(visible(s));await ev('document.querySelector('+quote(s)+').click()');};
@@ -77,4 +79,50 @@ try{
  assert.ok(await ev('caches.keys().then(keys=>keys.includes('+quote(foreign)+')&&keys.includes('+quote(newCache)+')&&!keys.includes('+quote(oldCache)+'))'));
  assert.deepEqual(errors,[]);
  console.log('INTEGRATED UPGRADE PASS: actual v'+oldVersion+' to v31, paused exam, grade 4 and upper records, offline resume, unrelated cache retained');
+ if(roundTrip){
+  // v29の固定スナップショットへ戻し、同一プロファイルで再びv31を配信する。
+  // 通常級の操作で更新され得る残り時間・表示時刻ではなく、学習内容・答案の同一性を検査する。
+  const resumedRaw=await raw(gradeKey(10)),resumedState=JSON.parse(resumedRaw);
+  const verifyRecords=async()=>{
+   assert.equal(await raw(gradeKey(4)),four);
+   assert.equal(await raw(upperKeys[0]),upper);
+   assert.equal(await raw(upperKeys[1]),null);
+   assert.equal(await raw('kanken_selected_grade'),'10');
+   preserved(resumedState,JSON.parse(await raw(gradeKey(10))));
+  };
+  const switchWorker=async(wanted,removed,hasUpper)=>{
+   await ev('navigator.serviceWorker.getRegistration().then(r=>r.update()).then(()=>true)');
+   await wait('navigator.serviceWorker.getRegistration().then(r=>!!r.active&&r.active.state==="activated"&&!r.installing&&!r.waiting)',90000);
+   await wait('caches.keys().then(keys=>keys.includes('+quote(wanted)+')&&!keys.includes('+quote(removed)+')&&keys.includes('+quote(foreign)+'))',90000);
+   await wait('caches.open('+quote(wanted)+').then(c=>c.match('+quote(base+'js/views/grades.js')+')).then(r=>r?r.text():null).then(t=>!!t&&t.includes("dataset.upperGradeChoice")==='+String(hasUpper)+')',60000);
+   await nav(10,'grades?mode=exam','.grade-guide');
+   const prior=await ev('performance.timeOrigin');
+   await send('Page.reload',{ignoreCache:false});await wait('performance.timeOrigin!=='+prior,60000);await ready(10,'.grade-guide');
+   if(!hasUpper)await click('[data-grade-mode=exam]');
+   await wait('document.querySelectorAll("[data-grade-choice]").length===10&&document.querySelectorAll("[data-upper-grade-choice]").length==='+String(hasUpper?2:0),60000);
+   await verifyRecords();
+  };
+  activatePrimarySite();
+  assert.equal((await fetch(base+'upper/learn.html')).status,404);
+  await switchWorker(oldCache,newCache,false);
+  // v29では上位級が提供されないが、既存の上位級記録は削除されない。
+  assert.equal(await ev('fetch('+quote(base+'upper/learn.html')+',{cache:"no-store"}).then(r=>r.status)'),404);
+  await send('Network.emulateNetworkConditions',{offline:true,latency:0,downloadThroughput:0,uploadThroughput:0});
+  try{
+   await nav(10,'mock','#mock-title');await click('[data-resume]');await wait(visible('.kana-grid button'));
+   assert.equal(await ev('document.querySelectorAll(".mock-confirm").length'),1);
+   await click('[data-pause]');await ready(10,'#mock-title');
+   await verifyRecords();
+  }finally{await send('Network.emulateNetworkConditions',{offline:false,latency:0,downloadThroughput:-1,uploadThroughput:-1});}
+  console.log('INTEGRATED ROLLBACK PASS: pinned v29 restored, ordinary offline exam and upper records preserved');
+  activateAlternateSite();
+  assert.equal((await fetch(base+'upper/learn.html')).status,200);
+  await switchWorker(newCache,oldCache,true);
+  await click('[data-upper-grade-choice=pre1]');await wait('location.search==="?grade=pre1"&&!!document.querySelector("[data-upper-home]")',60000);
+  assert.equal(await ev('document.querySelector("[data-progress-metric=seen] strong").textContent'),'1枚');
+  await verifyRecords();
+  assert.deepEqual(errors,[]);
+  console.log('INTEGRATED REDEPLOY PASS: v31 again, prior upper record visible, no duplicate exam answer');
+ }
+
 }finally{await b.close();}

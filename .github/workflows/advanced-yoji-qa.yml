@@ -63,8 +63,8 @@ jobs:
         run: node tools/qa-extended-integrated-candidate.mjs
       - name: Integrated upgrade regression
         run: node tools/qa-extended-integrated-upgrade.mjs
-      - name: Production v29 to integrated upgrade regression
-        run: node tools/qa-extended-integrated-upgrade.mjs --from-production-v29
+      - name: Production v29 upgrade, rollback and redeploy regression
+        run: node tools/qa-extended-integrated-upgrade.mjs --from-production-v29 --rollback
       - name: Browser regression
         run: |
           node tools/qa-extended-relations.mjs
