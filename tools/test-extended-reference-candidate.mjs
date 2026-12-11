@@ -5,6 +5,7 @@ import {assembleReview,names} from './extended-preview/review-expanded.js';
 import {serializeReferencePool,hydrateReferencePool,CANDIDATE_COUNTS} from './extended-preview/upper-candidate-pool.js';
 import {VERSION,storageKey,parseState,newState,rateStudyCard} from './extended-preview/learn-model.js';
 import {selectMock} from './extended-preview/mock-model.js';
+import {upperScopeReport,OFFICIAL_OVERVIEW} from './extended-preview/upper-scope-model.js';
 const dir=new URL('./extended-preview/data/',import.meta.url),data=Object.fromEntries(await Promise.all(names.map(async n=>[n,JSON.parse(await readFile(new URL(n+'.json',dir),'utf8'))])));
 const {pools}=assembleReview(data);
 for(const grade of ['pre1','one']){
@@ -16,6 +17,12 @@ for(const grade of ['pre1','one']){
  assert.throws(()=>hydrateReferencePool(raw,grade==='pre1'?'one':'pre1'));
  assert.throws(()=>hydrateReferencePool({...raw,metadata:{...raw.metadata,officialScopeVerified:true}},grade));
  // Safari 15.0等、Object.hasOwnが存在しない環境でも読めること。
+ const scope=upperScopeReport(hydrated,grade),rows=new Map(scope.rows.map(r=>[r.id,r]));
+ assert.equal(scope.targetApprox,grade==='one'?6000:3000);assert.equal(scope.source,OFFICIAL_OVERVIEW);assert.equal(scope.totalCards,CANDIDATE_COUNTS[grade]);assert.equal(scope.officialScopeVerified,false);assert.equal(scope.releaseAllowed,false);
+ for(const id of ['reading','writing','idioms','special','kokuji']){const r=rows.get(id);assert.ok(r.count>0&&r.status==='reference-practice');assert.ok(r.fields.every(f=>f.count>0&&f.count<=r.count));}
+ for(const id of ['relations','homophones','correction','proverbs','classics','variants']){const r=rows.get(id);assert.equal(r.count,0);assert.equal(r.status,'not-included');assert.deepEqual(r.fields,[]);}
+ assert.equal(rows.has('geo'),grade==='one');if(grade==='one')assert.ok(rows.get('geo').count>0);
+ assert.throws(()=>upperScopeReport({...hydrated,drafts:[{}]},grade));
  const hasOwn=Object.hasOwn;try{Object.hasOwn=undefined;assert.equal(hydrateReferencePool(raw,grade).reference.length,CANDIDATE_COUNTS[grade]);}finally{Object.hasOwn=hasOwn;}
  const bad={...raw,reference:[{...raw.reference[0],reviewStatus:'unreviewed'},...raw.reference.slice(1)]};assert.throws(()=>hydrateReferencePool(bad,grade));
 }

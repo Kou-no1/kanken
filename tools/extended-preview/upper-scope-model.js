@@ -1,0 +1,28 @@
+// 公式概要に示された領域と、この出典付き候補の収録分野を区別する。
+import {GRADE_LABELS,FIELD_LABELS,matchesStudyField} from './learn-state.js';
+export const OFFICIAL_OVERVIEW='https://www.kanken.or.jp/kanken/grades/overview/';
+export const OVERVIEW_CHECKED='2026-12-11';
+const definitions=[
+ ['reading','漢字・漢語の読み',['dict-on','dict-kun','voc-read'],'辞書の読みを自己確認。文章中での使い分け・級別範囲は未確認。'],
+ ['writing','漢字・漢語の書き取り',['voc-write'],'一字書き取りの見本を確認。全字・許容字体・採点は未確認。'],
+ ['idioms','四字熟語',['yoji-dict-read','yoji-dict-write'],'表記・読みを練習。意味・典拠・文脈問題はこの候補に含まない。'],
+ ['special','熟字訓・当て字',['jukujikun','special-gikun','special-ateji'],'辞書・付表の読み候補。公式出題対象は未確認。'],
+ ['kokuji','国字',['kokuji-read','kokuji-write'],'読み・表記の出典参照。独自説明・例文は人的校閲未完了。'],
+ ['relations','対義語・類義語',[],'校閲を終えた教材のみ追加する予定。現候補では練習できない。'],
+ ['homophones','同音・同訓異字',[],'語の区別や文脈の確認が必要。現候補に専用問題はない。'],
+ ['correction','誤字訂正',[],'誤字を訂正する専用問題は現候補にない。'],
+ ['proverbs','故事成語・諺',[],'意味・典拠を確認した教材は現候補にない。'],
+ ['classics','古典的文章',[],'古典の文脈内で読む・書く教材は現候補にない。'],
+ ['variants','複数の漢字表記・字体',[],'許容字体や旧字体の公式照合は未完了。現候補に専用問題はない。'],
+ ['geo','地名・国名の漢字表記',['geo-name'],'辞書の地名・国名候補。旧称・歴史的表記を含み、公式対象は未確認。']
+];
+export function upperScopeReport(pool,grade){
+ if(!['pre1','one'].includes(grade)||!Array.isArray(pool?.reference)||!Array.isArray(pool?.drafts)||pool.drafts.length||!(pool.byId instanceof Map)||pool.byId.size!==pool.reference.length)throw Error('出典付き候補のみ集計できます');
+ for(const q of pool.reference)if(pool.byId.get(q.id)!==q||q.gradeScopeVerified!==false||!['source-matched','dictionary-matched'].includes(q.reviewStatus))throw Error('出典付き候補の整合性不正');
+ const rows=definitions.filter(d=>grade==='one'||d[0]!=='geo').map(([id,label,fields,note])=>{
+  const counts=fields.map(field=>({field,label:FIELD_LABELS[field],count:pool.reference.filter(q=>matchesStudyField(q,field,pool.specialGroups)).length})).filter(f=>f.count>0);
+  const count=pool.reference.filter(q=>fields.some(f=>matchesStudyField(q,f,pool.specialGroups))).length;
+  return {id,label,count,status:count?'reference-practice':'not-included',fields:counts,note};
+ });
+ return {grade,label:GRADE_LABELS[grade],targetApprox:grade==='one'?6000:3000,totalCards:pool.reference.length,source:OFFICIAL_OVERVIEW,checked:OVERVIEW_CHECKED,officialScopeVerified:false,acceptedAnswerVerified:false,releaseAllowed:false,rows};
+}

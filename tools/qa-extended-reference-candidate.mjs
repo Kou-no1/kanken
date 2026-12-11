@@ -11,6 +11,15 @@ try{
   assert.equal(await ev('document.querySelector("[data-pack-nav=format]")'),null);assert.equal(await ev('document.querySelector("[data-pack-nav=yoji]")'),null);
   assert.ok(await ev('document.querySelector("[data-candidate-mock]").href.endsWith("grade='+grade+'")'));
   for(const width of [320,390,768,1440]){await send('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:false});await wait('innerWidth==='+width);assert.ok(await ev('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));}
+  await ev('document.querySelector("[data-upper-scope] details").open=true');
+  await wait('!!document.querySelector("[data-scope-id=idioms]")');
+  assert.equal(await ev('document.querySelector("[data-scope-id=proverbs]").dataset.scopeStatus'),'not-included');
+  assert.equal(await ev('document.querySelector("[data-scope-id=proverbs] button")'),null);
+  assert.equal(await ev('document.querySelector("[data-scope-id=idioms]").dataset.scopeStatus'),'reference-practice');
+  assert.equal(await ev('!!document.querySelector("[data-scope-id=geo]")'),grade==='one');
+  for(const width of [320,390,768,1440]){await send('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:false});await wait('innerWidth==='+width);assert.ok(await ev('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));}
+  await click('[data-scope-field=yoji-dict-read]');
+  assert.equal(await ev('document.querySelector("[data-field=yoji-dict-read]").getAttribute("aria-pressed")'),'true');
   const sentinel='normal-grade-untouched';await ev('localStorage.setItem("candidate-qa-normal-sentinel",'+JSON.stringify(sentinel)+')');
   await ev('document.querySelector("[data-study-pack] details").open=true');await wait('document.querySelector("[data-pack-result]").textContent.includes("35 / 35問")');
   await click('[data-field=yoji-dict-read]');await click('[data-start]');assert.ok(await ev('document.querySelector(".learn-answer").hidden'));await click('[data-reveal]');await clickText('もう一度（復習へ）');await clickText('学習内容を選び直す');

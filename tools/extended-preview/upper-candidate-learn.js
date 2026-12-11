@@ -8,6 +8,7 @@ import {studyPaperPanel} from './study-paper-view.js';
 import {studyBookletPanel} from './study-booklet-view.js';
 import {pocketCardPanel} from './pocket-card-view.js';
 import {studyPackPanel} from './study-pack-view.js';
+import {upperScopePanel} from './upper-scope-view.js';
 const host=document.querySelector('#learning'),el=(tag,t,cls)=>{const e=document.createElement(tag);if(t!==undefined)e.textContent=t;if(cls)e.className=cls;return e;};
 const button=(t,fn,cls)=>{const b=el('button',t,cls);b.type='button';b.addEventListener('click',fn);return b;};
 const panel=t=>{const s=el('section',undefined,'panel');s.append(el('h2',t));return s;};
@@ -29,7 +30,7 @@ function draw(){
  if(error)meta.append(el('p',error,'error'));
  const begin=(cards,type)=>{field='all';sessionSeen.clear();start(cards,type);};
  const final=()=>finalReviewPanel({grade,pool,state,onStart:begin});
- host.append(studyPackPanel({pool,grade,state,host,referenceOnly:true}),meta,diagnosticPanel({grade,pool,state,settingsCache,onStart:begin,onSettingsSaved:()=>host.querySelector('#final-review')?.replaceWith(final())}),final(),studyPaperPanel({pool,grade,state}),studyBookletPanel({pool,grade}),pocketCardPanel({pool,grade,state}));
+ host.append(studyPackPanel({pool,grade,state,host,referenceOnly:true}),meta,upperScopePanel({pool,grade,onChoose:id=>{field=id;sessionSeen.clear();draw();const target=host.querySelector('[data-field="'+id+'"]');target?.focus();target?.scrollIntoView({block:'center'});}}),diagnosticPanel({grade,pool,state,settingsCache,onStart:begin,onSettingsSaved:()=>host.querySelector('#final-review')?.replaceWith(final())}),final(),studyPaperPanel({pool,grade,state}),studyBookletPanel({pool,grade}),pocketCardPanel({pool,grade,state}));
  const choose=panel('2. 分野を選ぶ'),fields=el('div',undefined,'learn-grid');
  for(const id of ['all',...Object.keys(FIELD_LABELS).filter(f=>pool.reference.some(q=>matchesStudyField(q,f,pool.specialGroups)))]){
   const n=pool.reference.filter(q=>matchesStudyField(q,id,pool.specialGroups)).length,b=choice(id==='all'?'すべて':FIELD_LABELS[id],fmt(n)+'枚',field===id,()=>{field=id;sessionSeen.clear();draw();host.querySelector('[data-field="'+id+'"]')?.focus();});b.dataset.field=id;fields.append(b);
