@@ -1,0 +1,37 @@
+import {buildStudyPaperHtml,openStudyPaper} from './extended-preview/study-paper-print.js';
+function printTests(build,open){
+ let n=0;const ok=(x,m)=>{if(!x)throw Error(m);n++},throws=(f,m)=>{let b=false;try{f()}catch{b=true}ok(b,m)};
+ const write={id:'write',word:'安堵',domain:'write',field:'voc-write',prompt:'読み：あんど　「安□」の□に入る漢字を書きましょう。',solution:'堵',fullAnswer:'安堵',writing:true,source:'JMdict',sourceIds:['100']};
+ const read={id:'read',word:'琥珀',domain:'word',field:'voc-read',prompt:'「琥珀」の読みを答えましょう。',solution:'こはく',fullAnswer:null,writing:false,source:'JMdict',sourceIds:['200']};
+ const q=[write,read],p={grade:'pre1',domain:'all',mode:'basic',count:5,available:2,missing:3,rows:q};
+ const h=build(p,'questions'),a=build(p,'answers'),b=build(p,'both');
+ ok(h.includes('data-part="questions"')&&!h.includes('data-part="answers"'),'question only');
+ ok(!h.includes('安堵')&&!h.includes('こはく')&&!h.includes('JMdict ID 100'),'no answers or answer evidence');
+ ok(h.includes('class="write-box"')&&h.includes('class="answer-line"'),'answer boxes match type');
+ ok(h.includes('不足3問')&&h.includes('@page{size:A4 portrait'),'shortage and A4');
+ ok(a.includes('安堵')&&a.includes('堵')&&a.includes('こはく')&&a.includes('JMdict ID 100')&&!a.includes('data-part="questions"'),'answers only');
+ ok(b.indexOf('data-part="questions"')<b.indexOf('data-part="answers"'),'ordered separate paper');
+ ok(b.includes('CC BY-SA 4.0')&&b.includes('公式教材ではありません'),'license and limits');
+ ok(build({...p,grade:'one'},'questions').includes('1級　学習プリント'),'one grade');
+ const six=Array.from({length:6},(_,i)=>({...read,id:'r'+i,word:'語'+i,prompt:'「語'+i+'」の読みを答えましょう。',solution:'よみ'+i}));
+ const pages=build({...p,count:10,available:6,missing:4,rows:six},'both');
+ ok((pages.match(/data-part="questions"/g)||[]).length===2&&(pages.match(/data-part="answers"/g)||[]).length===2,'five per page');
+ ok(pages.lastIndexOf('data-part="questions"')<pages.indexOf('data-part="answers"'),'all question pages before answers');
+ const xss=build({...p,rows:[{...read,prompt:'<script>alert(1)</script>「琥珀」の読みを答えましょう。'}],available:1,missing:4},'questions');
+ ok(xss.includes('&lt;script&gt;')&&!xss.includes('<script>'),'escape');
+ throws(()=>build({...p,rows:[]},'both'),'empty rejected');
+ throws(()=>build({...p,rows:[write,{...write,id:'other'}]},'both'),'duplicate words');
+ throws(()=>build({...p,rows:[{...write,solution:'安'},read]},'both'),'wrong missing character');
+ throws(()=>build({...p,rows:[write,{...read,prompt:'答えはこはく'}]},'questions'),'answer leakage');
+ throws(()=>build(p,'unknown'),'bad part');
+ throws(()=>build({...p,missing:0},'both'),'bad count');
+ let printed=0,handler=null,html='',closed=0;const child={opener:{},document:{open(){},write(s){html=s},close(){},getElementById(){return {addEventListener(k,f){handler=f}}}},focus(){},print(){printed++},close(){closed++}};
+ open(p,'answers',{open(){return child}});
+ ok(child.opener===null&&html===a&&printed===0,'isolated manual print');
+ handler();ok(printed===1&&closed===0,'click print');
+ throws(()=>open(p,'questions',{open(){return null}}),'blocked popup');
+ throws(()=>open(p,'questions',{open(){return {...child,document:{...child.document,getElementById(){return null}}}}}),'missing print control');
+ ok(closed===1,'close failed child');
+ return n;
+}
+console.log('STUDY PAPER PRINT PASS: '+printTests(buildStudyPaperHtml,openStudyPaper)+' checks');
