@@ -1,3 +1,4 @@
+// 出典付きカードの自己評価・級別の復習計画。通常アプリの保存キーは使わない。
 import {appendixReviewPanel} from './upper-appendix-review.js';
 // 出典付きカードの自己評価・級別の復習計画。通常アプリの保存キーは使わない。
 import {GRADE_LABELS,FIELD_LABELS,storageKey,buildStudyPool,parseState,newState,studyMetrics,selectStudyCards,matchesStudyField,rateStudyCard} from './learn-model.js';

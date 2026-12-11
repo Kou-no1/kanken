@@ -1,3 +1,4 @@
+// 出典付き自己確認版。校閲前教材の画面・データを読み込まない。
 import {appendixReviewPanel} from './upper-appendix-review.js';
 // 出典付き自己確認版。校閲前教材のUI・データは読み込まない。
 import {GRADE_LABELS,FIELD_LABELS,storageKey,parseState,newState,studyMetrics,selectStudyCards,matchesStudyField,rateStudyCard} from './learn-state.js';

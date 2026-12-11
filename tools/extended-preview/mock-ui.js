@@ -1,3 +1,4 @@
+// 受検中は見本を表示せず、提出後に自己採点して独立した履歴を保存する。
 import {appendixMockNotice} from './upper-appendix-review.js';
 // 受検中は見本をDOMへ挿入しない。提出後に自己採点し、通常学習と独立した履歴を保存する。
 import {GRADE_LABELS} from './learn-state.js';

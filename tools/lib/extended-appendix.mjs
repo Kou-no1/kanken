@@ -1,3 +1,4 @@
+// 常用漢字表付表の元転記を保持し、根拠のある訂正を適用する。
 import {APPENDIX_CORRECTIONS} from '../extended-preview/upper-appendix-corrections.js';
 export {APPENDIX_SOURCE,APPENDIX_CHECKED,APPENDIX_CORRECTIONS} from '../extended-preview/upper-appendix-corrections.js';
 // 元転記は保存する。行順を固定し、想定外の変更を黙って補正しない。

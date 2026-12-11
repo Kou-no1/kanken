@@ -1,3 +1,4 @@
+// 付表訂正の学習カード・履歴・級別保存の互換性を検査する。
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {assembleReview,names} from './extended-preview/review-expanded.js';

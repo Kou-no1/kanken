@@ -31,12 +31,18 @@ for(const grade of ['pre1','one']){
   assert.equal(s.length,5);assert.ok(s.every(q=>q.field===field));
  }
  const checked=data.grades[grade].filter(r=>r.dictionaryReview);
- assert.equal(checked.length,grade==='pre1'?3:5);
+ assert.equal(checked.length,9);
  for(const row of checked){
   const review=yojiDictionaryReview(row),cards=c.cards.filter(q=>q.word===row.word);
   assert.equal(cards.length,3);assert.ok(cards.every(q=>q.dictionaryReview.url===review.url&&q.explanation.includes(review.url)&&q.explanation.includes('公式の許容解答は未確認')&&q.reviewStatus==='unreviewed'));
   assert.ok(cards.every(q=>!next.byId.has(q.id)));
  }
+ const reviewedWords=grade==='pre1'?['牽強付会','自家撞着','甲論乙駁','鳩首協議','杓子定規','旧套墨守']:['侃侃諤諤','喧喧囂囂','拱手傍観','右顧左眄'];
+ assert.ok(reviewedWords.every(w=>checked.some(r=>r.word===w)));
+ if(grade==='pre1'){
+  assert.ok(checked.find(r=>r.word==='鳩首協議').dictionaryReview.note.includes('見出しは鳩首凝議'));
+  assert.ok(checked.find(r=>r.word==='自家撞着').dictionaryReview.note.includes('撞著'));
+ }else assert.ok(checked.find(r=>r.word==='喧喧囂囂').dictionaryReview.note.includes('討論に限らない'));
  const bad=row=>({...data,grades:{...data.grades,[grade]:[row]}});
  const first=data.grades[grade][0];
  assert.throws(()=>contextCards(bad({...first,dictionaryReview:{url:'https://example.org',checkedAt:'2026-12-12',note:'外部確認用'}}),yoji,grade));
