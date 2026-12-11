@@ -9,6 +9,15 @@ try{
   await send('Page.navigate',{url:base+'learn.html?grade='+grade});await wait('!!document.querySelector("[data-study-pack] details")');
   assert.ok(await ev('document.querySelector("#learning").textContent.includes("'+count+'")'));
   assert.equal(await ev('document.querySelectorAll("[data-home-action]").length'),7);
+  assert.equal(await ev('document.querySelectorAll("[data-reading-context-word]").length'),grade==='pre1'?8:6);
+  await click('[data-reading-context-choices] summary');
+  const contextWord=grade==='pre1'?'慧眼':'閾値';
+  await click('[data-reading-context-word="'+contextWord+'"]');assert.ok(await ev('document.querySelector("#learning h2").textContent.includes("1 / 1枚")'));
+  assert.equal(await ev('document.querySelector(".learn-answer").hidden'),true);await click('[data-reveal]');
+  assert.ok(await ev('document.querySelector("[data-reading-context]").textContent.includes('+JSON.stringify(grade==='pre1'?'えげん':'いきち')+')'));
+  await clickText('学習内容を選び直す');
+  assert.equal(await ev('localStorage.getItem("kanken_extended_'+grade+'_selfcheck_v1")'),null);
+
   assert.ok(await ev('!!document.querySelector("[data-appendix-review]")'));
   await click('[data-appendix-details] summary');assert.ok(await ev('document.querySelector("[data-appendix-details]").textContent.includes("かぐら")&&document.querySelector("[data-appendix-details]").textContent.includes("鍛冶")&&document.querySelector("[data-appendix-details]").textContent.includes("くろうと")&&document.querySelector("[data-appendix-details]").textContent.includes("ことし")'));
   await click('[data-appendix-start]');assert.ok(await ev('document.querySelector("#learning h2").textContent.includes("1 / 4枚")'));

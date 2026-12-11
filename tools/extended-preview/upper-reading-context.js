@@ -201,7 +201,14 @@ export const READING_CONTEXT=Object.freeze([
     "checked": "2026-12-12",
     "officialScope": "unverified",
     "acceptedForms": "unverified"
-  }
+  },
+  {"grade":"pre1","word":"只今","sourceIds":["1538960","1880250"],"readings":[{"reading":"しこん","meaning":"今、現在。漢詩などの漢語表現でも見られる。","example":"漢詩の只今という語を調べる。","source":"平凡社・普及版 字通（コトバンク）","url":"https://kotobank.jp/word/%E5%8F%AA%E4%BB%8A-560670"},{"reading":"ただいま","meaning":"現在・今しがた・すぐ。また、帰宅時のあいさつ。","example":"只今、準備を進めています。","source":"デジタル大辞泉（コトバンク）","url":"https://kotobank.jp/word/%E5%8F%AA%E4%BB%8A-560670"}],"note":"現在という意味は両方に共通します。漢語としての読みと日常語の用法を確認します。","id":"extended-pre1-vocab-read-53ea-4eca","checked":"2026-12-12","officialScope":"unverified","acceptedForms":"unverified"},
+  {"grade":"pre1","word":"朔日","sourceIds":["2225040","2863118"],"readings":[{"reading":"さくじつ","meaning":"その月の最初の日。暦や古典に見られる漢語。","example":"古い暦の四月朔日という記載を読む。","source":"デジタル大辞泉・普及版 字通（コトバンク）","url":"https://kotobank.jp/word/%E6%9C%94%E6%97%A5-509615"},{"reading":"ついたち","meaning":"月の一日。古典では月の初め頃を指す場合もある。","example":"五月朔日に行事を開く。","source":"精選版 日本国語大辞典（コトバンク）","url":"https://kotobank.jp/word/%E6%9C%94%E6%97%A5-509615"}],"note":"月の第一日という語義が共通し、例文だけで一方を不正解とは断定できません。","id":"extended-pre1-vocab-read-6714-65e5","checked":"2026-12-12","officialScope":"unverified","acceptedForms":"unverified"},
+  {"grade":"pre1","word":"螺旋","sourceIds":["1585010","1585015"],"readings":[{"reading":"ねじ","meaning":"物を固定するための、回転する溝を持つ部品など。","example":"板を留める螺旋を締める。","source":"デジタル大辞泉「螺子・螺旋」（コトバンク）","url":"https://kotobank.jp/word/%E8%9E%BA%E5%AD%90-594892"},{"reading":"らせん","meaning":"渦巻き状に回る線・形・構造。ねじを指す用法もある。","example":"塔の階段が螺旋を描いている。","source":"デジタル大辞泉「螺旋」（コトバンク）","url":"https://kotobank.jp/word/%E8%9E%BA%E6%97%8B-656185"}],"note":"らせんにもねじの意味があるため、二つの読みと意味の関係は完全な一対一ではありません。","id":"extended-pre1-vocab-read-87ba-65cb","checked":"2026-12-12","officialScope":"unverified","acceptedForms":"unverified"},
+  {"grade":"pre1","word":"骨牌","sourceIds":["1590710","2183250"],"readings":[{"reading":"こっぱい","meaning":"カルタ、または動物の骨で作った麻雀の牌。","example":"展示室で骨製の骨牌を見る。","source":"デジタル大辞泉（コトバンク）","url":"https://kotobank.jp/word/%E9%AA%A8%E7%89%8C-502636"},{"reading":"カルタ","meaning":"文字や絵を記した札を使う遊びや、その札。","example":"正月に家族で骨牌を楽しむ。","source":"精選版 日本国語大辞典（コトバンク）","url":"https://kotobank.jp/word/%E9%AA%A8%E7%89%8C-502636"}],"note":"こっぱいもカルタを意味します。遊びの札を指すだけでは読みを一つに絞れません。","id":"extended-pre1-vocab-read-9aa8-724c","checked":"2026-12-12","officialScope":"unverified","acceptedForms":"unverified"},
+  {"grade":"pre1","word":"慧眼","sourceIds":["1250570","2207770"],"readings":[{"reading":"えげん","meaning":"仏教で、真理を見通す智慧の目。","example":"仏教の五眼の一つである慧眼を学ぶ。","source":"漢字ペディア「エゲン」","url":"https://www.kanjipedia.jp/kotoba/0001811200"},{"reading":"けいがん","meaning":"物事の本質を見抜く優れた洞察力。","example":"研究者の慧眼が問題の核心を捉えた。","source":"漢字ペディア「ケイガン」","url":"https://www.kanjipedia.jp/kotoba/0001811300"}],"note":"参照辞書では仏教用語と洞察力の意味を別の読みで掲載しています。","id":"extended-pre1-vocab-read-6167-773c","checked":"2026-12-12","officialScope":"unverified","acceptedForms":"unverified"},
+  {"grade":"one","word":"閾値","sourceIds":["1594140"],"readings":[{"reading":"いきち","meaning":"反応が起こる境目の値。例えば感覚が生じる最小刺激量。","example":"感覚が生じる閾値を測定する。","source":"デジタル大辞泉・日本大百科全書（コトバンク）","url":"https://kotobank.jp/word/%E9%96%BE%E5%80%A4-30100"},{"reading":"しきいち","meaning":"いきちと同じ意味の読み。工学などでも使われる。","example":"装置の判定に使う閾値を設定する。","source":"デジタル大辞泉・精選版 日本国語大辞典（コトバンク）","url":"https://kotobank.jp/word/%E9%96%BE%E5%80%A4-30100"}],"note":"意味が共通する読みです。分野や文脈だけで一方を誤りとは断定しません。","id":"extended-one-vocab-read-95be-5024","checked":"2026-12-12","officialScope":"unverified","acceptedForms":"unverified"},
+  {"grade":"one","word":"蜻蛉","sourceIds":["1585900","1585910"],"readings":[{"reading":"かげろう","meaning":"カゲロウ目の昆虫。古くはトンボも指した。","example":"川辺で羽化した蜻蛉を観察する。","source":"漢字ペディア「かげろう」","url":"https://www.kanjipedia.jp/kotoba/0003921800"},{"reading":"とんぼ","meaning":"トンボ目の昆虫の総称。","example":"池の上を蜻蛉が飛んでいる。","source":"漢字ペディア「とんぼ」","url":"https://www.kanjipedia.jp/kotoba/0003921900"},{"reading":"とんぼう","meaning":"トンボを指す古くからの呼び方の一つ。","example":"古い昆虫の資料で蜻蛉の呼び方を調べる。","source":"精選版 日本国語大辞典（コトバンク）","url":"https://kotobank.jp/word/%E8%9C%BB%E8%9B%89-546707"}],"note":"かげろうにはトンボの古名という意味もあります。とんぼうはとんぼと重なるため、三つを別種の昆虫と考えないようにします。","id":"extended-one-vocab-read-873b-86c9","checked":"2026-12-12","officialScope":"unverified","acceptedForms":"unverified"}
 ].map(r=>Object.freeze({...r,sourceIds:Object.freeze(r.sourceIds),readings:Object.freeze(r.readings.map(Object.freeze))})));
 const byId=new Map(READING_CONTEXT.map(r=>[r.id,r]));
 const same=(a,b)=>Array.isArray(a)&&Array.isArray(b)&&JSON.stringify([...a].sort())===JSON.stringify([...b].sort());
@@ -213,7 +220,26 @@ export function readingContextEvidence(q,grade){
 export function readingContextNote(q,grade){
  const row=readingContextEvidence(q,grade);if(!row)return null;
  const el=(tag,t)=>{const e=document.createElement(tag);if(t!==undefined)e.textContent=t;return e;};
- const s=el('section');s.className='diagnostic-row';s.dataset.readingContext='';s.append(el('h3','文脈で読み分ける'));
+ const s=el('section');s.className='diagnostic-row';s.dataset.readingContext='';s.append(el('h3','読みと意味を確認する'));
  for(const r of row.readings){const item=el('div');item.append(el('strong',r.reading),el('p',r.meaning),el('p','独自例文：'+r.example));const a=el('a',r.source);a.href=r.url;a.target='_blank';a.rel='noopener noreferrer';item.append(a);s.append(item);}
  s.append(el('p',row.note+' 代表的な用法の補足です。公式出題範囲・許容解答は未確認。'));return s;
+}
+
+export function readingContextCards(pool,grade){
+ if(!['pre1','one'].includes(grade)||!(pool?.byId instanceof Map))throw Error('読み分け教材の条件不正');
+ return READING_CONTEXT.filter(r=>r.grade===grade).map(r=>{
+  const q=pool.byId.get(r.id);if(!q||readingContextEvidence(q,grade)!==r)throw Error('読み分け教材の欠落 '+r.id);
+  return q;
+ });
+}
+// 読みを表示せず、語を選んで直接自己確認できる入口。保存値は操作するまで変更しない。
+export function readingContextPanel({pool,grade,onStart}){
+ const el=(tag,t)=>{const e=document.createElement(tag);if(t!==undefined)e.textContent=t;return e;};
+ const s=el('section');s.className='panel';s.dataset.readingContextPanel='';s.append(el('h2','難読語の読み分け'));
+ let cards;try{cards=readingContextCards(pool,grade);}catch{s.append(el('p','読み分け教材を確認できません。'));return s;}
+ const note=el('p',cards.length+'語の意味・例文・出典を見本で確認できます。意味が重なる読みもあります。');note.className='hint';s.append(note);
+ const button=(text,list)=>{const b=el('button',text);b.type='button';b.addEventListener('click',()=>onStart(list));return b;};
+ const all=button(cards.length+'語をまとめて練習',cards);all.className='learn-action';all.dataset.readingContextStart='';s.append(all);
+ const details=el('details');details.className='diagnostic-details';details.dataset.readingContextChoices='';details.append(el('summary','語を選んで練習する'));
+ const grid=el('div');grid.className='buttons';for(const q of cards){const b=button(q.word,[q]);b.dataset.readingContextWord=q.word;grid.append(b);}details.append(grid);s.append(details);return s;
 }

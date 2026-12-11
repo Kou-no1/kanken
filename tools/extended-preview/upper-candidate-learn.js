@@ -1,6 +1,6 @@
 // 出典付き自己確認版の学習画面。級別保存を維持する。
 import {upperUnicodeNote} from './upper-unicode-note.js';
-import {readingContextNote} from './upper-reading-context.js';
+import {readingContextNote,readingContextPanel} from './upper-reading-context.js';
 // 出典付き自己確認版。校閲前教材の画面・データを読み込まない。
 import {appendixReviewPanel} from './upper-appendix-review.js';
 // 出典付き自己確認版。校閲前教材のUI・データは読み込まない。
@@ -40,7 +40,7 @@ function draw(){
  const progress=()=>upperProgressPanel({pool,grade,state,onStart:(cards,type)=>{field='all';mode=type==='goal'?'recommended':'review';sessionSeen.clear();start(cards);},onPlan:()=>{const t=host.querySelector('[data-diagnostic]');t?.scrollIntoView({block:'start'});t?.querySelector('[data-plan-date]')?.focus();}});
  const onSettingsSaved=()=>{host.querySelector('#final-review')?.replaceWith(final());host.querySelector('[data-upper-progress]')?.replaceWith(progress());};
  host.append(upperHomePanel({pool,grade,state,host,onStart:(cards,nextMode)=>{field='all';mode=nextMode;limit=10;sessionSeen.clear();start(cards);}}));
- host.append(appendixReviewPanel({pool,grade,state,onStart:cards=>{field='all';mode='free';sessionSeen.clear();start(cards,'appendix-review');}}),upperScopePanel({pool,grade,onChoose:id=>{field=id;sessionSeen.clear();draw();const target=host.querySelector('[data-field="'+id+'"]');target?.focus();target?.scrollIntoView({block:'center'});}}),progress(),studyPackPanel({pool,grade,state,host,referenceOnly:true}),meta,diagnosticPanel({grade,pool,state,settingsCache,onStart:begin,onSettingsSaved}),final(),studyPaperPanel({pool,grade,state}),studyBookletPanel({pool,grade}),pocketCardPanel({pool,grade,state}));
+ host.append(appendixReviewPanel({pool,grade,state,onStart:cards=>{field='all';mode='free';sessionSeen.clear();start(cards,'appendix-review');}}),readingContextPanel({pool,grade,onStart:cards=>{field='all';mode='free';sessionSeen.clear();start(cards,'reading-context');}}),upperScopePanel({pool,grade,onChoose:id=>{field=id;sessionSeen.clear();draw();const target=host.querySelector('[data-field="'+id+'"]');target?.focus();target?.scrollIntoView({block:'center'});}}),progress(),studyPackPanel({pool,grade,state,host,referenceOnly:true}),meta,diagnosticPanel({grade,pool,state,settingsCache,onStart:begin,onSettingsSaved}),final(),studyPaperPanel({pool,grade,state}),studyBookletPanel({pool,grade}),pocketCardPanel({pool,grade,state}));
  const choose=panel('2. 分野を選ぶ'),fields=el('div',undefined,'learn-grid');
  for(const id of ['all',...Object.keys(FIELD_LABELS).filter(f=>pool.reference.some(q=>matchesStudyField(q,f,pool.specialGroups)))]){
   const n=pool.reference.filter(q=>matchesStudyField(q,id,pool.specialGroups)).length,b=choice(id==='all'?'すべて':FIELD_LABELS[id],fmt(n)+'枚',field===id,()=>{field=id;sessionSeen.clear();draw();host.querySelector('[data-field="'+id+'"]')?.focus();});b.dataset.field=id;fields.append(b);
