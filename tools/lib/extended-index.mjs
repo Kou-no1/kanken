@@ -1,4 +1,5 @@
 // 準1級・1級の候補台帳を作る。通常アプリの保存や採点に接続しない。
+import {correctedUpperAppendix} from './extended-appendix.mjs';
 export function parseGradeCsv(s){
  let rows=[],row=[],field='',quoted=false;
  for(let i=0;i<s.length;i++){
@@ -46,7 +47,7 @@ export function buildExtendedIndex(csv,appendix,drafts,source){
   scope[grade]=new Set([...active.map(text),...relevant.map(v=>v.char)].filter(valid));
  }
  const fields=['yomi','kakitori','jukujikun','ateji','kokuji','variant','kotowaza','classical','yoji'];
- const pools={};
+ const pools={},correctedAppendix=correctedUpperAppendix(appendix);
  for(const grade of [1.5,1]){
   const set=scope[grade],out=[],used=new Set();
   const fits=s=>Array.from(String(s)).filter(c=>/\p{Script=Han}/u.test(c)&&c!=='々').every(c=>set.has(c));
@@ -54,7 +55,7 @@ export function buildExtendedIndex(csv,appendix,drafts,source){
    if(used.has(q.id))throw Error('duplicate question '+q.id);
    used.add(q.id);out.push(q);
   }
-  for(const [i,row] of appendix.entries()){
+  for(const [i,row] of correctedAppendix.entries()){
    const answers=[...new Set(row['読み']||[])].filter(x=>/^[ぁ-ゖー]+$/.test(x));
    if(answers.length!==1)continue;
    for(const [j,word] of (row['語']||[]).entries()){

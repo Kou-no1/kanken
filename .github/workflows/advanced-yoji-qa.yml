@@ -11,6 +11,9 @@ on:
       - 'tools/lib/chrome-harness.mjs'
       - 'tools/lib/visual-evidence.mjs'
       - 'tools/lib/production-host-probe.mjs'
+      - 'tools/lib/extended-index.mjs'
+      - 'tools/lib/extended-appendix.mjs'
+      - 'tools/lib/upper-source-audit.mjs'
       - 'tools/qa-worksheet.mjs'
       - 'tools/qa-glyph-audit.mjs'
       - 'tools/test-glyph-audit.mjs'
@@ -57,6 +60,8 @@ jobs:
           node tools/qa-extended-production-v29.mjs
       - name: Independent integration and rollback package audit
         run: node tools/qa-extended-final-package.mjs
+      - name: Upper-grade retained-source audit (not human review)
+        run: node tools/qa-extended-source-audit.mjs
       - name: Print QA dependencies
         run: |
           if ! command -v pdfinfo >/dev/null || ! command -v pdftoppm >/dev/null || ! command -v pdftotext >/dev/null || ! fc-list :lang=ja | grep -q .; then
