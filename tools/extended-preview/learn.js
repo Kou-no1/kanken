@@ -11,6 +11,7 @@ import {yojiStudioPanel} from './yoji-studio-view.js';
 import {studyPackPanel} from './study-pack-view.js';
 import {makeStoryAtlas} from './story-atlas-model.js';
 import {storyAtlasPanel} from './story-atlas-view.js';
+import {correctionCompare,glyphFinder} from './character-compare-view.js';
 let storyAtlas=null;
 const host=document.querySelector('#learning'),el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
 const btn=(label,action,cls)=>{const e=el('button',label,cls);e.type='button';e.addEventListener('click',action);return e;};
@@ -92,6 +93,7 @@ function draw(){
  if(pool.formatCompletion&&!draft){const quick=btn('難読語の意味を学ぶ（校閲前）',()=>{draft=true;field='voc-meaning';mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="voc-meaning"]')?.focus();},'learn-action');quick.dataset.vocabMeaning='';s.append(quick);}
  if(pool.passages&&!draft){const quick=btn('文章語・故事成語を文章で学ぶ（校閲前）',()=>{draft=true;field='passage-read';mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="passage-read"]')?.focus();},'learn-action');quick.dataset.passages='';s.append(quick);}
  if(!draft){for(const [key,label,available] of [['correction','誤字訂正を練習する（校閲前）',pool.corrections],['glyph-compare','旧字体・字体を比較する（許容未確認）',pool.glyphStudy]]){if(!available)continue;const quick=btn(label,()=>{draft=true;field=key;mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="'+key+'"]')?.focus();},'learn-action');quick.dataset.quality=key;s.append(quick);}}
+ if(pool.glyphStudy&&!draft)s.append(glyphFinder({pool,grade,onStart:cards=>{draft=true;field='glyph-compare';mode='free';sessionSeen.clear();startSession(cards);}}));
  if(pool.samekun&&!draft){const quick=btn('同訓異字を学ぶ（校閲前）',()=>{draft=true;field='rel-kun';mode='free';sessionSeen.clear();draw();host.querySelector('[data-field="rel-kun"]')?.focus();},'learn-action');quick.dataset.samekun='';s.append(quick);}
  if(pool.classics&&!draft){
   s.append(el('h3','古典・故事成語を深く学ぶ'),el('p','底本付き原文と典拠を確認しながら学びます。現代語の説明・故事の要約は独自編集、校閲前です。','hint'));
@@ -145,6 +147,7 @@ function question(){
  if(q.mode==='writing')s.append(el('p','紙に書いてから見本を見ましょう。','hint'));
  const choiceGroup=el('div',undefined,'learn-grid');let selectedChoice=null;const feedback=el('p',undefined,'learn-note');
  const answer=el('div',undefined,'learn-answer');answer.hidden=!revealed;answer.append(el('h3','見本'),el('strong',q.answer),el('p',q.explanation||''));
+ if(q.field==='correction'&&q.passageKind==='correction')answer.append(correctionCompare(q,grade));
  if(q.glyphPair){const comparison=el('div',undefined,'glyph-study-pair');for(const [label,char,cp] of [['康熙字典体',q.glyphPair.old,q.glyphPair.oldCodepoint],['通用字体',q.glyphPair.parent,q.glyphPair.parentCodepoint]]){const tile=el('div');tile.append(el('span',label),el('p',char,'learn-glyph'),el('small',cp));comparison.append(tile);}answer.append(comparison);const source=el('a','常用漢字表（文化庁）');source.href=q.sourceUrl;source.target='_blank';source.rel='noopener noreferrer';answer.append(source);}
  if(q.classicSource){const s=q.classicSource,link=el('a','底本・原文（Wikisource）');link.href=s.url;link.target='_blank';link.rel='noopener noreferrer';answer.append(el('p',s.modification+'　原典の著作権保護期間満了。翻刻・編集情報の帰属：Wikisource寄稿者（CC BY-SA 4.0）。','hint'),link);}
  if(q.completedPassage){answer.append(el('h3','見本の文章'),el('p',q.completedPassage,'learn-passage-text'));}
