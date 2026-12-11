@@ -11,6 +11,9 @@ function printTests(build,open){
  ok(h.includes('不足3問')&&h.includes('@page{size:A4 portrait'),'shortage and A4');
  ok(a.includes('安堵')&&a.includes('堵')&&a.includes('こはく')&&a.includes('JMdict ID 100')&&!a.includes('data-part="questions"'),'answers only');
  ok(b.indexOf('data-part="questions"')<b.indexOf('data-part="answers"'),'ordered separate paper');
+ const code=x=>x.match(/セット ([0-9A-F]{8})/)[1];
+ ok(code(h)===code(a),'same question and answer set identifier');
+ ok(code(build({...p,rows:[read,write]},'questions'))!==code(h),'changed order has different set identifier');
  ok(b.includes('CC BY-SA 4.0')&&b.includes('公式教材ではありません'),'license and limits');
  ok(build({...p,grade:'one'},'questions').includes('1級　学習プリント'),'one grade');
  const six=Array.from({length:6},(_,i)=>({...read,id:'r'+i,word:'語'+i,prompt:'「語'+i+'」の読みを答えましょう。',solution:'よみ'+i}));
@@ -22,6 +25,7 @@ function printTests(build,open){
  throws(()=>build({...p,rows:[]},'both'),'empty rejected');
  throws(()=>build({...p,rows:[write,{...write,id:'other'}]},'both'),'duplicate words');
  throws(()=>build({...p,rows:[{...write,solution:'安'},read]},'both'),'wrong missing character');
+ throws(()=>build({...p,rows:[{...write,prompt:write.prompt+' 堵'},read]},'questions'),'writing answer visible elsewhere');
  throws(()=>build({...p,rows:[write,{...read,prompt:'答えはこはく'}]},'questions'),'answer leakage');
  throws(()=>build(p,'unknown'),'bad part');
  throws(()=>build({...p,missing:0},'both'),'bad count');
