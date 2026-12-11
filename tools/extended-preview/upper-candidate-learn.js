@@ -16,7 +16,7 @@ const button=(t,fn,cls)=>{const b=el('button',t,cls);b.type='button';b.addEventL
 const panel=t=>{const s=el('section',undefined,'panel');s.append(el('h2',t));return s;};
 const fmt=n=>n.toLocaleString('ja-JP');
 let grade='pre1',pool=null,state=null,error='',serial=0,field='all',mode='recommended',limit=10,session=[],position=0,results=[],kind='normal',saved=false,sessionSeen=new Set();
-const settingsCache=new Map();
+const settingsCache=new Map();let mockSelection=null;
 const modes={recommended:['今日のおすすめ','期限の来た復習と新しい語'],review:['復習だけ','復習期限が来た語'],new:['新しいカード','未確認の語'],free:['自由に確認','確認済みも含める']};
 function choice(name,note,active,fn){const b=button('',fn,'learn-choice');b.setAttribute('aria-pressed',String(active));b.append(el('strong',name),el('small',note));return b;}
 function focusHeading(){const h=host.querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true});}}
@@ -30,8 +30,8 @@ function draw(){
  for(const [label,n] of [['出典付きカード',m.total],['自己確認済み',m.seen],['復習期限到来',m.due],['未確認',m.newCount]]){const t=el('div');t.append(el('strong',!state&&label!=='出典付きカード'?'—':fmt(n)),el('span',label));tiles.append(t);}
  meta.append(tiles,el('p','この試用候補は公式の級別範囲・別解・採点を保証しません。意味・用例の校閲前カード、大問別の編集教材、校閲作業画面は含みません。国字の読み・表記は出典参照ですが、説明・例文は独自編集です。','learn-note'));
  if(error)meta.append(el('p',error,'error'));
- const begin=(cards,type)=>{field='all';sessionSeen.clear();start(cards,type);};
- const final=()=>finalReviewPanel({grade,pool,state,onStart:begin});
+ const begin=(cards,type,selection)=>{field='all';sessionSeen.clear();if(type==='mock-review')mockSelection=selection||null;start(cards,type);};
+ const final=()=>finalReviewPanel({grade,pool,state,onStart:begin,targetSelection:mockSelection});
  const progress=()=>upperProgressPanel({pool,grade,state,onStart:(cards,type)=>{field='all';mode=type==='goal'?'recommended':'review';sessionSeen.clear();start(cards);},onPlan:()=>{const t=host.querySelector('[data-diagnostic]');t?.scrollIntoView({block:'start'});t?.querySelector('[data-plan-date]')?.focus();}});
  const onSettingsSaved=()=>{host.querySelector('#final-review')?.replaceWith(final());host.querySelector('[data-upper-progress]')?.replaceWith(progress());};
  host.append(upperHomePanel({pool,grade,state,host,onStart:(cards,nextMode)=>{field='all';mode=nextMode;limit=10;sessionSeen.clear();start(cards);}}));
@@ -49,10 +49,17 @@ function draw(){
  if(sessionSeen.size)plan.append(button('今回確認したカードも対象に戻す',()=>{sessionSeen.clear();draw();}));
  host.append(choose,plan);
 }
+function returnToFinalReview(){
+ draw();const t=host.querySelector('#final-review');if(!t)return;
+ const d=t.querySelector('[data-mock-target-details]');if(d)d.open=true;
+ const h=t.querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true});}
+ t.scrollIntoView({block:'start'});
+}
 function question(){
  host.replaceChildren();const q=session[position];
  if(!q){const s=panel('確認を終えました');s.append(el('p',results.length+'枚を確認しました。'+(saved?'自己評価を更新しました。':'記録には反映していません。')));
   if(kind==='diagnostic')appendDiagnosticResult(s,diagnosticResult(pool,session,results));
+  if(kind==='mock-review'||kind==='final-review'){s.append(el('p','練習検定の答案・参考点は変更しません。次の復習対象は最新の自己評価から再計算されます。','learn-note'));const back=button('検定の復習へ戻る',returnToFinalReview,'learn-action');back.dataset.mockReviewReturn='';s.append(back);}
   if(error)s.append(el('p',error,'error'));s.append(button('次の練習を選ぶ',draw,'learn-action'));host.append(s);focusHeading();return;}
  const s=panel(GRADE_LABELS[grade]+'｜'+(position+1)+' / '+session.length+'枚');s.classList.add('learn-review');
  s.append(el('p',FIELD_LABELS[q.field]+'｜'+({jmdict:'JMdict参照',kanjidic2:'KANJIDIC2参照','joyo-appendix':'常用漢字表付表',kanjipedia:'漢字ペディア参照'}[q.sourceEvidence]),'eyebrow'));
@@ -74,7 +81,7 @@ function question(){
  s.append(reveal,answer,ratings,button('学習内容を選び直す',draw));host.append(s);focusHeading();
 }
 async function load(key){
- const token=++serial;grade=key;pool=null;state=null;error='';field='all';mode='recommended';sessionSeen.clear();settingsCache.delete(key);
+ const token=++serial;grade=key;pool=null;mockSelection=null;state=null;error='';field='all';mode='recommended';sessionSeen.clear();settingsCache.delete(key);
  document.querySelector('[data-candidate-mock]').href='mock.html?grade='+key;draw();
  try{const loaded=await loadReferenceCandidate(key);if(token!==serial)return;pool=loaded;try{state=parseState(localStorage.getItem(storageKey(key)),key,pool.byId);}catch{error='保存済み記録を安全に読み込めないため、記録なしの確認だけ利用できます。既存記録は変更しません。';}}
  catch{if(token!==serial)return;error='教材を安全に読み込めませんでした。';}

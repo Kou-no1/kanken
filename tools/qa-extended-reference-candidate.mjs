@@ -124,6 +124,14 @@ try{
  await click('[data-mock-target-reason=wrong]');assert.ok(await ev('document.querySelector("[data-mock-target-count]").textContent.includes("未解消 1問")'));
  await click('[data-mock-target-start]');await click('[data-reveal]');await clickText('思い出せた');
  assert.equal(await ev('localStorage.getItem('+JSON.stringify(mockStorage)+')'),completedRaw);
+ await click('[data-mock-review-return]');
+ assert.equal(await ev('document.activeElement.closest("#final-review")!==null'),true);
+ assert.equal(await ev('document.querySelector("[data-mock-target-details]").open'),true);
+ assert.equal(await ev('document.querySelector("[data-mock-target-section=read]").getAttribute("aria-pressed")'),'true');
+ assert.equal(await ev('document.querySelector("[data-mock-target-reason=wrong]").getAttribute("aria-pressed")'),'true');
+ assert.equal(await ev('document.querySelector("[data-mock-target-start]").disabled'),true);
+ assert.ok(await ev('document.querySelector("[data-mock-retry]").textContent.includes("99")'));
+ assert.equal(await ev('localStorage.getItem('+JSON.stringify(mockStorage)+')'),completedRaw);
  await send('Page.navigate',{url:base+'sources.html'});await wait('document.title.includes("出典・利用条件")');
  assert.ok(await ev('document.body.textContent.includes("CC BY-SA 4.0") && document.body.textContent.includes("未確認")'));
  assert.equal(await ev('document.querySelector("meta[name=robots]").content'),'noindex,nofollow');

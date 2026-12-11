@@ -40,7 +40,12 @@ try{
  await click('[data-mock-target-reason=wrong]');await click('[data-mock-target-start]');await click('[data-reveal]');await click('.learn-ratings button:nth-child(2)');
  assert.ok(await ev("JSON.parse(localStorage.getItem('kanken_extended_one_selfcheck_v1')).ratings["+JSON.stringify(wrong)+"].rating==='good'"));
  assert.equal(await ev("localStorage.getItem('"+key+"')"),before);
- await ev("Array.from(document.querySelectorAll('button')).find(b=>b.textContent==='学習内容を選び直す').click()");
+ assert.ok(await ev('document.querySelector("#learning h2").textContent.includes("確認を終えました")'));
+ await click('[data-mock-review-return]');
+ assert.equal(await ev('document.activeElement.closest("#final-review")!==null'),true);
+ assert.equal(await ev('document.querySelector("[data-mock-target-details]").open'),true);
+ assert.equal(await ev('document.querySelector("[data-mock-target-section=read]").getAttribute("aria-pressed")'),'true');
+ assert.equal(await ev('document.querySelector("[data-mock-target-reason=wrong]").getAttribute("aria-pressed")'),'true');
  await wait("!!document.querySelector('[data-mock-retry]')");
  assert.ok(await ev("document.querySelector('[data-mock-retry]').textContent.includes('99')"));
  await click('[data-mock-target-reason=wrong]');assert.equal(await ev('document.querySelector("[data-mock-target-start]").disabled'),true); // 99件の未解答のみ

@@ -19,11 +19,12 @@ export function mockAnalysisPanel(book,id){
  }
  s.append(rows,el('p','復習リンクは選択した分野について完了履歴全体の最新状態を使います。既に解消した問題は含めません。','hint'));return s;
 }
-export function mockTargetReviewPanel({pool,grade,rows,budget,onStart,search='',unavailable=false}){
+export function mockTargetReviewPanel({pool,grade,rows,budget,onStart,search='',unavailable=false,selection=null}){
  const s=el('section',undefined,'diagnostic-row');s.dataset.mockTargetReview='';
  s.append(el('h3','検定の苦手分野を集中復習'));
  if(unavailable){s.append(el('p','検定履歴を安全に読み込めないため、絞り込み復習は表示しません。','hint'));return s;}
  const initial=mockReviewFilter(search,grade);let section=initial.section,reason=initial.reason,limit=budget;
+ if(selection){filterMockReview(rows,pool,selection);({section,reason,limit}=selection);}
  const controls=[],status=el('p','','hint');status.setAttribute('role','status');status.dataset.mockTargetCount='';
  function choices(title,items,key,get,set){
   const wrap=el('div'),grid=el('div',undefined,'buttons');grid.setAttribute('role','group');grid.setAttribute('aria-label',title);wrap.append(el('h4',title),grid);
@@ -31,7 +32,7 @@ export function mockTargetReviewPanel({pool,grade,rows,budget,onStart,search='',
   return wrap;
  }
  const start=el('button','集中復習を始める','learn-action');start.type='button';start.dataset.mockTargetStart='';
- start.addEventListener('click',()=>{const selected=filterMockReview(rows,pool,{section,reason,limit});if(selected.cards.length)onStart(selected.cards,'mock-review');});
+ start.addEventListener('click',()=>{const selected=filterMockReview(rows,pool,{section,reason,limit});if(selected.cards.length)onStart(selected.cards,'mock-review',{section,reason,limit});});
  function refresh(){
   for(const {b,id,get} of controls)b.setAttribute('aria-pressed',String(id===get()));
   const selected=filterMockReview(rows,pool,{section,reason,limit});status.textContent='未解消 '+selected.available+'問（要復習 '+selected.wrong+'・未解答 '+selected.blank+'）／今回 '+selected.cards.length+'枚';start.disabled=!selected.cards.length;
@@ -41,5 +42,5 @@ export function mockTargetReviewPanel({pool,grade,rows,budget,onStart,search='',
  choices('復習の種類',[['all','両方'],['wrong','要復習'],['blank','未解答']],'mockTargetReason',()=>reason,v=>reason=v),
  choices('練習枚数',[[5,'5枚'],[10,'10枚'],[20,'20枚'],[30,'30枚']],'mockTargetLimit',()=>limit,v=>limit=v),status,start,
  el('p','完了履歴全体から重複を除き、後の検定で合っていた問題、検定後に「思い出せた」と評価した問題を除外します。通常学習の復習記録のみ更新し、過去の得点・答案は変更しません。','hint'));
- details.open=initial.section!=='all'||initial.reason!=='all';s.append(details);refresh();return s;
+ details.open=!!selection||initial.section!=='all'||initial.reason!=='all';s.append(details);refresh();return s;
 }

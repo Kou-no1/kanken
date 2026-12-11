@@ -24,7 +24,7 @@ const optionalRelations=grade=>fetch('data/relations-'+grade+'.json').then(r=>{i
 const optionalCorrection=grade=>fetch('data/correction-'+grade+'.json').then(r=>{if(r.status===404)return null;if(!r.ok)throw Error('誤字訂正資料取得失敗');return r.json();});
 const optionalKun=grade=>fetch('data/samekun-'+grade+'.json').then(r=>{if(r.status===404)return null;if(!r.ok)throw Error('同訓異字資料取得失敗');return r.json();});
 let grade='pre1',pool=null,state=null,error='',serial=0,field='all',mode='recommended',limit=10,draft=false,session=[],position=0,revealed=false,results=[],sessionSeen=new Set(),saved=true;
-let sessionKind='normal';const settingsCache=new Map();
+let sessionKind='normal',mockSelection=null;const settingsCache=new Map();
 function startSession(cards,kind='normal'){if(!cards.length)return;session=cards;sessionKind=kind;position=0;revealed=false;results=[];saved=!!state&&!draft&&kind!=='word-journey';question();}
 const modes={recommended:['今日のおすすめ','期限が来た復習 → 未確認のカード'],review:['復習だけ','確認の期限が来たカード'],new:['新しいカード','まだ自己確認していないカード'],free:['自由に確認','確認済みも含めて学ぶ']};
 const number=n=>n.toLocaleString('ja-JP');
@@ -71,8 +71,8 @@ function draw(){
  if(state){const p=el('progress',undefined,'learn-progress');p.max=metrics.total;p.value=metrics.seen;p.setAttribute('aria-label','自己確認したカード');meta.append(p);}
  host.append(meta);
  if(!draft){
-  const begin=(cards,kind)=>{draft=false;field='all';sessionSeen.clear();startSession(cards,kind);};
-  const finalPanel=()=>finalReviewPanel({grade,pool,state,onStart:begin});
+  const begin=(cards,kind,selection)=>{draft=false;field='all';sessionSeen.clear();if(kind==='mock-review')mockSelection=selection||null;startSession(cards,kind);};
+  const finalPanel=()=>finalReviewPanel({grade,pool,state,onStart:begin,targetSelection:mockSelection});
   host.append(diagnosticPanel({grade,pool,state,settingsCache,onStart:begin,onSettingsSaved:()=>{host.querySelector('#final-review')?.replaceWith(finalPanel());host.querySelector('[data-upper-progress]')?.replaceWith(progress());}}),finalPanel());
   host.append(wordJourneyPanel({pool,grade,onStart:row=>{draft=false;field='all';startSession(row.steps.map(s=>s.card),'word-journey');}}));
   host.append(yojiStudioPanel({pool,grade,onStart:cards=>{draft=false;field='all';startSession(cards,'word-journey');}}));
@@ -124,6 +124,12 @@ function draw(){
  if(!next.length)plan.append(el('p','復習の期限・分野を変えるか、自由に確認を選んでください。','hint'));
  host.append(s,plan);
 }
+function returnToFinalReview(){
+ draw();const t=host.querySelector('#final-review');if(!t)return;
+ const d=t.querySelector('[data-mock-target-details]');if(d)d.open=true;
+ const h=t.querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true});}
+ t.scrollIntoView({block:'start'});
+}
 function question(){
  const q=session[position];
  host.replaceChildren();
@@ -134,6 +140,7 @@ function question(){
   if(sessionKind==='word-journey')s.append(el('p','一つの語の読み・書き・意味や用例を確認しました。校閲前教材を含むため、今回の学習は記録しません。','learn-note'));
   if(sessionKind==='diagnostic')appendDiagnosticResult(s,diagnosticResult(pool,session,results));
   if(sessionKind==='mock-review'||sessionKind==='final-review')s.append(el('p','練習検定の答案・参考点は変更しません。次の直前対策は最新の自己評価から再計算されます。','learn-note'));
+  if(sessionKind==='mock-review'||sessionKind==='final-review'){const back=btn('検定の復習へ戻る',returnToFinalReview,'learn-action');back.dataset.mockReviewReturn='';s.append(back);}
   if(error)s.append(el('p',error,'error'));
   s.append(btn('次の練習を選ぶ',draw,'learn-action'));host.append(s);focusHeading();return;
  }
@@ -184,7 +191,7 @@ function question(){
  host.append(s);focusHeading();
 }
 async function load(key){
- const token=++serial;grade=key;pool=null;storyAtlas=null;state=null;error='';field='all';mode='recommended';draft=false;sessionSeen.clear();draw();
+ const token=++serial;grade=key;pool=null;storyAtlas=null;mockSelection=null;state=null;error='';field='all';mode='recommended';draft=false;sessionSeen.clear();draw();
  try{
   const [index,dict,practice,summary,dictSummary,vocabulary,yoji,yojiContext,yojiDeep,special,kokuji,relations,passages,corrections,glyphAudit,samekun,geo,classics,formatExtra,formatCompletion]=await Promise.all([get(key+'.json'),get('dictionary-'+key+'.json'),get(key+'-practice.json'),get('summary.json'),get('dictionary-summary.json'),get('vocab-'+key+'.json'),optionalYoji(key),get('yoji-context-drafts.json'),get('yoji-deep-drafts.json'),optionalSpecial(key),get('kokuji-reference.json'),optionalRelations(key),get('passages-drafts.json'),optionalCorrection(key),get('glyph-audit.json'),optionalKun(key),get('geo-names.json'),get('classics-drafts.json'),get('format-extra-'+key+'.json'),get('format-completion-'+key+'.json')]);
   if(token!==serial)return;

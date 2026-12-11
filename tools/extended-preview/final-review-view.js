@@ -7,7 +7,7 @@ import {mockTargetReviewPanel} from './mock-analysis-view.js';
 const el=(tag,value,cls)=>{const e=document.createElement(tag);if(value!==undefined)e.textContent=value;if(cls)e.className=cls;return e;};
 const button=(label,action)=>{const b=el('button',label,'learn-action');b.type='button';b.addEventListener('click',action);return b;};
 const n=v=>v.toLocaleString('ja-JP');
-export function finalReviewPanel({grade,pool,state,onStart}){
+export function finalReviewPanel({grade,pool,state,onStart,targetSelection=null}){
  const s=el('section',undefined,'panel final-review-panel');s.id='final-review';s.append(el('h2','受検直前7日間の集中対策'));
  s.append(el('p','完了した練習検定の要復習・未解答と、学習室の自己評価から復習対象を選びます。未解答は誤答と区別します。新規問題は追加しません。','learn-note'));
  if(!state){s.append(el('p','学習記録を安全に読み込めないため、集中対策を開始できません。','error'));return s;}
@@ -28,7 +28,7 @@ export function finalReviewPanel({grade,pool,state,onStart}){
  if(!mockError&&!book.history.length)s.append(el('p','まだ完了した練習検定はありません。学習室の記録だけで対策できます。','hint'));
  if(book?.active)s.append(el('p','進行中の検定は集計していません。完了後の履歴のみ使用します。','hint'));
  const retry=button('練習検定の未解消 '+n(plan.mock.length)+'枚から最大'+settings.budget+'枚を復習',()=>onStart(plan.mock.slice(0,settings.budget).map(r=>r.card),'mock-review'));
- retry.dataset.mockRetry='';retry.disabled=!plan.mock.length;s.append(retry,mockTargetReviewPanel({pool,grade,rows:plan.mock,budget:settings.budget,onStart,search:location.search,unavailable:mockError}));
+ retry.dataset.mockRetry='';retry.disabled=!plan.mock.length;s.append(retry,mockTargetReviewPanel({pool,grade,rows:plan.mock,budget:settings.budget,onStart,search:location.search,unavailable:mockError,selection:targetSelection}));
  const table=el('div',undefined,'final-days');table.dataset.finalDays='';
  for(const [i,day] of plan.schedule.entries()){
   const row=el('article',undefined,'final-day');row.dataset.finalDay=String(i);
