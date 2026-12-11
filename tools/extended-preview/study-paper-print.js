@@ -1,4 +1,5 @@
 // A4縦・5問単位。問題と解答を分離し、外部通信や保存領域への書き込みを行わない。
+import {bookletSetCode} from './study-booklet-model.js';
 function renderPaperSections(plan,part='both',booklet=null){
  const grades={pre1:'準1級',one:'1級'},domains={all:'全分野',character:'漢字の音訓',word:'語彙の読み',write:'書き取り',idiom:'四字熟語',special:'熟字訓・当て字等',radical:'部首・画数'},modes={basic:'基本練習',due:'期限到来の復習',again:'要再確認の復習'};
  if(!plan||!Object.hasOwn(grades,plan.grade)||!Object.hasOwn(domains,plan.domain)||!Object.hasOwn(modes,plan.mode)||!['questions','answers','both'].includes(part)||![5,10,20].includes(plan.count)||!Array.isArray(plan.rows)||!plan.rows.length||plan.rows.length>plan.count||!Number.isSafeInteger(plan.available)||plan.available<plan.rows.length||plan.missing!==plan.count-plan.rows.length)throw Error('印刷セットの条件不正');
@@ -65,9 +66,7 @@ export function buildStudyBookletHtml(plan,part='both'){
   pages+=Math.ceil(d.rows.length/5);
  }
  if(all.length!==plan.total||plan.questionPages!==pages+1||plan.answerPages!==pages+1)throw Error('冊子の集計不一致');
- let hash=2166136261;
- for(const ch of JSON.stringify([plan.grade,plan.domain,plan.days,plan.perDay,plan.schedule.map(d=>d.rows.map(q=>[q.id,q.prompt,q.solution]))]))hash=Math.imul(hash^ch.codePointAt(0),16777619);
- const code=(hash>>>0).toString(16).toUpperCase().padStart(8,'0');
+ const code=bookletSetCode(plan);
  const fieldCounts=Object.keys(domains).filter(k=>k!=='all').map(k=>[domains[k],all.filter(q=>q.domain===k).length]).filter(([,n])=>n);
  const cover=kind=>{
   const questions=kind==='questions';

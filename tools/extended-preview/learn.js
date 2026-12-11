@@ -8,6 +8,7 @@ import {studyPaperPanel} from './study-paper-view.js';
 import {studyBookletPanel} from './study-booklet-view.js';
 import {pocketCardPanel} from './pocket-card-view.js';
 import {yojiStudioPanel} from './yoji-studio-view.js';
+import {studyPackPanel} from './study-pack-view.js';
 const host=document.querySelector('#learning'),el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
 const btn=(label,action,cls)=>{const e=el('button',label,cls);e.type='button';e.addEventListener('click',action);return e;};
 const cache=new Map(),get=path=>{if(!cache.has(path))cache.set(path,fetch('data/'+path).then(r=>{if(!r.ok)throw Error('資料取得失敗');return r.json();}).catch(e=>{cache.delete(path);throw e;}));return cache.get(path);};
@@ -36,6 +37,7 @@ function gradePicker(){
 function draw(){
  host.replaceChildren(gradePicker());
  if(!pool){const s=panel('教材の読み込み');s.append(el('p',error||'教材を確認しています。'));if(error)s.append(btn('再試行',()=>load(grade)));host.append(s);return;}
+ if(!draft)host.append(studyPackPanel({pool,grade,state,host}));
  const meta=panel(GRADE_LABELS[grade]+'の学習状況'),metrics=studyMetrics(pool.reference,state||newState(grade),Date.now()),grid=el('div',undefined,'learn-metrics');
  for(const [label,n] of [['出典付きカード',metrics.total],['自己確認済み',metrics.seen],['今日の復習',metrics.due],['未確認',metrics.newCount]]){const c=el('div');c.append(el('strong',number(n)),el('span',label));grid.append(c);}
  meta.append(grid,el('p','候補親字 '+number(pool.parentRows)+'件・辞書照合 '+number(pool.matched)+'件・未解決字形 '+number(pool.unresolved)+'件。公式の対象字数とは異なります。','learn-note'));

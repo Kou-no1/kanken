@@ -15,3 +15,6 @@
 
 /* 四字熟語研究室。語の大きな表記、目的別ボタンと見本を分離する。 */
 .yoji-studio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:12px}.yoji-studio-card{align-content:start;gap:10px}.yoji-studio-word{font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif;font-size:clamp(1.6rem,5vw,2.2rem);letter-spacing:.03em;line-height:1.4;margin:0;overflow-wrap:anywhere}.yoji-studio-actions{display:grid;gap:7px}.yoji-studio-actions button{min-height:48px;white-space:normal;overflow-wrap:anywhere;text-align:left}.yoji-studio label{display:grid;gap:6px}.yoji-studio input{font:inherit;min-height:44px;max-width:100%;min-width:0;width:100%;box-sizing:border-box}.yoji-studio-reading{font-size:1.1rem;font-weight:700;overflow-wrap:anywhere}
+
+/* 攻略ナビのリンクを目的カードとして表示。既存学習室の導線は維持する。 */
+.study-pack .pack-link{display:grid;align-content:center;border:1px solid var(--line);border-radius:10px;padding:10px;text-decoration:none;box-sizing:border-box;overflow-wrap:anywhere}.study-pack .pack-link:focus-visible{outline:3px solid currentColor;outline-offset:2px}.study-pack .learn-action{white-space:normal;overflow-wrap:anywhere}.study-pack .diagnostic-details>summary{font-weight:700}.study-pack .diagnostic-plan-summary{min-width:0}

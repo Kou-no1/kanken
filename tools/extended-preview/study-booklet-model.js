@@ -30,3 +30,10 @@ export function makeStudyBooklet(pool,grade,{days=7,perDay=5,domain='all',seed='
  const pages=schedule.reduce((n,d)=>n+Math.ceil(d.rows.length/5),0);
  return {grade,domain,days,perDay,seed,available,total,missing:target-total,schedule,questionPages:pages+1,answerPages:pages+1};
 }
+
+// 問題冊子と解答冊子、攻略ガイドが同じ番号を参照する。従来の番号算出は維持する。
+export function bookletSetCode(plan){
+ let hash=2166136261;
+ for(const ch of JSON.stringify([plan.grade,plan.domain,plan.days,plan.perDay,plan.schedule.map(d=>d.rows.map(q=>[q.id,q.prompt,q.solution]))]))hash=Math.imul(hash^ch.codePointAt(0),16777619);
+ return (hash>>>0).toString(16).toUpperCase().padStart(8,'0');
+}
