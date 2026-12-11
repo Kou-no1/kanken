@@ -28,6 +28,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Checkout pinned production release for migration QA
+        uses: actions/checkout@v4
+        with:
+          ref: '4b2b0c304d06f51306657317bab6cbb1aabc5fc6'
+          path: tools/.cache/production-v29-checkout
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -42,6 +48,11 @@ jobs:
           node tools/build-release.mjs --build
           node tools/build-extended-reference-candidate.mjs --build
           node tools/build-extended-integrated-candidate.mjs --build
+      - name: Verify pinned production v29 snapshot
+        run: |
+          mkdir tools/out/production-v29
+          git -C tools/.cache/production-v29-checkout archive HEAD | tar -x -C tools/out/production-v29
+          node tools/qa-extended-production-v29.mjs
       - name: Print QA dependencies
         run: |
           if ! command -v pdfinfo >/dev/null || ! command -v pdftoppm >/dev/null || ! command -v pdftotext >/dev/null || ! fc-list :lang=ja | grep -q .; then
@@ -52,6 +63,8 @@ jobs:
         run: node tools/qa-extended-integrated-candidate.mjs
       - name: Integrated upgrade regression
         run: node tools/qa-extended-integrated-upgrade.mjs
+      - name: Production v29 to integrated upgrade regression
+        run: node tools/qa-extended-integrated-upgrade.mjs --from-production-v29
       - name: Browser regression
         run: |
           node tools/qa-extended-relations.mjs

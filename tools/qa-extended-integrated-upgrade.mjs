@@ -1,7 +1,9 @@
-// 通常級v30の実SWと中断答案を保持したまま、同一URLで統合候補v31へ更新する。
+// 固定公開v29または通常級候補v30の実SW・中断答案を保持したまま統合候補v31へ更新する。
 import assert from 'node:assert/strict';
 import {openHarness} from './lib/chrome-harness.mjs';
-const b=await openHarness(process.argv[2]||'google-chrome',{siteRoot:'tools/out/release-site',alternateSiteRoot:'tools/out/integrated-candidate',mount:'/kanken/'}),{base,send,evaluate:ev,wait,errors,activateAlternateSite}=b;
+const args=process.argv.slice(2),fromProduction=args.includes('--from-production-v29'),oldVersion=fromProduction?'29':'30';
+const executable=args.find(a=>a!=='--from-production-v29')||'google-chrome';
+const b=await openHarness(executable,{siteRoot:fromProduction?'tools/out/production-v29':'tools/out/release-site',alternateSiteRoot:'tools/out/integrated-candidate',mount:'/kanken/'}),{base,send,evaluate:ev,wait,errors,activateAlternateSite}=b;
 const quote=s=>JSON.stringify(s);
 const visible=s=>'(()=>{const e=document.querySelector('+quote(s)+');return !!e&&e.getClientRects().length>0&&!e.closest("[hidden]")})()';
 const click=async s=>{await wait(visible(s));await ev('document.querySelector('+quote(s)+').click()');};
@@ -9,7 +11,7 @@ const raw=k=>ev('localStorage.getItem('+quote(k)+')');
 const gradeKey=g=>'kanken'+g+'_progress_v2';
 const ready=async(g,s)=>wait('document.readyState==="complete"&&!document.querySelector("#app-main[aria-busy],#app-main .loading-card")&&'+visible(s)+'&&document.querySelector("[data-grade-label]")?.textContent==='+quote('漢検'+g+'級'),60000);
 const nav=async(g,route,s)=>{const url=base+'?grade='+g+'#/'+route,prior=await ev('performance.timeOrigin').catch(()=>null);const result=await send('Page.navigate',{url});if(result.errorText)throw Error(result.errorText);if(result.loaderId&&prior!==null)await wait('performance.timeOrigin!=='+prior);await wait('location.href==='+quote(url));await ready(g,s);};
-const scopePath=new URL(base).pathname,cachePrefix='kanken-manabicho-'+scopePath+'-',oldCache=cachePrefix+'v30',newCache=cachePrefix+'v31',foreign='kanken-manabicho-/another-app/-v99';
+const scopePath=new URL(base).pathname,cachePrefix='kanken-manabicho-'+scopePath+'-',oldCache=cachePrefix+'v'+oldVersion,newCache=cachePrefix+'v31',foreign='kanken-manabicho-/another-app/-v99';
 const upperKeys=['kanken_extended_pre1_selfcheck_v1','kanken_extended_one_selfcheck_v1'];
 function preserved(before,after){
  for(const k of ['srs','learning','retryQueue','mockScores'])assert.deepEqual(after[k],before[k],k);
@@ -34,7 +36,7 @@ try{
  assert.equal(await raw(gradeKey(4)),four);assert.equal(await raw('kanken_selected_grade'),'10');
  for(const k of upperKeys)assert.equal(await raw(k),null);
  assert.equal((await fetch(base+'upper/learn.html')).status,404);
- console.log('UPGRADE OLD VERSION PASS: actual v30 service worker, grade 4 record and paused grade 10 exam');
+ console.log('UPGRADE OLD VERSION PASS: actual v'+oldVersion+' service worker, grade 4 record and paused grade 10 exam');
  // HTTP配信先だけを切替。ブラウザ・オリジン・URL・localStorage・CacheStorageは同じ。
  activateAlternateSite();
  assert.equal((await fetch(base+'upper/learn.html')).status,200);
@@ -74,5 +76,5 @@ try{
  assert.equal(await raw(gradeKey(4)),four);assert.equal(await raw(upperKeys[0]),upper);assert.equal(await raw(upperKeys[1]),null);
  assert.ok(await ev('caches.keys().then(keys=>keys.includes('+quote(foreign)+')&&keys.includes('+quote(newCache)+')&&!keys.includes('+quote(oldCache)+'))'));
  assert.deepEqual(errors,[]);
- console.log('INTEGRATED UPGRADE PASS: actual v30 to v31, paused exam, grade 4 and upper records, offline resume, unrelated cache retained');
+ console.log('INTEGRATED UPGRADE PASS: actual v'+oldVersion+' to v31, paused exam, grade 4 and upper records, offline resume, unrelated cache retained');
 }finally{await b.close();}
