@@ -2,7 +2,7 @@
 import {upperScopeReport} from './upper-scope-model.js';
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
 export function upperScopePanel({pool,grade,onChoose}){
- const s=el('section',undefined,'panel');s.dataset.upperScope='';s.append(el('h2','公式の出題分野と収録教材'));
+ const s=el('section',undefined,'panel');s.dataset.upperScope='';s.id='upper-scope';s.append(el('h2','公式の出題分野と収録教材'));
  const details=el('details',undefined,'diagnostic-details'),body=el('div'),status=el('p','','hint');status.setAttribute('role','status');
  details.append(el('summary','何を練習できる？ 未収録の分野も確認する'),body,status);s.append(details);
  let ready=false;

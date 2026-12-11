@@ -87,7 +87,7 @@ function draw(){
  if(screen==='active'&&pool&&book)active();else if(screen==='result'&&pool&&book)resultScreen();else home();
 }
 async function load(key){
- const token=++serial;grade=key;const back=document.querySelector('[data-back-to-learn]');if(back)back.href='learn.html?grade='+grade;pool=null;book=null;raw=null;error='';screen='home';confirming=false;selectedHistory=null;draw();
+ const token=++serial;grade=key;const back=document.querySelector('[data-back-to-learn]');if(back)back.href='learn.html?grade='+grade;const guide=document.querySelector('[data-guide-scope]');if(guide)guide.href='learn.html?grade='+grade+'#upper-scope';pool=null;book=null;raw=null;error='';screen='home';confirming=false;selectedHistory=null;draw();
  try{const loaded=await loadPool(key);if(token!==serial)return;pool=loaded;
   raw=localStorage.getItem(mockKey(key));book=parseBook(raw,key,pool);
  }catch(e){if(token!==serial)return;book=null;error='教材または履歴を安全に読み込めません。既存記録は変更していません。';}

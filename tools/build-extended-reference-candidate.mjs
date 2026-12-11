@@ -31,7 +31,7 @@ for(const [name,bytes] of files){
  if(name.endsWith('.js'))for(const m of content.matchAll(/(?:\bfrom\s*|\bimport\s*(?:\(\s*)?)['"](\.{1,2}\/[^'"]+\.js)['"]/g)){const path=posix.normalize(posix.join(posix.dirname(name),m[1]));assert.ok(files.has(path),'依存モジュール未収録 '+name+' '+path);}
  if(name.endsWith('.html')){
   assert.ok(content.includes('noindex,nofollow'));
-  for(const m of content.matchAll(/(?:href|src)="([^"]+)"/g)){if(/^https:\/\//.test(m[1]))continue;assert.ok(files.has(m[1]),'リンク未収録 '+name+' '+m[1]);}
+  for(const m of content.matchAll(/(?:href|src)="([^"]+)"/g)){if(/^https:\/\//.test(m[1]))continue;const local=m[1].match(/^([A-Za-z0-9_-]+\.[A-Za-z0-9]+)(?:\?[A-Za-z0-9_=&.-]+)?(?:#[A-Za-z0-9_-]+)?$/);assert.ok(local&&files.has(local[1]),'リンク未収録 '+name+' '+m[1]);}
  }
 }
 const entries=[...files].sort(([a],[b])=>a<b?-1:a>b?1:0).map(([path,bytes])=>({path,bytes:bytes.length,sha256:createHash('sha256').update(bytes).digest('hex')}));

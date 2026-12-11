@@ -9,6 +9,10 @@ try{
   await send('Page.navigate',{url:base+'learn.html?grade='+grade});await wait('!!document.querySelector("[data-study-pack] details")');
   assert.ok(await ev('document.querySelector("#learning").textContent.includes("'+count+'")'));
   assert.equal(await ev('document.querySelectorAll("[data-home-action]").length'),7);
+  await click('[data-candidate-guide] summary');assert.equal(await ev('document.querySelector("[data-candidate-guide]").open'),true);
+  assert.ok(await ev('document.querySelector("[data-candidate-guide]").textContent.includes("オンライン")&&document.querySelector("[data-candidate-guide]").textContent.includes("未収録")'));
+  assert.equal(await ev('localStorage.getItem("kanken_extended_'+grade+'_selfcheck_v1")'),null);
+  await click('[data-candidate-guide] summary');
   assert.equal(await ev('document.querySelector("[data-again-start]").disabled'),true);
   assert.equal(await ev('document.querySelector("[data-progress-metric=seen] strong").textContent'),'0枚');
   assert.equal(await ev('document.querySelector("[data-daily-count]").textContent'),'0 / 20枚');
@@ -63,7 +67,7 @@ try{
   await click('[data-home-action=review]');assert.ok(await ev('document.querySelector("#learning h2").textContent.includes("1 / 1枚")'));
   await clickText('学習内容を選び直す');
   await ev('document.querySelector("[data-pocket-cards] details").open=true');await wait('!!document.querySelector("[data-cards-result] strong")');await click('[data-cards-mode=again]');assert.ok(await ev('document.querySelector("[data-cards-result]").textContent.includes("1 / 12枚")'));
-  await send('Page.navigate',{url:base+'mock.html?grade='+grade});await wait('!!document.querySelector("[data-mock-action=start]")');await click('[data-mock-action=start]');await wait('!!localStorage.getItem("kanken_extended_'+grade+'_mock_v1")');
+  await send('Page.navigate',{url:base+'mock.html?grade='+grade});await wait('!!document.querySelector("[data-mock-action=start]")');assert.ok(await ev('document.querySelector("[data-guide-scope]").href.endsWith("grade='+grade+'#upper-scope")'));await click('[data-mock-action=start]');await wait('!!localStorage.getItem("kanken_extended_'+grade+'_mock_v1")');
   await send('Page.navigate',{url:base+'mock.html?grade='+grade});await wait('!!document.querySelector("[data-mock-action=resume]")');assert.ok(await ev('document.querySelector("[data-back-to-learn]").href.endsWith("grade='+grade+'")'));
   assert.equal(await ev('localStorage.getItem("candidate-qa-normal-sentinel")'),sentinel);
  }
@@ -132,6 +136,16 @@ try{
  assert.equal(await ev('document.querySelector("[data-mock-target-start]").disabled'),true);
  assert.ok(await ev('document.querySelector("[data-mock-retry]").textContent.includes("99")'));
  assert.equal(await ev('localStorage.getItem('+JSON.stringify(mockStorage)+')'),completedRaw);
+ await send('Page.navigate',{url:base+'sources.html'});await wait('document.title.includes("出典・利用条件")');
+ assert.ok(await ev('document.querySelector("[data-candidate-guide-faq]").textContent.includes("10,510枚")&&document.querySelector("[data-candidate-guide-faq]").textContent.includes("19,649枚")'));
+ for(const grade of ['pre1','one']){
+  await send('Page.navigate',{url:base+'sources.html'});await wait('!!document.querySelector("[data-source-scope='+grade+']")');
+  const before=await ev('JSON.stringify(Object.fromEntries(Object.keys(localStorage).sort().map(k=>[k,localStorage.getItem(k)])))');
+  await click('[data-source-scope='+grade+']');await wait('location.search==="?grade='+grade+'"&&location.hash==="#upper-scope"&&!!document.querySelector("#upper-scope [data-scope-id=idioms]")');
+  assert.equal(await ev('document.querySelector("#upper-scope details").open'),true);
+  assert.equal(await ev('!!document.querySelector("#upper-scope [data-scope-id=geo]")'),grade==='one');
+  assert.equal(await ev('JSON.stringify(Object.fromEntries(Object.keys(localStorage).sort().map(k=>[k,localStorage.getItem(k)])))'),before);
+ }
  await send('Page.navigate',{url:base+'sources.html'});await wait('document.title.includes("出典・利用条件")');
  assert.ok(await ev('document.body.textContent.includes("CC BY-SA 4.0") && document.body.textContent.includes("未確認")'));
  assert.equal(await ev('document.querySelector("meta[name=robots]").content'),'noindex,nofollow');
