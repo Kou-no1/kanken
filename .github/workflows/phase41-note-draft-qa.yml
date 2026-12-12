@@ -1,0 +1,23 @@
+name: Kanken Phase41 product draft QA
+on:
+  push:
+    branches: ['feature/phase41-note-product-20261212']
+permissions:
+  contents: read
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate original draft and build print preview
+        run: node tools/build-note-mini-pack.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phase41-mini-pack-draft-preview-not-for-sale
+          path: tools/out/note-mini-pack-draft/
+          retention-days: 7
