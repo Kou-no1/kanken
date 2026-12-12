@@ -1,5 +1,6 @@
 // 漢検4級アプリ — 起動と画面ルーティング
 import { renderCatalog } from './views/catalog.js';
+import { renderReadingLab } from './views/reading-lab.js';
 import { renderQuality } from './views/quality.js';
 import { createRouter } from './router.js';
 import { renderHome } from './views/home.js';
@@ -54,6 +55,7 @@ function buildRouter(){return createRouter({
   routes: {
     home: renderHome,
     catalog: renderCatalog,
+    'reading-lab': renderReadingLab,
     quality: renderQuality,
     grades: renderGrades,
     diagnostic: renderDiagnostic,

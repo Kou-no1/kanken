@@ -57,7 +57,7 @@ export function mountWeaknessAnalysis(root,{state,sessions,definitions,signal}){
   const actions=el('div',undefined,'button-row');
   if(row.due||row.relearn)actions.append(link('今日の復習へ','#/review'));
   if(row.focus){actions.append(link('この漢字を特訓','#/focus?char='+encodeURIComponent(row.char)),link('この漢字のプリント','#/worksheet?char='+encodeURIComponent(row.char)));}
-  actions.append(link('図鑑で調べる','#/catalog?scope=all&q='+encodeURIComponent(row.char)));
+  actions.append(link('図鑑で調べる','#/catalog?scope=all&q='+encodeURIComponent(row.char)),link('音読み・訓読みを確認','#/reading-lab?char='+encodeURIComponent(row.char)));
   detail.replaceChildren(h,lines,kinds,fields,actions,el('p','時間待ちの問題は予約時刻まで通常の特訓に含めません。','source-note'));h.focus({preventScroll:true});
  }
  function drawMap(){

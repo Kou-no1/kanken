@@ -8,7 +8,7 @@ assert.match(source, /'\.\/js\/drill-review\.js'/);
 assert.match(source, /'\.\/js\/views\/drill-review\.js'/);
 const handlers = {};
 const deleted = [];
-const currentCacheName = 'kanken-manabicho-/kanken4/-v36';
+const currentCacheName = 'kanken-manabicho-/kanken4/-v37';
 assert.match(source, /'\.\/js\/weakness-analysis\.js'/);
 assert.match(source, /'\.\/js\/views\/weakness-analysis\.js'/);
 let cachedResponse;
@@ -26,6 +26,7 @@ const cacheNames = [
   'kanken-manabicho-/kanken4/-v32',
   'kanken-manabicho-/kanken4/-v34',
   'kanken-manabicho-/kanken4/-v35',
+  'kanken-manabicho-/kanken4/-v36',
   'kanken4-shell-v7',
   'kanken4-shell-v7-extra',
   'kanken4-shell-preview',
@@ -57,7 +58,7 @@ vm.runInNewContext(source, { self, caches, fetch, URL, Response, Promise, Set },
 let activation;
 handlers.activate({ waitUntil: (promise) => { activation = promise; } });
 await activation;
-assert.deepEqual(deleted.sort(), ['kanken-manabicho-/kanken4/-v7', 'kanken-manabicho-/kanken4/-v32', 'kanken-manabicho-/kanken4/-v34', 'kanken-manabicho-/kanken4/-v35', 'kanken4-shell-v7'].sort(), '現行系の旧版と既知の旧4級キャッシュだけを削除する');
+assert.deepEqual(deleted.sort(), ['kanken-manabicho-/kanken4/-v7', 'kanken-manabicho-/kanken4/-v32', 'kanken-manabicho-/kanken4/-v34', 'kanken-manabicho-/kanken4/-v35', 'kanken-manabicho-/kanken4/-v36', 'kanken4-shell-v7'].sort(), '現行系の旧版と既知の旧4級キャッシュだけを削除する');
 
 const request = { method: 'GET', url: 'https://example.test/kanken4/js/main.js', mode: 'same-origin' };
 cachedResponse = new Response('cached-current');
