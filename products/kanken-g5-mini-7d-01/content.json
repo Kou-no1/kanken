@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 1,
+  "productId": "kanken-g5-mini-7d-01",
+  "appId": "kanken",
+  "grade": 5,
+  "schoolYear": 6,
+  "version": "0.1.0-draft",
+  "title": "まちがいから覚える漢字 7日間ミニパック",
+  "subtitle": "小学6年生向け｜読み・書き・意味・使い分け",
+  "reviewStatus": "human-review-required",
+  "rightsStatus": "original-editorial-draft-rights-review-required",
+  "saleAllowed": false,
+  "priceProposalJPY": 500,
+  "referenceCommit": "4a1044b6b32b0390a62b8b01165e8abd0dbc117c",
+  "days": [
+    {
+      "day": 1,
+      "title": "数や時を正しく伝えよう",
+      "targets": [
+        "割",
+        "刻",
+        "券"
+      ],
+      "goal": "時間や分け方、利用する札を表す語を場面で使う。",
+      "parent": "時刻と時間はどう違うかな？　何時かと、何分間かを比べよう。",
+      "tasks": [
+        {
+          "id": "G5-M01-D01-Q1",
+          "type": "reading",
+          "prompt": "午後三時が集合の【時刻】です。",
+          "answer": "じこく",
+          "explanation": "時刻は、ある特定の時点のこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D01-Q2",
+          "type": "writing",
+          "prompt": "映画を見るための「けん」を買う。ひらがな部分を漢字一字で書こう。",
+          "answer": "券",
+          "explanation": "入場券や乗車券の券。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D01-Q3",
+          "type": "meaning",
+          "prompt": "「役割」の意味は？　①受け持つ仕事や立場　②時間を知らせる合図",
+          "answer": "①",
+          "explanation": "役割は、集団の中で受け持つ仕事や立場。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D01-Q4",
+          "type": "contrast",
+          "prompt": "一枚の板を二つに分ける場面。「割る」「刻む」のうち、より合う語は？",
+          "answer": "割る",
+          "explanation": "刻むは細かく切ったり、文字などを彫ったりする場合に使う。ここでは二つに分ける「割る」が合う。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-M01-D01-Q5",
+          "type": "transfer",
+          "prompt": "「時刻」を使って、自分で一文を書こう。",
+          "answer": "例：出発の時刻を家族に知らせた。",
+          "explanation": "時刻が特定の時点を表す言葉として使えているか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "情報を確かめて伝えよう",
+      "targets": [
+        "認",
+        "誤",
+        "訳"
+      ],
+      "goal": "確かめること、間違い、理由を表す語を使い分ける。",
+      "parent": "答えを教える前に、『何を確かめるの？』と聞いてみよう。",
+      "tasks": [
+        {
+          "id": "G5-M01-D02-Q1",
+          "type": "reading",
+          "prompt": "提出する前に名前を【確認】する。",
+          "answer": "かくにん",
+          "explanation": "確認は、確かであることを調べること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D02-Q2",
+          "type": "writing",
+          "prompt": "「ご」字を直す。ひらがな部分を漢字一字で書こう。",
+          "answer": "誤",
+          "explanation": "誤字は、間違って書いた文字。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D02-Q3",
+          "type": "meaning",
+          "prompt": "「言い訳」はどんな意味？　①紙を分けること　②自分の事情や理由を説明すること",
+          "answer": "②",
+          "explanation": "この語では訳は理由や事情を表す。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D02-Q4",
+          "type": "contrast",
+          "prompt": "間違いがないかを確かめるときは「確認」「言い訳」のどちら？",
+          "answer": "確認",
+          "explanation": "確認は事実を確かめること。言い訳は理由を述べること。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-M01-D02-Q5",
+          "type": "transfer",
+          "prompt": "「誤り」を使って、見直しの大切さが伝わる一文を書こう。",
+          "answer": "例：答えの誤りに気づき、書き直した。",
+          "explanation": "誤りが間違いの意味で使えているか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "物を集める・おさめる",
+      "targets": [
+        "収",
+        "納",
+        "預"
+      ],
+      "goal": "集める、しまう、任せるという行動を区別する。",
+      "parent": "身近な箱やかばんを使い、『集める』『しまう』『任せる』を動作で比べよう。",
+      "tasks": [
+        {
+          "id": "G5-M01-D03-Q1",
+          "type": "reading",
+          "prompt": "文化祭の資料を【収集】する。",
+          "answer": "しゅうしゅう",
+          "explanation": "収集は物や情報を集めること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D03-Q2",
+          "type": "writing",
+          "prompt": "落とさないように荷物を「あず」ける。ひらがな部分を漢字一字で書こう。",
+          "answer": "預",
+          "explanation": "預けるは、物の管理などを他の人に任せること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D03-Q3",
+          "type": "meaning",
+          "prompt": "「収納」の意味は？　①物を所定の場所にしまうこと　②物を作り直すこと",
+          "answer": "①",
+          "explanation": "収納はしまい入れること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D03-Q4",
+          "type": "contrast",
+          "prompt": "箱に文房具をしまう場面では「収納」「収集」のどちらがより合う？",
+          "answer": "収納",
+          "explanation": "集めることが目的なら収集。しまうことが目的なら収納。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-M01-D03-Q5",
+          "type": "transfer",
+          "prompt": "「預ける」を使って、だれに何を任せるかが分かる一文を書こう。",
+          "answer": "例：旅行中、家のかぎを祖母に預ける。",
+          "explanation": "物と預ける相手が伝わるか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "季節と一日の様子",
+      "targets": [
+        "暖",
+        "暮",
+        "晩"
+      ],
+      "goal": "季節・生活・時間の語を場面で使い分ける。",
+      "parent": "今晩・毎晩・昨晩の違いを、今日を基準に話そう。",
+      "tasks": [
+        {
+          "id": "G5-M01-D04-Q1",
+          "type": "reading",
+          "prompt": "春になり、【暖房】を使う日が減った。",
+          "answer": "だんぼう",
+          "explanation": "暖房は部屋などをあたためること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D04-Q2",
+          "type": "writing",
+          "prompt": "日が「く」れる。ひらがな部分を漢字一字で書こう。",
+          "answer": "暮",
+          "explanation": "日が暮れるとは日が沈んで暗くなること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D04-Q3",
+          "type": "meaning",
+          "prompt": "「今晩」はいつのこと？　①明日の朝　②今日の夜",
+          "answer": "②",
+          "explanation": "今晩は今日の晩。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D04-Q4",
+          "type": "contrast",
+          "prompt": "新しい町で生活することを表す語は「暮らす」「暖める」のどちら？",
+          "answer": "暮らす",
+          "explanation": "暮らすは生活をすること。暖めるはあたたかくすること。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-M01-D04-Q5",
+          "type": "transfer",
+          "prompt": "「晩」を含む言葉を一つ選び、場面が伝わる文を書こう。",
+          "answer": "例：今晩は家族で夕食を食べる。",
+          "explanation": "今晩・毎晩など、時間に合う語を使えているか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "title": "調べて考え、工夫する",
+      "targets": [
+        "探",
+        "推",
+        "策"
+      ],
+      "goal": "見つける、根拠から考える、方法を考えるという違いを学ぶ。",
+      "parent": "正しい語が言えたら、『何を手がかりに考えたの？』と理由を聞こう。",
+      "tasks": [
+        {
+          "id": "G5-M01-D05-Q1",
+          "type": "reading",
+          "prompt": "校内を【探検】して、気づいたことを書く。",
+          "answer": "たんけん",
+          "explanation": "探検は、よく知らない場所などを調べて進むこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D05-Q2",
+          "type": "writing",
+          "prompt": "雨への「たいさく」を考える。「さく」を漢字一字で書こう。",
+          "answer": "策",
+          "explanation": "対策は、問題に対応するための方法。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D05-Q3",
+          "type": "meaning",
+          "prompt": "「推理」はどんなこと？　①何も考えずに決める　②分かっていることをもとに考える",
+          "answer": "②",
+          "explanation": "推理は、分かっている事実などをもとに考えること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D05-Q4",
+          "type": "contrast",
+          "prompt": "図書室でなくした筆箱を見つけようとするなら、「探す」「推理する」のどちらがより直接的な行動？",
+          "answer": "探す",
+          "explanation": "なくした物を見つけようとするのは探すこと。推理は手がかりから考えること。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-M01-D05-Q5",
+          "type": "transfer",
+          "prompt": "「対策」を使って、自分の生活で工夫したいことを一文で書こう。",
+          "answer": "例：忘れ物を防ぐ対策を考えた。",
+          "explanation": "何に対応する工夫なのかが伝わるか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "title": "体と安全について考える",
+      "targets": [
+        "傷",
+        "痛",
+        "危"
+      ],
+      "goal": "けが、痛み、危険を表す語を区別する。",
+      "parent": "体の様子を言葉で伝える練習。実際に痛みがあるときは、学習より対応を優先しよう。",
+      "tasks": [
+        {
+          "id": "G5-M01-D06-Q1",
+          "type": "reading",
+          "prompt": "自転車で転んで【負傷】した。",
+          "answer": "ふしょう",
+          "explanation": "負傷はけがをすること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D06-Q2",
+          "type": "writing",
+          "prompt": "足の「いた」みを伝える。ひらがな部分を漢字一字で書こう。",
+          "answer": "痛",
+          "explanation": "痛みは体や心に感じるつらさ。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D06-Q3",
+          "type": "meaning",
+          "prompt": "「危険」の意味は？　①害やけがなどのおそれがあること　②安心して休むこと",
+          "answer": "①",
+          "explanation": "危険は悪い結果になるおそれがあること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D06-Q4",
+          "type": "contrast",
+          "prompt": "机に足をぶつけて、いたいときの感じは「痛み」「危険」のどちら？",
+          "answer": "痛み",
+          "explanation": "危険は事故などのおそれ。痛みは感じるつらさ。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-M01-D06-Q5",
+          "type": "transfer",
+          "prompt": "「危険」を使って、安全に気をつけるための一文を書こう。",
+          "answer": "例：暗い道では車に気づきにくく、危険だ。",
+          "explanation": "何が危険なのかが伝わるか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "人に伝える・場所を訪ねる",
+      "targets": [
+        "署",
+        "届",
+        "訪"
+      ],
+      "goal": "届ける、訪れる、署名などの意味をまとめる。",
+      "parent": "7日分の『もう一度』に印を付けた問題を選び、子どもに言葉で説明してもらおう。",
+      "tasks": [
+        {
+          "id": "G5-M01-D07-Q1",
+          "type": "reading",
+          "prompt": "地域の【消防署】について調べる。",
+          "answer": "しょうぼうしょ",
+          "explanation": "消防署は消防の仕事をする機関・施設。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D07-Q2",
+          "type": "writing",
+          "prompt": "手紙を「とど」ける。ひらがな部分を漢字一字で書こう。",
+          "answer": "届",
+          "explanation": "届けるは物や知らせなどを相手に到達させること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D07-Q3",
+          "type": "meaning",
+          "prompt": "「訪問」は何をすること？　①物をしまう　②人や場所を訪ねる",
+          "answer": "②",
+          "explanation": "訪問は、ある人や場所を訪ねること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-M01-D07-Q4",
+          "type": "contrast",
+          "prompt": "書類に自分の名前を書く行為は「署名」「訪問」のどちら？",
+          "answer": "署名",
+          "explanation": "署名は自分の名前を書くこと。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-M01-D07-Q5",
+          "type": "transfer",
+          "prompt": "「訪れる」を使って、どこへ行くかが分かる一文を書こう。",
+          "answer": "例：休日に博物館を訪れる。",
+          "explanation": "訪れるが、ある場所へ行く意味で使えているか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    }
+  ]
+}

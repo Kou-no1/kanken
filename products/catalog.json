@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    {
+      "productId": "kanken-g5-mini-7d-01",
+      "appId": "kanken",
+      "grade": 5,
+      "schoolYear": 6,
+      "contentIds": [
+        "G5-M01-D01-Q1",
+        "G5-M01-D01-Q2",
+        "G5-M01-D01-Q3",
+        "G5-M01-D01-Q4",
+        "G5-M01-D01-Q5",
+        "G5-M01-D02-Q1",
+        "G5-M01-D02-Q2",
+        "G5-M01-D02-Q3",
+        "G5-M01-D02-Q4",
+        "G5-M01-D02-Q5",
+        "G5-M01-D03-Q1",
+        "G5-M01-D03-Q2",
+        "G5-M01-D03-Q3",
+        "G5-M01-D03-Q4",
+        "G5-M01-D03-Q5",
+        "G5-M01-D04-Q1",
+        "G5-M01-D04-Q2",
+        "G5-M01-D04-Q3",
+        "G5-M01-D04-Q4",
+        "G5-M01-D04-Q5",
+        "G5-M01-D05-Q1",
+        "G5-M01-D05-Q2",
+        "G5-M01-D05-Q3",
+        "G5-M01-D05-Q4",
+        "G5-M01-D05-Q5",
+        "G5-M01-D06-Q1",
+        "G5-M01-D06-Q2",
+        "G5-M01-D06-Q3",
+        "G5-M01-D06-Q4",
+        "G5-M01-D06-Q5",
+        "G5-M01-D07-Q1",
+        "G5-M01-D07-Q2",
+        "G5-M01-D07-Q3",
+        "G5-M01-D07-Q4",
+        "G5-M01-D07-Q5"
+      ],
+      "worksheetIds": [
+        "G5-M01-D01",
+        "G5-M01-D02",
+        "G5-M01-D03",
+        "G5-M01-D04",
+        "G5-M01-D05",
+        "G5-M01-D06",
+        "G5-M01-D07"
+      ],
+      "version": "0.1.0-draft",
+      "rightsStatus": "original-editorial-draft-rights-review-required",
+      "reviewStatus": "human-review-required",
+      "sampleUrl": null,
+      "salesUrl": null,
+      "priceProposalJPY": 500,
+      "saleAllowed": false,
+      "files": {
+        "source": "products/kanken-g5-mini-7d-01/content.json",
+        "article": "products/kanken-g5-mini-7d-01/NOTE-DRAFT.md",
+        "handoff": "products/kanken-g5-mini-7d-01/CODEX-HANDOFF.md"
+      }
+    }
+  ]
+}
