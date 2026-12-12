@@ -9,10 +9,10 @@ try{
   await send('Page.navigate',{url:base+'learn.html?grade='+grade});await wait('!!document.querySelector("[data-study-pack] details")');
   assert.ok(await ev('document.querySelector("#learning").textContent.includes("'+count+'")'));
   assert.equal(await ev('document.querySelectorAll("[data-home-action]").length'),7);
-  assert.equal(await ev('document.querySelectorAll("[data-idiom-context-word]").length'),grade==='pre1'?17:18);
+  assert.equal(await ev('document.querySelectorAll("[data-idiom-context-word]").length'),19);
   const unchanged=await ev('JSON.stringify(Object.fromEntries(Object.keys(localStorage).sort().map(k=>[k,localStorage.getItem(k)])))');
   await click('[data-idiom-practice-mode=recall]');
-  assert.ok(await ev('document.querySelector("[data-idiom-practice-progress]").textContent.includes("1 / '+(grade==='pre1'?17:18)+'問")'));
+  assert.ok(await ev('document.querySelector("[data-idiom-practice-progress]").textContent.includes("1 / '+19+'問")'));
   assert.equal(await ev('!!document.querySelector("[data-idiom-practice-answer]")'),false);
   await click('[data-idiom-practice-reveal]');
   assert.ok(await ev('document.querySelector("[data-idiom-practice-answer]").textContent.includes("解答例")'));
@@ -25,6 +25,16 @@ try{
   await click('[data-idiom-practice-choice]');assert.equal(await ev('document.querySelectorAll("[data-idiom-practice-answer] a").length'),2);
   assert.ok(await ev('document.querySelector("[data-idiom-practice-answer]").textContent.includes("選んだ語")'));
   for(const width of [320,390,768,1440]){await send('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:false});await wait('innerWidth==='+width);assert.ok(await ev('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));}
+  await click('[data-idiom-practice-back]');await click('[data-idiom-practice-mode=story]');
+  assert.equal(await ev('!!document.querySelector("[data-idiom-practice-answer]")'),false);
+  assert.equal(await ev('document.querySelector("[data-idiom-practice-progress]").textContent'),grade==='pre1'?'1 / 5問':'1 / 2問');
+  await click('[data-idiom-practice-reveal]');
+  assert.ok(await ev('document.querySelector("[data-idiom-origin-detail]").textContent.includes("直接照合は未実施")'));
+  await click('[data-idiom-practice-back]');await click('[data-idiom-practice-mode=structure]');
+  assert.equal(await ev('document.querySelector("[data-idiom-practice-progress]").textContent'),'1 / 3問');
+  assert.equal(await ev('!!document.querySelector("[data-idiom-structure-detail]")'),false);
+  await click('[data-idiom-practice-reveal]');
+  assert.ok(await ev('document.querySelector("[data-idiom-structure-detail]").textContent.includes("公式構成分類ではありません")'));
   await click('[data-idiom-practice-back]');
   assert.equal(await ev('JSON.stringify(Object.fromEntries(Object.keys(localStorage).sort().map(k=>[k,localStorage.getItem(k)])))'),unchanged);
   await click('[data-idiom-context-choices] summary');

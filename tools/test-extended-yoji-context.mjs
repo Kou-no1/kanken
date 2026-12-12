@@ -31,7 +31,7 @@ for(const grade of ['pre1','one']){
   assert.equal(s.length,5);assert.ok(s.every(q=>q.field===field));
  }
  const checked=data.grades[grade].filter(r=>r.dictionaryReview);
- assert.equal(checked.length,grade==='pre1'?17:18);
+ assert.equal(checked.length,19);
  for(const row of checked){
   const review=yojiDictionaryReview(row),cards=c.cards.filter(q=>q.word===row.word);
   assert.equal(cards.length,3);assert.ok(cards.every(q=>q.dictionaryReview.url===review.url&&q.explanation.includes(review.url)&&q.explanation.includes('公式の許容解答は未確認')&&q.reviewStatus==='unreviewed'));

@@ -1,5 +1,6 @@
 // 辞書参照を記録した既存資料の抜粋を、採点・保存なしの自己確認に使う。
 // 元の校閲前問題ID、正式採点、模試・復習対象には接続しない。
+import {buildIdiomOrigins} from './upper-idiom-origins.js';
 export const IDIOM_PAIRS=Object.freeze([
  {"grade":"pre1","id":"retry","a":"捲土重来","b":"臥薪嘗胆","contrast":"敗北から勢いを取り戻す巻き返しか、目標のために苦労を耐えながら機会を待つことかを区別する。","caseA":"一度敗退した選手が力を取り戻し、次の大会で見事な巻き返しを見せた。","caseB":"雪辱の機会を待ち、長い間つらい練習にも耐え続けた。"},
  {"grade":"pre1","id":"surprise","a":"呆然自失","b":"周章狼狽","contrast":"驚きで我を忘れ、ぼうっとしてしまう状態か、予期しない事態に慌てふためく状態かに注目する。驚いた直後に慌てるなど、両方に当てはまる場合もある。","caseA":"突然の知らせに衝撃を受け、声も出せず立ち尽くしていた。","caseB":"予定外の変更に大慌てし、書類を探したり人に尋ねたりして落ち着かない。"},
@@ -20,7 +21,7 @@ export const IDIOM_PAIRS=Object.freeze([
 ].map(Object.freeze));
 const text=v=>typeof v==='string'&&v.trim().length>0;
 export function buildIdiomPractice(rows,grade){
- if(!['pre1','one'].includes(grade)||!Array.isArray(rows)||rows.length!==(grade==='pre1'?17:18))throw Error('四字熟語自己確認の級・件数不正');
+ if(!['pre1','one'].includes(grade)||!Array.isArray(rows)||rows.length!==19)throw Error('四字熟語自己確認の級・件数不正');
  const byWord=new Map();
  for(const r of rows){
   if(!r||r.grade!==grade||!text(r.word)||byWord.has(r.word)||r.editorialStatus!=='dictionary-referenced-supplement'||r.officialScope!=='unverified'||r.acceptedForms!=='unverified'||!text(r.meaning)||r.meaning.includes(r.word)||!text(r.example)||r.example.split(r.word).length!==2||!/^https:\/\/www\.kanjipedia\.jp\/kotoba\/\d+$/.test(r.url))throw Error('四字熟語自己確認の資料不正');
@@ -35,11 +36,11 @@ export function buildIdiomPractice(rows,grade){
   if(!a||!b||a===b||!text(p.contrast)||!text(p.caseA)||!text(p.caseB)||p.caseA===p.caseB||[p.caseA,p.caseB].some(c=>c.includes(p.a)||c.includes(p.b)))throw Error('比較資料不正 '+p.id);
   compare.push({mode:'compare',prompt:p.caseA,examples:[a,b],intended:a.word,contrast:p.contrast,pairId:p.id},{mode:'compare',prompt:p.caseB,examples:[a,b],intended:b.word,contrast:p.contrast,pairId:p.id});
  }
- return {recall,context,compare};
+ return {recall,context,compare,...buildIdiomOrigins(byWord,grade)};
 }
 const el=(tag,t,cls)=>{const e=document.createElement(tag);if(t!==undefined)e.textContent=t;if(cls)e.className=cls;return e;};
 const btn=(t,action,cls)=>{const b=el('button',t,cls);b.type='button';b.addEventListener('click',action);return b;};
-const titles={recall:'意味から思い出す',context:'文脈の空欄を考える',compare:'似た四字熟語を比べる'};
+const titles={recall:'意味から思い出す',context:'文脈の空欄を考える',compare:'似た四字熟語を比べる',story:'故事から思い出す',structure:'二字ずつの意味を考える'};
 export function idiomPracticePanel({rows,grade}){
  const s=el('section',undefined,'diagnostic-row');s.dataset.idiomPractice='';
  let material;try{material=buildIdiomPractice(rows,grade);}catch{s.append(el('p','自己確認の資料を読み込めません。'));return s;}
@@ -48,7 +49,7 @@ export function idiomPracticePanel({rows,grade}){
  function menu(){
   mode=null;index=0;revealed=false;selected='';s.replaceChildren(el('h3','意味・用例の自己確認'),el('p','解答例を確認する練習です。自動採点や学習記録への保存は行いません。類義語や別表記もあり得ます。','hint'));
   const buttons=el('div',undefined,'learn-grid');
-  for(const key of ['recall','context','compare']){
+  for(const key of Object.keys(titles)){
    const b=btn(titles[key]+'（'+material[key].length+'問）',()=>{mode=key;index=0;revealed=false;selected='';draw(true);},'learn-action');b.dataset.idiomPracticeMode=key;buttons.append(b);
   }
   s.append(buttons);
@@ -71,12 +72,24 @@ export function idiomPracticePanel({rows,grade}){
   }else{
    const answer=el('section',undefined,'learn-answer');answer.dataset.idiomPracticeAnswer='';
    if(selected)answer.append(el('p','選んだ語：'+selected));
-   answer.append(el('h4','解答例：'+r.intended));
+   answer.append(el('h4','解答例：'+(r.structure?r.structure.left+'／'+r.structure.right:r.intended)));
    for(const item of r.examples){
     const block=el('div',undefined,'diagnostic-row');block.append(el('strong',item.word+'（'+item.readings.join('・')+'）'),el('p',item.meaning),el('p','用例：'+item.example),el('p',item.note,'hint'));
     const a=el('a','参照：漢字ペディア');a.href=item.url;a.target='_blank';a.rel='noopener noreferrer';block.append(a);answer.append(block);
    }
    if(r.contrast)answer.append(el('p',r.contrast,'learn-note'));
+   if(r.origin){
+    const d=el('div',undefined,'diagnostic-row');d.dataset.idiomOriginDetail='';
+    d.append(el('h4','故事と意味のつながり'),el('p',r.origin.lesson),el('p','辞書が挙げる典拠：'+r.origin.classic),el('p','辞書の解説に基づく独自要約です。古典原文との直接照合は未実施。','hint'));answer.append(d);
+   }
+   if(r.structure){
+    const d=el('div',undefined,'diagnostic-row');d.dataset.idiomStructureDetail='';
+    const grid=el('div',undefined,'learn-grid');
+    for(const [part,meaning] of [[r.structure.left,r.structure.leftMeaning],[r.structure.right,r.structure.rightMeaning]]){
+     const block=el('div',undefined,'diagnostic-row');block.append(el('strong',part),el('p',meaning));grid.append(block);
+    }
+    d.append(el('h4','二字ずつの意味'),grid,el('p',r.structure.explanation),el('p','意味を理解するための分け方です。漢検の公式構成分類ではありません。','hint'));answer.append(d);
+   }
    answer.append(el('p','想定した解答例です。文脈上の別解や公式の許容解答を否定するものではありません。','hint'));s.append(answer);
    const next=btn(index+1===list.length?'確認を終える':'次の問題',()=>{index++;revealed=false;selected='';draw(true);},'learn-action');next.dataset.idiomPracticeNext='';s.append(next);
   }
