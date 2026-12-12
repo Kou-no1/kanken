@@ -69,6 +69,7 @@ export function renderDrill({ outlet, signal }) {
     outlet.innerHTML = `
       <section aria-labelledby="drill-title">
         <div class="page-heading"><div><p class="page-eyebrow">目的に合わせて練習</p><h1 id="drill-title">分野別ドリル</h1></div><a class="secondary-button" href="#/review">今日の復習へ</a></div>
+        <a class="card supplement-entry" href="#/adaptive"><strong>おすすめ総合練習</strong><span>苦手・未練習・復習を複数分野から選ぶ</span><small>参考練習・得点や復習予約は変更しません</small></a>
         <article class="card plan-controls drill-options">
           <h2>1. 練習のしかたを選ぶ</h2>
           <div class="plan-options" role="group" aria-label="練習コース">${Object.entries(TRAINING_MODES).map(([id,[title,detail]])=>`<button type="button" data-training-mode="${id}"><strong>${title}</strong><small>${detail}</small></button>`).join('')}</div>

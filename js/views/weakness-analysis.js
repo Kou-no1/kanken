@@ -22,7 +22,7 @@ export function mountWeaknessAnalysis(root,{state,sessions,definitions,signal}){
   for(const [n,b] of daysButtons)b.setAttribute('aria-pressed',String(n===days));
   const date=el('p',r.start+' ～ '+r.end,'source-note'),list=el('div',undefined,'weakness-trend-list');
   const priority=r.priorities[0],recommend=el('div',undefined,'weakness-next');
-  if(priority){recommend.append(el('strong','見直し候補：'+priority.label),el('p','この期間 '+priority.correct+' / '+priority.count+'問。正答率が低かった分野を見直しましょう。'),link('この分野を苦手特訓','#/focus?field='+encodeURIComponent(priority.id)));}
+  if(priority){recommend.append(el('strong','見直し候補：'+priority.label),el('p','この期間 '+priority.correct+' / '+priority.count+'問。正答率が低かった分野を見直しましょう。'),link('この分野を苦手特訓','#/focus?field='+encodeURIComponent(priority.id)),link('総合練習で確認','#/adaptive'));}
   else recommend.append(el('p','比較に十分な誤答記録がありません。まず好きな分野を練習しましょう。'),link('分野別ドリル','#/drill'));
   for(const f of r.rows){
    const row=el('div',undefined,'weakness-trend-row');row.dataset.weakField=f.id;

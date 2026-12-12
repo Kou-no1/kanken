@@ -159,3 +159,18 @@
 .recovery-family-metrics strong{font-size:1.2rem}
 .recovery-targets{grid-template-columns:repeat(auto-fit,minmax(min(100%,88px),1fr));max-height:320px;overflow:auto;padding:4px}
 @media(max-width:480px){.recovery-week>div{grid-template-columns:1fr}.recovery-related .secondary-button{justify-self:stretch}}
+
+/* Phase37：既存記録に応じた分野横断の自己確認。 */
+.adaptive-practice,.adaptive-plan,.adaptive-plan-list{display:grid;gap:12px;min-width:0;overflow-wrap:anywhere}
+.adaptive-practice [hidden]{display:none!important}
+.adaptive-practice button,.adaptive-practice a{min-height:48px;white-space:normal;overflow-wrap:anywhere}
+.adaptive-practice [aria-pressed=true]{outline:2px solid var(--action-focus);outline-offset:-3px;font-weight:700}
+.adaptive-practice button:focus-visible,.adaptive-practice a:focus-visible{outline:3px solid var(--action-focus);outline-offset:2px}
+.adaptive-practice progress{width:100%;height:14px}
+.adaptive-buckets{display:flex;flex-wrap:wrap;gap:8px}
+.adaptive-buckets span{border:1px solid var(--line);border-radius:12px;padding:6px 10px}
+.adaptive-plan-row,.adaptive-mistake{border:1px solid var(--line);border-radius:10px;padding:10px;display:grid;gap:4px;min-width:0}
+.adaptive-question{min-width:0}
+.adaptive-question h2{font-size:clamp(1.15rem,4vw,1.7rem);overflow-wrap:anywhere}
+.adaptive-practice .writing-stage{min-width:0}
+@media(max-width:480px){.adaptive-controls .plan-options{grid-template-columns:repeat(2,minmax(0,1fr))}}
