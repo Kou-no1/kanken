@@ -1,0 +1,46 @@
+name: Kanken Phase34 reading lab and release candidate QA
+on:
+  push:
+    branches: ['qa/kanken-phase34-20261212']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: '24c83e4c536936f0fe1135938b7a528e8bd40efa'
+          path: tools/out/phase34-live
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: '0cdeb179607a87c28f79eea3c8960af35b737f3a'
+          path: tools/out/phase34-candidate
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate source and exact candidate hashes
+        run: |
+          node tools/validate.mjs
+          node tools/verify-phase34-candidate.mjs
+          find js -name '*.js' -print0 | xargs -0 -n1 node --check
+          node --check sw.js
+      - name: All dependency-free regression tests
+        run: |
+          for f in tools/test-*.mjs; do
+            if [ "$f" = "tools/test-ui.mjs" ]; then continue; fi
+            echo "=== $f ==="
+            node "$f"
+          done
+      - name: Phase34 actual SW upgrade and reading lab browser tests
+        run: node tools/qa-phase34-reading.mjs
+      - name: Ordinary grade browser and offline regression
+        env:
+          KANKEN_SITE_ROOT: tools/out/phase34-candidate
+        run: node tools/qa-browser.mjs
