@@ -1,7 +1,7 @@
 // Chromeによる画面・操作・オフライン実動作検査。実機固有機能の代替ではない。
 import assert from 'node:assert/strict';
 import {openHarness} from './lib/chrome-harness.mjs';
-const browser=await openHarness(process.argv[2]||'google-chrome');
+const browser=await openHarness(process.argv[2]||'google-chrome',process.env.KANKEN_SITE_ROOT?{siteRoot:process.env.KANKEN_SITE_ROOT}:{});
 const {base,send,evaluate:ev,wait,errors}=browser;
 const grades=[10,9,8,7,6,5,4,3,2.5,2];
 const routes={home:'#home-title',grades:'.grade-guide',step:'.learn-page,.attention-before-step,.empty-state',drill:'#drill-title',mock:'#mock-title',catalog:'#atlas-title',quality:'.catalog-page h1',focus:'#focus-title',plan:'#plan-title',stats:'#stats-title',settings:'#settings-title',worksheet:'#worksheet-title',review:'.review-empty,.review-session',diagnostic:'.diagnostic-landing,.empty-state',supplement:'.supplement-settings',strokes:'.stroke-model'};

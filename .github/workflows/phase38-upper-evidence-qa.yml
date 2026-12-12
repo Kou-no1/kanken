@@ -1,0 +1,48 @@
+name: Kanken Phase38 upper evidence candidate QA
+on:
+  push:
+    branches: ['qa/kanken-phase38-20261212']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: '53a7ecb6501e56dabd0aee0a4f717b28f942a46a'
+          path: tools/out/phase38-live
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 'dfd466a7264ce9957fb0d638b90453680905478f'
+          path: tools/out/phase38-candidate
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate source, exact candidate hashes, all upper reference cards
+        run: |
+          node tools/validate.mjs
+          node tools/verify-phase38-candidate.mjs
+          node tools/audit-phase38-upper.mjs
+          find js tools/out/phase38-candidate/upper -name '*.js' -print0 | xargs -0 -n1 node --check
+      - name: All dependency-free regression tests
+        run: |
+          for f in tools/test-*.mjs; do
+            if [ "$f" = "tools/test-ui.mjs" ]; then continue; fi
+            echo "=== $f ==="
+            node "$f"
+          done
+      - name: Phase38 upper evidence and saved records browser tests
+        run: node tools/qa-phase38-evidence.mjs
+      - name: Upper-grade browser and paper regression
+        run: node tools/qa-phase38-upper-regression.mjs
+      - name: Ordinary grade browser and offline regression
+        env:
+          KANKEN_SITE_ROOT: tools/out/phase38-candidate
+        run: node tools/qa-browser.mjs
