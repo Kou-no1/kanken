@@ -1,7 +1,7 @@
 name: Verify live Kanken Phase45
 on:
   push:
-    branches: ['qa/verify-kanken-phase45-live-20261212']
+    branches: ['qa/verify-kanken-phase45-live-20261213']
 permissions:
   contents: read
 jobs:
