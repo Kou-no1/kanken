@@ -1,3 +1,4 @@
+// 誤答振り返りの表示データを組み立てる。
 import {explicitStudyKeys} from './recovery-lab.js';
 // 初回の誤答・自己評価と解き直しを分けて表示する。保存・採点は行わない。
 const ratingLabel = {good:'○ 完璧',again:'△ 惜しい',wrong:'× まだ'};

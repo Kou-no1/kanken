@@ -1,3 +1,4 @@
+// 受検日から学習計画と週間予定を表示する。
 import {studyWeek} from '../recovery-lab.js';
 // 受検日と残りの固定STEPから学習計画を表示する。
 import {loadKanji} from '../data.js';

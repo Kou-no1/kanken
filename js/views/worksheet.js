@@ -1,3 +1,4 @@
+// 既存教材から個別復習プリントを作る。
 import {worksheetTargets} from '../recovery-lab.js';
 import {eligibleQuestion} from '../worksheet.js';
 // 個別プリントのプレビュー・印刷。同期や採点、SRS更新は行わない。
