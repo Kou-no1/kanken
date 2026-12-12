@@ -134,3 +134,14 @@
 .drill-result [data-show-drill-review]{min-height:48px}
 .drill-review .secondary-button{min-height:48px;justify-self:start}
 @media(max-width:480px){.drill-review-answers{grid-template-columns:1fr}.drill-result [data-show-drill-review]{width:100%}.drill-review .secondary-button{justify-self:stretch}}
+
+/* Phase 22: 大きなボタン・文字による状態表示。色だけに依存しない。 */
+.drill-review-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:8px}
+.drill-review-filters .secondary-button{width:100%;min-height:48px;min-width:0;white-space:normal;overflow-wrap:anywhere;justify-self:stretch}
+.drill-review-filters [aria-pressed=true]{outline:2px solid var(--action-focus);outline-offset:-3px;font-weight:700}
+.drill-review-filters [aria-pressed=true]::before{content:'✓ ';margin-right:4px}
+.drill-review-filters button:focus-visible{outline:3px solid var(--action-focus);outline-offset:2px}
+.drill-review-list{display:grid;gap:8px;min-width:0}
+.drill-review-list [hidden],.drill-review-empty[hidden]{display:none!important}
+.drill-review-filter-status,.drill-review-empty{font-size:.9rem;line-height:1.5}
+@media(max-width:480px){.drill-review-filters{grid-template-columns:1fr}}

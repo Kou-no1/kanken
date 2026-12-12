@@ -23,6 +23,7 @@ export function buildDrillReview({fieldId,questions,baseCount,results,readingSco
       given:writing?(ratingLabel[attempt.rating]||'自己評価の記録なし'):text(attempt.given),
       writing,answers,explanation:text(q.explanation),
       firstLabel:attempt.rating==='again'?'惜しい':'もう一度',
+      retryState:retry?(retry.correct?'resolved':'incorrect'):'not-attempted',
       retryLabel:retry?(retry.correct?(writing?'解き直し：自己評価○':'解き直し：正解'):(retry.rating==='again'?'解き直し：惜しい':'解き直し：もう一度')):'解き直し：未実施',
       draft:['original-draft','original-reading-draft'].includes(q.sourceEvidence),
       needsReview:q.needsReview===true,
@@ -30,4 +31,19 @@ export function buildDrillReview({fieldId,questions,baseCount,results,readingSco
     });
   }
   return rows;
+}
+
+ // 初回の誤答だけが対象。解き直し○は今回の結果であり、習得や復習予約の解除ではない。
+export function summarizeDrillReview(rows){
+  const summary={all:0,pending:0,resolved:0};
+  for(const row of rows){
+    summary.all++;
+    summary[row.retryState==='resolved'?'resolved':'pending']++;
+  }
+  return summary;
+}
+export function filterDrillReview(rows,filter){
+  if(filter==='pending')return rows.filter(row=>row.retryState!=='resolved');
+  if(filter==='resolved')return rows.filter(row=>row.retryState==='resolved');
+  return rows.slice();
 }

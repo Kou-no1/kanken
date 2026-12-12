@@ -1,6 +1,6 @@
 // 誤答の振り返りは初回採点・自己評価・即時リトライを混同しない。
 import assert from 'node:assert/strict';
-import {buildDrillReview} from '../js/drill-review.js';
+import {buildDrillReview,summarizeDrillReview,filterDrillReview} from '../js/drill-review.js';
 const questions=[
   {id:'a',prompt:'青空',answer:['あおぞら','あおそら'],explanation:'読みの例',sourceEvidence:'original-reading-draft'},
   {id:'b',prompt:'学校',answer:'がっこう'},
@@ -44,4 +44,20 @@ assert.equal(ch.given,'水');
 assert.equal(ch.retryLabel,'解き直し：もう一度');
 assert.deepEqual(buildDrillReview({...session,baseCount:0}),[]);
 assert.deepEqual(buildDrillReview({...session,questions:[questions[0],questions[0]],baseCount:2}).map(r=>r.id),['a']);
-process.stdout.write('drill review checks passed\n');
+assert.equal(rows[0].retryState,'resolved');
+assert.equal(rows[1].retryState,'not-attempted');
+assert.equal(ch.retryState,'incorrect');
+assert.equal(w.retryState,'resolved');
+const mixed=[rows[0],rows[1],ch,w];
+const mixedBefore=JSON.stringify(mixed);
+assert.deepEqual(summarizeDrillReview(mixed),{all:4,pending:2,resolved:2});
+assert.deepEqual(filterDrillReview(mixed,'pending'),[rows[1],ch]);
+assert.deepEqual(filterDrillReview(mixed,'resolved'),[rows[0],w]);
+assert.deepEqual(filterDrillReview(mixed,'all'),mixed);
+assert.notEqual(filterDrillReview(mixed,'all'),mixed);
+assert.deepEqual(filterDrillReview(mixed,'unknown'),mixed);
+assert.deepEqual(summarizeDrillReview([]),{all:0,pending:0,resolved:0});
+assert.deepEqual(filterDrillReview([],'pending'),[]);
+assert.equal(JSON.stringify(mixed),mixedBefore);
+assert.equal(JSON.stringify(session),before);
+process.stdout.write('drill review and filter checks passed\n');
