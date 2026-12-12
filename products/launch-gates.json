@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "notice": "公開承認は実物・人的校閲・権利・販売条件・リンクの独立確認後に運営者が記録する。未承認のまま有効にしない。",
+  "products": [
+    {
+      "productId": "kanken-g5-mini-7d-01",
+      "version": "0.1.0-draft",
+      "publicCopy": {
+        "title": "まちがいから覚える漢字 7日間ミニパック",
+        "description": "毎日5課題。読み・書き・意味・使い分け・一文づくりを順に確かめる入門編。",
+        "fullPages": 16,
+        "samplePages": 4,
+        "targets": 21,
+        "feature": "1週間のチェック表と保護者向け声かけ"
+      },
+      "sample": {
+        "approved": false,
+        "url": null,
+        "kind": null,
+        "sha256": null,
+        "checkedOn": null,
+        "publicNoLogin": false,
+        "reviewEvidence": null,
+        "rightsEvidence": null,
+        "approvalEvidence": null
+      },
+      "sale": {
+        "approved": false,
+        "url": null,
+        "sellerHandle": null,
+        "confirmedPriceJPY": null,
+        "checkedOn": null,
+        "httpStatus": null,
+        "productVersion": null,
+        "pdfSha256": null,
+        "humanReviewEvidence": null,
+        "rightsEvidence": null,
+        "printEvidence": null,
+        "listingEvidence": null,
+        "sellerTermsEvidence": null,
+        "operatorApprovalEvidence": null
+      }
+    },
+    {
+      "productId": "kanken-g5-intensive-30d-01",
+      "version": "0.1.0-draft",
+      "publicCopy": {
+        "title": "まちがいから覚える漢字 30日間集中学習パック",
+        "description": "24日は新しい対象字、6日は別の文で学び直し。毎日5課題と週ごとの振り返りを組み合わせる。",
+        "fullPages": 68,
+        "samplePages": 6,
+        "targets": 72,
+        "feature": "30日チェック表・5回の振り返り・保護者向け声かけ"
+      },
+      "sample": {
+        "approved": false,
+        "url": null,
+        "kind": null,
+        "sha256": null,
+        "checkedOn": null,
+        "publicNoLogin": false,
+        "reviewEvidence": null,
+        "rightsEvidence": null,
+        "approvalEvidence": null
+      },
+      "sale": {
+        "approved": false,
+        "url": null,
+        "sellerHandle": null,
+        "confirmedPriceJPY": null,
+        "checkedOn": null,
+        "httpStatus": null,
+        "productVersion": null,
+        "pdfSha256": null,
+        "humanReviewEvidence": null,
+        "rightsEvidence": null,
+        "printEvidence": null,
+        "listingEvidence": null,
+        "sellerTermsEvidence": null,
+        "operatorApprovalEvidence": null
+      }
+    }
+  ]
+}
