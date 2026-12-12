@@ -15,6 +15,7 @@ import { renderSettings } from './views/settings.js';
 import { renderReview, renderFocus } from './views/review.js';
 import { renderPlan } from './views/plan.js';
 import { renderWorksheet } from './views/worksheet.js';
+import { renderFamilyPack } from './views/family-pack.js';
 import { renderDiagnostic } from './views/diagnostic.js';
 import { initializeGamification } from './gamify-runtime.js';
 import { startNotificationWatcher } from './notifications.js';
@@ -69,6 +70,7 @@ function buildRouter(){return createRouter({
     focus: renderFocus,
     plan: renderPlan,
     worksheet: renderWorksheet,
+    'family-pack': renderFamilyPack,
     mock: renderMock,
     stats: renderStats,
     settings: renderSettings

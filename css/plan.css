@@ -73,3 +73,19 @@
 }
 
 @media print{.worksheet-route #app-main{min-height:0!important}.worksheet-route .worksheet-preview>.worksheet-paper+.worksheet-answers{break-before:auto;page-break-before:auto}}
+
+/* Phase39：家庭学習パック。画面は1日分の見本、印刷は全日程または選択日。 */
+.family-pack-days{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,130px),1fr));gap:8px}
+.family-pack-day{display:grid;gap:4px;min-width:0;min-height:64px;white-space:normal;overflow-wrap:anywhere;text-align:left}
+.family-pack-day[aria-pressed=true]{outline:3px solid var(--action-focus);outline-offset:-3px}
+.family-pack-output{display:none}
+.family-cover-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 12px;margin:12px 0}
+.family-cover-grid>div{border-bottom:1px solid #aaa;padding:4px;font-size:.86rem;overflow-wrap:anywhere}
+@media(max-width:420px){.family-pack-days{grid-template-columns:repeat(2,minmax(0,1fr))}.family-cover-grid{grid-template-columns:1fr}}
+@media print{
+ .family-pack-route .family-pack-preview{display:none!important}
+ .family-pack-route .family-pack-output{display:block!important}
+ .family-pack-route .family-cover-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.8mm 5mm}
+ .family-pack-route .family-cover-grid>div{font-size:9pt;padding:1.3mm 0}
+ .family-pack-route .family-pack-output>.worksheet-paper:last-child{break-after:auto;page-break-after:auto}
+}
