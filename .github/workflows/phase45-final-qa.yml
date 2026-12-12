@@ -1,0 +1,46 @@
+name: Kanken Phase45 verified adult guide candidate QA
+on:
+  push:
+    branches: ['qa/kanken-phase45-20261213']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: '918e725639d66dc2114f173e8a0c4d5edce7677e'
+          path: tools/out/phase45-live
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: '5e3a21f9480ff4eeb37fe97c53d120cdb7dfcaf1'
+          path: tools/out/phase45-candidate
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify generated guide and exact release candidate
+        run: |
+          node tools/validate.mjs
+          node tools/build-family-guide.mjs --check
+          node tools/verify-phase45-candidate.mjs
+          node tools/test-family-guide.mjs
+      - name: All dependency-free regression tests
+        run: |
+          for f in tools/test-*.mjs; do
+            if [ "$f" = "tools/test-ui.mjs" ]; then continue; fi
+            echo "=== $f ==="
+            node "$f"
+          done
+      - name: Family guide, locked sale links and SW upgrade
+        run: node tools/qa-phase45-guide.mjs
+      - name: Ordinary grades and offline browser regression
+        env:
+          KANKEN_SITE_ROOT: tools/out/phase45-candidate
+        run: node tools/qa-browser.mjs
