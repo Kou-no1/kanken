@@ -1,0 +1,20 @@
+/* 保護者向け教材案内。学習画面とは独立したオンラインページ。 */
+:root{color-scheme:light;--ink:#20374b;--muted:#52666e;--navy:#173f5f;--paper:#f6f3eb;--leaf:#3e6858;--line:#c8d1cd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"BIZ UDPGothic","Noto Sans CJK JP","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;line-height:1.75;overflow-wrap:anywhere}
+a{color:var(--navy);text-underline-offset:.18em}
+a:focus-visible{outline:3px solid #ad6d0c;outline-offset:4px}
+.skip{position:absolute;top:-100px;left:16px;background:white;padding:12px;z-index:2}.skip:focus{top:12px}
+.wrap{width:min(100% - 32px,1024px);margin:auto}
+.site-head{background:#fff;border-bottom:1px solid var(--line)}.head-row{min-height:76px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:12px 0}
+.brand{color:var(--ink);font-weight:800;text-decoration:none;font-size:1.08rem}.brand small{display:block;font-weight:500;font-size:.8rem;color:var(--muted)}
+.hero{background:var(--navy);color:white;padding:clamp(30px,6vw,70px) 0 34px}.hero h1{font-size:clamp(1.8rem,5vw,3.05rem);line-height:1.32;margin:8px 0 12px;letter-spacing:.03em}.hero p{max-width:54em;margin:0}.eyebrow{font-weight:700;letter-spacing:.08em;font-size:.82rem}
+main{display:grid;gap:24px;padding-bottom:36px}.section{padding:clamp(16px,4vw,30px);border:1px solid var(--line);background:#fff;border-radius:16px;min-width:0}.section h2{margin:0 0 8px;font-size:clamp(1.2rem,3.4vw,1.6rem);line-height:1.5}.section h3{margin:0;font-size:1.14rem;line-height:1.45}.section p{margin:7px 0 14px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch;margin-top:16px}.action{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none;border:1px solid var(--navy);background:white;white-space:normal;text-align:center}.action.primary{background:var(--navy);color:white}.hero .action.primary{background:white;color:var(--navy)}
+.free-grid,.product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.free-grid article,.product{border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0}.free-grid article p,.product p{margin:0}.product .eyebrow{color:var(--leaf)}.product .actions{margin-top:auto}
+.product-art{background:var(--paper);border:1px solid #d8ded8;border-radius:8px;padding:14px;color:var(--navy)}.product-art .mini{font-size:.76rem;color:var(--leaf);font-weight:700}.product-art strong{display:block;font-size:clamp(1.4rem,4vw,2rem);line-height:1.25;margin:8px 0}
+.metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.metric-grid div{background:#fff;border:1px solid var(--line);padding:9px 4px;border-radius:6px;text-align:center;min-width:0}.metric-grid strong{font-size:1.1rem;margin:0}.metric-grid small{font-size:.73rem;color:var(--muted)}
+.state{font-size:.85rem;font-weight:700;border:1px solid var(--line);padding:6px 9px;background:#fff;border-radius:6px;width:fit-content}.price{font-size:1.3rem;font-weight:800}.small{font-size:.9rem;color:var(--muted)}
+details{border-top:1px solid var(--line);padding:10px 0}summary{min-height:48px;display:list-item;cursor:pointer;font-weight:700;padding:8px 0}footer{padding:18px 0 30px;border-top:1px solid var(--line);font-size:.86rem;background:white}
+@media(max-width:650px){.free-grid,.product-grid{grid-template-columns:minmax(0,1fr)}.actions .action{width:100%}.wrap{width:calc(100% - 24px)}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}

@@ -108,6 +108,10 @@ export async function renderSettings({ outlet, signal }) {
         </div>
       </section>
 
+      <section class="card settings-card" aria-labelledby="family-guide-heading">
+        <div class="settings-heading"><span class="settings-index">家</span><div><h2 id="family-guide-heading">ご家庭の方へ</h2><p>無料の学習機能と紙教材の使い方を、保護者・成人の方にご案内します。</p></div></div>
+        <div class="settings-row"><div><strong>家庭学習のご案内</strong><p>案内ページはオンラインで開きます。学習記録・氏名は送信しません。</p></div><a class="secondary-button" data-family-guide href="./family-guide.html" referrerpolicy="no-referrer">ご家庭の方への案内を開く</a></div>
+      </section>
       <section class="card settings-card danger-zone" aria-labelledby="reset-title">
         <div class="settings-heading"><span class="settings-index">六</span><div><h2 id="reset-title">はじめからやり直す</h2><p>現在の漢検${profile.label}の学習記録と送信待ちだけを消去します。ほかの級は残ります。</p></div></div>
         <button type="button" class="secondary-button" data-reset-first>リセットを確認</button>

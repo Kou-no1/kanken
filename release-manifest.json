@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "cache": "40",
-  "releaseStatus": "public-self-check",
-  "releaseAllowed": true,
-  "sourceCommit": "4a1044b6b32b0390a62b8b01165e8abd0dbc117c",
-  "previousProductionCommit": "1722c1126d6b01d5001bf310e916b4379b045db5",
+  "cache": "41",
+  "releaseStatus": "phase45-qa-candidate",
+  "releaseAllowed": false,
+  "sourceCommit": "b46964ce369f139731a163b180ca7e338247d515",
+  "previousProductionCommit": "918e725639d66dc2114f173e8a0c4d5edce7677e",
   "referenceCounts": {
     "pre1": 10510,
     "one": 19649
@@ -30,44 +30,29 @@
   "upperServiceWorker": false,
   "changes": [
     {
-      "path": "css/plan.css",
-      "before": "f38d2ab7ea8987d21977331e65d110c8cdc77b185963f35935d13dfee8c1efa5",
-      "after": "7457ac1a92f7455f23c66da4b16707251b818a80a67a81f3566483247490dfd2"
-    },
-    {
-      "path": "js/family-pack.js",
+      "path": "css/family-guide.css",
       "before": null,
-      "after": "276cb60dadca2aec4654a9fae82b11b6354213536f96a7d843e7be1bf5c22a17"
+      "after": "6bc8beb2c221eb26f2e658d8c95b2d9f72ad1d50a864ed80be68a24fe236571e"
     },
     {
-      "path": "js/main.js",
-      "before": "36612c7441ab918b1a18756830db67ea2b9d698aa37fbcffab83bf682dc4c47c",
-      "after": "2052d1d1716bcd2150746788048f9cb7ec2fb3331442f32008a6d8d254af17b1"
-    },
-    {
-      "path": "js/views/family-pack.js",
+      "path": "family-guide.html",
       "before": null,
-      "after": "1328ec689d5b95ee9925e0048ba64f2e53c52a55065d6d2e54ca43d626b00a58"
+      "after": "015ffe7028e4968dcb11ab34e767263dbcec6e905598610312d0c95e4c58a758"
     },
     {
-      "path": "js/views/home.js",
-      "before": "73401166892166b298eb37f1561fbf15ccec859c2d270ba5d258e811b702f772",
-      "after": "efabb52a5962ef5e6560901f42551747caf857cf48c058cb6f0fe7d130fac45d"
+      "path": "js/views/settings.js",
+      "before": "c094c2b40e8dfd78614631e0c333ef00270c2faa474b17b771ae271a78c027da",
+      "after": "ebc5ef25e75412e0972328a3b97bfc473f5f07af69aead4b93cb68fdfd4785c7"
     },
     {
       "path": "js/views/stats.js",
-      "before": "49f5795794e602c5c5bbd36579ff59718c9b94e13fe4e605b15dc8c595d9e0a3",
-      "after": "5bab0aefa33dc0b19ef2c6cbad93172135116c8d3d4e739e54e94c861452e17a"
-    },
-    {
-      "path": "js/views/worksheet.js",
-      "before": "2af079d95bec5792958d34a11dfcf5063c1050498f01105394ec707646097ec2",
-      "after": "8946a1a951804461964f704a0a00eae4b4485a4ccbe56d3f3adc4bdf01453f80"
+      "before": "5bab0aefa33dc0b19ef2c6cbad93172135116c8d3d4e739e54e94c861452e17a",
+      "after": "83b2ee0a2e2ee3a1efd97ab61f302d9185e5dbd5dcec8a2b54b0db778d174b6a"
     },
     {
       "path": "sw.js",
-      "before": "5e5156ef3f92806adb45621fe1e42f093cb92c2364c7f2638eb01fcd8cac8b10",
-      "after": "09e0696722d5e73ca76888bdc10273148c754c95915a69b906d71353d83fe891"
+      "before": "09e0696722d5e73ca76888bdc10273148c754c95915a69b906d71353d83fe891",
+      "after": "efe64e3e6ad04c62a417e408c29dcce16bb1ffc4b77ae3056a592d5bad6af41a"
     }
   ],
   "removedFiles": [],
@@ -131,6 +116,11 @@
       "path": "css/drill.css",
       "bytes": 14945,
       "sha256": "6bfbead5ad8ec3b8dfe877ee005d0eae1af1f5061d04c2c866a79cc81808dd6f"
+    },
+    {
+      "path": "css/family-guide.css",
+      "bytes": 3687,
+      "sha256": "6bc8beb2c221eb26f2e658d8c95b2d9f72ad1d50a864ed80be68a24fe236571e"
     },
     {
       "path": "css/gamify.css",
@@ -1458,6 +1448,11 @@
       "sha256": "508c73b93edf3852b10d0c01151d96701cfa6fb7001ecadbbcb42ef298a03520"
     },
     {
+      "path": "family-guide.html",
+      "bytes": 6934,
+      "sha256": "015ffe7028e4968dcb11ab34e767263dbcec6e905598610312d0c95e4c58a758"
+    },
+    {
       "path": "index.html",
       "bytes": 3184,
       "sha256": "8e09384303d98de8fe5e140ed70645fb390c4e7e1c24a7bffa3b8b0163ba92e2"
@@ -1739,13 +1734,13 @@
     },
     {
       "path": "js/views/settings.js",
-      "bytes": 15767,
-      "sha256": "c094c2b40e8dfd78614631e0c333ef00270c2faa474b17b771ae271a78c027da"
+      "bytes": 16458,
+      "sha256": "ebc5ef25e75412e0972328a3b97bfc473f5f07af69aead4b93cb68fdfd4785c7"
     },
     {
       "path": "js/views/stats.js",
-      "bytes": 8550,
-      "sha256": "5bab0aefa33dc0b19ef2c6cbad93172135116c8d3d4e739e54e94c861452e17a"
+      "bytes": 8704,
+      "sha256": "83b2ee0a2e2ee3a1efd97ab61f302d9185e5dbd5dcec8a2b54b0db778d174b6a"
     },
     {
       "path": "js/views/step.js",
@@ -1800,7 +1795,7 @@
     {
       "path": "sw.js",
       "bytes": 8007,
-      "sha256": "09e0696722d5e73ca76888bdc10273148c754c95915a69b906d71353d83fe891"
+      "sha256": "efe64e3e6ad04c62a417e408c29dcce16bb1ffc4b77ae3056a592d5bad6af41a"
     },
     {
       "path": "upper/data/reference-one.json",
@@ -2048,11 +2043,11 @@
       "sha256": "6650b187fdec742093934a363c35d78424a401b3a1664545706fd1a7166caba5"
     }
   ],
-  "totalBytes": 41191264,
-  "previousSourceCommit": "7a62a267ed9c42891b5aaa082d4603223c71dc1a",
-  "previousReleaseManifestSha256": "aab0f2584738178a6df177ccbbb54ead3045a0b70111c58007b1ec29fc3b7456",
+  "totalBytes": 41202730,
+  "previousSourceCommit": "4a1044b6b32b0390a62b8b01165e8abd0dbc117c",
+  "previousReleaseManifestSha256": "5f6393d38fb73a0bef04a69923797cb7c42efa0d51fe40611126d9a77e2dcaa6",
   "previousCandidateManifestSha256": "c251c0149c92f98c8c34254871773ab638a992ca3d2af49a25b19eba84a2c800",
-  "releaseMethod": "verified-family-pack-overlay",
+  "releaseMethod": "verified-adult-guide-overlay-candidate",
   "hero": {
     "version": "2",
     "presentationOnly": true,
@@ -2101,15 +2096,6 @@
       "unparsed": 0
     }
   ],
-  "approvalDate": "2026-12-12",
-  "verifiedCandidateCommit": "2703360f67d069be4cb21cefdbb1c92007de856b",
-  "qaCommit": "7873c9eab48b4d0dee1351e1f1bb0ceb3394b4f2",
-  "qaRunId": 48971319512,
-  "browserRegression": {
-    "passed": 446,
-    "failed": 0,
-    "uncaught": 0
-  },
   "familyPackAudit": {
     "days": [
       7,
@@ -2123,5 +2109,12 @@
     "singleDayPdfPages": 2,
     "reservationRecheck": true
   },
-  "phase": 40
+  "phase": 45,
+  "familyGuide": {
+    "products": 2,
+    "saleLinks": 0,
+    "sampleLinks": 0,
+    "onlineOnly": true,
+    "privateMaterialsIncluded": false
+  }
 }
