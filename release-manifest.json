@@ -1,8 +1,8 @@
 {
   "version": 1,
   "cache": "39",
-  "releaseStatus": "phase38-qa-candidate",
-  "releaseAllowed": false,
+  "releaseStatus": "public-self-check",
+  "releaseAllowed": true,
   "sourceCommit": "7a62a267ed9c42891b5aaa082d4603223c71dc1a",
   "previousProductionCommit": "53a7ecb6501e56dabd0aee0a4f717b28f942a46a",
   "referenceCounts": {
@@ -2032,7 +2032,7 @@
   "previousSourceCommit": "4bf3c4096d5f4aa4c1a0e3a618aea8df37b7954c",
   "previousReleaseManifestSha256": "25572b9710259ead38e1037db806d073eba59b3422fa933a1d6644fdf0d90d57",
   "previousCandidateManifestSha256": "c251c0149c92f98c8c34254871773ab638a992ca3d2af49a25b19eba84a2c800",
-  "releaseMethod": "verified-upper-evidence-overlay-candidate",
+  "releaseMethod": "verified-upper-evidence-overlay",
   "hero": {
     "version": "2",
     "presentationOnly": true,
@@ -2042,5 +2042,52 @@
     "webAssetCount": 6,
     "videoNetworkOnly": true,
     "posterOffline": true
-  }
+  },
+  "approvalDate": "2026-12-12",
+  "verifiedCandidateCommit": "dfd466a7264ce9957fb0d638b90453680905478f",
+  "qaCommit": "bd6401e92809f437598fb9c9c07ab1b15408ac6c",
+  "qaRunId": 48970665594,
+  "browserRegression": {
+    "passed": 446,
+    "failed": 0,
+    "uncaught": 0
+  },
+  "upperEvidenceAudit": [
+    {
+      "grade": "pre1",
+      "total": 10510,
+      "sources": {
+        "kanjidic2": 3254,
+        "jmdict": 7116,
+        "joyo-appendix": 122,
+        "kanjipedia": 18
+      },
+      "readingCards": 4592,
+      "readingGroups": 4592,
+      "multiple": 182,
+      "missingContext": 170,
+      "contextCards": 30,
+      "readingContext": 11,
+      "idiomContext": 19,
+      "unparsed": 0
+    },
+    {
+      "grade": "one",
+      "total": 19649,
+      "sources": {
+        "kanjidic2": 9545,
+        "jmdict": 9954,
+        "joyo-appendix": 122,
+        "kanjipedia": 28
+      },
+      "readingCards": 6344,
+      "readingGroups": 6341,
+      "multiple": 367,
+      "missingContext": 357,
+      "contextCards": 27,
+      "readingContext": 8,
+      "idiomContext": 19,
+      "unparsed": 0
+    }
+  ]
 }
