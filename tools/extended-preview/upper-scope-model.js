@@ -5,7 +5,7 @@ export const OVERVIEW_CHECKED='2026-12-11';
 const definitions=[
  ['reading','漢字・漢語の読み',['dict-on','dict-kun','voc-read'],'辞書の読みを自己確認。文章中での使い分け・級別範囲は未確認。'],
  ['writing','漢字・漢語の書き取り',['voc-write'],'一字書き取りの見本を確認。全字・許容字体・採点は未確認。'],
- ['idioms','四字熟語',['yoji-dict-read','yoji-dict-write'],'表記・読みを練習。一部の読みカードに辞書参照付きの意味・用例・由来の補足があります。独立した意味・文脈問題は未収録。'],
+ ['idioms','四字熟語',['yoji-dict-read','yoji-dict-write'],'表記・読みを練習。一部の読みカードに辞書参照付きの意味・用例・由来の補足があります。意味・文脈・比較の限定的な自己確認も収録（採点・保存なし）。公式形式の意味問題は未確認。'],
  ['special','熟字訓・当て字',['jukujikun','special-gikun','special-ateji'],'辞書・付表の読み候補。公式出題対象は未確認。'],
  ['kokuji','国字',['kokuji-read','kokuji-write'],'読み・表記の出典参照。独自説明・例文は人的校閲未完了。'],
  ['relations','対義語・類義語',[],'校閲を終えた教材のみ追加する予定。現候補では練習できない。'],
