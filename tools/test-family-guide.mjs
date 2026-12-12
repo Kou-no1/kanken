@@ -1,0 +1,40 @@
+// 未承認の購入リンク・見本・仮価格・不正な外部URLが公開されないことを検証。
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {buildPublicCatalog,publishedProduct,noteArticle,validDate} from './family-guide-model.mjs';
+const read=async p=>JSON.parse(await readFile(new URL('../'+p,import.meta.url),'utf8'));
+const catalog=await read('products/catalog.json'),gates=await read('products/launch-gates.json'),sources=await Promise.all(catalog.products.map(p=>read(p.files.source)));
+const before=JSON.stringify([catalog,gates,sources]),out=buildPublicCatalog(catalog,gates,sources);
+assert.equal(out.length,2);assert.deepEqual(out.map(p=>[p.days,p.tasks,p.targets,p.fullPages]),[[7,35,21,16],[30,150,72,68]]);
+for(const p of out){assert.equal(p.status,'preparing');assert.equal(p.sampleUrl,null);assert.equal(p.salesUrl,null);assert.equal(p.price,null);assert.deepEqual(Object.keys(p).sort(),['productId','title','description','feature','days','tasks','targets','fullPages','samplePages','status','sampleUrl','salesUrl','price'].sort());}
+const [p,g,s]=[catalog.products[0],gates.products[0],sources[0]];
+assert.throws(()=>publishedProduct({...p,saleAllowed:true},g,s));
+assert.throws(()=>publishedProduct({...p,salesUrl:'https://note.com/fixture/n/n0123456789ab'},g,s));
+assert.throws(()=>publishedProduct({...p,sampleUrl:'https://example.invalid/sample.pdf'},g,s));
+assert.throws(()=>publishedProduct(p,{...g,version:'9.0.0'},s));
+assert.throws(()=>publishedProduct(p,{...g,publicCopy:{...g.publicCopy,targets:99}},s));
+assert.throws(()=>publishedProduct(p,g,{...s,days:s.days.slice(0,1)}));
+assert.throws(()=>buildPublicCatalog(catalog,{...gates,products:[g,g]},sources));
+for(const url of ['http://note.com/fixture/n/n0123456789ab','https://note.com.evil.invalid/fixture/n/n0123456789ab','https://note.com@evil.invalid/fixture/n/n0123456789ab','https://note.com:444/fixture/n/n0123456789ab','https://note.com/fixture/n/n0123456789ab?ref=tracking','https://note.com/fixture/n/n0123456789ab#part','javascript:alert(1)','https://note.com/fixture/n/invalid','https://note.com/fixture/n/n0123456789ab/'])assert.equal(noteArticle(url),null);
+assert.equal(validDate('2026-02-30'),false);assert.equal(validDate('2026-12-13'),true);
+// 以下は仮想テストデータ。実在する商品・URL・承認・価格を意味しない。
+const approvedUrl='https://note.com/fixture_test/n/n0123456789ab',proof='synthetic-test-evidence-only',sha='a'.repeat(64),version='1.0.0';
+const sample={approved:true,url:approvedUrl,kind:'note-free-section',sha256:sha,checkedOn:'2026-12-13',publicNoLogin:true,reviewEvidence:proof,rightsEvidence:proof,approvalEvidence:proof};
+assert.throws(()=>publishedProduct({...p,sampleUrl:approvedUrl},{...g,sample},s),'draft sample');
+const pp={...p,version,sampleUrl:approvedUrl},gg={...g,version,sample},ss={...s,version};
+assert.equal(publishedProduct(pp,gg,ss).status,'sample-ready');
+assert.throws(()=>publishedProduct(pp,{...gg,sample:{...sample,publicNoLogin:false}},ss));
+assert.throws(()=>publishedProduct(pp,{...gg,sample:{...sample,approvalEvidence:null}},ss));
+const sale={approved:true,url:approvedUrl,sellerHandle:'fixture_test',confirmedPriceJPY:123,checkedOn:'2026-12-13',httpStatus:200,productVersion:version,pdfSha256:sha,humanReviewEvidence:proof,rightsEvidence:proof,printEvidence:proof,listingEvidence:proof,sellerTermsEvidence:proof,operatorApprovalEvidence:proof};
+const approved={...pp,saleAllowed:true,salesUrl:approvedUrl,reviewStatus:'human-reviewed',rightsStatus:'approved-for-sale'},approvedSource={...ss,saleAllowed:true,reviewStatus:'human-reviewed',rightsStatus:'approved-for-sale'};
+assert.equal(publishedProduct(approved,{...gg,sale},approvedSource).status,'on-sale');
+assert.equal(publishedProduct(approved,{...gg,sale},approvedSource).price,123);
+for(const change of [{operatorApprovalEvidence:null},{sellerHandle:'other'},{productVersion:'2.0.0'},{pdfSha256:'bad'},{confirmedPriceJPY:0},{httpStatus:302},{checkedOn:'bad'},{approved:false}])assert.throws(()=>publishedProduct(approved,{...gg,sale:{...sale,...change}},approvedSource));
+assert.throws(()=>publishedProduct(approved,{...gg,sample:{...sample,approved:false,url:null},sale},approvedSource));
+assert.throws(()=>publishedProduct(approved,{...gg,sale},{...approvedSource,rightsStatus:'draft'}));
+assert.equal(JSON.stringify([catalog,gates,sources]),before);
+const html=await readFile(new URL('../family-guide.html',import.meta.url),'utf8');
+assert.equal((html.match(/data-product-status="preparing"/g)||[]).length,2);
+assert.doesNotMatch(html,/<script|<form|<iframe|data-sale|data-sample|note\.com\/|priceProposalJPY|500円|980円|content\.json|\.pdf|localStorage|sessionStorage|analytics/);
+assert.match(html,/grade=5#\/family-pack/);
+console.log('FAMILY GUIDE GATES PASS: real 2 drafts, malformed and unapproved metadata rejected, synthetic approval paths, no price/paid file/third-party script');

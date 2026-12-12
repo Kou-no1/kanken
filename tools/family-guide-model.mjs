@@ -21,7 +21,7 @@ export function publishedProduct(p,g,source){
  const sample=g.sample,sale=g.sale;if(!sample||!sale||typeof sample.approved!=="boolean"||typeof sale.approved!=="boolean")throw Error("公開ゲート不正");
  let sampleUrl=null,salesUrl=null,price=null;
  if(sample.approved){
-  if(!validSampleUrl(p.sampleUrl,p,sample)||sample.url!==p.sampleUrl||sample.publicNoLogin!==true||!validSha(sample.sha256)||!validDate(sample.checkedOn)||![sample.reviewEvidence,sample.rightsEvidence,sample.approvalEvidence].every(evidence))throw Error("無料見本の承認情報が不足");
+  if(p.version.endsWith("-draft")||!validSampleUrl(p.sampleUrl,p,sample)||sample.url!==p.sampleUrl||sample.publicNoLogin!==true||!validSha(sample.sha256)||!validDate(sample.checkedOn)||![sample.reviewEvidence,sample.rightsEvidence,sample.approvalEvidence].every(evidence))throw Error("無料見本の承認情報が不足");
   sampleUrl=p.sampleUrl;
  }else if(p.sampleUrl!==null||sample.url!==null)throw Error("未承認の無料見本URL");
  if(p.saleAllowed||sale.approved){

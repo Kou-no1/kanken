@@ -1,0 +1,23 @@
+name: Kanken Phase45 family guide draft gate
+on:
+  push:
+    branches: ['feature/phase45-family-guide-20261213']
+permissions:
+  contents: read
+jobs:
+  guide:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check original drafts, generated guide, and approval gates
+        run: |
+          node tools/build-note-mini-pack.mjs
+          node tools/build-note-intensive-pack.mjs
+          node tools/build-family-guide.mjs --check
+          node tools/test-family-guide.mjs
+          node tools/test-service-worker.mjs
