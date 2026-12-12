@@ -1,6 +1,7 @@
 // 学年・受検級の目的別選択。選んだ級だけを通常の学習画面で初期化する。
 import {getGradeProfile,getGradeProfiles,getPlannedGradeProfiles,getRecordedGrades,gradeUrl} from '../grade-runtime.js';
 import {gradeGroups,initialChoiceMode,gradeCaption} from '../learning-nav.js';
+import {mountHero} from '../hero.js';
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 function button(title,detail,mode,change){
  const b=el('button',undefined,'grade-mode-card');b.type='button';b.dataset.gradeMode=mode;
@@ -66,5 +67,5 @@ export function renderGrades({outlet,initial=false}){
   }
   results.append(el('p','学年と級の対応は新出漢字の目安です。読み・熟語の正式な出題範囲や合格を保証するものではありません。','source-note'));
  }
- draw();h.focus();
+ draw();const disposeHero=mountHero(root,'grades');h.focus({preventScroll:true});return disposeHero;
 }

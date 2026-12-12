@@ -1,5 +1,6 @@
 // 漢検まなび帖 — カウントダウンと継続の仕組みを集めたホーム画面
 import { getFocusCandidates } from '../focus-training.js';
+import { mountHero } from '../hero.js';
 import { examDateStatus } from '../exam-plan.js';
 import { renderHomeGuide } from '../action-cards.js';
 import { loadCoverage, loadKanji, loadTitles } from '../data.js';
@@ -257,9 +258,11 @@ export async function renderHome({ outlet, signal }) {
       ${gamify.pendingCelebrations?.length?'<div class="study-notice"><button class="secondary-button" type="button" data-open-celebrations>獲得した称号・スタンプのお知らせを見る</button></div>':''}
     </section>`;
 
+  const disposeHero = mountHero(outlet.querySelector('.home-page'),'home');
   const ticketButton = outlet.querySelector('[data-use-ticket]');
   if (ticketButton) ticketButton.addEventListener('click', () => {
     useYesterdayRestTicket();
+    disposeHero();
     renderHome({ outlet, signal });
   });
   // 初回の学習入口をダイアログで遮らない。獲得記録は従来通り保持。
@@ -270,5 +273,5 @@ export async function renderHome({ outlet, signal }) {
     closeCelebration=showCelebrations(events,state.settings?.soundEnabled!==false,profile);
     notice.hidden=true;
   },{once:true});
-  return ()=>{if(closeCelebration)closeCelebration();};
+  return ()=>{disposeHero();if(closeCelebration)closeCelebration();};
 }

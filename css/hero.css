@@ -1,0 +1,43 @@
+/* 漢検まなび帖 V2 — 藍、金、和紙。学習機能は既存のDOMと状態を使う。 */
+.kanken-hero{isolation:isolate;position:relative;overflow:hidden;aspect-ratio:1920/822;display:flex;align-items:center;min-width:0;color:#fff6e3;background:#081728;border:1px solid #9c7a3d;border-radius:22px;box-shadow:0 14px 38px #10243b2b;margin:0 0 8px}
+.kanken-hero-poster,.kanken-hero-video{position:absolute;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none}
+.kanken-hero-poster img,.kanken-hero-video{width:100%;height:100%;object-fit:cover;display:block}
+.kanken-hero-video{z-index:-1;opacity:0}
+.kanken-hero[data-video-ready="true"] .kanken-hero-video{opacity:1}
+.kanken-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#071526e8 0%,#071526a6 29%,#07152600 55%);z-index:-1;pointer-events:none}
+.kanken-hero-copy{width:47%;padding:clamp(14px,3.3vw,42px);min-width:0}
+.kanken-hero-copy p{margin:0;overflow-wrap:anywhere}
+.kanken-hero-eyebrow{color:#edcd91;font-size:clamp(.7rem,1.25vw,.9rem);font-weight:700;letter-spacing:.09em}
+.kanken-hero-title{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(1.6rem,4vw,3.7rem);font-weight:800;line-height:1.17;letter-spacing:.035em;margin:8px 0!important;text-shadow:0 2px 10px #0009}
+.kanken-hero-tagline{font-size:clamp(.95rem,1.65vw,1.25rem);font-weight:750;line-height:1.5}
+.kanken-hero-detail{font-size:clamp(.75rem,1.18vw,1rem);line-height:1.55;color:#f1e5ca;margin-top:6px!important}
+.kanken-hero-start,.kanken-hero-toggle{font:inherit;cursor:pointer;min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:.6rem;border-radius:10px;font-weight:700}
+.kanken-hero-start{color:#172637;background:linear-gradient(135deg,#f6dfa6,#c99b4b);border:1px solid #f9e5b5;padding:8px 16px;margin:15px 0 8px;box-shadow:0 3px 0 #715321}
+.kanken-hero-start span{font-size:1.4em;line-height:1}
+.kanken-hero-scope{color:#e9d9b6;font-size:clamp(.67rem,.95vw,.8rem);line-height:1.45}
+.kanken-hero-toggle{position:absolute;left:12px;bottom:9px;min-width:96px;padding:4px 10px;font-size:.73rem;border:1px solid #e9d9b67a;background:#081728e8;color:#fff1d2;min-height:48px}
+.kanken-hero button:focus-visible{outline:3px solid #ffdc82;outline-offset:3px}
+.kanken-hero-themed .study-action:not(.is-primary),.kanken-hero-themed .grade-mode-card,.kanken-hero-themed .grade-card{border-color:#b69a62;box-shadow:0 3px 0 #a07d3d1c}
+.kanken-hero-themed .study-action.is-primary{background:linear-gradient(145deg,#102a43,#173f5f);border-color:#b69a62;box-shadow:0 4px 0 #0b2135}
+.kanken-hero-themed .study-preview,.kanken-hero-themed .grade-seal{border-color:#b69a62}
+.kanken-hero-themed .grade-mode-card[aria-pressed="true"],.kanken-hero-themed .grade-card.is-current{border-color:var(--indigo-800);box-shadow:inset 0 0 0 1px currentColor}
+@media (min-width:641px) and (max-width:880px){
+ .kanken-hero{min-height:260px}
+ .kanken-hero-copy{padding:14px 20px 52px}
+ .kanken-hero-title{font-size:clamp(1.5rem,3.5vw,2.3rem);margin:4px 0!important}
+ .kanken-hero-start{margin:8px 0 5px}
+ .kanken-hero-detail{display:none}
+}
+@media (max-width:640px){
+ .kanken-hero{aspect-ratio:9/16;align-items:flex-start;border-radius:18px}
+ .kanken-hero::after{background:linear-gradient(180deg,transparent 42%,#07152633 50%,#07152645 86%,transparent)}
+ .kanken-hero-copy{position:absolute;left:0;right:0;top:49%;width:auto;padding:0 clamp(13px,5vw,28px);text-align:left}
+ .kanken-hero-title{font-size:clamp(1.7rem,7vw,3rem);margin:6px 0!important}
+ .kanken-hero-eyebrow{font-size:.75rem}
+ .kanken-hero-tagline{font-size:clamp(.94rem,4.1vw,1.35rem)}
+ .kanken-hero-detail{font-size:.8rem}
+ .kanken-hero-start{width:100%;margin:12px 0 7px}
+ .kanken-hero-toggle{left:9px;bottom:7px}
+}
+@media(max-width:360px){.kanken-hero-copy{top:47%;padding:0 12px}.kanken-hero-title{font-size:1.65rem;margin:4px 0!important}.kanken-hero-detail{display:none}.kanken-hero-start{margin:8px 0 5px}.kanken-hero-scope{font-size:.67rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
