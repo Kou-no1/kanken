@@ -212,6 +212,7 @@ export async function renderHome({ outlet, signal }) {
         <a class="study-tool" href="#/focus"><span class="study-tool-mark" aria-hidden="true">△→○</span><span><strong>苦手だけを特訓する</strong><small>${focusCount?focusCount+'問の特訓候補':'誤答が集まる復習帳'}</small></span><b aria-hidden="true">›</b></a>
         <a class="study-tool" href="#/adaptive"><span class="study-tool-mark" aria-hidden="true">総合</span><span><strong>おすすめ総合練習</strong><small>学習記録に合わせて複数分野を確認</small></span><b aria-hidden="true">›</b></a>
         <a class="study-tool" href="#/worksheet"><span class="study-tool-mark" aria-hidden="true">紙・✎</span><span><strong>復習プリントを作る</strong><small>間違えた問題を紙で練習</small></span><b aria-hidden="true">›</b></a>
+        <a class="study-tool" href="#/family-pack"><span class="study-tool-mark" aria-hidden="true">7・30</span><span><strong>家庭学習パック</strong><small>7日・30日間の問題と解答を作る</small></span><b aria-hidden="true">›</b></a>
         <a class="study-tool" href="#/plan"><span class="study-tool-mark" aria-hidden="true">計画</span><span><strong>受検までの計画を見る</strong><small>残りSTEPから学習ペースを計算</small></span><b aria-hidden="true">›</b></a>
       </section>
       ${coverage?.metadata?.gradeReadingScopeVerified === false ? '<p class="reading-scope-note">級ごとの読みの出題範囲は確認中です。独自練習問題は校閲状況を表示します。</p>' : ''}
