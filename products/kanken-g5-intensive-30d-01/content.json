@@ -1,0 +1,1770 @@
+{
+  "schemaVersion": 1,
+  "productId": "kanken-g5-intensive-30d-01",
+  "appId": "kanken",
+  "grade": 5,
+  "schoolYear": 6,
+  "version": "0.1.0-draft",
+  "title": "まちがいから覚える漢字 30日間集中学習パック",
+  "subtitle": "小学6年生向け｜場面・意味・読み書きをつなぐ",
+  "reviewStatus": "human-review-required",
+  "rightsStatus": "original-editorial-draft-rights-review-required",
+  "saleAllowed": false,
+  "priceProposalJPY": 980,
+  "referenceCommit": "56e3a90a92772f9191589eca0acf9e13a2de621e",
+  "companionProductId": "kanken-g5-mini-7d-01",
+  "lessonCounts": {
+    "new": 24,
+    "review": 6,
+    "distinctTargets": 72,
+    "tasks": 150
+  },
+  "weeks": [
+    {
+      "week": 1,
+      "title": "ことばと学校生活",
+      "start": 1,
+      "end": 7,
+      "reflectionDay": 7,
+      "prompt": "「もう一度」が付いた課題から一つ選ぼう。見本を隠して説明し、別の文でも使ってみよう。"
+    },
+    {
+      "week": 2,
+      "title": "自然と科学",
+      "start": 8,
+      "end": 14,
+      "reflectionDay": 14,
+      "prompt": "「もう一度」が付いた課題から一つ選ぼう。見本を隠して説明し、別の文でも使ってみよう。"
+    },
+    {
+      "week": 3,
+      "title": "社会と暮らし",
+      "start": 15,
+      "end": 21,
+      "reflectionDay": 21,
+      "prompt": "「もう一度」が付いた課題から一つ選ぼう。見本を隠して説明し、別の文でも使ってみよう。"
+    },
+    {
+      "week": 4,
+      "title": "体・自然・表現",
+      "start": 22,
+      "end": 28,
+      "reflectionDay": 28,
+      "prompt": "「もう一度」が付いた課題から一つ選ぼう。見本を隠して説明し、別の文でも使ってみよう。"
+    },
+    {
+      "week": 5,
+      "title": "総まとめ",
+      "start": 29,
+      "end": 30,
+      "reflectionDay": 30,
+      "prompt": "以前は迷ったけれど今は説明できる言葉を一つ選ぼう。次に確かめたい言葉も一つ決めよう。"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "week": 1,
+      "title": "舞台と音楽",
+      "targets": [
+        "奏",
+        "劇",
+        "幕"
+      ],
+      "goal": "舞台で使う言葉の意味を知ろう。",
+      "parent": "演奏する人、演じる人、舞台を支える人を思い浮かべて話そう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D01-Q1",
+          "type": "reading",
+          "prompt": "音楽会で楽器を【演奏】する。",
+          "answer": "えんそう",
+          "explanation": "演奏は楽器などで音楽を表現すること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D01-Q2",
+          "type": "writing",
+          "prompt": "舞台をおおう「まく」が上がる。「まく」を漢字一字で書こう。",
+          "answer": "幕",
+          "explanation": "舞台を仕切る布などを表す。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D01-Q3",
+          "type": "meaning",
+          "prompt": "「演劇」の意味は？　①役を演じて物語などを表現すること　②文章を写すこと",
+          "answer": "①",
+          "explanation": "演劇では役者が物語などを演じる。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D01-Q4",
+          "type": "contrast",
+          "prompt": "楽器で曲を発表する場面に合うのは「演奏」「演劇」のどちら？",
+          "answer": "演奏",
+          "explanation": "楽器などで曲を表現することは演奏。演劇は役を演じる表現。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D01-Q5",
+          "type": "transfer",
+          "prompt": "「演劇」を使って、一文を書こう。",
+          "answer": "例：文化祭で友達と演劇を見た。",
+          "explanation": "役を演じる活動や作品を表す語として使えているか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "title": "本と読み物",
+      "targets": [
+        "冊",
+        "巻",
+        "誌"
+      ],
+      "goal": "本の数え方と、読み物に関する語を理解する。",
+      "parent": "本を手に取り、数を数えたり最後のページを見たりしよう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D02-Q1",
+          "type": "reading",
+          "prompt": "本の【巻末】に資料が載っている。",
+          "answer": "かんまつ",
+          "explanation": "巻末は書物の終わりの部分。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D02-Q2",
+          "type": "writing",
+          "prompt": "図書室で本を三「さつ」借りた。「さつ」を漢字一字で書こう。",
+          "answer": "冊",
+          "explanation": "本などを数えるときに使う。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D02-Q3",
+          "type": "meaning",
+          "prompt": "「雑誌」の意味は？　①本の最後のページ　②いろいろな記事などを載せた定期刊行物",
+          "answer": "②",
+          "explanation": "雑誌は記事などを集めて定期的に発行する読み物。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D02-Q4",
+          "type": "contrast",
+          "prompt": "本の終わりにある資料を探すなら「巻末」「表紙」のどちらを見よう？",
+          "answer": "巻末",
+          "explanation": "表紙は本の外側をおおう部分。巻末は本の終わり。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D02-Q5",
+          "type": "transfer",
+          "prompt": "「雑誌」を使って、自分が読みたいものを一文で表そう。",
+          "answer": "例：科学の雑誌で新しい発見を知りたい。",
+          "explanation": "どんな読み物かが伝わるか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "week": 1,
+      "title": "意見を伝え合う",
+      "targets": [
+        "論",
+        "討",
+        "批"
+      ],
+      "goal": "意見を述べることと考えを交わすことを区別する。",
+      "parent": "相手の意見とその根拠を分けて聞いてみよう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D03-Q1",
+          "type": "reading",
+          "prompt": "学級会で行事について【討論】する。",
+          "answer": "とうろん",
+          "explanation": "討論はある題について意見を交わすこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D03-Q2",
+          "type": "writing",
+          "prompt": "作品について良い点や問題点を「ひ」評する。「ひ」を漢字一字で書こう。",
+          "answer": "批",
+          "explanation": "批評は作品や考えなどを評価すること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D03-Q3",
+          "type": "meaning",
+          "prompt": "「論文」の意味は？　①考えや研究結果を筋道立てて述べた文章　②買い物の記録",
+          "answer": "①",
+          "explanation": "論文は主張や研究内容を根拠とともに述べる文章。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D03-Q4",
+          "type": "contrast",
+          "prompt": "互いの意見を出して考えを深めるなら「討論」「黙読」のどちら？",
+          "answer": "討論",
+          "explanation": "討論は意見を交わすこと。黙読は声を出さず読むこと。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D03-Q5",
+          "type": "transfer",
+          "prompt": "「討論」を使って、話し合う題が分かる一文を書こう。",
+          "answer": "例：学校のきまりについて討論した。",
+          "explanation": "何を話し合ったかが分かるか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "week": 1,
+      "title": "作品を見せる工夫",
+      "targets": [
+        "専",
+        "展",
+        "簡"
+      ],
+      "goal": "作品を見せることと、分かりやすい説明を考える。",
+      "parent": "説明が長くなったら、いちばん伝えたいことを一つ選ぼう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D04-Q1",
+          "type": "reading",
+          "prompt": "作品を教室に【展示】する。",
+          "answer": "てんじ",
+          "explanation": "展示は人に見てもらうために品物などを並べること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D04-Q2",
+          "type": "writing",
+          "prompt": "ある分野を深く学ぶ「せん」門家。「せん」を漢字一字で書こう。",
+          "answer": "専",
+          "explanation": "専門はある特定の分野を深く扱うこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D04-Q3",
+          "type": "meaning",
+          "prompt": "「簡潔」の意味は？　①細かいことを全部長く述べること　②短くまとまり、要点が分かること",
+          "answer": "②",
+          "explanation": "簡潔は余分なものがなく、要点がまとまっていること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D04-Q4",
+          "type": "contrast",
+          "prompt": "作品を見てもらうために並べるなら「展示」「片づけ」のどちら？",
+          "answer": "展示",
+          "explanation": "展示は見てもらうために並べること。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D04-Q5",
+          "type": "transfer",
+          "prompt": "「簡潔」を使って、発表の工夫を一文にしよう。",
+          "answer": "例：調べたことを簡潔に発表した。",
+          "explanation": "短く要点をまとめる意味が伝わるか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "week": 1,
+      "title": "みんなで役割を果たす",
+      "targets": [
+        "班",
+        "担",
+        "勤"
+      ],
+      "goal": "集団の中の役割や仕事の語を理解する。",
+      "parent": "家や学校で受け持つ仕事を一つ話そう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D05-Q1",
+          "type": "reading",
+          "prompt": "司会を【担当】する。",
+          "answer": "たんとう",
+          "explanation": "担当はある仕事や役割を受け持つこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D05-Q2",
+          "type": "writing",
+          "prompt": "会社に「きん」務する。「きん」を漢字一字で書こう。",
+          "answer": "勤",
+          "explanation": "勤務は職場などで仕事をすること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D05-Q3",
+          "type": "meaning",
+          "prompt": "「班」の意味は？　①活動のために分けた小さなグループ　②大きな建物",
+          "answer": "①",
+          "explanation": "班は活動のために分けられた集団。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D05-Q4",
+          "type": "contrast",
+          "prompt": "係の仕事を受け持つことは「担当」「見学」のどちら？",
+          "answer": "担当",
+          "explanation": "見学は見て学ぶこと。担当は役割を引き受けること。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D05-Q5",
+          "type": "transfer",
+          "prompt": "「班」を使って、学校での協力を表す一文を書こう。",
+          "answer": "例：班で相談して実験を進めた。",
+          "explanation": "グループでの活動が伝わるか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "week": 1,
+      "title": "人を大切にする言葉",
+      "targets": [
+        "優",
+        "敬",
+        "尊"
+      ],
+      "goal": "相手への思いと、順番を表す語を区別する。",
+      "parent": "相手のどんな行動をすばらしいと思ったか話そう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D06-Q1",
+          "type": "reading",
+          "prompt": "急いでいる人を【優先】する。",
+          "answer": "ゆうせん",
+          "explanation": "優先はほかのものより先に扱うこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D06-Q2",
+          "type": "writing",
+          "prompt": "相手を大切な存在として「そん」重する。「そん」を漢字一字で書こう。",
+          "answer": "尊",
+          "explanation": "尊重は価値や立場を大切にすること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D06-Q3",
+          "type": "meaning",
+          "prompt": "「敬意」の意味は？　①仕事の順番　②相手をうやまう気持ち",
+          "answer": "②",
+          "explanation": "敬意は相手をうやまう気持ち。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D06-Q4",
+          "type": "contrast",
+          "prompt": "先に取り組む仕事を決めるなら「優先」「敬意」のどちらが合う？",
+          "answer": "優先",
+          "explanation": "優先は順番や扱い方。敬意は人などをうやまう気持ち。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D06-Q5",
+          "type": "transfer",
+          "prompt": "「敬意」を使って、一文を書こう。",
+          "answer": "例：長年の活動に敬意を表した。",
+          "explanation": "相手へのうやまう気持ちが伝わるか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "week": 1,
+      "title": "第1週の学び直し",
+      "targets": [
+        "奏",
+        "冊",
+        "班"
+      ],
+      "goal": "前の週の漢字を新しい場面で思い出す。",
+      "parent": "第1週の「もう一度」を見直し、説明しやすかった語を聞こう。",
+      "lessonType": "review",
+      "reviewOf": [
+        1,
+        2,
+        5
+      ],
+      "tasks": [
+        {
+          "id": "G5-I01-D07-Q1",
+          "type": "reading",
+          "prompt": "オーケストラの【合奏】を聞く。",
+          "answer": "がっそう",
+          "explanation": "合奏は複数の楽器を一緒に演奏すること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D07-Q2",
+          "type": "writing",
+          "prompt": "物語の本を一「さつ」選んだ。「さつ」を漢字一字で書こう。",
+          "answer": "冊",
+          "explanation": "本を数える単位。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D07-Q3",
+          "type": "meaning",
+          "prompt": "「班長」はどんな人？　①班をまとめる人　②本を貸す人",
+          "answer": "①",
+          "explanation": "班長は班の活動をまとめる役割の人。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D07-Q4",
+          "type": "contrast",
+          "prompt": "何人かで楽器を合わせて曲を演奏する場面には「合奏」「読書」のどちら？",
+          "answer": "合奏",
+          "explanation": "合奏は複数の楽器で演奏すること。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D07-Q5",
+          "type": "transfer",
+          "prompt": "「班長」を使って、どんな行動をしたか一文を書こう。",
+          "answer": "例：班長がみんなの意見を聞いた。",
+          "explanation": "グループをまとめる役割が伝わるか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "week": 2,
+      "title": "水の始まりと流れ",
+      "targets": [
+        "源",
+        "泉",
+        "潮"
+      ],
+      "goal": "水が出る場所と海の水の動きを表す語を知る。",
+      "parent": "川と海を思い浮かべ、どこで使う言葉か話そう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D08-Q1",
+          "type": "reading",
+          "prompt": "川の【水源】を調べる。",
+          "answer": "すいげん",
+          "explanation": "水源は川の水などのもとになる場所や水。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D08-Q2",
+          "type": "writing",
+          "prompt": "地面から水がわき出る「いずみ」。「いずみ」を漢字一字で書こう。",
+          "answer": "泉",
+          "explanation": "泉は地面から水がわき出る場所など。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D08-Q3",
+          "type": "meaning",
+          "prompt": "「潮」の意味として合うのは？　①山のてっぺん　②海水の満ち引きやその流れ",
+          "answer": "②",
+          "explanation": "潮は海水の満ち引きや流れなどを表す。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D08-Q4",
+          "type": "contrast",
+          "prompt": "川の水が流れ始めるもとを調べるなら「水源」「河口」のどちら？",
+          "answer": "水源",
+          "explanation": "河口は川が海などへ流れ込む場所。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D08-Q5",
+          "type": "transfer",
+          "prompt": "「潮」を使って、海の様子を一文で書こう。",
+          "answer": "例：潮が引いて岩が見えてきた。",
+          "explanation": "海水の動きが伝わるか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "week": 2,
+      "title": "地図と自然の様子",
+      "targets": [
+        "沿",
+        "域",
+        "灰"
+      ],
+      "goal": "場所の範囲と自然の現象に関する語を使う。",
+      "parent": "地図の中で海に近い場所や活動する範囲を指してみよう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D09-Q1",
+          "type": "reading",
+          "prompt": "【沿岸】の町を地図で探す。",
+          "answer": "えんがん",
+          "explanation": "沿岸は海岸や川岸に沿った地域。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D09-Q2",
+          "type": "writing",
+          "prompt": "燃え残った粉のような「はい」。「はい」を漢字一字で書こう。",
+          "answer": "灰",
+          "explanation": "ものが燃えたあとに残る物などを表す。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D09-Q3",
+          "type": "meaning",
+          "prompt": "「区域」の意味は？　①区切られた一定の範囲　②時間の長さ",
+          "answer": "①",
+          "explanation": "区域は一定の範囲を区切った場所。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D09-Q4",
+          "type": "contrast",
+          "prompt": "海岸に沿った地域を表すなら「沿岸」「内陸」のどちら？",
+          "answer": "沿岸",
+          "explanation": "内陸は海岸から離れた陸地。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D09-Q5",
+          "type": "transfer",
+          "prompt": "「区域」を使って、どの場所か分かる一文を書こう。",
+          "answer": "例：立ち入りできない区域を地図で確認した。",
+          "explanation": "区切られた範囲が伝わるか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "week": 2,
+      "title": "地球の外を想像する",
+      "targets": [
+        "宇",
+        "宙",
+        "射"
+      ],
+      "goal": "空間や光の動きを表す語を知る。",
+      "parent": "宇宙と地上で、何が違うと思うか話そう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D10-Q1",
+          "type": "reading",
+          "prompt": "【宇宙】にはたくさんの星がある。",
+          "answer": "うちゅう",
+          "explanation": "宇宙は地球を含む天体や空間の全体を指す語。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D10-Q2",
+          "type": "writing",
+          "prompt": "光が鏡に当たって反「しゃ」する。「しゃ」を漢字一字で書こう。",
+          "answer": "射",
+          "explanation": "反射は光などが面に当たり、はね返ること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D10-Q3",
+          "type": "meaning",
+          "prompt": "「宇宙船」の意味は？　①海の中を進む船　②宇宙空間を飛行する乗り物",
+          "answer": "②",
+          "explanation": "宇宙船は宇宙空間での飛行に使う乗り物。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D10-Q4",
+          "type": "contrast",
+          "prompt": "星々が広がる空間を表すなら「宇宙」「地上」のどちら？",
+          "answer": "宇宙",
+          "explanation": "地上は地面の上。宇宙は天体を含む広い空間。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D10-Q5",
+          "type": "transfer",
+          "prompt": "「宇宙」を使って、知りたいことを一文で書こう。",
+          "answer": "例：宇宙にはどんな星があるのか調べたい。",
+          "explanation": "地球の外や天体などへの関心が伝わるか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "week": 2,
+      "title": "身近な道具と材料",
+      "targets": [
+        "磁",
+        "鋼",
+        "針"
+      ],
+      "goal": "道具の働きと材料を表す語を理解する。",
+      "parent": "方位を調べる道具を見たことがあるか話そう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D11-Q1",
+          "type": "reading",
+          "prompt": "【磁石】に鉄のクリップがつく。",
+          "answer": "じしゃく",
+          "explanation": "磁石には鉄などを引きつける性質がある。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D11-Q2",
+          "type": "writing",
+          "prompt": "鉄をもとにした合金の一種である「こう」材。「こう」を漢字一字で書こう。",
+          "answer": "鋼",
+          "explanation": "鋼は鉄を主成分とする合金の一種。鋼材はその材料。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D11-Q3",
+          "type": "meaning",
+          "prompt": "「方位針」は何を知るために使う？　①方角　②気温",
+          "answer": "①",
+          "explanation": "方位針は方角を示す。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D11-Q4",
+          "type": "contrast",
+          "prompt": "北の向きを調べる道具は「方位磁針」「温度計」のどちら？",
+          "answer": "方位磁針",
+          "explanation": "方位磁針は地磁気を利用して方角を調べる道具。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D11-Q5",
+          "type": "transfer",
+          "prompt": "「磁石」を使って、観察したことを一文で書こう。",
+          "answer": "例：磁石を近づけると鉄のクリップが動いた。",
+          "explanation": "何を近づけ、どうなったかが伝わるか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "week": 2,
+      "title": "食べ物と調理",
+      "targets": [
+        "穀",
+        "糖",
+        "蒸"
+      ],
+      "goal": "食べ物の種類や調理の方法に関する語を学ぶ。",
+      "parent": "食事の中で米や麦、甘みをつける材料を探そう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D12-Q1",
+          "type": "reading",
+          "prompt": "米や麦は【穀物】の仲間だ。",
+          "answer": "こくもつ",
+          "explanation": "穀物は米や麦など、主に食用となる植物の種子。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D12-Q2",
+          "type": "writing",
+          "prompt": "水の気体の熱を使って野菜を「む」す。「む」を漢字一字で書こう。",
+          "answer": "蒸",
+          "explanation": "蒸すは蒸気の熱などで食材を加熱すること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D12-Q3",
+          "type": "meaning",
+          "prompt": "「糖分」とは？　①食べ物の色　②糖として含まれる成分",
+          "answer": "②",
+          "explanation": "糖分は食品などに含まれる糖の成分。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D12-Q4",
+          "type": "contrast",
+          "prompt": "飲み物に甘みをつけるなら「砂糖」「塩」のどちらが合う？",
+          "answer": "砂糖",
+          "explanation": "砂糖は甘みをつける調味料。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D12-Q5",
+          "type": "transfer",
+          "prompt": "「穀物」を使って、食べ物について一文を書こう。",
+          "answer": "例：米や麦などの穀物が食事を支えている。",
+          "explanation": "穀物を食べ物の種類として使えているか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "week": 2,
+      "title": "動物から得られるもの",
+      "targets": [
+        "蚕",
+        "絹",
+        "乳"
+      ],
+      "goal": "生き物と身近な製品をつなぐ言葉を学ぶ。",
+      "parent": "衣服や飲み物の材料がどこから来るか話そう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D13-Q1",
+          "type": "reading",
+          "prompt": "【絹糸】を使った布を調べる。",
+          "answer": "きぬいと",
+          "explanation": "絹糸はカイコのまゆから得る繊維を利用した糸。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D13-Q2",
+          "type": "writing",
+          "prompt": "まゆを作るカイコを漢字一字で書こう。",
+          "answer": "蚕",
+          "explanation": "蚕は人が飼育するカイコなどを表す字。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D13-Q3",
+          "type": "meaning",
+          "prompt": "「牛乳」の意味は？　①牛の乳　②植物の種から取った油",
+          "answer": "①",
+          "explanation": "牛乳は牛の乳。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D13-Q4",
+          "type": "contrast",
+          "prompt": "カイコのまゆから作る糸は「絹糸」「毛糸」のどちら？",
+          "answer": "絹糸",
+          "explanation": "絹糸はまゆから得る繊維の糸。毛糸は羊毛などを使う糸。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D13-Q5",
+          "type": "transfer",
+          "prompt": "「牛乳」を使って、日常の一文を書こう。",
+          "answer": "例：朝食で牛乳を飲んだ。",
+          "explanation": "飲み物として意味が通る文か確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "week": 2,
+      "title": "第2週の学び直し",
+      "targets": [
+        "源",
+        "磁",
+        "穀"
+      ],
+      "goal": "自然・道具・食べ物の語を別の場面で思い出す。",
+      "parent": "一つの言葉を絵や実物と結び付けて説明しよう。",
+      "lessonType": "review",
+      "reviewOf": [
+        8,
+        11,
+        12
+      ],
+      "tasks": [
+        {
+          "id": "G5-I01-D14-Q1",
+          "type": "reading",
+          "prompt": "町で使う水の【水源】を守る。",
+          "answer": "すいげん",
+          "explanation": "水源は利用する水のもと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D14-Q2",
+          "type": "writing",
+          "prompt": "鉄の画びょうがつく「じ」石。「じ」を漢字一字で書こう。",
+          "answer": "磁",
+          "explanation": "鉄などを引きつける性質を持つものは磁石。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D14-Q3",
+          "type": "meaning",
+          "prompt": "「穀類」に入るものは？　①水や油　②米や麦",
+          "answer": "②",
+          "explanation": "穀類は米や麦などの穀物の仲間。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D14-Q4",
+          "type": "contrast",
+          "prompt": "川の流れの出発点に関係するのは「水源」「波」のどちら？",
+          "answer": "水源",
+          "explanation": "水源は水のもととなる場所や水。波は水面などの動き。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D14-Q5",
+          "type": "transfer",
+          "prompt": "「穀類」を使って、店で見つけた食べ物について書こう。",
+          "answer": "例：店には米などの穀類が並んでいた。",
+          "explanation": "穀物の仲間を表す語として使えているか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "week": 3,
+      "title": "社会のきまりと人々",
+      "targets": [
+        "憲",
+        "権",
+        "衆"
+      ],
+      "goal": "社会で大切にされるきまりや人々を表す語を学ぶ。",
+      "parent": "身近なきまりと、生活で大切にしたいことを話そう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D15-Q1",
+          "type": "reading",
+          "prompt": "だれもが持つ【権利】について学ぶ。",
+          "answer": "けんり",
+          "explanation": "権利は一定のことを行ったり求めたりできる立場など。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D15-Q2",
+          "type": "writing",
+          "prompt": "国の基本となるきまりを定める「けん」法。「けん」を漢字一字で書こう。",
+          "answer": "憲",
+          "explanation": "憲法は国の基本的なあり方などを定める法。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D15-Q3",
+          "type": "meaning",
+          "prompt": "「観衆」の意味は？　①試合や催しを見ている多くの人々　②一人の選手",
+          "answer": "①",
+          "explanation": "観衆は催しや試合などを見ている人々。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D15-Q4",
+          "type": "contrast",
+          "prompt": "スポーツの試合を見ている人々は「観衆」「選手」のどちら？",
+          "answer": "観衆",
+          "explanation": "選手は競技をする人。観衆は競技などを見る人々。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D15-Q5",
+          "type": "transfer",
+          "prompt": "「権利」を使って、大切にしたいことを一文にしよう。",
+          "answer": "例：だれもが学ぶ権利を大切にしたい。",
+          "explanation": "人ができることや求められることとして意味が通るか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "week": 3,
+      "title": "国や地域について学ぶ",
+      "targets": [
+        "庁",
+        "閣",
+        "郷"
+      ],
+      "goal": "行政と地域に関する言葉を理解する。",
+      "parent": "地域の施設を思い出し、どんな仕事をしているか調べよう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D16-Q1",
+          "type": "reading",
+          "prompt": "【官庁】の役割を資料で調べる。",
+          "answer": "かんちょう",
+          "explanation": "官庁は行政の仕事を行う機関などを指す語。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D16-Q2",
+          "type": "writing",
+          "prompt": "総理大臣と国務大臣で組織される内「かく」。「かく」を漢字一字で書こう。",
+          "answer": "閣",
+          "explanation": "内閣は内閣総理大臣と国務大臣で組織される。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D16-Q3",
+          "type": "meaning",
+          "prompt": "「故郷」の意味は？　①旅先の宿　②生まれ育った土地など",
+          "answer": "②",
+          "explanation": "故郷は生まれ育った土地やなつかしい土地。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D16-Q4",
+          "type": "contrast",
+          "prompt": "生まれ育った土地を思い出すなら「故郷」「旅先」のどちらが合う？",
+          "answer": "故郷",
+          "explanation": "故郷は生まれ育った土地など。旅先は旅行中に訪れた場所。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D16-Q5",
+          "type": "transfer",
+          "prompt": "「故郷」を使って、一文を書こう。",
+          "answer": "例：長い休みに故郷を訪れた。",
+          "explanation": "思い入れのある土地を指す語として意味が通るか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "week": 3,
+      "title": "災害から身を守る",
+      "targets": [
+        "警",
+        "障",
+        "難"
+      ],
+      "goal": "災害時の言葉を理解し、場面を区別する。",
+      "parent": "安全な行動は、地域の案内や大人の指示に沿って確認しよう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D17-Q1",
+          "type": "reading",
+          "prompt": "通路にある【障害物】を取り除く。",
+          "answer": "しょうがいぶつ",
+          "explanation": "障害物は通行などの妨げとなる物。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D17-Q2",
+          "type": "writing",
+          "prompt": "危険を知らせ注意をうながす「けい」報。「けい」を漢字一字で書こう。",
+          "answer": "警",
+          "explanation": "警報は危険などを知らせることやその知らせ。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D17-Q3",
+          "type": "meaning",
+          "prompt": "「避難」の意味は？　①危険を避けて安全な場所などへ移ること　②荷物を売ること",
+          "answer": "①",
+          "explanation": "避難は危険から離れ、安全を確保する行動。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D17-Q4",
+          "type": "contrast",
+          "prompt": "危険な場所から安全な場所へ移る行動は「避難」「見学」のどちら？",
+          "answer": "避難",
+          "explanation": "危険を避ける行動は避難。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D17-Q5",
+          "type": "transfer",
+          "prompt": "「障害物」を使って、安全な通路について一文を書こう。",
+          "answer": "例：通路に障害物を置かないようにする。",
+          "explanation": "通行の妨げとなる物として意味が通るか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "week": 3,
+      "title": "移動と荷物",
+      "targets": [
+        "郵",
+        "賃",
+        "降"
+      ],
+      "goal": "移動、荷物の送付、利用料金を表す言葉を知る。",
+      "parent": "電車やバスに乗る場面を思い浮かべてみよう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D18-Q1",
+          "type": "reading",
+          "prompt": "【郵便】で手紙を送る。",
+          "answer": "ゆうびん",
+          "explanation": "郵便は手紙や荷物などを届ける仕組み。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D18-Q2",
+          "type": "writing",
+          "prompt": "電車に乗るための運「ちん」を支払う。「ちん」を漢字一字で書こう。",
+          "answer": "賃",
+          "explanation": "運賃は交通機関などで人や物を運ぶ料金。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D18-Q3",
+          "type": "meaning",
+          "prompt": "「降車」の意味は？　①電車やバスに乗ること　②電車やバスからおりること",
+          "answer": "②",
+          "explanation": "降車は車両からおりること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D18-Q4",
+          "type": "contrast",
+          "prompt": "バスからおりるときの行動は「乗車」「降車」のどちら？",
+          "answer": "降車",
+          "explanation": "乗車は乗ること。降車はおりること。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D18-Q5",
+          "type": "transfer",
+          "prompt": "「郵便」を使って、一文を書こう。",
+          "answer": "例：遠くの友達へ郵便で手紙を送った。",
+          "explanation": "手紙などを届ける仕組みを指しているか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "week": 3,
+      "title": "ものを直して長く使う",
+      "targets": [
+        "装",
+        "補",
+        "裏"
+      ],
+      "goal": "道具の仕組みや修理、表と反対側を表す語を学ぶ。",
+      "parent": "こわれた物を直すとき、どんな工夫が必要か話そう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D19-Q1",
+          "type": "reading",
+          "prompt": "自動で動く【装置】を見学する。",
+          "answer": "そうち",
+          "explanation": "装置は一定の働きをするよう組み合わせた機械や仕組み。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D19-Q2",
+          "type": "writing",
+          "prompt": "紙の表と反対の面である「うら」。「うら」を漢字一字で書こう。",
+          "answer": "裏",
+          "explanation": "裏は表に対して反対側の面などを表す。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D19-Q3",
+          "type": "meaning",
+          "prompt": "「補修」の意味は？　①傷んだところを直すこと　②使えるものを全部捨てること",
+          "answer": "①",
+          "explanation": "補修は不具合や傷んだ部分を直すこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D19-Q4",
+          "type": "contrast",
+          "prompt": "傷んだ道を直す工事は「補修」「見学」のどちら？",
+          "answer": "補修",
+          "explanation": "補修は傷んだ部分を直すこと。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D19-Q5",
+          "type": "transfer",
+          "prompt": "「装置」を使って、仕組みのある道具について一文を書こう。",
+          "answer": "例：水を自動で止める装置を見つけた。",
+          "explanation": "特定の働きをする仕組みとして意味が通るか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "week": 3,
+      "title": "大きさと向きを比べる",
+      "targets": [
+        "縦",
+        "縮",
+        "拡"
+      ],
+      "goal": "大きさを変えることと向きを表す語を区別する。",
+      "parent": "同じ図を大きくしたり小さくしたりして比べよう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D20-Q1",
+          "type": "reading",
+          "prompt": "図を【縮小】して印刷する。",
+          "answer": "しゅくしょう",
+          "explanation": "縮小は大きさや規模を小さくすること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D20-Q2",
+          "type": "writing",
+          "prompt": "横に対する「たて」の長さを測る。「たて」を漢字一字で書こう。",
+          "answer": "縦",
+          "explanation": "縦は横に対する向きや長さを表す。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D20-Q3",
+          "type": "meaning",
+          "prompt": "「拡大」の意味は？　①小さくすること　②大きく広げること",
+          "answer": "②",
+          "explanation": "拡大は大きさや範囲を広げること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D20-Q4",
+          "type": "contrast",
+          "prompt": "小さな文字を大きく表示するなら「拡大」「縮小」のどちら？",
+          "answer": "拡大",
+          "explanation": "拡大は大きくすること。縮小は小さくすること。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D20-Q5",
+          "type": "transfer",
+          "prompt": "「縮小」を使って、図や写真について一文を書こう。",
+          "answer": "例：写真を縮小して資料に載せた。",
+          "explanation": "大きさを小さくする意味が伝わるか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "week": 3,
+      "title": "第3週の学び直し",
+      "targets": [
+        "権",
+        "郵",
+        "補"
+      ],
+      "goal": "社会と生活の語を別の場面で確かめる。",
+      "parent": "直したもの、送ったもの、守りたいことを話してみよう。",
+      "lessonType": "review",
+      "reviewOf": [
+        15,
+        18,
+        19
+      ],
+      "tasks": [
+        {
+          "id": "G5-I01-D21-Q1",
+          "type": "reading",
+          "prompt": "資料を【郵送】する。",
+          "answer": "ゆうそう",
+          "explanation": "郵送は郵便を使って送ること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D21-Q2",
+          "type": "writing",
+          "prompt": "足りない説明を「ほ」足する。「ほ」を漢字一字で書こう。",
+          "answer": "補",
+          "explanation": "補足は不足した説明などを加えること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D21-Q3",
+          "type": "meaning",
+          "prompt": "「権利」の意味として合うのは？　①一定のことを行ったり求めたりできる立場など　②物の重さ",
+          "answer": "①",
+          "explanation": "権利は一定のことを行うなどの法的・社会的な立場を表す語。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D21-Q4",
+          "type": "contrast",
+          "prompt": "遠方に紙の資料を送る方法は「郵送」「降車」のどちら？",
+          "answer": "郵送",
+          "explanation": "郵送は郵便で送ること。降車は乗り物からおりること。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D21-Q5",
+          "type": "transfer",
+          "prompt": "「権利」を使って、社会について考えたことを一文にしよう。",
+          "answer": "例：自分と同じように、ほかの人の権利も大切にする。",
+          "explanation": "他の人も尊重する意味で使えているか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "week": 4,
+      "title": "体の中の働き",
+      "targets": [
+        "胃",
+        "腸",
+        "胸"
+      ],
+      "goal": "体の部位を表す語を区別して学ぶ。",
+      "parent": "体のどのあたりを指す言葉か、図や教科書で確認しよう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D22-Q1",
+          "type": "reading",
+          "prompt": "【胸部】の骨について学ぶ。",
+          "answer": "きょうぶ",
+          "explanation": "胸部は体の胸の部分。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D22-Q2",
+          "type": "writing",
+          "prompt": "食べ物を一時的にため、消化する器官の「い」。「い」を漢字一字で書こう。",
+          "answer": "胃",
+          "explanation": "胃は食べ物をためたり消化したりする器官。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D22-Q3",
+          "type": "meaning",
+          "prompt": "「大腸」はどんなもの？　①消化管の一部　②目の一部",
+          "answer": "①",
+          "explanation": "大腸は消化管の一部で、水分の吸収などに関わる。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D22-Q4",
+          "type": "contrast",
+          "prompt": "胸の部分を表す言葉は「胸部」「足首」のどちら？",
+          "answer": "胸部",
+          "explanation": "胸部は胸の部分。足首は足と脚のつながる部分。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D22-Q5",
+          "type": "transfer",
+          "prompt": "「大腸」を使って、理科で学んだことを一文にしよう。",
+          "answer": "例：大腸は消化管の一部である。",
+          "explanation": "体の器官を表す語として意味が通るか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "week": 4,
+      "title": "呼吸と体を支えるもの",
+      "targets": [
+        "肺",
+        "脳",
+        "骨"
+      ],
+      "goal": "体を支える構造と呼吸に関わる器官を学ぶ。",
+      "parent": "体の働きは、理科の図や資料と照らし合わせよう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D23-Q1",
+          "type": "reading",
+          "prompt": "【肺活量】という言葉を理科で調べる。",
+          "answer": "はいかつりょう",
+          "explanation": "肺活量は大きく吸い込んだあと、最大限に吐き出せる空気の量。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D23-Q2",
+          "type": "writing",
+          "prompt": "体の働きを調整する頭の中の器官の「のう」。「のう」を漢字一字で書こう。",
+          "answer": "脳",
+          "explanation": "脳は神経系の中心となり、体の働きなどを調整する器官。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D23-Q3",
+          "type": "meaning",
+          "prompt": "「骨格」の意味は？　①髪の毛の色　②体を支える骨の組み立てなど",
+          "answer": "②",
+          "explanation": "骨格は骨などから成る体を支える構造。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D23-Q4",
+          "type": "contrast",
+          "prompt": "呼吸で空気中の酸素を取り入れることに関わるのは「肺」「骨格」のどちら？",
+          "answer": "肺",
+          "explanation": "肺は呼吸で酸素や二酸化炭素の交換に関わる器官。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D23-Q5",
+          "type": "transfer",
+          "prompt": "「骨格」を使って、体について一文を書こう。",
+          "answer": "例：骨格が体を支えている。",
+          "explanation": "体を支える構造の意味で使えているか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "week": 4,
+      "title": "自然の色と身近な生活",
+      "targets": [
+        "樹",
+        "染",
+        "洗"
+      ],
+      "goal": "植物や色の変化、きれいにする行動の語を学ぶ。",
+      "parent": "布や植物を見て、色を付けることと落とすことを話そう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D24-Q1",
+          "type": "reading",
+          "prompt": "公園の【樹木】を観察する。",
+          "answer": "じゅもく",
+          "explanation": "樹木は木のこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D24-Q2",
+          "type": "writing",
+          "prompt": "手を「あら」う。「あら」を漢字一字で書こう。",
+          "answer": "洗",
+          "explanation": "洗うは水などで汚れを落とすこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D24-Q3",
+          "type": "meaning",
+          "prompt": "「染色」の意味は？　①糸や布などに色を付けること　②紙を小さく切ること",
+          "answer": "①",
+          "explanation": "染色は染料などで糸や布などに色を付けること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D24-Q4",
+          "type": "contrast",
+          "prompt": "白い布に色を付ける作業は「染色」「切断」のどちら？",
+          "answer": "染色",
+          "explanation": "染色は色を付けること。切断は切り離すこと。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D24-Q5",
+          "type": "transfer",
+          "prompt": "「樹木」を使って、身近な自然を一文で表そう。",
+          "answer": "例：公園の樹木に新しい葉が出た。",
+          "explanation": "木を指す語として意味が通るか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "week": 4,
+      "title": "作ることと仕組み",
+      "targets": [
+        "創",
+        "模",
+        "操"
+      ],
+      "goal": "新しいものを作ることと見本を表す語を学ぶ。",
+      "parent": "作りたいものと、そのために用意するものを話そう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D25-Q1",
+          "type": "reading",
+          "prompt": "自分で物語を【創作】する。",
+          "answer": "そうさく",
+          "explanation": "創作は新しい作品などを作り出すこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D25-Q2",
+          "type": "writing",
+          "prompt": "機械を「そう」作する。「そう」を漢字一字で書こう。",
+          "answer": "操",
+          "explanation": "操作は機械などを扱って動かすこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D25-Q3",
+          "type": "meaning",
+          "prompt": "「模型」の意味は？　①料理の味付け　②実物などの形をまねて作ったもの",
+          "answer": "②",
+          "explanation": "模型は実物などをまねて作ったもの。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D25-Q4",
+          "type": "contrast",
+          "prompt": "建物の形を小さく再現したものは「模型」「日記」のどちら？",
+          "answer": "模型",
+          "explanation": "模型は形などを再現したもの。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D25-Q5",
+          "type": "transfer",
+          "prompt": "「創作」を使って、作りたい作品について一文を書こう。",
+          "answer": "例：短い物語を創作した。",
+          "explanation": "新しい作品を作る意味で使えているか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "week": 4,
+      "title": "言葉の表現を楽しむ",
+      "targets": [
+        "俳",
+        "朗",
+        "詞"
+      ],
+      "goal": "短い詩や声に出す表現、歌の言葉を知る。",
+      "parent": "一つの文を声に出し、間の取り方や読み方を工夫しよう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D26-Q1",
+          "type": "reading",
+          "prompt": "物語を【朗読】する。",
+          "answer": "ろうどく",
+          "explanation": "朗読は文章を声に出して読むこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D26-Q2",
+          "type": "writing",
+          "prompt": "五・七・五を基本の形とする「はい」句。「はい」を漢字一字で書こう。",
+          "answer": "俳",
+          "explanation": "俳句は五・七・五を基本とする短い詩の形式。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D26-Q3",
+          "type": "meaning",
+          "prompt": "「歌詞」の意味は？　①歌で歌われる言葉　②楽器の大きさ",
+          "answer": "①",
+          "explanation": "歌詞は歌の言葉の部分。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D26-Q4",
+          "type": "contrast",
+          "prompt": "文章を声に出して読む活動は「朗読」「黙読」のどちら？",
+          "answer": "朗読",
+          "explanation": "朗読は声に出す読み。黙読は声に出さず読むこと。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D26-Q5",
+          "type": "transfer",
+          "prompt": "「歌詞」を使って、好きな歌について一文を書こう。",
+          "answer": "例：歌詞の言葉が心に残った。",
+          "explanation": "歌の言葉を表す語として使えているか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "week": 4,
+      "title": "時間と行動を整理する",
+      "targets": [
+        "捨",
+        "延",
+        "退"
+      ],
+      "goal": "手放すこと、長くすること、その場を離れることを区別する。",
+      "parent": "予定が変わったら、時間が長くなるのか短くなるのか話そう。",
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G5-I01-D27-Q1",
+          "type": "reading",
+          "prompt": "図書室の利用時間を【延長】する。",
+          "answer": "えんちょう",
+          "explanation": "延長は時間や長さなどを伸ばすこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D27-Q2",
+          "type": "writing",
+          "prompt": "いらない紙を「す」てる。「す」を漢字一字で書こう。",
+          "answer": "捨",
+          "explanation": "捨てるは不要なものを手放すことなど。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D27-Q3",
+          "type": "meaning",
+          "prompt": "「退室」の意味は？　①部屋に入ること　②部屋から出ること",
+          "answer": "②",
+          "explanation": "退室は部屋から出ること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D27-Q4",
+          "type": "contrast",
+          "prompt": "終了時刻を遅らせて利用時間を長くするなら「延長」「短縮」のどちら？",
+          "answer": "延長",
+          "explanation": "延長は長くすること。短縮は短くすること。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D27-Q5",
+          "type": "transfer",
+          "prompt": "「退室」を使って、学校生活の一文を書こう。",
+          "answer": "例：あいさつをして退室した。",
+          "explanation": "部屋から出る意味で使えているか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "week": 4,
+      "title": "第4週の学び直し",
+      "targets": [
+        "胸",
+        "創",
+        "朗"
+      ],
+      "goal": "体や表現に関する言葉を新しい文で思い出す。",
+      "parent": "自分が作ったものや読んだものを一つ紹介しよう。",
+      "lessonType": "review",
+      "reviewOf": [
+        22,
+        25,
+        26
+      ],
+      "tasks": [
+        {
+          "id": "G5-I01-D28-Q1",
+          "type": "reading",
+          "prompt": "友達が【朗らか】に笑う。",
+          "answer": "ほがらか",
+          "explanation": "朗らかは明るくのびのびした様子。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D28-Q2",
+          "type": "writing",
+          "prompt": "新しいものを生み出す「そう」造。「そう」を漢字一字で書こう。",
+          "answer": "創",
+          "explanation": "創造は新しいものを生み出すこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D28-Q3",
+          "type": "meaning",
+          "prompt": "「胸部」はどこのこと？　①胸の部分　②ひざの部分",
+          "answer": "①",
+          "explanation": "胸部は体の胸の部分。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D28-Q4",
+          "type": "contrast",
+          "prompt": "晴れやかに笑っている様子に合うのは「朗らか」「不安げ」のどちら？",
+          "answer": "朗らか",
+          "explanation": "朗らかは明るくのびのびした様子。不安げは不安そうな様子。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D28-Q5",
+          "type": "transfer",
+          "prompt": "「胸部」を使って、理科で学んだことを一文にしよう。",
+          "answer": "例：胸部には肺などの器官がある。",
+          "explanation": "胸の部分を指す言葉として意味が通るか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "week": 5,
+      "title": "まとめ① 言葉を説明する",
+      "targets": [
+        "敬",
+        "域",
+        "装"
+      ],
+      "goal": "第1〜3週から語の意味を思い出し、別の場面に使う。",
+      "parent": "答えの理由を子ども自身の言葉で説明してもらおう。",
+      "lessonType": "review",
+      "reviewOf": [
+        6,
+        9,
+        19
+      ],
+      "tasks": [
+        {
+          "id": "G5-I01-D29-Q1",
+          "type": "reading",
+          "prompt": "相手に合わせて【敬語】を使う。",
+          "answer": "けいご",
+          "explanation": "敬語は人への敬意などを表す言葉の使い方。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D29-Q2",
+          "type": "writing",
+          "prompt": "新しい機能を備えた「そう」置。「そう」を漢字一字で書こう。",
+          "answer": "装",
+          "explanation": "装置は一定の働きをするように組み合わせた機械や仕組み。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D29-Q3",
+          "type": "meaning",
+          "prompt": "「区域」の意味として合うのは？　①一定の範囲に区切られた場所　②話す順番",
+          "answer": "①",
+          "explanation": "区域は一定の範囲を区切った場所。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D29-Q4",
+          "type": "contrast",
+          "prompt": "丁寧な言葉遣いについて学ぶなら「敬語」「計算」のどちら？",
+          "answer": "敬語",
+          "explanation": "敬語は相手との関係などに応じて敬意を表す言葉遣い。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D29-Q5",
+          "type": "transfer",
+          "prompt": "「区域」を使って、地図を説明する文を書こう。",
+          "answer": "例：地図で通学の区域を確認した。",
+          "explanation": "場所の範囲が分かる文か確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "week": 5,
+      "title": "まとめ② 場面で使いこなす",
+      "targets": [
+        "専",
+        "潮",
+        "降"
+      ],
+      "goal": "以前の漢字を自分の生活に結び付け、見直しにつなげる。",
+      "parent": "できるようになった言葉と、もう一度確かめたい言葉を一緒に選ぼう。",
+      "lessonType": "review",
+      "reviewOf": [
+        4,
+        8,
+        18
+      ],
+      "tasks": [
+        {
+          "id": "G5-I01-D30-Q1",
+          "type": "reading",
+          "prompt": "海岸で【潮風】を感じる。",
+          "answer": "しおかぜ",
+          "explanation": "潮風は海から吹いてくる風などを表す。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D30-Q2",
+          "type": "writing",
+          "prompt": "理科を「せん」門にする先生。「せん」を漢字一字で書こう。",
+          "answer": "専",
+          "explanation": "専門はある分野を特に深く扱うこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D30-Q3",
+          "type": "meaning",
+          "prompt": "「降水」の意味は？　①地面から水がわき出ること　②雨や雪などが空から降ること",
+          "answer": "②",
+          "explanation": "降水は雨や雪などが地表に降ってくること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G5-I01-D30-Q4",
+          "type": "contrast",
+          "prompt": "海から吹いてくる風を表す言葉は「潮風」「追い風」のどちらがより具体的？",
+          "answer": "潮風",
+          "explanation": "潮風は海からの風。追い風は進行方向と同じ向きに吹く風。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G5-I01-D30-Q5",
+          "type": "transfer",
+          "prompt": "「降水」を使って、天気について一文を書こう。",
+          "answer": "例：明日は降水があるか天気予報で確かめる。",
+          "explanation": "雨や雪などが降る意味で使えているか確認する。",
+          "grading": "example-self-check"
+        }
+      ]
+    }
+  ]
+}
