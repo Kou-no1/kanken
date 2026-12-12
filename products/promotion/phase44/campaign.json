@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "appId": "kanken",
+  "referenceCommit": "07b3856a659a10c57adf67dccfcc265caefd8e40",
+  "productionCommit": "918e725639d66dc2114f173e8a0c4d5edce7677e",
+  "pdfArtifactId": 16622357644,
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSeconds": 20,
+    "codec": "h264",
+    "audio": false
+  },
+  "status": "private-review-drafts",
+  "postAllowed": false,
+  "saleAllowed": false,
+  "publicAppUrl": "https://manabitane.jp/kanken/",
+  "credit": "🌱まなびたね/manabitane.jp",
+  "videos": [
+    {
+      "id": "01_free_app",
+      "productId": null,
+      "publicationStatus": "review-before-posting",
+      "draftLabel": false,
+      "title": "漢字を書く、その先の学びへ。｜漢検まなび帖",
+      "file": "01_free_app.mp4",
+      "sha256": "51485352de065a192547729f7ab03eb267f17016d3d6a16021182002dc54103f",
+      "bytes": 295527,
+      "sourcePages": [],
+      "captions": [
+        "漢字を書く、その先の学びへ。",
+        "級別ドリル、図鑑、ことばの研究室。",
+        "苦手を見直し、個別の紙プリントも無料で。",
+        "漢検まなび帖。manabitane.jp/kanken/"
+      ]
+    },
+    {
+      "id": "02_mini_7days",
+      "productId": "kanken-g5-mini-7d-01",
+      "publicationStatus": "draft-preview-not-for-sale",
+      "draftLabel": true,
+      "title": "毎日5課題から｜小学6年生の7日間漢字ワーク（制作中）",
+      "file": "02_mini_7days.mp4",
+      "sha256": "fdb47df99a536286d701f3650ee818cd859223a7215e0a64858532c28c39f370",
+      "bytes": 331785,
+      "sourcePages": [
+        1,
+        3,
+        4
+      ],
+      "pdf": "manabitane_kanji_7days_sample_draft.pdf",
+      "expectedPages": 4,
+      "days": 7,
+      "tasks": 35,
+      "targets": 21,
+      "fullPages": 16,
+      "captions": [
+        "毎日5課題から。7日間ミニパック、35課題・21対象字。",
+        "読む、書く、意味を考える。実際の制作見本。",
+        "解答と保護者向けの声かけを用意。",
+        "校閲・印刷確認後にご案内。今は無料アプリへ。"
+      ]
+    },
+    {
+      "id": "03_intensive_30days",
+      "productId": "kanken-g5-intensive-30d-01",
+      "publicationStatus": "draft-preview-not-for-sale",
+      "draftLabel": true,
+      "title": "30日間、漢字の意味までつなぐ｜小学6年生向け教材（制作中）",
+      "file": "03_intensive_30days.mp4",
+      "sha256": "ea6def85f64016efac9e8a7f039ac2501c0835004b6657b0a2f9e01612aa67cf",
+      "bytes": 321477,
+      "sourcePages": [
+        1,
+        4,
+        5
+      ],
+      "pdf": "manabitane_kanji_30days_sample_draft.pdf",
+      "expectedPages": 6,
+      "days": 30,
+      "tasks": 150,
+      "targets": 72,
+      "fullPages": 68,
+      "captions": [
+        "30日間、意味までつなぐ。150課題・72対象字。",
+        "毎日5課題。実際の制作見本。",
+        "週ごとの学びの手帳で見直す。",
+        "紙教材は制作中。無料アプリはこちら。"
+      ]
+    }
+  ]
+}

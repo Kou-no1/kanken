@@ -1,0 +1,18 @@
+name: Kanken Phase44 promotional material manifest QA
+on:
+  push:
+    branches: ['feature/phase44-sns-promotion-20261213']
+permissions:
+  contents: read
+jobs:
+  campaign:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate campaign metadata and sale gates
+        run: node tools/test-note-promotion.mjs
