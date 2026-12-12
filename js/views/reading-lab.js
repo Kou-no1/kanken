@@ -3,6 +3,7 @@ import {loadKanji,loadKanjiForProfile,loadContextSources} from '../data.js';
 import {getGradeProfile,getGradeProfiles} from '../grade-runtime.js';
 import {makeAtlas} from '../atlas.js';
 import {compileContext} from '../atlas-context.js';
+import {mountWordLab} from './word-lab.js';
 import {readingCards,confirmedReadingGroups,draftComparisonGroups,filterReadingGroups} from '../reading-lab.js';
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 const button=(label,action,cls='secondary-button')=>{const b=el('button',label,cls);b.type='button';b.addEventListener('click',action);return b;};
@@ -15,10 +16,10 @@ export async function renderReadingLab({outlet,signal}){
  const root=el('section',undefined,'catalog-page reading-lab'),header=el('div',undefined,'page-heading'),head=el('div');
  head.append(el('p','漢検'+profile.label+'・意味と読みをつなぐ','page-eyebrow'));
  const h=el('h1','読み方・ことばの研究室');h.id='reading-lab-title';head.append(h);header.append(head,link('図鑑へ','#/catalog'));root.append(header);outlet.replaceChildren(root);
- let tab=params.get('tab')==='homophone'?'homophone':'reading',mode='mixed',limit=10,offset=0,items=null,atlas=null,drafts=null,draftMode=false,scope=params.get('q')?'all':'current',query=(params.get('q')||'').slice(0,60),serial=0;
+ let tab=['homophone','word-study','word-practice'].includes(params.get('tab'))?params.get('tab'):'reading',mode='mixed',limit=10,offset=0,items=null,atlas=null,drafts=null,draftMode=false,scope=params.get('q')?'all':'current',query=(params.get('q')||'').slice(0,60),serial=0;
  const alive=()=>!signal?.aborted&&root.isConnected;
  const tabs=group('学習する内容'),body=el('div',undefined,'reading-lab-body'),tabButtons=new Map();
- for(const [key,label] of [['reading','音読み・訓読み'],['homophone','同じ読みのことば']]){
+ for(const [key,label] of [['reading','音読み・訓読み'],['homophone','同じ読みのことば'],['word-study','熟語の意味・構成'],['word-practice','文脈で練習']]){
   const b=button(label,()=>{tab=key;draw();});b.dataset.readLabTab=key;tabButtons.set(key,b);tabs.append(b);
  }
  root.append(tabs,el('p','参考学習です。既存の得点・学習記録・復習予約は変更しません。','source-note'),body);
@@ -26,7 +27,7 @@ export async function renderReadingLab({outlet,signal}){
  function draw(){
   if(!alive())return;
   for(const [k,b] of tabButtons)b.setAttribute('aria-pressed',String(k===tab));
-  if(tab==='reading')drawReading();else drawHomophones();
+  if(tab==='reading')drawReading();else if(tab==='homophone')drawHomophones();else{const token=++serial;mountWordLab(body,{signal,mode:tab==='word-practice'?'practice':'study',query:params.get('q')||'',initialKind:params.get('kind')||'all',isActive:()=>token===serial});}
  }
  async function getReadingItems(){
   if(items)return items;
