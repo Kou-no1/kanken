@@ -1,0 +1,46 @@
+name: Kanken Phase30 recovery and release candidate QA
+on:
+  push:
+    branches: ['qa/kanken-phase30-20261212']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 'e601b0dde6acb139a994f840a1fd58560e54b2eb'
+          path: tools/out/phase30-live
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: '7522e00722cffbd0f0cfe333ef54edda705a1f60'
+          path: tools/out/phase30-candidate
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate source and all candidate hashes
+        run: |
+          node tools/validate.mjs
+          node tools/verify-phase30-candidate.mjs
+          find js -name '*.js' -print0 | xargs -0 -n1 node --check
+          node --check sw.js
+      - name: All dependency-free regression tests
+        run: |
+          for f in tools/test-*.mjs; do
+            if [ "$f" = "tools/test-ui.mjs" ]; then continue; fi
+            echo "=== $f ==="
+            node "$f"
+          done
+      - name: Phase30 feature and actual SW upgrade browser QA
+        run: node tools/qa-phase30-recovery.mjs
+      - name: Ordinary grade browser and offline regression on exact candidate
+        env:
+          KANKEN_SITE_ROOT: tools/out/phase30-candidate
+        run: node tools/qa-browser.mjs
