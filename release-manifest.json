@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "cache": "37",
-  "releaseStatus": "public-self-check",
-  "releaseAllowed": true,
-  "sourceCommit": "1807ec236fabdbc9a2cc62c1d13ea0c04890739d",
-  "previousProductionCommit": "24c83e4c536936f0fe1135938b7a528e8bd40efa",
+  "cache": "38",
+  "releaseStatus": "phase36-qa-candidate",
+  "releaseAllowed": false,
+  "sourceCommit": "3f4a4d02838a9259d95e36b31ec2cdfa91ec2899",
+  "previousProductionCommit": "e3c1ceeaddcb6bff0befa46bf1b072b8e95fb602",
   "referenceCounts": {
     "pre1": 10510,
     "one": 19649
@@ -31,43 +31,33 @@
   "changes": [
     {
       "path": "css/catalog.css",
-      "before": "9817ecb99bab844a33c24a4ec7a50d881e70947393844b209a7b9e8e1622ece4",
-      "after": "bd7bce2adce6e65a45ca0f27ec506e46d81708571c7d8c6efea8d8e6526c2553"
-    },
-    {
-      "path": "js/main.js",
-      "before": "032033537ce6e0c167d667ceecd5b9c40d881256a234bd4448df71ebe014842f",
-      "after": "151dbf9f959b4885bc986f804357d581c6d902ab2c26d9d18f8c44f8dd3acf1e"
-    },
-    {
-      "path": "js/reading-lab.js",
-      "before": null,
-      "after": "405f210e01e8e2607b3876839646725b2e7b4d86af00d818f5743f578c846cde"
+      "before": "bd7bce2adce6e65a45ca0f27ec506e46d81708571c7d8c6efea8d8e6526c2553",
+      "after": "f33bac8cb4c24064e1e9758abceca61860c702a505ed757fe1c26aa74621d185"
     },
     {
       "path": "js/views/catalog.js",
-      "before": "c85193ad5dd6e59cea3a16e7ec9a268a60b088e04529c717bbf8690bb42dd223",
-      "after": "ac50edccc5dffb9a1d0484ab8f6de8abd070c1804258ce5cc7da0b3d64337d61"
-    },
-    {
-      "path": "js/views/home.js",
-      "before": "1f10a4eb9ceb9ed397123c874c649aa28ad315dbbdb42d0e72901744c36101e9",
-      "after": "d2444ae384c112b5422b925cb7dff418efdbe768032e333a0d4f178c3b14e422"
+      "before": "ac50edccc5dffb9a1d0484ab8f6de8abd070c1804258ce5cc7da0b3d64337d61",
+      "after": "d2c2ac1d05e3cecc57e657a4715d14c976a9cd111272bf5e65f6463750d36a53"
     },
     {
       "path": "js/views/reading-lab.js",
-      "before": null,
-      "after": "84764eca2ba15984f70215200790d4fdab2d03c77a5fbe64ed4993f1552b4917"
+      "before": "84764eca2ba15984f70215200790d4fdab2d03c77a5fbe64ed4993f1552b4917",
+      "after": "f25806e6f233d00ecd5b8967397e999648a5cb2d837e9633f5451230984eaaa2"
     },
     {
-      "path": "js/views/weakness-analysis.js",
-      "before": "7d2eb2f189ba22f70dbd657b6b61a28134c8d52681ee8fe5c591efb9d7a42528",
-      "after": "eb1e7c156fd88aeda0cb2e6febb321ba0f64afc5d58bbdf33f2f691b31c9db55"
+      "path": "js/views/word-lab.js",
+      "before": null,
+      "after": "9d2fb5bf9255fe16682f0077c270df8a0f2b6db7ebdd43507c2914776f86409c"
+    },
+    {
+      "path": "js/word-lab.js",
+      "before": null,
+      "after": "a867c93903455d0b0437c97cf278e95a34d07aea0f3a24ab88f65a9300205eac"
     },
     {
       "path": "sw.js",
-      "before": "ed1fed7b22840e1499e3cfabc6d6b9f8eda9c003f5988a6ffb4a42702393acbe",
-      "after": "896a704615bcddd399fbf11a2d11b2e306a39fe44ae1afa7f9e0b3c2a91b955d"
+      "before": "896a704615bcddd399fbf11a2d11b2e306a39fe44ae1afa7f9e0b3c2a91b955d",
+      "after": "721006297d5dd38bd4097c43ff887a36fb5a3ac538947055574fb5501e737a5f"
     }
   ],
   "removedFiles": [],
@@ -119,8 +109,8 @@
     },
     {
       "path": "css/catalog.css",
-      "bytes": 6300,
-      "sha256": "bd7bce2adce6e65a45ca0f27ec506e46d81708571c7d8c6efea8d8e6526c2553"
+      "bytes": 7240,
+      "sha256": "f33bac8cb4c24064e1e9758abceca61860c702a505ed757fe1c26aa74621d185"
     },
     {
       "path": "css/diagnostic.css",
@@ -1659,8 +1649,8 @@
     },
     {
       "path": "js/views/catalog.js",
-      "bytes": 16544,
-      "sha256": "ac50edccc5dffb9a1d0484ab8f6de8abd070c1804258ce5cc7da0b3d64337d61"
+      "bytes": 16707,
+      "sha256": "d2c2ac1d05e3cecc57e657a4715d14c976a9cd111272bf5e65f6463750d36a53"
     },
     {
       "path": "js/views/diagnostic.js",
@@ -1704,8 +1694,8 @@
     },
     {
       "path": "js/views/reading-lab.js",
-      "bytes": 11985,
-      "sha256": "84764eca2ba15984f70215200790d4fdab2d03c77a5fbe64ed4993f1552b4917"
+      "bytes": 12366,
+      "sha256": "f25806e6f233d00ecd5b8967397e999648a5cb2d837e9633f5451230984eaaa2"
     },
     {
       "path": "js/views/related-review.js",
@@ -1748,6 +1738,11 @@
       "sha256": "eb1e7c156fd88aeda0cb2e6febb321ba0f64afc5d58bbdf33f2f691b31c9db55"
     },
     {
+      "path": "js/views/word-lab.js",
+      "bytes": 11083,
+      "sha256": "9d2fb5bf9255fe16682f0077c270df8a0f2b6db7ebdd43507c2914776f86409c"
+    },
+    {
       "path": "js/views/worksheet.js",
       "bytes": 11541,
       "sha256": "2af079d95bec5792958d34a11dfcf5063c1050498f01105394ec707646097ec2"
@@ -1756,6 +1751,11 @@
       "path": "js/weakness-analysis.js",
       "bytes": 3672,
       "sha256": "93974c77c6b25d278dd976d57690d9b93378f2260ea3c34b686a88b115a8f87c"
+    },
+    {
+      "path": "js/word-lab.js",
+      "bytes": 5713,
+      "sha256": "a867c93903455d0b0437c97cf278e95a34d07aea0f3a24ab88f65a9300205eac"
     },
     {
       "path": "js/worksheet.js",
@@ -1769,8 +1769,8 @@
     },
     {
       "path": "sw.js",
-      "bytes": 7833,
-      "sha256": "896a704615bcddd399fbf11a2d11b2e306a39fe44ae1afa7f9e0b3c2a91b955d"
+      "bytes": 7883,
+      "sha256": "721006297d5dd38bd4097c43ff887a36fb5a3ac538947055574fb5501e737a5f"
     },
     {
       "path": "upper/data/reference-one.json",
@@ -2008,11 +2008,11 @@
       "sha256": "6650b187fdec742093934a363c35d78424a401b3a1664545706fd1a7166caba5"
     }
   ],
-  "totalBytes": 41116243,
-  "previousSourceCommit": "ad6c7bf22dcd4951a19f78fe705f6c18c79e21cc",
-  "previousReleaseManifestSha256": "f79edbca12c4f0c568b23dfcc98999691bc3b93858431f9e5b44f06f9d20a981",
+  "totalBytes": 41134573,
+  "previousSourceCommit": "1807ec236fabdbc9a2cc62c1d13ea0c04890739d",
+  "previousReleaseManifestSha256": "c49c614faa01b4cbf2c7039b83f723c318cfce7ddaa3e46019c45d3610e2baf0",
   "previousCandidateManifestSha256": "c251c0149c92f98c8c34254871773ab638a992ca3d2af49a25b19eba84a2c800",
-  "releaseMethod": "verified-reading-overlay",
+  "releaseMethod": "verified-word-lab-overlay-candidate",
   "hero": {
     "version": "2",
     "presentationOnly": true,
@@ -2022,14 +2022,5 @@
     "webAssetCount": 6,
     "videoNetworkOnly": true,
     "posterOffline": true
-  },
-  "approvalDate": "2026-12-12",
-  "verifiedCandidateCommit": "0cdeb179607a87c28f79eea3c8960af35b737f3a",
-  "qaCommit": "bd82f53907b178fe9e9bae526e3a933e02742b26",
-  "qaRunId": 48962409946,
-  "browserRegression": {
-    "passed": 446,
-    "failed": 0,
-    "uncaught": 0
   }
 }
