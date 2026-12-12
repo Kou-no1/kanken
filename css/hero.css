@@ -1,5 +1,5 @@
 /* 漢検まなび帖 V2 — 藍、金、和紙。学習機能は既存のDOMと状態を使う。 */
-.kanken-hero{isolation:isolate;position:relative;overflow:hidden;aspect-ratio:1920/822;display:flex;align-items:center;min-width:0;color:#fff6e3;background:#081728;border:1px solid #9c7a3d;border-radius:22px;box-shadow:0 14px 38px #10243b2b;margin:0 0 8px}
+.kanken-hero{isolation:isolate;position:relative;overflow:hidden;aspect-ratio:1920/822;display:flex;align-items:center;width:100%;max-width:100%;min-width:0;color:#fff6e3;background:#081728;border:1px solid #9c7a3d;border-radius:22px;box-shadow:0 14px 38px #10243b2b;margin:0 0 8px}
 .kanken-hero-poster,.kanken-hero-video{position:absolute;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none}
 .kanken-hero-poster img,.kanken-hero-video{width:100%;height:100%;object-fit:cover;display:block}
 .kanken-hero-video{z-index:-1;opacity:0}
