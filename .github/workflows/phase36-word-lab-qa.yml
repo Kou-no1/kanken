@@ -1,0 +1,46 @@
+name: Kanken Phase36 compound and context lab candidate QA
+on:
+  push:
+    branches: ['qa/kanken-phase36-20261212']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 'e3c1ceeaddcb6bff0befa46bf1b072b8e95fb602'
+          path: tools/out/phase36-live
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 'f99d7bda3db2af514e017ad53d77adec3877f4d2'
+          path: tools/out/phase36-candidate
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate source and exact candidate hashes
+        run: |
+          node tools/validate.mjs
+          node tools/verify-phase36-candidate.mjs
+          find js -name '*.js' -print0 | xargs -0 -n1 node --check
+          node --check sw.js
+      - name: All dependency-free regression tests
+        run: |
+          for f in tools/test-*.mjs; do
+            if [ "$f" = "tools/test-ui.mjs" ]; then continue; fi
+            echo "=== $f ==="
+            node "$f"
+          done
+      - name: Phase36 actual SW upgrade and contextual browser tests
+        run: node tools/qa-phase36-word-lab.mjs
+      - name: Ordinary grade browser and offline regression
+        env:
+          KANKEN_SITE_ROOT: tools/out/phase36-candidate
+        run: node tools/qa-browser.mjs
