@@ -1,0 +1,46 @@
+name: Kanken Phase32 weakness analysis and release candidate QA
+on:
+  push:
+    branches: ['qa/kanken-phase32-20261212']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: '79d29c0965597f341c398160e372a1d661c2954c'
+          path: tools/out/phase32-live
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: '243d3f82bd6976c05b9ccdd770fef49c42a756e2'
+          path: tools/out/phase32-candidate
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate source and exact candidate hashes
+        run: |
+          node tools/validate.mjs
+          node tools/verify-phase32-candidate.mjs
+          find js -name '*.js' -print0 | xargs -0 -n1 node --check
+          node --check sw.js
+      - name: All dependency-free regression tests
+        run: |
+          for f in tools/test-*.mjs; do
+            if [ "$f" = "tools/test-ui.mjs" ]; then continue; fi
+            echo "=== $f ==="
+            node "$f"
+          done
+      - name: Phase32 actual SW upgrade and browser tests
+        run: node tools/qa-phase32-weakness.mjs
+      - name: Ordinary grade browser and offline regression
+        env:
+          KANKEN_SITE_ROOT: tools/out/phase32-candidate
+        run: node tools/qa-browser.mjs
