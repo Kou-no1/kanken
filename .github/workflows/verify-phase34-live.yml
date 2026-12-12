@@ -1,0 +1,62 @@
+name: Verify live Kanken Phase34
+on:
+  push:
+    branches: ['qa/verify-kanken-phase34-live-20261212']
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check public manifest and all assets
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+          import {readFile} from 'node:fs/promises';
+          import {createHash} from 'node:crypto';
+          const root='https://manabitane.jp/kanken/';
+          const hash=b=>createHash('sha256').update(b).digest('hex');
+          const local=await readFile('release-manifest.json');
+          const m=JSON.parse(local);
+          assert.equal(m.cache,'37');
+          assert.equal(m.releaseAllowed,true);
+          assert.equal(m.hero.version,'2');
+          assert.equal(m.files.length,387);
+          async function read(path){
+            const url=new URL(path,root);
+            const r=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(20000)});
+            assert.equal(r.status,200,url.href);
+            return {bytes:Buffer.from(await r.arrayBuffer()),type:r.headers.get('content-type')||''};
+          }
+          let live;
+          for(let i=0;i<35;i++){
+            try{live=await read('release-manifest.json');if(hash(live.bytes)===hash(local))break;}catch{}
+            await new Promise(r=>setTimeout(r,5000));
+          }
+          assert.ok(live,'public manifest not reachable');
+          assert.equal(hash(live.bytes),hash(local),'live manifest not yet deployed');
+          // .nojekyll is a deployment control file, not a required HTTP asset.
+          const rows=m.files.filter(f=>f.path!=='.nojekyll');
+          let checked=0;
+          for(let i=0;i<rows.length;i+=8){
+            await Promise.all(rows.slice(i,i+8).map(async row=>{
+              const {bytes,type}=await read(row.path);
+              assert.equal(bytes.length,row.bytes,row.path);
+              assert.equal(hash(bytes),row.sha256,row.path);
+              if(row.path.endsWith('.mp4'))assert.match(type,/video\/mp4/i);
+              if(row.path.endsWith('.webm'))assert.match(type,/video\/webm/i);
+              if(row.path.endsWith('.webp'))assert.match(type,/image\/webp/i);
+              checked++;
+            }));
+          }
+          const home=await read('');
+          assert.equal(hash(home.bytes),m.files.find(f=>f.path==='index.html').sha256);
+          console.log('LIVE PHASE34 PASS: '+checked+' HTTP assets, exact manifest and root HTML');
+          NODE
