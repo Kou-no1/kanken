@@ -389,7 +389,7 @@ export function renderDrill({ outlet, signal }) {
         <div class="button-row">${reviewRows.length ? `<button class="primary-button" type="button" data-show-drill-review>間違いを見直す（${reviewRows.length}問）</button>` : '<p class="drill-review-perfect">初回の間違いはありませんでした。</p>'}<button class="${reviewRows.length ? 'secondary-button' : 'primary-button'}" type="button" data-retry>もう1セット</button><button class="secondary-button" type="button" data-fields>分野を選ぶ</button></div>
         <div data-drill-review-host></div>
       </section>`;
-    mountDrillReview({host:outlet.querySelector('[data-drill-review-host]'),toggle:outlet.querySelector('[data-show-drill-review]'),rows:reviewRows});
+    mountDrillReview({host:outlet.querySelector('[data-drill-review-host]'),toggle:outlet.querySelector('[data-show-drill-review]'),rows:reviewRows,signal});
     outlet.querySelector('[data-retry]').addEventListener('click', () => startSession(session.fieldId));
     outlet.querySelector('[data-fields]').addEventListener('click', renderFieldPicker);
   }

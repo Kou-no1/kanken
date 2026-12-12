@@ -1,3 +1,4 @@
+import {studyWeek} from '../recovery-lab.js';
 // 受検日と残りの固定STEPから学習計画を表示する。
 import {loadKanji} from '../data.js';
 import {loadState,updateState} from '../store.js';
@@ -27,6 +28,7 @@ export async function renderPlan({outlet,signal}){
     const dateNote=!p.examDate?'受検日が決まったら設定してください。':p.examDateCustomized?'設定した受検日':'初期設定の日付・実際の受検日を確認してください';
     const status={unset:'受検日を設定すると、学習計画を計算できます。',past:'設定した受検日が過ぎています。次の受検日を設定してください。',today:'今日は設定した受検日です。無理な詰め込みはせず、必要な確認をしましょう。',unassigned:'STEPの割り当てが未整備のため、正確な学習ペースは計算できません。', 'review-only':'新出STEPはすべて学習済みです。読み・書き取り・苦手復習で定着を確認しましょう。','no-study-days':'新出学習に使える日がありません。仕上げ期間や曜日、受検日を調整してください。',ready:p.paceSteps>1?'1日1STEPでは間に合わない計算です。余裕を見て予定を調整してください。':'1学習日あたり1STEPを目安に進められます。'}[p.status];
     const canStudy=p.remainingSteps>0&&!p.unassigned;
+    const week=studyWeek(p,state);
     outlet.querySelector('[data-plan-output]').innerHTML=`<article class="card plan-overview"><div class="section-heading"><div><p class="page-eyebrow">受検日</p><h2>${dateLabel}</h2><p>${dateNote}</p></div><a class="secondary-button" href="#/settings">受検日を変更する</a></div>
       <div class="plan-metrics"><div><span>受検日まで</span><strong>${p.daysUntil===null||p.daysUntil<0?'—':p.daysUntil}<small>日</small></strong></div><div><span>残りの新出漢字</span><strong>${p.remainingChars}<small>字</small></strong></div><div><span>残りSTEP</span><strong>${p.remainingSteps}<small>本</small></strong></div></div>
       <p>学習済みSTEP ${p.completedSteps} / ${p.totalSteps}（習得判定とは別です）</p>
@@ -34,7 +36,7 @@ export async function renderPlan({outlet,signal}){
       <p class="plan-status">${esc(status||'')}</p>
       ${p.status==='ready'?`<div class="plan-phases"><div><h3>新出漢字の学習</h3><p>${esc(p.firstPhaseEnd)}まで・${p.newStudyDays}学習日</p><strong>1学習日 ${p.paceSteps} STEP</strong><p>平均で約${p.paceChars}字。実際はSTEPの字数に従います。</p></div><div><h3>直前の仕上げ</h3><p>${p.reserve}暦日・うち${p.reviewDays}学習日</p><strong>苦手特訓・練習検定</strong></div></div>`:''}
       <div class="button-row"><a class="primary-button" href="#/${canStudy?'step':'review'}">${canStudy?'新出漢字の学習へ':'今日の復習へ'}</a><a class="secondary-button" href="#/focus">苦手特訓へ</a><a class="secondary-button" href="#/mock">練習検定へ</a></div>
-    </article>`;
+    </article>${week.length?`<article class="card plan-overview"><h2>今日から7日間の目安</h2><p class="source-note">予定表です。実際の完了記録ではありません。設定した曜日と受検日を反映します。</p><div class="recovery-week">${week.map(d=>`<div><strong>${esc(d.day.slice(5).replace('-','/'))}（${'日月火水木金土'[d.weekday]}）</strong><span>${d.action==='step'?'新出STEP '+d.steps.map(x=>x.id).join('・'):d.action==='review'?'復習・確認':d.action==='rest'?'予定なし':'自由に練習'}</span></div>`).join('')}</div></article>`:''}`;
   }
   function save(){
     updateState(state=>{state.settings=state.settings||{};state.settings.studyPlan={pattern,reserve};return state;});

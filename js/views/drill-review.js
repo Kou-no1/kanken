@@ -1,3 +1,4 @@
+import {mountRelatedReview} from './related-review.js';
 import {summarizeDrillReview,filterDrillReview} from '../drill-review.js';
 // 結果から誤答を見直す専用パネル。操作で学習記録は更新しない。
 const el=(tag,content,cls)=>{
@@ -11,7 +12,7 @@ function labeled(label,value,cls){
   box.append(el('dt',label),el('dd',value));
   return box;
 }
-export function mountDrillReview({host,toggle,rows}){
+export function mountDrillReview({host,toggle,rows,signal}){
   if(!host||!toggle||!rows.length)return;
   const section=el('section',undefined,'drill-review');
   section.id='drill-review-panel';
@@ -60,6 +61,7 @@ export function mountDrillReview({host,toggle,rows}){
     if(row.draft)body.append(el('p','独自練習問題・校閲前','source-note'));
     if(row.needsReview)body.append(el('p','辞書の部首分類を使用。漢検での分類は確認中です。','source-note'));
     if(row.readingScopeUnverified)body.append(el('p','この級で扱う読みの範囲は確認中です。','source-note'));
+    mountRelatedReview(body,row,signal);
     card.append(body);
     list.append(card);
     cards.push({row,card});
@@ -84,6 +86,9 @@ export function mountDrillReview({host,toggle,rows}){
   const next=el('a','今日の復習へ','secondary-button');
   next.href='#/review';
   section.append(el('p','登録済みの復習は、復習画面で期限や対象に応じて確認できます。','source-note'),next);
+  const focus=el('a','この分野を苦手特訓','secondary-button');
+  focus.href='#/focus?field='+encodeURIComponent(rows[0].field||'');
+  section.append(focus);
   host.append(section);
   toggle.setAttribute('aria-controls',section.id);
   toggle.setAttribute('aria-expanded','false');

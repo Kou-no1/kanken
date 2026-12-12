@@ -1,3 +1,4 @@
+import {summarizeFamilyReport} from '../recovery-lab.js';
 // 漢検まなび帖 — 模試推移と分野別到達度の記録画面
 import { loadState } from '../store.js';
 import { DRILL_FIELD_DEFINITIONS, getExamDefinition } from '../scoring.js';
@@ -53,6 +54,7 @@ export function renderStats({ outlet }) {
         <div class="chart-heading"><div><h2 id="practice-history-title">練習検定の記録</h2><p>教材確認中または未完答の結果です。合否判定には使いません。</p></div></div>
         <div class="mock-score-table">${practiceScores.map((score) => `<div><span>${score.date || '日付なし'}</span><strong>${Number(score.total) || 0} / ${scoreDenominator(score, exam)}点</strong><small>練習検定・合否判定なし</small></div>`).join('')}</div>
       </article>` : ''}
+      <article class="card chart-card recovery-family" aria-labelledby="family-title"><h2 id="family-title">家庭でふり返る学習レポート</h2><p>この端末の記録のみを集計します。名前の登録・新たな外部送信はありません。</p><div class="plan-options" role="group" aria-label="集計期間">${[7,14,30].map(n=>`<button type="button" data-family-days="${n}">${n}日間</button>`).join('')}</div><div data-family-report aria-live="polite"></div><div class="button-row"><a class="secondary-button" href="#/focus">苦手特訓へ</a><a class="secondary-button" href="#/worksheet">家庭用プリントへ</a><a class="secondary-button" href="#/plan">学習計画へ</a></div></article>
       <div class="stats-grid">
         <article class="card chart-card">
           <div class="chart-heading"><div><h2>模試スコアの推移</h2><p>赤い点線は合格ラインの${exam.passScore}点</p></div><a href="#/mock" class="secondary-button">模試へ</a></div>
@@ -65,6 +67,21 @@ export function renderStats({ outlet }) {
       </div>
     </section>`;
 
+  function drawFamily(days){
+    const r=summarizeFamilyReport(sessions,days),root=outlet.querySelector('[data-family-report]');
+    outlet.querySelectorAll('[data-family-days]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.familyDays)===days)));
+    const title=document.createElement('p');title.textContent=r.start+' ～ '+r.end;
+    const metrics=document.createElement('div');metrics.className='recovery-family-metrics';
+    for(const [label,value] of [['記録のある日',r.activeDays+'日'],['記録された練習',r.sets+'回'],['記録された時間',r.minutes+'分'],['ドリルの初回結果',r.drillCount?r.drillCorrect+' / '+r.drillCount+'問':'記録なし']]){
+      const box=document.createElement('div'),a=document.createElement('span'),b=document.createElement('strong');a.textContent=label;b.textContent=value;box.append(a,b);metrics.append(box);
+    }
+    const list=document.createElement('div');list.className='recovery-week';
+    for(const f of r.fields){const def=DRILL_FIELD_DEFINITIONS.find(x=>x.id===f.id);if(!def)continue;const p=document.createElement('div'),a=document.createElement('strong'),b=document.createElement('span');a.textContent=def.label;b.textContent=f.correct+' / '+f.count+'問';p.append(a,b);list.append(p);}
+    const note=document.createElement('p');note.className='source-note';note.textContent='ドリルは初回回答を集計（手書きは自己評価）。記録のない日や分野を0点とはみなしません。合格・習得の判定ではありません。';
+    root.replaceChildren(title,metrics,list,note);
+  }
+  outlet.querySelectorAll('[data-family-days]').forEach(b=>b.addEventListener('click',()=>drawFamily(Number(b.dataset.familyDays))));
+  drawFamily(7);
   const scoreCanvas = outlet.querySelector('[data-score-chart]');
   const radarCanvas = outlet.querySelector('[data-radar-chart]');
   const labels = DRILL_FIELD_DEFINITIONS.map((field) => field.label.replace('漢字と', '').replace('・部首名', ''));

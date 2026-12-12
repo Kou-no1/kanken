@@ -1,3 +1,4 @@
+import {explicitStudyKeys} from './recovery-lab.js';
 // 初回の誤答・自己評価と解き直しを分けて表示する。保存・採点は行わない。
 const ratingLabel = {good:'○ 完璧',again:'△ 惜しい',wrong:'× まだ'};
 function text(value){return typeof value==='string'?value:'';}
@@ -19,7 +20,7 @@ export function buildDrillReview({fieldId,questions,baseCount,results,readingSco
     const writing=!(Array.isArray(q.choices)&&q.choices.length)&&fieldId!=='yomi'&&q.mode!=='kana';
     const answers=[...new Set((Array.isArray(q.answer)?q.answer:[q.answer]).filter(a=>typeof a==='string'&&a.trim()))];
     rows.push({
-      id:q.id,number:index+1,instruction:text(q.instruction),prompt:text(q.prompt),context:text(q.context),
+      id:q.id,field:fieldId,...explicitStudyKeys(q),number:index+1,instruction:text(q.instruction),prompt:text(q.prompt),context:text(q.context),
       given:writing?(ratingLabel[attempt.rating]||'自己評価の記録なし'):text(attempt.given),
       writing,answers,explanation:text(q.explanation),
       firstLabel:attempt.rating==='again'?'惜しい':'もう一度',

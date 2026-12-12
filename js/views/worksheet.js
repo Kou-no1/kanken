@@ -1,3 +1,5 @@
+import {worksheetTargets} from '../recovery-lab.js';
+import {eligibleQuestion} from '../worksheet.js';
 // 個別プリントのプレビュー・印刷。同期や採点、SRS更新は行わない。
 import {loadState} from '../store.js';
 import {getGradeProfile} from '../grade-runtime.js';
@@ -39,11 +41,12 @@ export async function renderWorksheet({outlet,signal}){
   const focus=schoolWorksheetEvidence(rawFocus,profile.grade,kanji);
   const writing=rawWriting===null?null:schoolWorksheetEvidence(rawWriting,profile.grade,kanji);
   const basics=dailyPracticeOrder([...(reading||[]),...(writing||[])],date);
-  let mode=prepareWorksheet(focus).length?'focus':'basic',field='all',limit=10,withAnswers=true;
+  let mode=prepareWorksheet(focus).length?'focus':'basic',field='all',limit=10,withAnswers=true,target='all';
   outlet.innerHTML='<section class="plan-page worksheet-page" aria-labelledby="worksheet-title"><div class="worksheet-controls"><div class="page-heading"><div><p class="page-eyebrow">'+esc(profile.label)+'・紙で復習</p><h1 id="worksheet-title">わたしの復習プリント</h1></div><a class="secondary-button" href="#/home">ホームへ</a></div>'
     +'<p>間違えた問題から、自分だけの紙のプリントを作ろう。記録を外部へ送らず、端末内で作ります。</p>'
     +'<article class="card plan-controls"><h2>1. 何を練習する？</h2><div class="plan-options" role="group" aria-label="プリントの種類"><button type="button" data-sheet-mode="focus">苦手だけ<br>過去の誤答</button><button type="button" data-sheet-mode="basic">今日の基本<br>級別練習</button></div>'
     +'<h2>2. 分野を選ぶ</h2><div class="plan-options" role="group" aria-label="分野"><button type="button" data-sheet-field="all">読み＋書き</button><button type="button" data-sheet-field="yomi">読み</button><button type="button" data-sheet-field="kakitori">書き取り</button></div>'
+    +'<div data-sheet-target-host></div>'
     +'<h2>3. 何問にする？</h2><div class="plan-options" role="group" aria-label="問題数">'+[5,10,20].map(n=>'<button type="button" data-sheet-limit="'+n+'">'+n+'問</button>').join('')+'</div>'
     +'<h2>4. 解答用紙</h2><div class="plan-options" role="group" aria-label="解答の印刷"><button type="button" data-sheet-answers="yes">解答も印刷</button><button type="button" data-sheet-answers="no">問題だけ</button></div>'
     +'<p class="source-note">既存教材のうち辞書照合等で信頼度 high の読み・書き取りだけを使用します。未校閲の独自問題や要確認問題、24時間リトライ・要注意再導入は苦手プリントに含めません。問題が足りないときは実数で作成します。印刷結果はSRSに反映しません。</p>'
@@ -52,7 +55,14 @@ export async function renderWorksheet({outlet,signal}){
     +'<p data-sheet-summary role="status"></p><button class="primary-button worksheet-print" type="button" data-sheet-print>プリントを印刷・PDF保存する</button><p class="source-note">印刷画面でA4縦、倍率100%、ヘッダーとフッターなしを推奨します。PDF保存は端末の印刷機能に依存します。</p><div class="button-row"><a class="secondary-button" href="#/focus">アプリで苦手特訓</a><a class="secondary-button" href="#/drill">分野別ドリル</a></div></article><h2>印刷プレビュー</h2></div><div data-sheet-preview class="worksheet-preview"></div></section>';
   const preview=outlet.querySelector('[data-sheet-preview]'),printButton=outlet.querySelector('[data-sheet-print]');
   function draw(){
-    const rows=prepareWorksheet(mode==='focus'?focus:basics,{limit,field});
+    const pool=mode==='focus'?focus:basics;
+    const targets=mode==='focus'?worksheetTargets(pool.filter(q=>field==='all'||q.field===field),eligibleQuestion):[];
+    if(target!=='all'&&!targets.some(t=>t.char===target))target='all';
+    const host=outlet.querySelector('[data-sheet-target-host]');
+    host.hidden=mode!=='focus'||!targets.length;
+    host.innerHTML=host.hidden?'':'<h2>苦手漢字を選ぶ（任意）</h2><div class="plan-options recovery-targets" role="group" aria-label="苦手漢字">'+[{char:'all',count:null},...targets].map(t=>'<button type="button" data-sheet-target="'+esc(t.char)+'" aria-pressed="'+(target===t.char)+'">'+(t.char==='all'?'すべて':esc(t.char)+'（'+t.count+'問）')+'</button>').join('')+'</div>';
+    host.querySelectorAll('[data-sheet-target]').forEach(b=>b.addEventListener('click',()=>{target=b.dataset.sheetTarget;draw();host.querySelector('[aria-pressed=true]')?.focus();}));
+    const rows=prepareWorksheet(pool,{limit,field,target});
     const title=mode==='focus'?'苦手克服プリント':'今日の基本プリント';
     const pages=splitWorksheet(rows);
     for(const [key,value] of [['mode',mode],['field',field],['limit',String(limit)],['answers',withAnswers?'yes':'no']]){

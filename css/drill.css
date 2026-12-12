@@ -145,3 +145,17 @@
 .drill-review-list [hidden],.drill-review-empty[hidden]{display:none!important}
 .drill-review-filter-status,.drill-review-empty{font-size:.9rem;line-height:1.5}
 @media(max-width:480px){.drill-review-filters{grid-template-columns:1fr}}
+
+/* Phase23–28：復習・計画・家庭の連携。 */
+.recovery-related,.recovery-related-panel,.recovery-related-answer{display:grid;gap:8px;min-width:0;overflow-wrap:anywhere}
+.recovery-related [hidden]{display:none!important}
+.recovery-related-panel{padding:12px;border:1px solid var(--line);border-radius:10px}
+.recovery-related-question{font-weight:700;font-size:1.1rem}
+.recovery-related button,.recovery-related a,[data-focus-fields] button,.recovery-family button,.recovery-targets button{min-height:48px;white-space:normal;overflow-wrap:anywhere}
+.recovery-week,.recovery-family-metrics{display:grid;gap:8px;margin:10px 0}
+.recovery-family-metrics{grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr))}
+.recovery-week>div,.recovery-family-metrics>div{padding:10px;border:1px solid var(--line);border-radius:8px;display:grid;gap:4px;min-width:0;overflow-wrap:anywhere}
+.recovery-week>div{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+.recovery-family-metrics strong{font-size:1.2rem}
+.recovery-targets{grid-template-columns:repeat(auto-fit,minmax(min(100%,88px),1fr));max-height:320px;overflow:auto;padding:4px}
+@media(max-width:480px){.recovery-week>div{grid-template-columns:1fr}.recovery-related .secondary-button{justify-self:stretch}}

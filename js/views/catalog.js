@@ -19,7 +19,9 @@ export async function renderCatalog({outlet,signal}){
  const learned=loadState().srs||{};
  const datasets=new Map(),errors=new Set();
  let atlas=null,scope='current',tab='char',mastery='all',wordStatus='confirmed',limit=48,selected=null,serial=0,loading=false;
- let query='',strokes='',radical='';
+ const entry=new URLSearchParams(location.hash.split('?')[1]||'');
+ let query=(entry.get('q')||'').slice(0,60),strokes='',radical='';
+ if(entry.get('tab')==='word')tab='word';
  let cards=[],cardIndex=0,revealed=false;
  const alive=()=>!signal?.aborted;
  outlet.innerHTML=`<section class="catalog-page atlas-page" aria-labelledby="atlas-title">
@@ -38,6 +40,7 @@ export async function renderCatalog({outlet,signal}){
  <p class="source-note">新出漢字マスターの音訓・部首・用例を参照します。語義、全読み、検定範囲は網羅していません。未確認の読みや部首は区別して表示します。準1級・1級は別途教材整備中です。</p></section>`;
  const root=outlet.querySelector('.atlas-page');
  const $=s=>root.querySelector(s),grid=$('[data-grid]'),detail=$('[data-detail]'),practice=$('[data-practice]');
+ $('[data-query]').value=query;
  const context=mountContext($('[data-context-host]'),{signal});
  $('[data-open-context]').addEventListener('click',()=>context.show());
  function active(){return alive()&&root.isConnected;}
