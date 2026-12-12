@@ -1,0 +1,35 @@
+name: Kanken Phase43 print-ready draft QA
+on:
+  push:
+    branches: ['feature/phase43-note-pdfs-20261212']
+permissions:
+  contents: read
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install PDF verification dependencies and Japanese font
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y fonts-noto-cjk poppler-utils
+          python -m pip install playwright==1.51.0 beautifulsoup4==4.13.3 PyMuPDF==1.25.5
+      - name: Validate and render both independent product drafts
+        run: |
+          node tools/build-note-mini-pack.mjs
+          node tools/build-note-intensive-pack.mjs
+          python tools/render-note-pdfs.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phase43-note-pdfs-draft-not-for-sale
+          path: tools/out/note-pdfs-draft/
+          retention-days: 30

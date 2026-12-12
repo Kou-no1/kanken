@@ -1,0 +1,36 @@
+/* Phase43：A4印刷のための共通版面。本文や問題IDは変更しない。 */
+:root{--ink:#202f3c;--navy:#27495e;--green:#426c5c;--paper:#f5f3eb;--rule:#b9c2c6}
+body{font-family:"Noto Sans CJK JP","BIZ UDPGothic","Hiragino Sans","Yu Gothic",sans-serif;color:var(--ink);font-size:12pt;line-height:1.5}
+.sheet{gap:3mm;position:relative;font-variant-numeric:tabular-nums}
+.brand{display:flex;align-items:center;border-bottom:1.8pt solid var(--navy);padding:0 0 2.8mm;font-size:10pt;letter-spacing:.035em;color:var(--navy)}
+h1{font-size:37pt;letter-spacing:.02em;line-height:1.26}h2{font-size:21pt;line-height:1.35;color:var(--ink)}h3{font-size:12.5pt;line-height:1.5}
+.small{font-size:10pt;line-height:1.55}footer{font-size:8.5pt;line-height:1.4;flex:none}
+[data-page-kind=cover]{padding:8mm!important;background:#fff}
+[data-page-kind=cover] .brand{border-bottom:3pt solid var(--green);padding:4mm 0 5mm}
+[data-page-kind=cover] h1{margin:18mm 0 2mm;padding:10mm 0 4mm;border-top:1pt solid var(--rule)}
+[data-page-kind=cover] .sub{font-weight:700;font-size:20pt;color:var(--green)}
+.cover-count{gap:3mm;margin:9mm 0 3mm}.cover-count strong{display:grid;place-items:center;font-size:16pt;min-height:22mm;border:1pt solid var(--rule);border-top:2pt solid var(--green);background:var(--paper);border-radius:2mm}
+.cover-note{font-size:13pt;line-height:1.8}.name{font-size:12pt;margin:14mm 0 2mm;padding-bottom:2mm}
+.steps p,aside{border-radius:2mm;padding:3.5mm;border:1pt solid var(--rule)}.steps p b{font-size:12.5pt;color:var(--navy)}
+[data-page-kind=guide] .steps{gap:2.5mm}[data-page-kind=guide] .steps p{font-size:11pt}
+[data-page-kind=guide] table{font-size:11pt}th{font-weight:700;background:var(--paper)}
+[data-page-kind=tracker] .tracker-grid{gap:4mm;margin-top:4mm}[data-page-kind=tracker] .tracker-grid table{font-size:10pt;line-height:1.5}[data-page-kind=tracker] td,[data-page-kind=tracker] th{padding:2.4mm 1.5mm}
+.task{flex:1 0 auto;align-content:start;min-height:0;padding:2.2mm 0 1.5mm;gap:1.6mm;border-top:1pt solid var(--rule);position:relative}
+.task-title{gap:2.5mm;font-size:11pt;line-height:1.25}.task-title span{color:#fff;background:var(--navy);border-radius:1.2mm;border:1pt solid var(--navy);padding:1.1mm 2.3mm}.task-title b{color:var(--navy)}
+.task p{font-size:12.5pt;line-height:1.5}.response{height:9mm;border-color:#68727b}.response.square{width:18mm;height:18mm;border:1pt solid #68727b}.response.long{height:20mm;background:repeating-linear-gradient(to bottom,transparent 0,transparent 9.7mm,#87929a 9.8mm,#87929a 10mm)}
+.checks{font-size:9pt;color:#424c53}.key{flex:1 0 auto;padding:3mm 0 2mm;border-top:1pt solid var(--rule)}.key h3{font-size:13pt;line-height:1.5}.key h3 span{color:var(--navy)}.key p{font-size:11.5pt;line-height:1.65;margin-top:1.7mm}
+[data-page-kind=answer] aside{border-left:3pt solid var(--green);background:var(--paper);padding:3.5mm;flex:none}[data-page-kind=answer] aside p{font-size:10.5pt;margin-top:1.5mm}
+.reflection-block{gap:3mm}.reflection-block h3{margin-top:2.5mm}.reflection-block .response.long{height:15mm}
+@media print{
+ @page{size:A4 portrait;margin:13mm}
+ body{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:#fff}
+ .sheet{box-sizing:border-box;width:184mm;height:269mm;min-height:269mm;max-height:269mm;padding:0;margin:0;break-inside:avoid;break-after:page;gap:2.6mm;overflow:visible}
+ .sheet:last-child{break-after:auto}
+ [data-page-kind=cover]{padding:8mm!important}
+}
+/* ガイド線をグラデーションではなく実線・破線で印刷する。 */
+.response.square,.response.long{position:relative;background:none!important}
+.response.square::before,.response.square::after,.response.long::before{content:"";position:absolute;pointer-events:none}
+.response.square::before{top:0;bottom:0;left:50%;border-left:.6pt dashed #9aa2a6}
+.response.square::after{left:0;right:0;top:50%;border-top:.6pt dashed #9aa2a6}
+.response.long::before{left:0;right:0;top:50%;border-top:.65pt solid #87929a}
