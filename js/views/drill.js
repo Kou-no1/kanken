@@ -9,6 +9,8 @@ import { questionBuckets, selectDrillQuestions, summarizeDrillField, recommendDr
 import { recordSrsResult } from '../srs.js';
 import { registerRetry } from '../retry24.js';
 import { recordDrillAchievement } from '../gamify-runtime.js';
+import { buildDrillReview } from '../drill-review.js';
+import { mountDrillReview } from './drill-review.js';
 
 const TRAINING_MODES = { mixed:['おすすめ','苦手・未練習・復習を組み合わせる'], fresh:['はじめて','まだ解いていない問題を練習'], weak:['苦手特訓','前に間違えた問題を練習'] };
 const KOUSEI_RULES = [
@@ -353,10 +355,13 @@ export function renderDrill({ outlet, signal }) {
   }
 
   function renderResult(session) {
+    if (session.completed || signal?.aborted) return;
+    session.completed = true;
     cleanup();
     const field = fieldDefinition(session.fieldId);
     const firstAttempts = session.results.filter((result) => !result.isImmediateRetry).slice(0, session.baseCount);
     const summary = scoreField(session.fieldId, firstAttempts);
+    const reviewRows = buildDrillReview(session);
     const endedAt = Date.now();
     updateState((state) => {
       state.stats.sessions = Array.isArray(state.stats.sessions) ? state.stats.sessions : [];
@@ -381,8 +386,10 @@ export function renderDrill({ outlet, signal }) {
         <h1>${summary.correct}<small> / ${summary.count}問</small></h1>
         <div class="result-meter"><span style="width:${Math.round(summary.accuracy * 100)}%"></span></div>
         <p>${summary.accuracy >= .8 ? '今回の練習はよくできました。' : '解説と今日の復習で、もう一度確かめましょう。'}</p><p class="source-note">初回回答の結果です。解き直しは点数に含めません。${badgeEligible(session.trainingMode,session.requestedCount,summary.count)?'バッジ集計対象です。':'このセットはバッジ集計対象外です。'}</p>
-        <div class="button-row"><button class="primary-button" type="button" data-retry>もう1セット</button><button class="secondary-button" type="button" data-fields>分野を選ぶ</button></div>
+        <div class="button-row">${reviewRows.length ? `<button class="primary-button" type="button" data-show-drill-review>間違いを見直す（${reviewRows.length}問）</button>` : '<p class="drill-review-perfect">初回の間違いはありませんでした。</p>'}<button class="${reviewRows.length ? 'secondary-button' : 'primary-button'}" type="button" data-retry>もう1セット</button><button class="secondary-button" type="button" data-fields>分野を選ぶ</button></div>
+        <div data-drill-review-host></div>
       </section>`;
+    mountDrillReview({host:outlet.querySelector('[data-drill-review-host]'),toggle:outlet.querySelector('[data-show-drill-review]'),rows:reviewRows});
     outlet.querySelector('[data-retry]').addEventListener('click', () => startSession(session.fieldId));
     outlet.querySelector('[data-fields]').addEventListener('click', renderFieldPicker);
   }

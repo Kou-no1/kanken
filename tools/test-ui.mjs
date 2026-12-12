@@ -47,6 +47,41 @@ try {
     }
     process.stdout.write(`${viewport.width}×${viewport.height}: 7級種×全画面・かな入力に成功\n`);
   }
+  // 第21段階：初回誤答の振り返りと既存記録の不変性を確認する。
+  await page.setViewportSize({width:320,height:740});
+  await navigate(4,'drill');
+  await page.locator('[data-training-limit="5"]').click();
+  await page.locator('[data-field="yomi"]').click();
+  for(let i=0;i<10;i++){
+    const input=page.locator('.kana-answer input');
+    await input.waitFor();
+    // 辞書語ではない文字列で確実に誤答にする。テスト専用入力。
+    await input.evaluate(n=>{n.value='ああああああああああああああああああああ';});
+    await page.locator('.answer-submit').click();
+    await page.locator('[data-next]').click();
+  }
+  await page.locator('.drill-result').waitFor();
+  assert.match(await page.locator('.drill-result h1').textContent(),/0\s*\/ 5問/);
+  const reviewToggle=page.locator('[data-show-drill-review]');
+  assert.match(await reviewToggle.textContent(),/5問/);
+  const review=page.locator('#drill-review-panel');
+  assert.equal(await review.isVisible(),false);
+  const rawBefore=await page.evaluate(()=>localStorage.getItem('kanken4_progress_v2'));
+  await reviewToggle.click();
+  assert.equal(await review.isVisible(),true);
+  assert.equal(await reviewToggle.getAttribute('aria-expanded'),'true');
+  assert.equal(await review.locator('details').count(),5);
+  assert.equal(await review.locator('details[open]').count(),1);
+  assert.ok(await review.locator('h2').evaluate(n=>n===document.activeElement));
+  await review.locator('summary').nth(1).click();
+  assert.equal(await review.locator('details[open]').count(),2);
+  await checkWidth(4,'ドリル振り返り');
+  await reviewToggle.click();
+  assert.equal(await review.isVisible(),false);
+  assert.equal(await page.evaluate(()=>localStorage.getItem('kanken4_progress_v2')),rawBefore);
+  await page.locator('[data-fields]').click();
+  await page.locator('[data-training-limit="5"]').waitFor();
+  process.stdout.write('drill review browser checks passed\n');
   // v2.3：代表幅でトップの目的別カード・重複・主要タッチ領域を検査。
   for (const width of [320,375,390,768,1024,1440]) {
     await page.setViewportSize({width,height:width<600?740:900});
