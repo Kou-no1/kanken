@@ -3,7 +3,7 @@
   "cache": "35",
   "releaseStatus": "phase30-qa-candidate",
   "releaseAllowed": false,
-  "sourceCommit": "41a426dfec91fd7f7aab57353dfde2506059c851",
+  "sourceCommit": "94fd30db1c83dff05d1ea54553bd977747f04305",
   "previousProductionCommit": "e601b0dde6acb139a994f840a1fd58560e54b2eb",
   "referenceCounts": {
     "pre1": 10510,
@@ -37,7 +37,7 @@
     {
       "path": "js/drill-review.js",
       "before": null,
-      "after": "252d24fa7cfc8b2e47c6bd9dc5384f93ff18e03cb4d32a0cbc50841de4c03654"
+      "after": "d939c64a5d6529021c0c3cde2382fcaba94981dc39d65c59e28cf159888c125e"
     },
     {
       "path": "js/recovery-lab.js",
@@ -52,7 +52,7 @@
     {
       "path": "js/views/drill-review.js",
       "before": null,
-      "after": "4593ec06a357a2633e816d9991dbe6ef3d3fed4f30f0d1549f7b0486f859a564"
+      "after": "00f7e865a03d23cda4b40effe5b3c943b3a3302e439e04da1fcdd5b01fef5810"
     },
     {
       "path": "js/views/drill.js",
@@ -62,7 +62,7 @@
     {
       "path": "js/views/plan.js",
       "before": "c5e3cc5a8c2a9c51f1e0bfd3ef47ce5cbb7499065a9ebedad8b5743bf0d117a1",
-      "after": "47ed8593427e08e64266dfaef8e0a97fdda00bbe5d202855d4e831c0744df484"
+      "after": "3af17e68dad2f489feca3c49a6910ba63d8e76f4a134a49a814aff27b78f5ef0"
     },
     {
       "path": "js/views/related-review.js",
@@ -72,22 +72,22 @@
     {
       "path": "js/views/review.js",
       "before": "8f6affe0feceae927ef60c3f60a381c73888e745bc618b59e4090befeb52d262",
-      "after": "6c14ad05c9170de55f65f7a308cb122a368e82bb13b416693445bc65f747e753"
+      "after": "45b0b82469110582d5d4c46f04e49ac7806599ef812f6901ae685dcce733c39a"
     },
     {
       "path": "js/views/stats.js",
       "before": "85786ec4fe278150520ca34e31cc1ad353086845348c9f1f5151aff794ccb5d0",
-      "after": "5b33000b31dbff9dbd721ef13953d88c1cb614457e79155c7cd31ad3b717c128"
+      "after": "8fc1b45b7ef25ac6246834981761ddf1f0ec38da365c0dffbc67d01878adc158"
     },
     {
       "path": "js/views/worksheet.js",
       "before": "ff886ea63e2108e4b36378cae68ec1f537087c087c4be3edac81fca05593c031",
-      "after": "a1f87822c682b9895e1ef387ad24e55a0b2d4a557ecfdd7fe82e625640051bc8"
+      "after": "8a11b238062b1877b1822b96acdb129b8ea214da42465a1519c1063071165237"
     },
     {
       "path": "js/worksheet.js",
       "before": "1d19aeeb237ccf6e4e595a4124ea55c33aedca95f8e4ef4dff0225e2b9882747",
-      "after": "b52fec12c3e531a69ff1e6570200bf4a95fffd46c7c0266fc97a461155380b67"
+      "after": "bab77681ce83227ab807115d56f1a9b042005b7c034dc4ff3ab63eb6a70c6d59"
     },
     {
       "path": "sw.js",
@@ -1529,8 +1529,8 @@
     },
     {
       "path": "js/drill-review.js",
-      "bytes": 2868,
-      "sha256": "252d24fa7cfc8b2e47c6bd9dc5384f93ff18e03cb4d32a0cbc50841de4c03654"
+      "bytes": 2929,
+      "sha256": "d939c64a5d6529021c0c3cde2382fcaba94981dc39d65c59e28cf159888c125e"
     },
     {
       "path": "js/drill-training.js",
@@ -1689,8 +1689,8 @@
     },
     {
       "path": "js/views/drill-review.js",
-      "bytes": 5417,
-      "sha256": "4593ec06a357a2633e816d9991dbe6ef3d3fed4f30f0d1549f7b0486f859a564"
+      "bytes": 5463,
+      "sha256": "00f7e865a03d23cda4b40effe5b3c943b3a3302e439e04da1fcdd5b01fef5810"
     },
     {
       "path": "js/views/drill.js",
@@ -1714,8 +1714,8 @@
     },
     {
       "path": "js/views/plan.js",
-      "bytes": 6775,
-      "sha256": "47ed8593427e08e64266dfaef8e0a97fdda00bbe5d202855d4e831c0744df484"
+      "bytes": 6839,
+      "sha256": "3af17e68dad2f489feca3c49a6910ba63d8e76f4a134a49a814aff27b78f5ef0"
     },
     {
       "path": "js/views/quality.js",
@@ -1729,8 +1729,8 @@
     },
     {
       "path": "js/views/review.js",
-      "bytes": 17966,
-      "sha256": "6c14ad05c9170de55f65f7a308cb122a368e82bb13b416693445bc65f747e753"
+      "bytes": 18113,
+      "sha256": "45b0b82469110582d5d4c46f04e49ac7806599ef812f6901ae685dcce733c39a"
     },
     {
       "path": "js/views/settings.js",
@@ -1739,8 +1739,8 @@
     },
     {
       "path": "js/views/stats.js",
-      "bytes": 7986,
-      "sha256": "5b33000b31dbff9dbd721ef13953d88c1cb614457e79155c7cd31ad3b717c128"
+      "bytes": 8044,
+      "sha256": "8fc1b45b7ef25ac6246834981761ddf1f0ec38da365c0dffbc67d01878adc158"
     },
     {
       "path": "js/views/step.js",
@@ -1759,13 +1759,13 @@
     },
     {
       "path": "js/views/worksheet.js",
-      "bytes": 11187,
-      "sha256": "a1f87822c682b9895e1ef387ad24e55a0b2d4a557ecfdd7fe82e625640051bc8"
+      "bytes": 11245,
+      "sha256": "8a11b238062b1877b1822b96acdb129b8ea214da42465a1519c1063071165237"
     },
     {
       "path": "js/worksheet.js",
-      "bytes": 4364,
-      "sha256": "b52fec12c3e531a69ff1e6570200bf4a95fffd46c7c0266fc97a461155380b67"
+      "bytes": 4407,
+      "sha256": "bab77681ce83227ab807115d56f1a9b042005b7c034dc4ff3ab63eb6a70c6d59"
     },
     {
       "path": "manifest.json",
@@ -2013,7 +2013,7 @@
       "sha256": "6650b187fdec742093934a363c35d78424a401b3a1664545706fd1a7166caba5"
     }
   ],
-  "totalBytes": 41081721,
+  "totalBytes": 41082198,
   "previousSourceCommit": "e696c8c9699bd1a13654b9d8e3cec60cfbfab33b",
   "previousReleaseManifestSha256": "890ca7202bcb251521e124eb6d448da2296fe248f268a29408947f9aac10649a",
   "previousCandidateManifestSha256": "c251c0149c92f98c8c34254871773ab638a992ca3d2af49a25b19eba84a2c800",

@@ -1,3 +1,4 @@
+// 復習と分野別の苦手集中特訓を表示する。
 import {focusFieldCounts} from '../recovery-lab.js';
 import {DRILL_FIELD_DEFINITIONS} from '../scoring.js';
 // 漢検4級アプリ — 24時間リトライを最優先する弱点復習
@@ -32,6 +33,7 @@ export async function renderFocus({outlet,signal}) {
   let sessionCleanup=null,starting=false;
   const fieldCounts=focusFieldCounts(questions),labels=new Map(DRILL_FIELD_DEFINITIONS.map(f=>[f.id,f.label]));
   const requested=new URLSearchParams(location.hash.split('?')[1]||'').get('field');
+  if(labels.has(requested)&&!fieldCounts.has(requested))fieldCounts.set(requested,0);
   let selected=fieldCounts.has(requested)?requested:'all';
   const blocked=(state.retryQueue||[]).length+(state.requireRelearn||[]).length;
   outlet.innerHTML=`<section class="plan-page" aria-labelledby="focus-title">
