@@ -1,0 +1,49 @@
+name: Kanken Phase40 integrated final release candidate QA
+on:
+  push:
+    branches: ['qa/kanken-phase40-20261212']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: '1722c1126d6b01d5001bf310e916b4379b045db5'
+          path: tools/out/phase40-live
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: '2703360f67d069be4cb21cefdbb1c92007de856b'
+          path: tools/out/phase40-candidate
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate source and exact candidate, upper evidence
+        run: |
+          node tools/validate.mjs
+          node tools/verify-phase40-candidate.mjs
+          node tools/audit-phase40-upper.mjs
+          find js tools/out/phase40-candidate/upper -name '*.js' -print0 | xargs -0 -n1 node --check
+          node --check sw.js
+      - name: All dependency-free regression tests
+        run: |
+          for f in tools/test-*.mjs; do
+            if [ "$f" = "tools/test-ui.mjs" ]; then continue; fi
+            echo "=== $f ==="
+            node "$f"
+          done
+      - name: Family packs, PDF printing and SW upgrade
+        run: node tools/qa-phase40-family-pack.mjs
+      - name: Both upper grades and paper regression
+        run: node tools/qa-phase40-upper-regression.mjs
+      - name: Ten ordinary grades, all routes and offline regression
+        env:
+          KANKEN_SITE_ROOT: tools/out/phase40-candidate
+        run: node tools/qa-browser.mjs

@@ -1,10 +1,10 @@
 // Chromeによる画面・操作・オフライン実動作検査。実機固有機能の代替ではない。
 import assert from 'node:assert/strict';
 import {openHarness} from './lib/chrome-harness.mjs';
-const browser=await openHarness(process.argv[2]||'google-chrome');
+const browser=await openHarness(process.argv[2]||'google-chrome',process.env.KANKEN_SITE_ROOT?{siteRoot:process.env.KANKEN_SITE_ROOT}:{});
 const {base,send,evaluate:ev,wait,errors}=browser;
 const grades=[10,9,8,7,6,5,4,3,2.5,2];
-const routes={home:'#home-title',grades:'.grade-guide',step:'.learn-page,.attention-before-step,.empty-state',drill:'#drill-title',mock:'#mock-title',catalog:'#atlas-title',quality:'.catalog-page h1',focus:'#focus-title',plan:'#plan-title',stats:'#stats-title',settings:'#settings-title',worksheet:'#worksheet-title',review:'.review-empty,.review-session',diagnostic:'.diagnostic-landing,.empty-state',supplement:'.supplement-settings',strokes:'.stroke-model'};
+const routes={home:'#home-title',grades:'.grade-guide',step:'.learn-page,.attention-before-step,.empty-state',drill:'#drill-title',mock:'#mock-title',catalog:'#atlas-title',quality:'.catalog-page h1',focus:'#focus-title',plan:'#plan-title',stats:'#stats-title',settings:'#settings-title',worksheet:'#worksheet-title','family-pack':'#family-pack-title',adaptive:'#adaptive-title','reading-lab':'#reading-lab-title',review:'.review-empty,.review-session',diagnostic:'.diagnostic-landing,.empty-state',supplement:'.supplement-settings',strokes:'.stroke-model'};
 let passed=0,failed=0,width=0,grade=10;
 async function check(name,fn){try{await fn();passed++;console.log('PASS '+name);}catch(e){failed++;console.log('FAIL '+name+' '+e.message.slice(0,850));}}
 const sel=s=>JSON.stringify(s),visible=s=>`(()=>{const e=document.querySelector(${sel(s)});return !!e&&e.getClientRects().length>0&&!e.closest('[hidden]')})()`;
