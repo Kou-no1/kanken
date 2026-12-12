@@ -234,7 +234,9 @@ try{
  }
  await navigate(base+'sources.html');await wait('document.title.includes("出典・利用条件")');
  assert.ok(await ev('document.body.textContent.includes("CC BY-SA 4.0") && document.body.textContent.includes("未確認")'));
- assert.equal(await ev('document.querySelector("meta[name=robots]").content'),'noindex,nofollow');
+ // 配信準備ツリーは承認済み公開HTMLを維持する。独立した未承認試用版のnoindexとは区別する。
+ assert.equal(await ev('document.querySelector("meta[name=robots]")?.content??null'),null);
+ assert.ok(await ev('!!document.querySelector("[data-normal-grades]")'));
  assert.equal(await ev('navigator.serviceWorker.getRegistrations().then(r=>r.length)'),0);
  for(const path of ['review.html','format.html','data/yoji-context-drafts.json','data/format-extra-pre1.json','learn-model.js','format-reserve-model.js','sw.js','../../index.html'])assert.equal((await fetch(base+path)).status,404,path);
  assert.deepEqual(errors,[]);
