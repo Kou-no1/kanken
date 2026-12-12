@@ -14,6 +14,13 @@ let grade='pre1',pool=null,book=null,raw=null,error='',serial=0,timer=null,scree
 const stopTimer=()=>{if(timer!==null){clearInterval(timer);timer=null;}};
 function action(label,key,fn,cls){const b=btn(label,fn,cls);b.dataset.mockAction=key;return b;}
 function status(text){error=text;const p=document.querySelector('#mock-status');if(p)p.textContent=text;}
+// 提出後の自己採点と履歴の復習で、同じ補足・参照先を表示する。
+function appendAnswerNotes(answer,q){
+ const contextNote=readingContextNote(q,grade);if(contextNote)answer.append(contextNote);
+ const idiomNote=idiomContextNote(q,grade);if(idiomNote)answer.append(idiomNote);
+ if(pool.specialNotes?.has(q.id))answer.append(el('p',pool.specialNotes.get(q.id)));
+ if(q.referenceUrl){const link=el('a','参照先（漢字ペディア）');link.href=q.referenceUrl;link.target='_blank';link.rel='noopener noreferrer';answer.append(link);}
+}
 function write(next){
  try{
   const key=mockKey(grade);
@@ -65,10 +72,7 @@ function active(){
   s.append(el('p',q.mode==='writing'?'漢字を書きましょう。紙での書き取りも可能です。':'読みを記入しましょう。','hint'),input,wrap(paper,'紙に解答を書いた'),wrap(flag,'あとで見直す'));
  }else{
   const answer=el('div',undefined,'learn-answer');answer.append(el('h3','自分の答案'),el('p',response.text|| (response.paper?'紙に記入':'未解答')),el('h3','見本'),el('strong',q.answer),el('p',q.explanation||''));
-  const contextNote=readingContextNote(q,grade);if(contextNote)answer.append(contextNote);
-  const idiomNote=idiomContextNote(q,grade);if(idiomNote)answer.append(idiomNote);
-  if(pool.specialNotes?.has(id))answer.append(el('p',pool.specialNotes.get(id)));
-  if(q.referenceUrl){const link=el('a','参照先（漢字ペディア）');link.href=q.referenceUrl;link.target='_blank';link.rel='noopener noreferrer';answer.append(link);}
+  appendAnswerNotes(answer,q);
   s.append(answer);
   if(attempted(response)){const g=el('div',undefined,'mock-grid');for(const [mark,label] of [['good','合っていた'],['again','違った・要復習']]){const b=action(label,'mark-'+mark,()=>guarded(()=>{const next=markMock(book,id,mark);const j=next.active.ids.findIndex((x,i)=>i>r.position&&attempted(next.active.responses[x])&&!next.active.marks[x]);return j>=0?moveMock(next,j):next;}));b.setAttribute('aria-pressed',String(r.marks[id]===mark));g.append(b);}s.append(g);}
   else s.append(el('p','未解答として集計します。','learn-note'));
@@ -87,7 +91,13 @@ function resultScreen(){
  const correction=appendixMockNotice(pool,grade,r);if(correction)s.append(correction);
  s.append(mockAnalysisPanel(book,r.id));
  const review=el('details',undefined,'mock-detail');review.dataset.mockReview='';review.append(el('summary','要復習・未解答 '+(result.again+result.blank)+'問の解説を見る'));
- r.ids.forEach((id,i)=>{if(r.marks[id]==='good')return;const q=pool.byId.get(id),c=el('article',undefined,'learn-answer');c.append(el('h3','第'+(i+1)+'問｜'+(attempted(r.responses[id])?'要復習':'未解答')),el('p',q.prompt),el('p','自分の答案：'+(r.responses[id]?.text||(r.responses[id]?.paper?'紙に記入':'未解答'))),el('strong',q.answer),el('p',q.explanation||''));review.append(c);});const retry=el('a','学習室で練習検定の未解消問題を復習','mock-final-link');retry.href='learn.html?grade='+grade+'#final-review';retry.dataset.mockFinal='';s.append(review,retry,action('検定メニューへ','home',()=>{screen='home';draw();},'learn-action'));host.append(s);
+ r.ids.forEach((id,i)=>{
+  if(r.marks[id]==='good')return;
+  const q=pool.byId.get(id),c=el('article',undefined,'learn-answer');c.dataset.mockReviewId=id;
+  c.append(el('h3','第'+(i+1)+'問｜'+(attempted(r.responses[id])?'要復習':'未解答')),el('p',q.prompt),el('p','自分の答案：'+(r.responses[id]?.text||(r.responses[id]?.paper?'紙に記入':'未解答'))),el('strong',q.answer),el('p',q.explanation||''));
+  appendAnswerNotes(c,q);review.append(c);
+ });
+ const retry=el('a','学習室で練習検定の未解消問題を復習','mock-final-link');retry.href='learn.html?grade='+grade+'#final-review';retry.dataset.mockFinal='';s.append(review,retry,action('検定メニューへ','home',()=>{screen='home';draw();},'learn-action'));host.append(s);
 }
 function draw(){
  stopTimer();host.replaceChildren();const p=el('p',error,'error');p.id='mock-status';p.setAttribute('role','status');host.append(p);
