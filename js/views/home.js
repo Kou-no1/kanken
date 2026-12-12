@@ -209,6 +209,7 @@ export async function renderHome({ outlet, signal }) {
 
       <section class="study-tools" aria-label="苦手克服と学習計画">
         <a class="study-tool" href="#/strokes"><span class="study-tool-mark" aria-hidden="true">一→二</span><span><strong>書きじゅん・なぞり書き</strong><small>小学校1〜6年生の漢字1,026字</small></span><b aria-hidden="true">›</b></a>
+        <a class="study-tool" href="#/reading-lab"><span class="study-tool-mark" aria-hidden="true">音・訓</span><span><strong>読み方・ことばを比べる</strong><small>音読み・訓読み、同じ読みの語</small></span><b aria-hidden="true">›</b></a>
         <a class="study-tool" href="#/focus"><span class="study-tool-mark" aria-hidden="true">△→○</span><span><strong>苦手だけを特訓する</strong><small>${focusCount?focusCount+'問の特訓候補':'誤答が集まる復習帳'}</small></span><b aria-hidden="true">›</b></a>
         <a class="study-tool" href="#/worksheet"><span class="study-tool-mark" aria-hidden="true">紙・✎</span><span><strong>復習プリントを作る</strong><small>間違えた問題を紙で練習</small></span><b aria-hidden="true">›</b></a>
         <a class="study-tool" href="#/plan"><span class="study-tool-mark" aria-hidden="true">計画</span><span><strong>受検までの計画を見る</strong><small>残りSTEPから学習ペースを計算</small></span><b aria-hidden="true">›</b></a>
