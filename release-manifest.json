@@ -1,8 +1,8 @@
 {
   "version": 1,
   "cache": "38",
-  "releaseStatus": "phase36-qa-candidate",
-  "releaseAllowed": false,
+  "releaseStatus": "public-self-check",
+  "releaseAllowed": true,
   "sourceCommit": "3f4a4d02838a9259d95e36b31ec2cdfa91ec2899",
   "previousProductionCommit": "e3c1ceeaddcb6bff0befa46bf1b072b8e95fb602",
   "referenceCounts": {
@@ -2012,7 +2012,7 @@
   "previousSourceCommit": "1807ec236fabdbc9a2cc62c1d13ea0c04890739d",
   "previousReleaseManifestSha256": "c49c614faa01b4cbf2c7039b83f723c318cfce7ddaa3e46019c45d3610e2baf0",
   "previousCandidateManifestSha256": "c251c0149c92f98c8c34254871773ab638a992ca3d2af49a25b19eba84a2c800",
-  "releaseMethod": "verified-word-lab-overlay-candidate",
+  "releaseMethod": "verified-word-lab-overlay",
   "hero": {
     "version": "2",
     "presentationOnly": true,
@@ -2022,5 +2022,14 @@
     "webAssetCount": 6,
     "videoNetworkOnly": true,
     "posterOffline": true
+  },
+  "approvalDate": "2026-12-12",
+  "verifiedCandidateCommit": "f99d7bda3db2af514e017ad53d77adec3877f4d2",
+  "qaCommit": "37860eb51dca701e33b0bbdd422ac257a580ddf5",
+  "qaRunId": 48964559703,
+  "browserRegression": {
+    "passed": 446,
+    "failed": 0,
+    "uncaught": 0
   }
 }
