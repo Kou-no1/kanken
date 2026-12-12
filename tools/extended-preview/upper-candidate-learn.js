@@ -22,11 +22,23 @@ const host=document.querySelector('#learning'),el=(tag,t,cls)=>{const e=document
 const button=(t,fn,cls)=>{const b=el('button',t,cls);b.type='button';b.addEventListener('click',fn);return b;};
 const panel=t=>{const s=el('section',undefined,'panel');s.append(el('h2',t));return s;};
 const fmt=n=>n.toLocaleString('ja-JP');
-let grade='pre1',view='home',pool=null,state=null,error='',serial=0,field='all',mode='recommended',limit=10,session=[],position=0,results=[],kind='normal',saved=false,sessionSeen=new Set(),routeHref='';
+let grade='pre1',view='home',pool=null,state=null,error='',serial=0,field='all',mode='recommended',limit=10,session=[],position=0,results=[],kind='normal',saved=false,sessionSeen=new Set(),routeHref='',interactionSerial=0;
 const settingsCache=new Map();let mockSelection=null;
 const modes={recommended:['今日のおすすめ','期限の来た復習と新しい語'],review:['復習だけ','復習期限が来た語'],new:['新しいカード','未確認の語'],free:['自由に確認','確認済みも含める']};
 function choice(name,note,active,fn){const b=button('',fn,'learn-choice');b.setAttribute('aria-pressed',String(active));b.append(el('strong',name),el('small',note));return b;}
 function focusHeading(scroll=false){const h=host.querySelector('[data-upper-view] h2')||host.querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true});if(scroll)h.scrollIntoView({block:'start',behavior:'auto'});}}
+// 同一文書の移動では、popstate後のブラウザ標準処理が旧リンクのsectionへ移動する。
+// hashchange後に一度だけ確認し、別の操作・画面・教材へ移った場合はフォーカスを奪わない。
+function restoreFragmentFocus(){
+ const area=host.querySelector('[data-upper-view]'),heading=area?.querySelector('h2'),target=document.getElementById(location.hash.slice(1));
+ if(!heading||!target||!area.contains(target))return;
+ const href=location.href,token=serial,input=interactionSerial;
+ requestAnimationFrame(()=>{
+  if(href!==location.href||token!==serial||input!==interactionSerial||!heading.isConnected||!target.isConnected||host.querySelector('[data-upper-view] h2')!==heading)return;
+  const active=document.activeElement;if(active===heading||active!==document.body&&active!==target)return;
+  heading.tabIndex=-1;heading.focus({preventScroll:true});heading.scrollIntoView({block:'start',behavior:'auto'});
+ });
+}
 function start(cards,type='normal'){if(!cards.length||cards.some(q=>pool.byId.get(q.id)!==q))return;session=cards;kind=type;position=0;results=[];saved=!!state;question();}
 function navigate(nextView,{nextGrade=grade,replace=false}={}){
  const href=upperRouteHref(location.href,nextGrade,nextView);
@@ -134,8 +146,9 @@ async function load(key,focus=false){
  document.querySelector('[data-candidate-mock]').href='mock.html?grade='+key;draw();
  try{const loaded=await loadReferenceCandidate(key);if(token!==serial)return;pool=loaded;try{state=parseState(localStorage.getItem(storageKey(key)),key,pool.byId);}catch{error='保存済み記録を安全に読み込めないため、記録なしの確認だけ利用できます。既存記録は変更しません。';}}
  catch{if(token!==serial)return;error='教材を安全に読み込めませんでした。';}
- if(token===serial){draw();if(focus)focusHeading(true);}
+ if(token===serial){draw();if(focus){focusHeading(true);restoreFragmentFocus();}}
 }
+for(const type of ['pointerdown','keydown','wheel'])window.addEventListener(type,()=>{interactionSerial++;},{capture:true,passive:true});
 window.addEventListener('popstate',()=>applyRoute());
-window.addEventListener('hashchange',()=>applyRoute());
+window.addEventListener('hashchange',()=>{applyRoute();restoreFragmentFocus();});
 const initial=readUpperRoute(location.href);view=initial.view;routeHref=location.href;load(initial.grade,view!=='home');

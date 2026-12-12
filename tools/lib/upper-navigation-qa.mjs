@@ -33,7 +33,18 @@ export function upperNavigation(browser){
   const selector='[data-upper-view="'+view+'"]',hash=view==='home'?'["","#home"].includes(location.hash)':'location.hash==='+quote('#'+view);
   await wait(hash+'&&'+shown(selector),60000);
   assert.equal(await ev('document.querySelectorAll("[data-upper-view]").length'),1,'目的領域を1つだけ表示する');
-  if(focus)await wait('document.activeElement?.tagName==="H2"&&!!document.activeElement.closest('+quote(selector)+')');
+  if(focus){
+   const focused='document.activeElement?.tagName==="H2"&&!!document.activeElement.closest('+quote(selector)+')';
+   try{
+    await wait(focused);
+    // 瞬間的な成功だけでは、後続のfragment処理でフォーカスを失う競合を見逃す。
+    assert.equal(await ev('new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve('+focused+'))))'),true,'描画後も目的画面のH2へフォーカスする');
+   }catch(error){
+    // 保存値や答案を含めず、現在のDOMとURLのナビ条件だけをCIログへ残す。
+    const detail=await ev('(()=>{const a=document.activeElement,v=document.querySelector('+quote(selector)+'),h=v?.querySelector("h2"),t=document.getElementById(location.hash.slice(1));return {grade:new URLSearchParams(location.search).get("grade"),hash:location.hash,ready:document.readyState,documentFocused:document.hasFocus(),viewCount:document.querySelectorAll("[data-upper-view]").length,active:{tag:a?.tagName,id:a?.id,view:a?.closest("[data-upper-view]")?.dataset.upperView,tabIndex:a?.tabIndex},heading:{exists:!!h,id:h?.id,tabIndex:h?.tabIndex,connected:h?.isConnected},fragment:{tag:t?.tagName,id:t?.id},current:Array.from(document.querySelectorAll("[data-upper-nav][aria-current=page]")).map(e=>e.dataset.upperNav)};})()').catch(()=>({unavailable:true}));
+    throw Error(error.message+'\nUPPER FOCUS DIAGNOSTIC '+JSON.stringify(detail));
+   }
+  }
   if(view!=='home')assert.ok(await ev('Array.from(document.querySelectorAll("[data-upper-nav]")).some(e=>e.dataset.upperNav==='+quote(view)+'&&e.getAttribute("aria-current")==="page")'));
  }
  async function go(view){
@@ -73,6 +84,7 @@ export async function checkUpperNavigation(browser,learnUrl){
  // 各画面へ直接入れる既存URLは、級の初期化やカードの自己評価を発生させない。
  for(const grade of ['pre1','one'])for(const view of ['final-review','corrected-appendix','upper-scope']){
   await navigate(learnUrl+'?grade='+grade+'#'+view);await expectView(view);
+  await reload();await expectView(view);
   assert.equal(await ev('document.querySelector("[data-grade='+grade+']").getAttribute("aria-pressed")'),'true');
   if(view==='upper-scope')assert.equal(await ev('document.querySelector("#upper-scope details").open'),true);
  }
