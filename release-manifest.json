@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "cache": "32",
+  "cache": "34",
   "releaseStatus": "public-self-check",
   "releaseAllowed": true,
-  "sourceCommit": "1ab57fb6797fe352faf54a62141d469e6773c79e",
-  "previousProductionCommit": "340c348b79b339292496ea1ed9f98807f0a3e46e",
+  "sourceCommit": "e696c8c9699bd1a13654b9d8e3cec60cfbfab33b",
+  "previousProductionCommit": "b5f07259c8a126e3d5852d73b063f45d94c0fbe4",
   "referenceCounts": {
     "pre1": 10510,
     "one": 19649
@@ -29,48 +29,69 @@
   "acceptedAnswerVerified": false,
   "approvalDate": "2026-12-12",
   "upperServiceWorker": false,
-  "candidateManifestSha256": "c251c0149c92f98c8c34254871773ab638a992ca3d2af49a25b19eba84a2c800",
   "changes": [
     {
+      "path": "assets/hero/kanken-v2-desktop-poster.webp",
+      "before": null,
+      "after": "50070a3d569acb79f433f8e5c61a4ac11cc70fec91d6bffb91c0b4aa9bf2bc4f"
+    },
+    {
+      "path": "assets/hero/kanken-v2-desktop-web.mp4",
+      "before": null,
+      "after": "10e51597936526367b6759b8abdd30dadaf8fd9a83fd84cd86f5216fa4000c99"
+    },
+    {
+      "path": "assets/hero/kanken-v2-desktop.webm",
+      "before": null,
+      "after": "a57f6157f2cd6c0cce5bfcbe8fdf9d17b827d66b784937a4ba7f7cbba2549607"
+    },
+    {
+      "path": "assets/hero/kanken-v2-mobile-poster.webp",
+      "before": null,
+      "after": "831e7f00517a006e6a295b2c76e35eabdbc7ac1cff728e1cd9207160e30e36da"
+    },
+    {
+      "path": "assets/hero/kanken-v2-mobile-web.mp4",
+      "before": null,
+      "after": "73bd04a10b02d34752d7f446f5518be01a43f02f55f79eb19a6fc07104d5da07"
+    },
+    {
+      "path": "assets/hero/kanken-v2-mobile.webm",
+      "before": null,
+      "after": "87965654a2765fb38ea030b9473b44e8f10223b1365fc3c800ce85375b8ca82c"
+    },
+    {
+      "path": "css/hero.css",
+      "before": null,
+      "after": "5781a2908c18a3aec7e9555645ade86c54414ee542156e3ab8a5079a80229e73"
+    },
+    {
       "path": "index.html",
-      "before": "a927504cc7dae1a7a188b4452a14a2c5008a156fe00e161ae4654c0e4e25a471",
-      "after": "0abf75bf222590de541f6caff0a9a6718412d6678db8852ff5ae185a96aaa304"
+      "before": "0abf75bf222590de541f6caff0a9a6718412d6678db8852ff5ae185a96aaa304",
+      "after": "8e09384303d98de8fe5e140ed70645fb390c4e7e1c24a7bffa3b8b0163ba92e2"
+    },
+    {
+      "path": "js/hero.js",
+      "before": null,
+      "after": "9ffdf21adf4f9c7043b34afe5e73853e66f47ec47892026a1d1be1a4e8dfffee"
     },
     {
       "path": "js/views/grades.js",
-      "before": "ff9718824c1fd1e79daafeab1718c37e23cd41834e50da1e2c2a2717947974f1",
-      "after": "6035d1afb63d3e252bc885dfe0b79ccab40f799e92d26490de7ed91de2ef44fd"
+      "before": "6035d1afb63d3e252bc885dfe0b79ccab40f799e92d26490de7ed91de2ef44fd",
+      "after": "af9f43c52877f86e308fbb993635b7a2fd459f8fb3bcd140b292a67962ed794b"
     },
     {
-      "path": "upper/index.html",
-      "before": "4da64c827668dfcb0b5df723a6a00df4657a8564c85e9866cdba4b765b7dffcc",
-      "after": "3da1f2584d917b65099fa0b803f6d49717e90c9de1c7d8114d57e732a93e1d34"
+      "path": "js/views/home.js",
+      "before": "6f3e5d2ededb92f4656ed81c4768ebcf9f19516601693457e2e62de6286cc23b",
+      "after": "1f10a4eb9ceb9ed397123c874c649aa28ad315dbbdb42d0e72901744c36101e9"
     },
     {
-      "path": "upper/learn.html",
-      "before": "4da64c827668dfcb0b5df723a6a00df4657a8564c85e9866cdba4b765b7dffcc",
-      "after": "3da1f2584d917b65099fa0b803f6d49717e90c9de1c7d8114d57e732a93e1d34"
-    },
-    {
-      "path": "upper/mock.html",
-      "before": "8e34b6d7cf4eba5995ce80af776395fa36888980cf099bcc031db52be2f99816",
-      "after": "79bed0af6df7dc918611d1fa5726667580b6d7db134357049ebf3ed8b1ff37ea"
-    },
-    {
-      "path": "upper/sources.html",
-      "before": "3474d1519127f6a097f4c5d9025db81082c9e03a91b2b39c7f661ce22aad6d68",
-      "after": "ed72839aafe1fa85707100272ca14dbd768bc2815f08f09b6d8b678dad85b9e9"
-    },
-    {
-      "path": "upper/upper-candidate-learn.js",
-      "before": "46161249260b3909b43fe68b19d081099bb28ce4a1a3b32102541ff71ad8ab82",
-      "after": "acd137cd0f1a2c56661f59a4700459e06519366375080bc312c1e52a5e75608a"
+      "path": "sw.js",
+      "before": "087e07df9cab6f675473858d9cf16e95ab635d79952418cbba45f26a0c766b1a",
+      "after": "66e0416579d5ef9c59c20ab3e1db297394ac4e1ccdb76933289e4aa04f1b6402"
     }
   ],
-  "removedFiles": [
-    "robots.txt",
-    "upper/robots.txt"
-  ],
+  "removedFiles": [],
   "files": [
     {
       "path": ".nojekyll",
@@ -81,6 +102,36 @@
       "path": "ATTRIBUTION.md",
       "bytes": 4819,
       "sha256": "81cd93c21e7269607d43dd442b931259ee24dcc6a188c46cccbe3f416111ebb8"
+    },
+    {
+      "path": "assets/hero/kanken-v2-desktop-poster.webp",
+      "bytes": 106864,
+      "sha256": "50070a3d569acb79f433f8e5c61a4ac11cc70fec91d6bffb91c0b4aa9bf2bc4f"
+    },
+    {
+      "path": "assets/hero/kanken-v2-desktop-web.mp4",
+      "bytes": 1422755,
+      "sha256": "10e51597936526367b6759b8abdd30dadaf8fd9a83fd84cd86f5216fa4000c99"
+    },
+    {
+      "path": "assets/hero/kanken-v2-desktop.webm",
+      "bytes": 1627711,
+      "sha256": "a57f6157f2cd6c0cce5bfcbe8fdf9d17b827d66b784937a4ba7f7cbba2549607"
+    },
+    {
+      "path": "assets/hero/kanken-v2-mobile-poster.webp",
+      "bytes": 92396,
+      "sha256": "831e7f00517a006e6a295b2c76e35eabdbc7ac1cff728e1cd9207160e30e36da"
+    },
+    {
+      "path": "assets/hero/kanken-v2-mobile-web.mp4",
+      "bytes": 1020887,
+      "sha256": "73bd04a10b02d34752d7f446f5518be01a43f02f55f79eb19a6fc07104d5da07"
+    },
+    {
+      "path": "assets/hero/kanken-v2-mobile.webm",
+      "bytes": 1259678,
+      "sha256": "87965654a2765fb38ea030b9473b44e8f10223b1365fc3c800ce85375b8ca82c"
     },
     {
       "path": "css/actions.css",
@@ -111,6 +162,11 @@
       "path": "css/grades.css",
       "bytes": 4548,
       "sha256": "04ed6e991d1f48ab87d0cc9578dd9f0ccaeb197164b2de846699aa6973904ae8"
+    },
+    {
+      "path": "css/hero.css",
+      "bytes": 4101,
+      "sha256": "5781a2908c18a3aec7e9555645ade86c54414ee542156e3ab8a5079a80229e73"
     },
     {
       "path": "css/learn.css",
@@ -1424,8 +1480,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 3134,
-      "sha256": "0abf75bf222590de541f6caff0a9a6718412d6678db8852ff5ae185a96aaa304"
+      "bytes": 3184,
+      "sha256": "8e09384303d98de8fe5e140ed70645fb390c4e7e1c24a7bffa3b8b0163ba92e2"
     },
     {
       "path": "js/action-cards.js",
@@ -1506,6 +1562,11 @@
       "path": "js/handwrite.js",
       "bytes": 6006,
       "sha256": "ecd3b0dfe0f0935d221172220701efc608cf211acaebc648dad5f067d257a6be"
+    },
+    {
+      "path": "js/hero.js",
+      "bytes": 5875,
+      "sha256": "9ffdf21adf4f9c7043b34afe5e73853e66f47ec47892026a1d1be1a4e8dfffee"
     },
     {
       "path": "js/item-resolver.js",
@@ -1619,13 +1680,13 @@
     },
     {
       "path": "js/views/grades.js",
-      "bytes": 5386,
-      "sha256": "6035d1afb63d3e252bc885dfe0b79ccab40f799e92d26490de7ed91de2ef44fd"
+      "bytes": 5506,
+      "sha256": "af9f43c52877f86e308fbb993635b7a2fd459f8fb3bcd140b292a67962ed794b"
     },
     {
       "path": "js/views/home.js",
-      "bytes": 19204,
-      "sha256": "6f3e5d2ededb92f4656ed81c4768ebcf9f19516601693457e2e62de6286cc23b"
+      "bytes": 19353,
+      "sha256": "1f10a4eb9ceb9ed397123c874c649aa28ad315dbbdb42d0e72901744c36101e9"
     },
     {
       "path": "js/views/mock.js",
@@ -1689,8 +1750,8 @@
     },
     {
       "path": "sw.js",
-      "bytes": 7456,
-      "sha256": "087e07df9cab6f675473858d9cf16e95ab635d79952418cbba45f26a0c766b1a"
+      "bytes": 7591,
+      "sha256": "66e0416579d5ef9c59c20ab3e1db297394ac4e1ccdb76933289e4aa04f1b6402"
     },
     {
       "path": "upper/data/reference-one.json",
@@ -1928,5 +1989,19 @@
       "sha256": "6650b187fdec742093934a363c35d78424a401b3a1664545706fd1a7166caba5"
     }
   ],
-  "totalBytes": 35514067
+  "totalBytes": 41054788,
+  "previousSourceCommit": "1ab57fb6797fe352faf54a62141d469e6773c79e",
+  "previousReleaseManifestSha256": "79fe2b2c192d29457e53eda0f8900ad152e4aa1273d071ddf23102ae99d6bc90",
+  "previousCandidateManifestSha256": "c251c0149c92f98c8c34254871773ab638a992ca3d2af49a25b19eba84a2c800",
+  "releaseMethod": "verified-hero-overlay",
+  "hero": {
+    "version": "2",
+    "presentationOnly": true,
+    "desktop": "1920x822",
+    "mobile": "1080x1920",
+    "durationSeconds": 8,
+    "webAssetCount": 6,
+    "videoNetworkOnly": true,
+    "posterOffline": true
+  }
 }
