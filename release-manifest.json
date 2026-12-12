@@ -1,8 +1,8 @@
 {
   "version": 1,
   "cache": "41",
-  "releaseStatus": "phase45-qa-candidate",
-  "releaseAllowed": false,
+  "releaseStatus": "public-self-check",
+  "releaseAllowed": true,
   "sourceCommit": "b46964ce369f139731a163b180ca7e338247d515",
   "previousProductionCommit": "918e725639d66dc2114f173e8a0c4d5edce7677e",
   "referenceCounts": {
@@ -2047,7 +2047,7 @@
   "previousSourceCommit": "4a1044b6b32b0390a62b8b01165e8abd0dbc117c",
   "previousReleaseManifestSha256": "5f6393d38fb73a0bef04a69923797cb7c42efa0d51fe40611126d9a77e2dcaa6",
   "previousCandidateManifestSha256": "c251c0149c92f98c8c34254871773ab638a992ca3d2af49a25b19eba84a2c800",
-  "releaseMethod": "verified-adult-guide-overlay-candidate",
+  "releaseMethod": "verified-adult-guide-overlay",
   "hero": {
     "version": "2",
     "presentationOnly": true,
@@ -2116,5 +2116,14 @@
     "sampleLinks": 0,
     "onlineOnly": true,
     "privateMaterialsIncluded": false
+  },
+  "approvalDate": "2026-12-13",
+  "verifiedCandidateCommit": "5e3a21f9480ff4eeb37fe97c53d120cdb7dfcaf1",
+  "qaCommit": "bc54be146c809736224eb1331833202e8e6e0292",
+  "qaRunId": 49032685695,
+  "browserRegression": {
+    "passed": 446,
+    "failed": 0,
+    "uncaught": 0
   }
 }
