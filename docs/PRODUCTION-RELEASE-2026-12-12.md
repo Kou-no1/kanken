@@ -38,4 +38,18 @@ GitHub Pagesのデプロイ成功後、`qa-extended-production-release-host.mjs 
 
 更新前コミットを復旧元として保持する。必要時はそのツリーを現在mainを親とする新しいコミットにし、履歴を巻き戻すforce pushは行わない。
 旧版で上位級画面が表示されなくても、上位級の端末内記録は削除しない。
-実際の公開結果・コミット・Actions実行番号は反映後に記録する。
+## 公開結果
+
+2026-12-12に本番反映と公開後検証を完了した。
+
+- 公開ソース：`78b2f71f7831ffdbdf8aaa9eace16c9b144452bf`。
+- 配信専用・本番main：`340c348b79b339292496ea1ed9f98807f0a3e46e`。
+- 準備CI：[48917290258](https://github.com/Kou-no1/kanken/actions/runs/48917290258)。教材エラー0・警告0、全回帰と公開パッケージの記録保持、現行v29の全323アセット照合、配信専用ブランチ生成に合格。
+- GitHub Pages：[48917859018](https://github.com/Kou-no1/kanken/actions/runs/48917859018)。build・deploy成功。
+- 配信台帳SHA-256：`0796a2ecbc578420d04acd7dd5bf09b7ccbe0ae49afd9268cac659579926f5ed`。
+- 公開後のHTTPS全件照合：台帳一致、371アセットすべてbytes/SHA-256一致、非配信11パスはすべて404。完全な結果は [production-release-host-2026-12-12.json](production-release-host-2026-12-12.json) に記録した。
+- 配信物は371アセットと台帳の計372ファイル。GitHubの配信専用ツリーをローカル公開パッケージのGit blob SHAと全件照合してからmainをfast-forwardした。
+- 公開画面の確認：級選択から両上位級への入口、準1級10,510枚・1級19,649枚の読み込み、自己確認版の表示をクラウドブラウザで確認した。実利用者の学習記録の入力・削除は行っていない。
+- 復旧用ブランチ：`backup/pre-kanken-2026-12-12`（更新前mainの`4b2b0c3`）。
+
+公式範囲・許容解答、全教材の人的校閲、iPad等の実機、実寸試し刷りは引き続き未確認である。公開後検証の成功をこれらの完了として扱わない。
