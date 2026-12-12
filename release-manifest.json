@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "cache": "34",
-  "releaseStatus": "public-self-check",
-  "releaseAllowed": true,
-  "sourceCommit": "e696c8c9699bd1a13654b9d8e3cec60cfbfab33b",
-  "previousProductionCommit": "b5f07259c8a126e3d5852d73b063f45d94c0fbe4",
+  "cache": "35",
+  "releaseStatus": "phase30-qa-candidate",
+  "releaseAllowed": false,
+  "sourceCommit": "41a426dfec91fd7f7aab57353dfde2506059c851",
+  "previousProductionCommit": "e601b0dde6acb139a994f840a1fd58560e54b2eb",
   "referenceCounts": {
     "pre1": 10510,
     "one": 19649
@@ -27,68 +27,72 @@
   ],
   "officialScopeVerified": false,
   "acceptedAnswerVerified": false,
-  "approvalDate": "2026-12-12",
   "upperServiceWorker": false,
   "changes": [
     {
-      "path": "assets/hero/kanken-v2-desktop-poster.webp",
+      "path": "css/drill.css",
+      "before": "70a4f1734e725d20e761f3135bdbb8c3ff9494c330dfe5ce1996930a0c8b88be",
+      "after": "e48939ff888771a8d9b5109fc47bc91f67e97eca046a2d006904cd7ea9d53cac"
+    },
+    {
+      "path": "js/drill-review.js",
       "before": null,
-      "after": "50070a3d569acb79f433f8e5c61a4ac11cc70fec91d6bffb91c0b4aa9bf2bc4f"
+      "after": "252d24fa7cfc8b2e47c6bd9dc5384f93ff18e03cb4d32a0cbc50841de4c03654"
     },
     {
-      "path": "assets/hero/kanken-v2-desktop-web.mp4",
+      "path": "js/recovery-lab.js",
       "before": null,
-      "after": "10e51597936526367b6759b8abdd30dadaf8fd9a83fd84cd86f5216fa4000c99"
+      "after": "674e3a2ca9cd384771a6265bab583b4ec87cd446ac88baec7d75f91fed10a9d4"
     },
     {
-      "path": "assets/hero/kanken-v2-desktop.webm",
+      "path": "js/views/catalog.js",
+      "before": "7f4ee6731e680aeec8274ee9065d6adace48a55c5eb419994912c036b99f9d0a",
+      "after": "2b2c490764a6a534ca82463e0a45fe5f8636f123f45fef7a58f23f63569bb3c5"
+    },
+    {
+      "path": "js/views/drill-review.js",
       "before": null,
-      "after": "a57f6157f2cd6c0cce5bfcbe8fdf9d17b827d66b784937a4ba7f7cbba2549607"
+      "after": "4593ec06a357a2633e816d9991dbe6ef3d3fed4f30f0d1549f7b0486f859a564"
     },
     {
-      "path": "assets/hero/kanken-v2-mobile-poster.webp",
+      "path": "js/views/drill.js",
+      "before": "cf8e695cc53295849438f391aca1717236aacd9b92c54899b76a2a94acbdba32",
+      "after": "7bd95dbc6ef312e30bc6cd05d556de2c859772626c09cb7033fd1de5d1a9975b"
+    },
+    {
+      "path": "js/views/plan.js",
+      "before": "c5e3cc5a8c2a9c51f1e0bfd3ef47ce5cbb7499065a9ebedad8b5743bf0d117a1",
+      "after": "47ed8593427e08e64266dfaef8e0a97fdda00bbe5d202855d4e831c0744df484"
+    },
+    {
+      "path": "js/views/related-review.js",
       "before": null,
-      "after": "831e7f00517a006e6a295b2c76e35eabdbc7ac1cff728e1cd9207160e30e36da"
+      "after": "1253e330d8f111f53f7e6761a44f0becbe43e468ba7fca3865ae42cb6e4a6a07"
     },
     {
-      "path": "assets/hero/kanken-v2-mobile-web.mp4",
-      "before": null,
-      "after": "73bd04a10b02d34752d7f446f5518be01a43f02f55f79eb19a6fc07104d5da07"
+      "path": "js/views/review.js",
+      "before": "8f6affe0feceae927ef60c3f60a381c73888e745bc618b59e4090befeb52d262",
+      "after": "6c14ad05c9170de55f65f7a308cb122a368e82bb13b416693445bc65f747e753"
     },
     {
-      "path": "assets/hero/kanken-v2-mobile.webm",
-      "before": null,
-      "after": "87965654a2765fb38ea030b9473b44e8f10223b1365fc3c800ce85375b8ca82c"
+      "path": "js/views/stats.js",
+      "before": "85786ec4fe278150520ca34e31cc1ad353086845348c9f1f5151aff794ccb5d0",
+      "after": "5b33000b31dbff9dbd721ef13953d88c1cb614457e79155c7cd31ad3b717c128"
     },
     {
-      "path": "css/hero.css",
-      "before": null,
-      "after": "5781a2908c18a3aec7e9555645ade86c54414ee542156e3ab8a5079a80229e73"
+      "path": "js/views/worksheet.js",
+      "before": "ff886ea63e2108e4b36378cae68ec1f537087c087c4be3edac81fca05593c031",
+      "after": "a1f87822c682b9895e1ef387ad24e55a0b2d4a557ecfdd7fe82e625640051bc8"
     },
     {
-      "path": "index.html",
-      "before": "0abf75bf222590de541f6caff0a9a6718412d6678db8852ff5ae185a96aaa304",
-      "after": "8e09384303d98de8fe5e140ed70645fb390c4e7e1c24a7bffa3b8b0163ba92e2"
-    },
-    {
-      "path": "js/hero.js",
-      "before": null,
-      "after": "9ffdf21adf4f9c7043b34afe5e73853e66f47ec47892026a1d1be1a4e8dfffee"
-    },
-    {
-      "path": "js/views/grades.js",
-      "before": "6035d1afb63d3e252bc885dfe0b79ccab40f799e92d26490de7ed91de2ef44fd",
-      "after": "af9f43c52877f86e308fbb993635b7a2fd459f8fb3bcd140b292a67962ed794b"
-    },
-    {
-      "path": "js/views/home.js",
-      "before": "6f3e5d2ededb92f4656ed81c4768ebcf9f19516601693457e2e62de6286cc23b",
-      "after": "1f10a4eb9ceb9ed397123c874c649aa28ad315dbbdb42d0e72901744c36101e9"
+      "path": "js/worksheet.js",
+      "before": "1d19aeeb237ccf6e4e595a4124ea55c33aedca95f8e4ef4dff0225e2b9882747",
+      "after": "b52fec12c3e531a69ff1e6570200bf4a95fffd46c7c0266fc97a461155380b67"
     },
     {
       "path": "sw.js",
-      "before": "087e07df9cab6f675473858d9cf16e95ab635d79952418cbba45f26a0c766b1a",
-      "after": "66e0416579d5ef9c59c20ab3e1db297394ac4e1ccdb76933289e4aa04f1b6402"
+      "before": "66e0416579d5ef9c59c20ab3e1db297394ac4e1ccdb76933289e4aa04f1b6402",
+      "after": "d4ade1bdac5456d454c63ecc59d97d8fe0dbfb525b9c922be0977b6768aad2cd"
     }
   ],
   "removedFiles": [],
@@ -150,8 +154,8 @@
     },
     {
       "path": "css/drill.css",
-      "bytes": 9972,
-      "sha256": "70a4f1734e725d20e761f3135bdbb8c3ff9494c330dfe5ce1996930a0c8b88be"
+      "bytes": 13762,
+      "sha256": "e48939ff888771a8d9b5109fc47bc91f67e97eca046a2d006904cd7ea9d53cac"
     },
     {
       "path": "css/gamify.css",
@@ -1524,6 +1528,11 @@
       "sha256": "37be6d9d121a7b49a736731d7f64629fdcacde50343527e111a8686b2d173aed"
     },
     {
+      "path": "js/drill-review.js",
+      "bytes": 2868,
+      "sha256": "252d24fa7cfc8b2e47c6bd9dc5384f93ff18e03cb4d32a0cbc50841de4c03654"
+    },
+    {
       "path": "js/drill-training.js",
       "bytes": 5116,
       "sha256": "24a210e64b25b0d5470082f91b662b0a26e39655ff4d61e38b9cb11ee3f00741"
@@ -1604,6 +1613,11 @@
       "sha256": "5086110c829e1a651f614d403706f98cfc18533ada048c4c7052823f7d6900da"
     },
     {
+      "path": "js/recovery-lab.js",
+      "bytes": 4404,
+      "sha256": "674e3a2ca9cd384771a6265bab583b4ec87cd446ac88baec7d75f91fed10a9d4"
+    },
+    {
       "path": "js/retry24.js",
       "bytes": 11269,
       "sha256": "033df295036d4b0aa5720bea3b2ffda44b2763d1f86f9ab19556b9373d9f26f1"
@@ -1665,8 +1679,8 @@
     },
     {
       "path": "js/views/catalog.js",
-      "bytes": 15919,
-      "sha256": "7f4ee6731e680aeec8274ee9065d6adace48a55c5eb419994912c036b99f9d0a"
+      "bytes": 16090,
+      "sha256": "2b2c490764a6a534ca82463e0a45fe5f8636f123f45fef7a58f23f63569bb3c5"
     },
     {
       "path": "js/views/diagnostic.js",
@@ -1674,9 +1688,14 @@
       "sha256": "67cfc52fda2c449cc3aa70779cb6c5fef80da862f56bbbf53d2183aa56fc64a4"
     },
     {
+      "path": "js/views/drill-review.js",
+      "bytes": 5417,
+      "sha256": "4593ec06a357a2633e816d9991dbe6ef3d3fed4f30f0d1549f7b0486f859a564"
+    },
+    {
       "path": "js/views/drill.js",
-      "bytes": 23230,
-      "sha256": "cf8e695cc53295849438f391aca1717236aacd9b92c54899b76a2a94acbdba32"
+      "bytes": 23961,
+      "sha256": "7bd95dbc6ef312e30bc6cd05d556de2c859772626c09cb7033fd1de5d1a9975b"
     },
     {
       "path": "js/views/grades.js",
@@ -1695,8 +1714,8 @@
     },
     {
       "path": "js/views/plan.js",
-      "bytes": 6111,
-      "sha256": "c5e3cc5a8c2a9c51f1e0bfd3ef47ce5cbb7499065a9ebedad8b5743bf0d117a1"
+      "bytes": 6775,
+      "sha256": "47ed8593427e08e64266dfaef8e0a97fdda00bbe5d202855d4e831c0744df484"
     },
     {
       "path": "js/views/quality.js",
@@ -1704,9 +1723,14 @@
       "sha256": "df36c9b6a237db3ca5f6c15f25d54536d5161096103daf8fa1cec0259d697fb4"
     },
     {
+      "path": "js/views/related-review.js",
+      "bytes": 3755,
+      "sha256": "1253e330d8f111f53f7e6761a44f0becbe43e468ba7fca3865ae42cb6e4a6a07"
+    },
+    {
       "path": "js/views/review.js",
-      "bytes": 16682,
-      "sha256": "8f6affe0feceae927ef60c3f60a381c73888e745bc618b59e4090befeb52d262"
+      "bytes": 17966,
+      "sha256": "6c14ad05c9170de55f65f7a308cb122a368e82bb13b416693445bc65f747e753"
     },
     {
       "path": "js/views/settings.js",
@@ -1715,8 +1739,8 @@
     },
     {
       "path": "js/views/stats.js",
-      "bytes": 5451,
-      "sha256": "85786ec4fe278150520ca34e31cc1ad353086845348c9f1f5151aff794ccb5d0"
+      "bytes": 7986,
+      "sha256": "5b33000b31dbff9dbd721ef13953d88c1cb614457e79155c7cd31ad3b717c128"
     },
     {
       "path": "js/views/step.js",
@@ -1735,13 +1759,13 @@
     },
     {
       "path": "js/views/worksheet.js",
-      "bytes": 10114,
-      "sha256": "ff886ea63e2108e4b36378cae68ec1f537087c087c4be3edac81fca05593c031"
+      "bytes": 11187,
+      "sha256": "a1f87822c682b9895e1ef387ad24e55a0b2d4a557ecfdd7fe82e625640051bc8"
     },
     {
       "path": "js/worksheet.js",
-      "bytes": 4241,
-      "sha256": "1d19aeeb237ccf6e4e595a4124ea55c33aedca95f8e4ef4dff0225e2b9882747"
+      "bytes": 4364,
+      "sha256": "b52fec12c3e531a69ff1e6570200bf4a95fffd46c7c0266fc97a461155380b67"
     },
     {
       "path": "manifest.json",
@@ -1750,8 +1774,8 @@
     },
     {
       "path": "sw.js",
-      "bytes": 7591,
-      "sha256": "66e0416579d5ef9c59c20ab3e1db297394ac4e1ccdb76933289e4aa04f1b6402"
+      "bytes": 7709,
+      "sha256": "d4ade1bdac5456d454c63ecc59d97d8fe0dbfb525b9c922be0977b6768aad2cd"
     },
     {
       "path": "upper/data/reference-one.json",
@@ -1989,11 +2013,11 @@
       "sha256": "6650b187fdec742093934a363c35d78424a401b3a1664545706fd1a7166caba5"
     }
   ],
-  "totalBytes": 41054788,
-  "previousSourceCommit": "1ab57fb6797fe352faf54a62141d469e6773c79e",
-  "previousReleaseManifestSha256": "79fe2b2c192d29457e53eda0f8900ad152e4aa1273d071ddf23102ae99d6bc90",
+  "totalBytes": 41081721,
+  "previousSourceCommit": "e696c8c9699bd1a13654b9d8e3cec60cfbfab33b",
+  "previousReleaseManifestSha256": "890ca7202bcb251521e124eb6d448da2296fe248f268a29408947f9aac10649a",
   "previousCandidateManifestSha256": "c251c0149c92f98c8c34254871773ab638a992ca3d2af49a25b19eba84a2c800",
-  "releaseMethod": "verified-hero-overlay",
+  "releaseMethod": "verified-recovery-overlay-candidate",
   "hero": {
     "version": "2",
     "presentationOnly": true,

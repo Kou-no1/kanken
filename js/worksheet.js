@@ -1,3 +1,4 @@
+import {explicitStudyKeys} from './recovery-lab.js';
 // 紙の復習プリント。学習記録は読み取り専用。教材の出典・校閲状態を変更しない。
 export function eligibleQuestion(q) {
   if (!q || !['yomi','kakitori'].includes(q.field) || q.needsReview || q.sourceConfidence !== 'high') return false;
@@ -9,11 +10,11 @@ export function eligibleQuestion(q) {
   return answers.length>0 && answers.every(a=>typeof a==='string' && a.trim() && a.length<=30);
 }
 
-export function prepareWorksheet(questions, {limit=10, field='all'}={}) {
+export function prepareWorksheet(questions, {limit=10, field='all', target='all'}={}) {
   const max=[5,10,20].includes(Number(limit))?Number(limit):10;
   const seenIds=new Set(), seenPrompts=new Set(), out=[];
   for(const q of questions||[]){
-    if(!eligibleQuestion(q) || (field!=='all'&&q.field!==field))continue;
+    if(!eligibleQuestion(q) || (field!=='all'&&q.field!==field) || (target!=='all'&&explicitStudyKeys(q).char!==target))continue;
     const id=q.itemId||q.id;
     const key=q.field+'|'+q.prompt.trim().replace(/\s+/g,' ')+'|'+(q.context||'').trim();
     if(typeof id!=='string'||!id||seenIds.has(id)||seenPrompts.has(key))continue;

@@ -1,3 +1,5 @@
+import {focusFieldCounts} from '../recovery-lab.js';
+import {DRILL_FIELD_DEFINITIONS} from '../scoring.js';
 // 漢検4級アプリ — 24時間リトライを最優先する弱点復習
 import { createHandwriteCanvas } from '../handwrite.js';
 import { mountWritingGrid } from '../handwrite-grid.js';
@@ -28,6 +30,9 @@ export async function renderFocus({outlet,signal}) {
   const state=loadState(),entries=getFocusCandidates(state),questions=await resolveLearningItems(entries);
   if(signal?.aborted)return;
   let sessionCleanup=null,starting=false;
+  const fieldCounts=focusFieldCounts(questions),labels=new Map(DRILL_FIELD_DEFINITIONS.map(f=>[f.id,f.label]));
+  const requested=new URLSearchParams(location.hash.split('?')[1]||'').get('field');
+  let selected=fieldCounts.has(requested)?requested:'all';
   const blocked=(state.retryQueue||[]).length+(state.requireRelearn||[]).length;
   outlet.innerHTML=`<section class="plan-page" aria-labelledby="focus-title">
     <div class="page-heading"><div><p class="page-eyebrow">間違いから学ぶ</p><h1 id="focus-title">苦手集中特訓</h1></div><a class="secondary-button" href="#/home">ホームへ</a></div>
@@ -35,22 +40,30 @@ export async function renderFocus({outlet,signal}) {
     <h2>特訓できる問題 ${questions.length}問</h2>
     <p>過去の誤答や「惜しい」の記録から、未習得の問題を優先します。今日まだ特訓していない問題が先に出ます。</p>
     <p>24時間リトライ・要注意の学び直しは通常の復習で扱い、期限を守ります。${blocked?' 現在'+blocked+'件のリトライ・学び直しが登録されています。':''}</p>
-    ${questions.length?`<h3>何問に取り組む？</h3><div class="focus-options">${[5,10,20].filter((n,i,a)=>i===0||questions.length>a[i-1]).map(n=>`<button type="button" class="focus-size" data-focus-size="${n}"><strong>${Math.min(n,questions.length)}問</strong><span>苦手問題を解く ›</span></button>`).join('')}</div>`:'<p class="plan-status">まだ特訓対象の問題はありません。学習やドリルで間違えた問題がここに集まります。</p>'}
+    <h3>どの分野を特訓する？</h3><div class="plan-options" data-focus-fields role="group" aria-label="特訓する分野"></div><div data-focus-sets aria-live="polite"></div>
     ${entries.length!==questions.length?`<p class="source-note">教材から解決できた${questions.length}問だけを表示しています。未取得・削除済みの問題は出題しません。</p>`:''}
     <div class="button-row"><a class="secondary-button" href="#/review">今日の復習へ</a><a class="secondary-button" href="#/worksheet">苦手プリントを作る</a><a class="secondary-button" href="#/drill">分野別ドリルへ</a></div></article></section>`;
-  outlet.querySelectorAll('[data-focus-size]').forEach(button=>button.addEventListener('click',async()=>{
+  function drawFocus(){
+    const fieldHost=outlet.querySelector('[data-focus-fields]'),setHost=outlet.querySelector('[data-focus-sets]');
+    fieldHost.innerHTML=[['all',questions.length],...fieldCounts].map(([id,count])=>'<button type="button" data-focus-field="'+escapeHtml(id)+'" aria-pressed="'+(id===selected)+'">'+escapeHtml(id==='all'?'すべて':labels.get(id)||'その他の分野')+'<br>'+count+'問</button>').join('');
+    const count=selected==='all'?questions.length:fieldCounts.get(selected)||0;
+    setHost.innerHTML=count?'<h3>何問に取り組む？</h3><div class="focus-options">'+[5,10,20].filter((n,i,a)=>i===0||count>a[i-1]).map(n=>'<button type="button" class="focus-size" data-focus-size="'+n+'"><strong>'+Math.min(n,count)+'問</strong><span>苦手問題を解く ›</span></button>').join('')+'</div>':'<p class="plan-status">この条件で特訓できる問題はありません。</p>';
+    fieldHost.querySelectorAll('[data-focus-field]').forEach(button=>button.addEventListener('click',()=>{if(starting)return;selected=button.dataset.focusField;drawFocus();fieldHost.querySelector('[aria-pressed=true]')?.focus();}));
+    setHost.querySelectorAll('[data-focus-size]').forEach(button=>button.addEventListener('click',async()=>{
     if(starting||signal?.aborted)return;starting=true;
     outlet.querySelectorAll('[data-focus-size]').forEach(b=>b.disabled=true);
     try {
       const latest=loadState(),allowed=new Set(getFocusCandidates(latest).map(x=>x.itemId));
-      const set=chooseFocusSet(questions.filter(q=>allowed.has(q.itemId)),Number(button.dataset.focusSize));
+      const set=chooseFocusSet(questions.filter(q=>allowed.has(q.itemId)&&(selected==='all'||q.field===selected)),Number(button.dataset.focusSize));
       sessionCleanup=await renderReview({outlet,signal,focusQuestions:set});
       if(signal?.aborted&&typeof sessionCleanup==='function')sessionCleanup();
     }catch(_error){
       if(signal?.aborted)return;
       outlet.innerHTML='<section class="empty-state" role="alert"><div><h1>特訓を開けませんでした</h1><p>記録と教材の読み込みを確認してください。</p><a class="primary-button" href="#/home">ホームへ戻る</a></div></section>';
     }
-  }));
+    }));
+  }
+  drawFocus();
   return ()=>{if(typeof sessionCleanup==='function')sessionCleanup();};
 }
 
