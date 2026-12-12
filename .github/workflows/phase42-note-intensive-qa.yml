@@ -1,0 +1,27 @@
+name: Kanken Phase42 intensive product draft QA
+on:
+  push:
+    branches: ['feature/phase42-note-intensive-20261212']
+permissions:
+  contents: read
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate and render both draft products
+        run: |
+          node tools/build-note-mini-pack.mjs
+          node tools/build-note-intensive-pack.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phase42-product-draft-previews-not-for-sale
+          path: |
+            tools/out/note-mini-pack-draft/
+            tools/out/note-intensive-pack-draft/
+          retention-days: 7
