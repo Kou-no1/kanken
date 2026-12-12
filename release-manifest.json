@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "cache": "35",
-  "releaseStatus": "public-self-check",
-  "releaseAllowed": true,
-  "sourceCommit": "94fd30db1c83dff05d1ea54553bd977747f04305",
-  "previousProductionCommit": "e601b0dde6acb139a994f840a1fd58560e54b2eb",
+  "cache": "36",
+  "releaseStatus": "phase32-qa-candidate",
+  "releaseAllowed": false,
+  "sourceCommit": "ad6c7bf22dcd4951a19f78fe705f6c18c79e21cc",
+  "previousProductionCommit": "79d29c0965597f341c398160e372a1d661c2954c",
   "referenceCounts": {
     "pre1": 10510,
     "one": 19649
@@ -30,69 +30,44 @@
   "upperServiceWorker": false,
   "changes": [
     {
-      "path": "css/drill.css",
-      "before": "70a4f1734e725d20e761f3135bdbb8c3ff9494c330dfe5ce1996930a0c8b88be",
-      "after": "e48939ff888771a8d9b5109fc47bc91f67e97eca046a2d006904cd7ea9d53cac"
-    },
-    {
-      "path": "js/drill-review.js",
-      "before": null,
-      "after": "d939c64a5d6529021c0c3cde2382fcaba94981dc39d65c59e28cf159888c125e"
-    },
-    {
-      "path": "js/recovery-lab.js",
-      "before": null,
-      "after": "674e3a2ca9cd384771a6265bab583b4ec87cd446ac88baec7d75f91fed10a9d4"
+      "path": "css/stats-settings.css",
+      "before": "e661f8faa2ae0649830fc32e1630712f4422298c5a47b922f69d1527cac6a95b",
+      "after": "bf499f87ed0ca314bc7bdb1cd3b4aeb722192b3a0a7d365fd3b6ca08508fb7d1"
     },
     {
       "path": "js/views/catalog.js",
-      "before": "7f4ee6731e680aeec8274ee9065d6adace48a55c5eb419994912c036b99f9d0a",
-      "after": "2b2c490764a6a534ca82463e0a45fe5f8636f123f45fef7a58f23f63569bb3c5"
-    },
-    {
-      "path": "js/views/drill-review.js",
-      "before": null,
-      "after": "00f7e865a03d23cda4b40effe5b3c943b3a3302e439e04da1fcdd5b01fef5810"
-    },
-    {
-      "path": "js/views/drill.js",
-      "before": "cf8e695cc53295849438f391aca1717236aacd9b92c54899b76a2a94acbdba32",
-      "after": "7bd95dbc6ef312e30bc6cd05d556de2c859772626c09cb7033fd1de5d1a9975b"
-    },
-    {
-      "path": "js/views/plan.js",
-      "before": "c5e3cc5a8c2a9c51f1e0bfd3ef47ce5cbb7499065a9ebedad8b5743bf0d117a1",
-      "after": "3af17e68dad2f489feca3c49a6910ba63d8e76f4a134a49a814aff27b78f5ef0"
-    },
-    {
-      "path": "js/views/related-review.js",
-      "before": null,
-      "after": "1253e330d8f111f53f7e6761a44f0becbe43e468ba7fca3865ae42cb6e4a6a07"
+      "before": "2b2c490764a6a534ca82463e0a45fe5f8636f123f45fef7a58f23f63569bb3c5",
+      "after": "c85193ad5dd6e59cea3a16e7ec9a268a60b088e04529c717bbf8690bb42dd223"
     },
     {
       "path": "js/views/review.js",
-      "before": "8f6affe0feceae927ef60c3f60a381c73888e745bc618b59e4090befeb52d262",
-      "after": "45b0b82469110582d5d4c46f04e49ac7806599ef812f6901ae685dcce733c39a"
+      "before": "45b0b82469110582d5d4c46f04e49ac7806599ef812f6901ae685dcce733c39a",
+      "after": "146865af636b0aca12291f407ea67f1ed8bfc5c9c5a9c1aa310dbc899481cf41"
     },
     {
       "path": "js/views/stats.js",
-      "before": "85786ec4fe278150520ca34e31cc1ad353086845348c9f1f5151aff794ccb5d0",
-      "after": "8fc1b45b7ef25ac6246834981761ddf1f0ec38da365c0dffbc67d01878adc158"
+      "before": "8fc1b45b7ef25ac6246834981761ddf1f0ec38da365c0dffbc67d01878adc158",
+      "after": "49f5795794e602c5c5bbd36579ff59718c9b94e13fe4e605b15dc8c595d9e0a3"
+    },
+    {
+      "path": "js/views/weakness-analysis.js",
+      "before": null,
+      "after": "7d2eb2f189ba22f70dbd657b6b61a28134c8d52681ee8fe5c591efb9d7a42528"
     },
     {
       "path": "js/views/worksheet.js",
-      "before": "ff886ea63e2108e4b36378cae68ec1f537087c087c4be3edac81fca05593c031",
-      "after": "8a11b238062b1877b1822b96acdb129b8ea214da42465a1519c1063071165237"
+      "before": "8a11b238062b1877b1822b96acdb129b8ea214da42465a1519c1063071165237",
+      "after": "2af079d95bec5792958d34a11dfcf5063c1050498f01105394ec707646097ec2"
     },
     {
-      "path": "js/worksheet.js",
-      "before": "1d19aeeb237ccf6e4e595a4124ea55c33aedca95f8e4ef4dff0225e2b9882747",
-      "after": "bab77681ce83227ab807115d56f1a9b042005b7c034dc4ff3ab63eb6a70c6d59"
+      "path": "js/weakness-analysis.js",
+      "before": null,
+      "after": "93974c77c6b25d278dd976d57690d9b93378f2260ea3c34b686a88b115a8f87c"
     },
     {
       "path": "sw.js",
-      "before": "66e0416579d5ef9c59c20ab3e1db297394ac4e1ccdb76933289e4aa04f1b6402",
-      "after": "d4ade1bdac5456d454c63ecc59d97d8fe0dbfb525b9c922be0977b6768aad2cd"
+      "before": "d4ade1bdac5456d454c63ecc59d97d8fe0dbfb525b9c922be0977b6768aad2cd",
+      "after": "ed1fed7b22840e1499e3cfabc6d6b9f8eda9c003f5988a6ffb4a42702393acbe"
     }
   ],
   "removedFiles": [],
@@ -189,8 +164,8 @@
     },
     {
       "path": "css/stats-settings.css",
-      "bytes": 6340,
-      "sha256": "e661f8faa2ae0649830fc32e1630712f4422298c5a47b922f69d1527cac6a95b"
+      "bytes": 7929,
+      "sha256": "bf499f87ed0ca314bc7bdb1cd3b4aeb722192b3a0a7d365fd3b6ca08508fb7d1"
     },
     {
       "path": "css/strokes.css",
@@ -1679,8 +1654,8 @@
     },
     {
       "path": "js/views/catalog.js",
-      "bytes": 16090,
-      "sha256": "2b2c490764a6a534ca82463e0a45fe5f8636f123f45fef7a58f23f63569bb3c5"
+      "bytes": 16134,
+      "sha256": "c85193ad5dd6e59cea3a16e7ec9a268a60b088e04529c717bbf8690bb42dd223"
     },
     {
       "path": "js/views/diagnostic.js",
@@ -1729,8 +1704,8 @@
     },
     {
       "path": "js/views/review.js",
-      "bytes": 18113,
-      "sha256": "45b0b82469110582d5d4c46f04e49ac7806599ef812f6901ae685dcce733c39a"
+      "bytes": 18539,
+      "sha256": "146865af636b0aca12291f407ea67f1ed8bfc5c9c5a9c1aa310dbc899481cf41"
     },
     {
       "path": "js/views/settings.js",
@@ -1739,8 +1714,8 @@
     },
     {
       "path": "js/views/stats.js",
-      "bytes": 8044,
-      "sha256": "8fc1b45b7ef25ac6246834981761ddf1f0ec38da365c0dffbc67d01878adc158"
+      "bytes": 8458,
+      "sha256": "49f5795794e602c5c5bbd36579ff59718c9b94e13fe4e605b15dc8c595d9e0a3"
     },
     {
       "path": "js/views/step.js",
@@ -1758,9 +1733,19 @@
       "sha256": "c510f91d99f4115fd3b2800595869cbce13ca65e877fee56e73e20670afde1a2"
     },
     {
+      "path": "js/views/weakness-analysis.js",
+      "bytes": 8156,
+      "sha256": "7d2eb2f189ba22f70dbd657b6b61a28134c8d52681ee8fe5c591efb9d7a42528"
+    },
+    {
       "path": "js/views/worksheet.js",
-      "bytes": 11245,
-      "sha256": "8a11b238062b1877b1822b96acdb129b8ea214da42465a1519c1063071165237"
+      "bytes": 11541,
+      "sha256": "2af079d95bec5792958d34a11dfcf5063c1050498f01105394ec707646097ec2"
+    },
+    {
+      "path": "js/weakness-analysis.js",
+      "bytes": 3672,
+      "sha256": "93974c77c6b25d278dd976d57690d9b93378f2260ea3c34b686a88b115a8f87c"
     },
     {
       "path": "js/worksheet.js",
@@ -1774,8 +1759,8 @@
     },
     {
       "path": "sw.js",
-      "bytes": 7709,
-      "sha256": "d4ade1bdac5456d454c63ecc59d97d8fe0dbfb525b9c922be0977b6768aad2cd"
+      "bytes": 7777,
+      "sha256": "ed1fed7b22840e1499e3cfabc6d6b9f8eda9c003f5988a6ffb4a42702393acbe"
     },
     {
       "path": "upper/data/reference-one.json",
@@ -2013,11 +1998,11 @@
       "sha256": "6650b187fdec742093934a363c35d78424a401b3a1664545706fd1a7166caba5"
     }
   ],
-  "totalBytes": 41082198,
-  "previousSourceCommit": "e696c8c9699bd1a13654b9d8e3cec60cfbfab33b",
-  "previousReleaseManifestSha256": "890ca7202bcb251521e124eb6d448da2296fe248f268a29408947f9aac10649a",
+  "totalBytes": 41096863,
+  "previousSourceCommit": "94fd30db1c83dff05d1ea54553bd977747f04305",
+  "previousReleaseManifestSha256": "88edf46fa4466645d017bb829823b30f797f2bc4c170c1d8422f76b7b2bfbc0e",
   "previousCandidateManifestSha256": "c251c0149c92f98c8c34254871773ab638a992ca3d2af49a25b19eba84a2c800",
-  "releaseMethod": "verified-recovery-overlay",
+  "releaseMethod": "verified-weakness-overlay-candidate",
   "hero": {
     "version": "2",
     "presentationOnly": true,
@@ -2027,14 +2012,5 @@
     "webAssetCount": 6,
     "videoNetworkOnly": true,
     "posterOffline": true
-  },
-  "approvalDate": "2026-12-12",
-  "verifiedCandidateCommit": "a30f48c9410909adbfabab943326418463f2624c",
-  "qaCommit": "728a892e5cda4ebfe106d0f668a6f4655e1af7ee",
-  "qaRunId": 48955728843,
-  "browserRegression": {
-    "passed": 446,
-    "failed": 0,
-    "uncaught": 0
   }
 }

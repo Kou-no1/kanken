@@ -22,6 +22,7 @@ export async function renderCatalog({outlet,signal}){
  const entry=new URLSearchParams(location.hash.split('?')[1]||'');
  let query=(entry.get('q')||'').slice(0,60),strokes='',radical='';
  if(entry.get('tab')==='word')tab='word';
+ if(entry.get('scope')==='all')scope='all';
  let cards=[],cardIndex=0,revealed=false;
  const alive=()=>!signal?.aborted;
  outlet.innerHTML=`<section class="catalog-page atlas-page" aria-labelledby="atlas-title">

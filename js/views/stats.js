@@ -1,5 +1,6 @@
 // 学習記録と家庭向けの集計を表示する。
 import {summarizeFamilyReport} from '../recovery-lab.js';
+import {mountWeaknessAnalysis} from './weakness-analysis.js';
 // 漢検まなび帖 — 模試推移と分野別到達度の記録画面
 import { loadState } from '../store.js';
 import { DRILL_FIELD_DEFINITIONS, getExamDefinition } from '../scoring.js';
@@ -29,7 +30,7 @@ function scoreDenominator(score, exam) {
   return Math.max(1, Number(score.possible) || Number(exam.totalPoints) || 200);
 }
 
-export function renderStats({ outlet }) {
+export function renderStats({ outlet, signal }) {
   const profile = getGradeProfile();
   const exam = getExamDefinition();
   const state = loadState();
@@ -56,13 +57,14 @@ export function renderStats({ outlet }) {
         <div class="mock-score-table">${practiceScores.map((score) => `<div><span>${score.date || '日付なし'}</span><strong>${Number(score.total) || 0} / ${scoreDenominator(score, exam)}点</strong><small>練習検定・合否判定なし</small></div>`).join('')}</div>
       </article>` : ''}
       <article class="card chart-card recovery-family" aria-labelledby="family-title"><h2 id="family-title">家庭でふり返る学習レポート</h2><p>この端末の記録のみを集計します。名前の登録・新たな外部送信はありません。</p><div class="plan-options" role="group" aria-label="集計期間">${[7,14,30].map(n=>`<button type="button" data-family-days="${n}">${n}日間</button>`).join('')}</div><div data-family-report aria-live="polite"></div><div class="button-row"><a class="secondary-button" href="#/focus">苦手特訓へ</a><a class="secondary-button" href="#/worksheet">家庭用プリントへ</a><a class="secondary-button" href="#/plan">学習計画へ</a></div></article>
+      <section class="weakness-dashboard" data-weakness-dashboard aria-label="誤答と苦手漢字の分析"></section>
       <div class="stats-grid">
         <article class="card chart-card">
           <div class="chart-heading"><div><h2>模試スコアの推移</h2><p>赤い点線は合格ラインの${exam.passScore}点</p></div><a href="#/mock" class="secondary-button">模試へ</a></div>
           <canvas class="stats-canvas" data-score-chart aria-label="模試スコア推移グラフ"></canvas>
         </article>
         <article class="card chart-card">
-          <div class="chart-heading"><div><h2>分野別の到達度</h2><p>外側に近いほど正答率が高い分野。未練習の分野も0として表示します。</p></div><a href="#/drill" class="secondary-button">おすすめの特訓へ</a></div>
+          <div class="chart-heading"><div><h2>従来の分野別集計</h2><p>全期間の記録です。未練習はグラフ上0として描画されるため、評価には上の誤答傾向をご利用ください。</p></div><a href="#/drill" class="secondary-button">おすすめの特訓へ</a></div>
           <canvas class="stats-canvas" data-radar-chart aria-label="分野別到達度レーダーチャート"></canvas>
         </article>
       </div>
@@ -83,6 +85,7 @@ export function renderStats({ outlet }) {
   }
   outlet.querySelectorAll('[data-family-days]').forEach(b=>b.addEventListener('click',()=>drawFamily(Number(b.dataset.familyDays))));
   drawFamily(7);
+  const stopWeakness=mountWeaknessAnalysis(outlet.querySelector('[data-weakness-dashboard]'),{state,sessions,definitions:DRILL_FIELD_DEFINITIONS,signal});
   const scoreCanvas = outlet.querySelector('[data-score-chart]');
   const radarCanvas = outlet.querySelector('[data-radar-chart]');
   const labels = DRILL_FIELD_DEFINITIONS.map((field) => field.label.replace('漢字と', '').replace('・部首名', ''));
@@ -93,6 +96,7 @@ export function renderStats({ outlet }) {
   }));
   const stopRadar = observeChart(radarCanvas, () => drawRadar(radarCanvas, labels, values));
   return () => {
+    stopWeakness();
     stopScore();
     stopRadar();
   };

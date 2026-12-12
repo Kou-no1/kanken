@@ -75,3 +75,21 @@
   .settings-message { color: #d9f3e5; background: #234637; }
   .settings-message[data-type="error"] { color: #f4dcd8; background: #4b2e2d; }
 }
+
+/* Phase31–32 誤答傾向と苦手漢字マップ。色だけで状態を伝えない。 */
+.weakness-dashboard{display:grid;gap:16px;margin:16px 0;min-width:0}
+.weakness-analysis{display:grid;gap:12px;min-width:0;overflow-wrap:anywhere}
+.weakness-analysis h2,.weakness-analysis h3,.weakness-analysis p{margin:0}
+.weakness-analysis .plan-options button,.weakness-analysis a,.weakness-analysis button{min-height:48px;white-space:normal;overflow-wrap:anywhere}
+.weakness-trend-list{display:grid;gap:8px;margin-top:12px}
+.weakness-trend-row,.weakness-next,.weakness-kanji-detail{border:1px solid var(--line);border-radius:10px;padding:12px;display:grid;gap:6px;min-width:0}
+.weakness-trend-row meter{width:100%;height:14px}
+.weakness-trend-row small{color:var(--muted)}
+.weakness-kanji-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,105px),1fr));gap:8px}
+.weakness-kanji-card{display:grid;gap:3px;justify-items:center;padding:10px;border:1px solid var(--line);background:var(--paper-raised);color:var(--ink);border-radius:12px;cursor:pointer;min-width:0}
+.weakness-kanji-card strong{font-size:2rem;line-height:1.2}
+.weakness-kanji-card small,.weakness-kanji-card span{font-size:.75rem}
+.weakness-analysis [aria-pressed=true]{outline:2px solid var(--action-focus);outline-offset:-3px}
+.weakness-analysis button:focus-visible,.weakness-analysis a:focus-visible{outline:3px solid var(--action-focus);outline-offset:2px}
+.weakness-analysis [hidden]{display:none!important}
+@media(max-width:480px){.weakness-kanji-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
