@@ -42,3 +42,18 @@
 
 /* 完了検定の比較・選択した分野の復習。数値と文字を併用する。 */
 .mock-analysis,.mock-analysis article,[data-mock-target-review]{min-width:0;overflow-wrap:anywhere}.mock-analysis .mock-final-link{display:inline-flex;align-items:center;min-height:44px;max-width:100%;white-space:normal}.mock-analysis progress{width:100%}[data-mock-target-review] .buttons{flex-wrap:wrap}[data-mock-target-review] h4{margin:.45em 0}[data-mock-target-count]{font-weight:700}
+
+/* Phase38：上位級の出典・複数読みの確認。 */
+.upper-evidence,.upper-evidence-detail,.upper-evidence-detail-list,.upper-evidence-card{display:grid;gap:12px;min-width:0;overflow-wrap:anywhere}
+.upper-evidence h2,.upper-evidence h3,.upper-evidence h4,.upper-evidence p{margin:0}
+.upper-evidence [hidden],.upper-evidence-note [hidden]{display:none!important}
+.upper-evidence button,.upper-evidence a,.upper-evidence summary,.upper-evidence-note summary{min-height:48px;white-space:normal;overflow-wrap:anywhere}
+.upper-evidence-metrics,.upper-evidence-source-grid,.upper-evidence-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:8px;min-width:0}
+.upper-evidence-tile,.upper-evidence-card{display:grid;gap:6px;min-width:0;padding:12px;border:1px solid var(--line);border-radius:12px;text-align:left;overflow-wrap:anywhere}
+.upper-evidence-tile strong{font-size:1.35rem}
+.upper-evidence-search{display:grid;gap:6px;font-weight:700;min-width:0}
+.upper-evidence-search input{font:inherit;min-width:0;width:100%;box-sizing:border-box;min-height:48px;padding:8px 12px;border-radius:10px;border:1px solid var(--line)}
+.upper-evidence-id{font-size:.85rem;overflow-wrap:anywhere;word-break:break-word}
+.upper-evidence [aria-pressed=true]{outline:3px solid #b87500;outline-offset:-3px}
+.upper-evidence-detail{padding:12px;border:1px solid var(--line);border-radius:12px}
+@media(max-width:480px){.upper-evidence-results,.upper-evidence-metrics,.upper-evidence-source-grid{grid-template-columns:1fr}}

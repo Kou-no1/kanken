@@ -22,7 +22,7 @@ const upperPaths=new Set([
  'preview.css','learn.css','mock.css','learn-state.js','upper-home-model.js','upper-home-view.js',
  'upper-progress-model.js','upper-progress-view.js','upper-candidate-pool.js','upper-unicode-note.js',
  'upper-reading-context.js','upper-idiom-context.js','upper-idiom-practice.js','upper-idiom-origins.js',
- 'upper-appendix-corrections.js','upper-appendix-review.js','upper-scope-model.js','upper-scope-view.js',
+ 'upper-appendix-corrections.js','upper-appendix-review.js','upper-scope-model.js','upper-scope-view.js','upper-evidence-model.js','upper-evidence-view.js',
  'upper-candidate-learn.js','upper-candidate-mock.js','mock-ui.js','mock-model.js','mock-analysis-model.js',
  'mock-analysis-view.js','diagnostic-view.js','diagnostic-model.js','domain-focus.js','final-review-view.js',
  'final-review-model.js','final-review-print.js','study-paper-view.js','study-paper-model.js',
