@@ -59,7 +59,7 @@ export async function renderFamilyPack({outlet,signal}){
   const day=pack.schedule[selected-1];
   status.textContent=pack.total+'問（苦手 '+pack.weakCount+'問／基本 '+pack.basicCount+'問）・教材なし '+pack.emptyDays+'日・少ない日 '+pack.partialDays+'日・予約除外 '+pack.blocked+'問';
   schedule.replaceChildren();
-  for(const d of pack.schedule){const b=button('',()=>{selected=d.day;draw();schedule.querySelector('[data-pack-day="'+d.day+'"]')?.focus();},'family-pack-day');b.dataset.packDay=d.day;b.setAttribute('aria-pressed',String(selected===d.day));b.append(el('strong','第'+d.day+'日'),el('small',d.date),el('span',d.rows.length?d.rows.length+'問（苦手 '+d.focus+'）':'教材なし'));schedule.append(b);}
+  for(const d of pack.schedule){const b=button('',()=>{if(requesting)return;selected=d.day;draw();schedule.querySelector('[data-pack-day="'+d.day+'"]')?.focus();},'family-pack-day');b.dataset.packDay=d.day;b.setAttribute('aria-pressed',String(selected===d.day));b.append(el('strong','第'+d.day+'日'),el('small',d.date),el('span',d.rows.length?d.rows.length+'問（苦手 '+d.focus+'）':'教材なし'));schedule.append(b);}
   preview.innerHTML=day.rows.length?dailyPages(day,profile.label)+(withAnswers?'<details class="worksheet-answers"><summary>選択中の日の解答を確認</summary>'+dailyPages(day,profile.label,true)+'</details>':''):'<p class="card plan-overview">この日の教材はありません。</p>';
   print.disabled=requesting||!(printScope==='all'?pack.total:day.rows.length);
   print.textContent=(printScope==='all'?'全日程':'第'+selected+'日')+'を印刷・PDF保存する';
@@ -68,7 +68,9 @@ export async function renderFamilyPack({outlet,signal}){
   const schedule=printScope==='all'?pack.schedule.filter(d=>d.rows.length):[pack.schedule[selected-1]].filter(d=>d.rows.length);
   output.innerHTML=(printScope==='all'?cover(pack,profile.label):'')+schedule.map(d=>dailyPages(d,profile.label)).join('')+(withAnswers?schedule.map(d=>dailyPages(d,profile.label,true)).join(''):'');
  }
- let restore=null;
+ function afterPrint(){output.replaceChildren();}
+ function beforePrint(){if(!alive())return;pack=compute();renderPrint();if(!output.children.length)output.append(el('p','この条件の教材はありません。画面に戻って条件を変更してください。'));}
+ window.addEventListener('beforeprint',beforePrint);window.addEventListener('afterprint',afterPrint);
  async function printPack(){
   if(requesting||!alive()||print.disabled)return;requesting=true;print.disabled=true;
   const before=familyPackFingerprint(pack);
@@ -77,10 +79,9 @@ export async function renderFamilyPack({outlet,signal}){
    if(!alive())return;focus=schoolWorksheetEvidence(latest,profile.grade,master);const next=compute();
    if(before!==familyPackFingerprint(next)){requesting=false;draw();notice.textContent='学習記録や復習予約が変わったため、内容を更新しました。確認してからもう一度印刷してください。';return;}
    pack=next;renderPrint();requesting=false;print.disabled=false;
-   restore=()=>{output.replaceChildren();window.removeEventListener('afterprint',restore);restore=null;};
-   window.addEventListener('afterprint',restore,{once:true});window.print();
-  }catch{if(restore)restore();if(alive()){requesting=false;draw();notice.textContent='教材の再確認または印刷画面を開けませんでした。';}}
+   window.print();
+  }catch{afterPrint();if(alive()){requesting=false;draw();notice.textContent='教材の再確認または印刷画面を開けませんでした。';}}
  }
  draw();
- return ()=>{disposed=true;if(restore)restore();document.body.classList.remove('worksheet-route','family-pack-route');};
+ return ()=>{disposed=true;window.removeEventListener('beforeprint',beforePrint);window.removeEventListener('afterprint',afterPrint);afterPrint();document.body.classList.remove('worksheet-route','family-pack-route');};
 }
