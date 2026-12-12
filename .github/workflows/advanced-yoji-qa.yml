@@ -1,13 +1,14 @@
-# 上位級教材の開発限定・読み取り専用検証。
-name: Advanced learning QA (development only)
+# 学習機能の検証。公開準備ブランチだけ、合格後に配信専用ブランチを作成する。
+name: Advanced learning QA and release preparation
 on:
   push:
-    branches: ['feature/upper-grades']
+    branches: ['feature/upper-grades', 'release/prepare-kanken-2026-12-12']
     paths:
       - 'tools/extended-preview/**'
       - 'tools/test-extended-*.mjs'
       - 'tools/build-extended-*.mjs'
       - 'tools/qa-extended-*.mjs'
+      - 'tools/stage-extended-production.mjs'
       - 'tools/lib/chrome-harness.mjs'
       - 'tools/lib/visual-evidence.mjs'
       - 'tools/lib/production-host-probe.mjs'
@@ -29,7 +30,7 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -54,11 +55,15 @@ jobs:
           node tools/build-release.mjs --build
           node tools/build-extended-reference-candidate.mjs --build
           node tools/build-extended-integrated-candidate.mjs --build
+          node tools/build-extended-production.mjs --build --source-commit "$GITHUB_SHA"
       - name: Verify pinned production v29 snapshot
         run: |
           mkdir tools/out/production-v29
           git -C tools/.cache/production-v29-checkout archive HEAD | tar -x -C tools/out/production-v29
           node tools/qa-extended-production-v29.mjs
+      - name: Verify current public release before staging
+        if: github.ref == 'refs/heads/release/prepare-kanken-2026-12-12'
+        run: node tools/qa-extended-production-host.mjs --all
       - name: Independent integration and rollback package audit
         run: node tools/qa-extended-final-package.mjs
       - name: Upper-grade retained-source audit (not human review)
@@ -77,6 +82,11 @@ jobs:
         run: node tools/qa-extended-integrated-upgrade.mjs
       - name: Production v29 upgrade, rollback and redeploy regression
         run: node tools/qa-extended-integrated-upgrade.mjs --from-production-v29 --rollback
+      - name: Public package regression and record preservation
+        run: |
+          node tools/qa-extended-integrated-candidate.mjs --production
+          node tools/qa-extended-integrated-upgrade.mjs --from-production-v29 --rollback --production
+          node tools/qa-extended-context-review.mjs --production
       - name: Browser regression
         env:
           KANKEN_VISUAL_EVIDENCE: '1'
@@ -104,3 +114,23 @@ jobs:
           node tools/qa-extended-reference-candidate.mjs
       - name: Visual review evidence inventory (local CI only)
         run: node tools/qa-extended-visual-evidence.mjs
+  stage-production:
+    if: github.ref == 'refs/heads/release/prepare-kanken-2026-12-12'
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Rebuild the verified public package
+        run: |
+          node tools/build-release.mjs --build
+          node tools/build-extended-reference-candidate.mjs --build
+          node tools/build-extended-integrated-candidate.mjs --build
+          node tools/build-extended-production.mjs --build --source-commit "$GITHUB_SHA"
+      - name: Stage assets on the release branch
+        run: node tools/stage-extended-production.mjs --stage

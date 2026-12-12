@@ -2,10 +2,10 @@
 import assert from 'node:assert/strict';
 import {openHarness} from './lib/chrome-harness.mjs';
 const args=process.argv.slice(2),fromProduction=args.includes('--from-production-v29'),oldVersion=fromProduction?'29':'30';
-const roundTrip=args.includes('--rollback');
+const roundTrip=args.includes('--rollback'),production=args.includes('--production');
 if(roundTrip&&!fromProduction)throw Error('--rollback requires --from-production-v29');
-const executable=args.find(a=>!['--from-production-v29','--rollback'].includes(a))||'google-chrome';
-const b=await openHarness(executable,{siteRoot:fromProduction?'tools/out/production-v29':'tools/out/release-site',alternateSiteRoot:'tools/out/integrated-candidate',mount:'/kanken/'}),{base,send,evaluate:ev,wait,errors,activateAlternateSite,activatePrimarySite}=b;
+const executable=args.find(a=>!['--from-production-v29','--rollback','--production'].includes(a))||'google-chrome';
+const b=await openHarness(executable,{siteRoot:fromProduction?'tools/out/production-v29':'tools/out/release-site',alternateSiteRoot:production?'tools/out/production-release':'tools/out/integrated-candidate',mount:'/kanken/'}),{base,send,evaluate:ev,wait,errors,activateAlternateSite,activatePrimarySite}=b;
 const quote=s=>JSON.stringify(s);
 const visible=s=>'(()=>{const e=document.querySelector('+quote(s)+');return !!e&&e.getClientRects().length>0&&!e.closest("[hidden]")})()';
 const click=async s=>{await wait(visible(s));await ev('document.querySelector('+quote(s)+').click()');};

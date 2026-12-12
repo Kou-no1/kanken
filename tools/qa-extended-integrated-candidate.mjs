@@ -4,8 +4,11 @@ import {readFile} from 'node:fs/promises';
 import vm from 'node:vm';
 import {openHarness} from './lib/chrome-harness.mjs';
 import {openVisualGroup,keepScreenEvidence} from './lib/visual-evidence.mjs';
-const site=new URL('./out/integrated-candidate/',import.meta.url),manifest=JSON.parse(await readFile(new URL('integrated-manifest.json',site),'utf8'));
-assert.equal(manifest.releaseAllowed,false);assert.equal(manifest.normalGrades.length,10);assert.equal(manifest.upperGrades.length,2);
+const args=process.argv.slice(2),production=args.includes('--production'),siteRoot=production?'tools/out/production-release':'tools/out/integrated-candidate';
+const executable=args.find(a=>a!=='--production')||'google-chrome';
+const site=new URL(production?'./out/production-release/':'./out/integrated-candidate/',import.meta.url),manifest=JSON.parse(await readFile(new URL(production?'release-manifest.json':'integrated-manifest.json',site),'utf8'));
+assert.equal(manifest.releaseAllowed,production);assert.equal(manifest.normalGrades.length,10);assert.equal(manifest.upperGrades.length,2);
+if(production)assert.equal(manifest.releaseStatus,'public-self-check');
 const handlers={},scope='https://example.test/kanken/';let opened='',navigated='';
 const clients={
  matchAll:async()=>[{url:scope+'upper/learn.html?grade=one',navigate:()=>{throw Error('上位級画面の置換禁止');}}],
@@ -32,7 +35,7 @@ for(const route of ['../other-app/','upper/learn.html?grade=one','?grade=1#/revi
  opened='';notification(route);await work;assert.equal(opened,scope+'#/review');
 }
 console.log('INTEGRATED SW VM PASS: scope, navigation result, null/rejection fallback, allowed routes');
-const b=await openHarness(process.argv[2]||'google-chrome',{siteRoot:'tools/out/integrated-candidate',mount:'/kanken/'}),{base,send,evaluate:ev,wait,errors}=b;
+const b=await openHarness(executable,{siteRoot,mount:'/kanken/'}),{base,send,evaluate:ev,wait,errors}=b;
 const click=async s=>{await wait('!!document.querySelector('+JSON.stringify(s)+')');await ev('document.querySelector('+JSON.stringify(s)+').click()');};
 const read=k=>ev('localStorage.getItem('+JSON.stringify(k)+')');
 const gradeReady=async(grade,selector='#home-title')=>wait('document.readyState==="complete"&&!!document.querySelector('+JSON.stringify(selector)+')&&!document.querySelector("#app-main[aria-busy]")&&document.querySelector("[data-grade-label]")?.textContent==='+JSON.stringify('漢検'+(grade===2.5?'準2':grade)+'級'),60000);
@@ -110,5 +113,5 @@ try{
  assert.equal(await read(pre1Key),pre1Raw);assert.equal(await read(oneKey),oneRaw);
  assert.ok(await ev('caches.keys().then(keys=>keys.includes('+JSON.stringify(foreignCache)+')&&keys.includes('+JSON.stringify(otherCache)+'))'));
  assert.deepEqual(errors,[]);
- console.log('INTEGRATED CANDIDATE BROWSER PASS: 12 grade entry, both upper grades, ordinary records, scoped SW, notification protection, offline normal, 4 widths, draft exclusion');
+ console.log((production?'PRODUCTION RELEASE':'INTEGRATED CANDIDATE')+' BROWSER PASS: 12 grade entry, both upper grades, ordinary records, scoped SW, notification protection, offline normal, 4 widths, draft exclusion');
 }finally{await b.close();}

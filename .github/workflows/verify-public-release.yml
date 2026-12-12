@@ -1,0 +1,26 @@
+# 本番更新後、同じソースコミットの専用ブランチでHTTPS配信内容を確認する。
+name: Verify public upper-grade release
+on:
+  push:
+    branches: ['release/verify-kanken-2026-12-12']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Rebuild the exact public package
+        run: |
+          node tools/build-release.mjs --build
+          node tools/build-extended-reference-candidate.mjs --build
+          node tools/build-extended-integrated-candidate.mjs --build
+          node tools/build-extended-production.mjs --build --source-commit "$GITHUB_SHA"
+      - name: Verify every published asset and excluded routes
+        run: node tools/qa-extended-production-release-host.mjs --all

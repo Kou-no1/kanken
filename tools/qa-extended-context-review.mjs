@@ -27,7 +27,10 @@ function fixture(pool,grade){
  return {book,reading,idiom,readingIndex,idiomIndex,goodIndex,good:pool.byId.get(ids[goodIndex])};
 }
 
-const sites=[
+const args=process.argv.slice(2),production=args.includes('--production'),executable=args.find(a=>!['--production','--fixtures-only'].includes(a))||'google-chrome';
+const sites=production?[
+ {name:'production-release',options:{siteRoot:'tools/out/production-release',mount:'/kanken/'},page:'upper/mock.html',pools:candidatePools}
+]:[
  {name:'development',options:{},page:'tools/extended-preview/mock.html',pools},
  {name:'reference-candidate',options:{siteRoot:'tools/out/upper-reference-candidate',mount:'/kanken/upper/'},page:'mock.html',pools:candidatePools}
 ];
@@ -36,7 +39,7 @@ for(const site of sites)for(const grade of ['pre1','one'])fixture(site.pools[gra
 if(process.argv.includes('--fixtures-only')){
  console.log('CONTEXT REVIEW FIXTURES PASS: real selection, both grades, development and candidate pools');
 }else for(const site of sites){
- const b=await openHarness(process.argv[2]||'google-chrome',site.options),{base,send,evaluate:ev,wait,errors}=b;
+ const b=await openHarness(executable,site.options),{base,send,evaluate:ev,wait,errors}=b;
  const click=async selector=>{await wait('!!document.querySelector('+JSON.stringify(selector)+')');await ev('document.querySelector('+JSON.stringify(selector)+').click()');};
  // 同じボタンが旧画面にもある場合に備え、再読込後のDocumentへ切り替わったことも待つ。
  const reload=async selector=>{const origin=await ev('performance.timeOrigin');await send('Page.reload');await wait('performance.timeOrigin !== '+JSON.stringify(origin)+' && !!document.querySelector('+JSON.stringify(selector)+')');};
