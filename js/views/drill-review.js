@@ -1,3 +1,4 @@
+// 誤答と解き直しを見直す画面。
 import {mountRelatedReview} from './related-review.js';
 import {summarizeDrillReview,filterDrillReview} from '../drill-review.js';
 // 結果から誤答を見直す専用パネル。操作で学習記録は更新しない。

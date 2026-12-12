@@ -1,3 +1,4 @@
+// 復習支援モデルの単体検証。
 import assert from 'node:assert/strict';
 import {explicitStudyKeys,focusFieldCounts,selectRelatedQuestions,localDateKey,studyWeek,summarizeFamilyReport,worksheetTargets} from '../js/recovery-lab.js';
 function tests(assert){

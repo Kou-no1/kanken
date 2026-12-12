@@ -1,3 +1,4 @@
+// 安全なプリント教材の選定。
 import {explicitStudyKeys} from './recovery-lab.js';
 // 紙の復習プリント。学習記録は読み取り専用。教材の出典・校閲状態を変更しない。
 export function eligibleQuestion(q) {

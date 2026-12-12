@@ -14,7 +14,7 @@ async function inspect(root){
  assert.equal(m.totalBytes,m.files.reduce((s,r)=>s+r.bytes,0));assert.deepEqual((await walk(root)).sort(),[...rows.keys(),'release-manifest.json'].sort());return {raw,m,rows};
 }
 const a=await inspect(old),b=await inspect(next);
-assert.equal(b.m.previousProductionCommit,'e601b0dde6acb139a994f840a1fd58560e54b2eb');assert.equal(b.m.sourceCommit,'41a426dfec91fd7f7aab57353dfde2506059c851');assert.equal(b.m.previousReleaseManifestSha256,hash(a.raw));
+assert.equal(b.m.previousProductionCommit,'e601b0dde6acb139a994f840a1fd58560e54b2eb');assert.equal(b.m.sourceCommit,'94fd30db1c83dff05d1ea54553bd977747f04305');assert.equal(b.m.previousReleaseManifestSha256,hash(a.raw));
 assert.equal(a.m.cache,'34');assert.equal(b.m.cache,'35');assert.equal(b.m.releaseAllowed,false);
 assert.deepEqual(b.m.hero,a.m.hero);assert.deepEqual(b.m.referenceCounts,a.m.referenceCounts);
 assert.deepEqual([...a.rows.keys()].filter(x=>!b.rows.has(x)),[]);

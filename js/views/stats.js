@@ -1,3 +1,4 @@
+// 学習記録と家庭向けの集計を表示する。
 import {summarizeFamilyReport} from '../recovery-lab.js';
 // 漢検まなび帖 — 模試推移と分野別到達度の記録画面
 import { loadState } from '../store.js';

@@ -19,7 +19,7 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
-          ref: '7522e00722cffbd0f0cfe333ef54edda705a1f60'
+          ref: 'a30f48c9410909adbfabab943326418463f2624c'
           path: tools/out/phase30-candidate
           persist-credentials: false
       - uses: actions/setup-node@v4
