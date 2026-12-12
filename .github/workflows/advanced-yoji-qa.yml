@@ -2,15 +2,17 @@
 name: Advanced learning QA and release preparation
 on:
   push:
-    branches: ['feature/upper-grades', 'release/prepare-kanken-2026-12-12']
+    branches: ['feature/upper-grades', 'release/prepare-kanken-master-v281-2026-12-12']
     paths:
       - 'tools/extended-preview/**'
-      - 'tools/test-extended-*.mjs'
+      - 'tools/test-*.mjs'
+      - 'tools/qa-browser.mjs'
       - 'tools/build-extended-*.mjs'
       - 'tools/qa-extended-*.mjs'
       - 'tools/stage-extended-production.mjs'
       - 'tools/lib/chrome-harness.mjs'
       - 'tools/lib/visual-evidence.mjs'
+      - 'tools/lib/upper-navigation-qa.mjs'
       - 'tools/lib/production-host-probe.mjs'
       - 'tools/lib/extended-index.mjs'
       - 'tools/lib/extended-appendix.mjs'
@@ -20,9 +22,9 @@ on:
       - 'tools/qa-glyph-audit.mjs'
       - 'tools/test-glyph-audit.mjs'
       - 'tools/test-glyph-triage.mjs'
-      - 'js/worksheet.js'
-      - 'js/views/worksheet.js'
-      - 'css/plan.css'
+      - 'js/**'
+      - 'css/**'
+      - 'index.html'
       - 'sw.js'
       - '.github/workflows/advanced-yoji-qa.yml'
 permissions:
@@ -30,7 +32,7 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -40,6 +42,12 @@ jobs:
         with:
           ref: '4b2b0c304d06f51306657317bab6cbb1aabc5fc6'
           path: tools/.cache/production-v29-checkout
+          persist-credentials: false
+      - name: Checkout pinned production v31 for current migration QA
+        uses: actions/checkout@v4
+        with:
+          ref: '340c348b79b339292496ea1ed9f98807f0a3e46e'
+          path: tools/.cache/production-v31-checkout
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
@@ -61,9 +69,11 @@ jobs:
           mkdir tools/out/production-v29
           git -C tools/.cache/production-v29-checkout archive HEAD | tar -x -C tools/out/production-v29
           node tools/qa-extended-production-v29.mjs
+          mkdir tools/out/production-v31
+          git -C tools/.cache/production-v31-checkout archive HEAD | tar -x -C tools/out/production-v31
       - name: Verify current public release before staging
-        if: github.ref == 'refs/heads/release/prepare-kanken-2026-12-12'
-        run: node tools/qa-extended-production-host.mjs --all
+        if: github.ref == 'refs/heads/release/prepare-kanken-master-v281-2026-12-12'
+        run: node tools/qa-extended-production-release-host.mjs --all --baseline-v31
       - name: Independent integration and rollback package audit
         run: node tools/qa-extended-final-package.mjs
       - name: Upper-grade retained-source audit (not human review)
@@ -74,6 +84,8 @@ jobs:
             sudo apt-get update
             sudo apt-get install -y poppler-utils fonts-noto-cjk
           fi
+      - name: Ordinary grade browser and offline regression
+        run: node tools/qa-browser.mjs
       - name: Integrated candidate regression
         env:
           KANKEN_VISUAL_EVIDENCE: '1'
@@ -86,6 +98,7 @@ jobs:
         run: |
           node tools/qa-extended-integrated-candidate.mjs --production
           node tools/qa-extended-integrated-upgrade.mjs --from-production-v29 --rollback --production
+          node tools/qa-extended-integrated-upgrade.mjs --from-production-v31 --rollback --production
           node tools/qa-extended-context-review.mjs --production
       - name: Browser regression
         env:
@@ -114,8 +127,18 @@ jobs:
           node tools/qa-extended-reference-candidate.mjs
       - name: Visual review evidence inventory (local CI only)
         run: node tools/qa-extended-visual-evidence.mjs
+      - name: Preserve screen evidence for review before publication
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kanken-master-v281-screen-review
+          path: |
+            tools/out/visual-evidence/integrated-ui/*.png
+            tools/out/integrated-readiness.json
+          if-no-files-found: warn
+          retention-days: 7
   stage-production:
-    if: github.ref == 'refs/heads/release/prepare-kanken-2026-12-12'
+    if: github.ref == 'refs/heads/release/prepare-kanken-master-v281-2026-12-12'
     needs: validate
     runs-on: ubuntu-latest
     timeout-minutes: 10

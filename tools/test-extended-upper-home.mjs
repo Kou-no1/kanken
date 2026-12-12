@@ -2,9 +2,21 @@
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {assembleReview,names} from './extended-preview/review-expanded.js';
-import {upperHomePlan,QUICK_LIMIT} from './extended-preview/upper-home-model.js';
+import {upperHomePlan,QUICK_LIMIT,UPPER_VIEWS,readUpperRoute,upperRouteHref} from './extended-preview/upper-home-model.js';
 import {newState,rateStudyCard,selectStudyCards} from './extended-preview/learn-state.js';
 const dir=new URL('./extended-preview/data/',import.meta.url),data=Object.fromEntries(await Promise.all(names.map(async n=>[n,JSON.parse(await readFile(new URL(n+'.json',dir),'utf8'))]))),{pools}=assembleReview(data),now=1700000000000;
+// 検定結果からの復習条件と既存の深いリンクを保ち、未知の目的を実行しない。
+const base='https://example.invalid/kanken/upper/learn.html?grade=pre1&reviewSection=reading&reviewReason=again#final-review';
+for(const grade of ['pre1','one'])for(const view of Object.keys(UPPER_VIEWS)){
+ const href=upperRouteHref(base,grade,view),url=new URL(href);
+ assert.deepEqual(readUpperRoute(href),{grade,view});
+ assert.equal(url.pathname,'/kanken/upper/learn.html');
+ assert.equal(url.searchParams.get('reviewSection'),'reading');assert.equal(url.searchParams.get('reviewReason'),'again');
+}
+for(const view of ['final-review','upper-scope','corrected-appendix'])assert.equal(readUpperRoute('https://example.invalid/learn.html?grade=one#'+view).view,view);
+assert.deepEqual(readUpperRoute('https://example.invalid/learn.html'),{grade:'pre1',view:'home'});
+for(const hash of ['unknown','constructor','__proto__','fields/anything','%3Cscript%3E'])assert.deepEqual(readUpperRoute('https://example.invalid/learn.html?grade=unknown#'+hash),{grade:'pre1',view:'home'});
+assert.throws(()=>upperRouteHref(base,'2','fields'));assert.throws(()=>upperRouteHref(base,'one','constructor'));assert.throws(()=>upperRouteHref(base,'one','unknown'));
 for(const grade of ['pre1','one']){
  const p=pools[grade],initial=newState(grade),first=p.reference[0],second=p.reference[1];
  const fresh=upperHomePlan(p,grade,initial,now);
@@ -20,4 +32,4 @@ for(const grade of ['pre1','one']){
  assert.throws(()=>upperHomePlan(p,grade,newState(grade==='pre1'?'one':'pre1'),now));
  assert.throws(()=>upperHomePlan({...p,reference:[p.drafts[0]]},grade,initial,now));
 }
-console.log('UPPER HOME PASS: both grades, quick start, due priority, complete and locked state, draft rejection');
+console.log('UPPER HOME PASS: both grades, quick start, due priority, complete and locked state, draft rejection, routes and legacy deep links');

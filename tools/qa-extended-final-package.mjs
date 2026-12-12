@@ -30,11 +30,16 @@ async function tree(dir,name,extras=[]){
 const [old,normal,upper,integrated]=await Promise.all([tree('production-v29','release-manifest.json',['.nojekyll']),tree('release-site','release-manifest.json',['.nojekyll']),tree('upper-reference-candidate','candidate-manifest.json'),tree('integrated-candidate','integrated-manifest.json')]);
 const expectedCommit='4b2b0c304d06f51306657317bab6cbb1aabc5fc6';
 assert.equal(execFileSync('git',['-C',resolve(root,'tools/.cache/production-v29-checkout'),'rev-parse','HEAD'],{encoding:'utf8'}).trim(),expectedCommit);
+const current=await tree('production-v31','release-manifest.json');
+const currentCommit='340c348b79b339292496ea1ed9f98807f0a3e46e';
+assert.equal(execFileSync('git',['-C',resolve(root,'tools/.cache/production-v31-checkout'),'rev-parse','HEAD'],{encoding:'utf8'}).trim(),currentCommit);
+assert.equal(current.manifest.cache,'31');assert.equal(current.manifest.releaseAllowed,true);
+assert.equal(current.manifest.sourceCommit,'78b2f71f7831ffdbdf8aaa9eace16c9b144452bf');
 assert.equal(old.manifest.cache,'29');assert.equal(old.rows.size,323);assert.equal(old.manifest.totalBytes,21156550);
 assert.equal(normal.manifest.cache,'30');assert.equal(normal.rows.size,323);
 assert.equal(upper.manifest.metadata.releaseAllowed,false);assert.equal(upper.manifest.metadata.officialScopeVerified,false);assert.equal(upper.manifest.metadata.acceptedAnswerVerified,false);
 const m=integrated.manifest;
-assert.equal(m.releaseStatus,'integration-staging-only');assert.equal(m.releaseAllowed,false);assert.equal(m.normalCache,'31');assert.equal(m.upperServiceWorker,false);
+assert.equal(m.releaseStatus,'integration-staging-only');assert.equal(m.releaseAllowed,false);assert.equal(m.normalCache,'32');assert.equal(m.upperServiceWorker,false);
 assert.equal(m.normalSourceManifestSha256,normal.digest);assert.equal(m.upperSourceManifestSha256,upper.digest);
 assert.equal(m.normalSourceFiles,normal.rows.size);assert.equal(m.upperSourceFiles,upper.rows.size);
 const registry=JSON.parse(await normal.read('data/grades.json'));
@@ -81,8 +86,9 @@ for(const [p,f] of normal.rows){const prev=old.rows.get(p);if(!prev)diff.added++
 for(const p of old.rows.keys())if(!normal.rows.has(p))diff.removed++;
 const report={
  version:1,releaseAllowed:false,status:'package-integrity-verified-not-approved',sourceCommit:execFileSync('git',['-C',root,'rev-parse','HEAD'],{encoding:'utf8'}).trim(),
- productionRollback:{commit:expectedCommit,cache:'29',manifestSha256:old.digest,files:old.rows.size,bytes:old.manifest.totalBytes},
- staging:{cache:'31',manifestSha256:integrated.digest,files:integrated.rows.size,bytes:m.totalBytes,normalInputSha256:normal.digest,upperInputSha256:upper.digest,normalVsProduction:diff,changedIntegrationFiles:allowed,upper:upperData},
+ productionRollback:{commit:currentCommit,cache:'31',manifestSha256:current.digest,files:current.rows.size,bytes:current.manifest.totalBytes},
+ historicalProductionV29:{commit:expectedCommit,cache:'29',manifestSha256:old.digest,files:old.rows.size,bytes:old.manifest.totalBytes},
+ staging:{cache:'32',manifestSha256:integrated.digest,files:integrated.rows.size,bytes:m.totalBytes,normalInputSha256:normal.digest,upperInputSha256:upper.digest,normalVsHistoricalV29:diff,changedIntegrationFiles:allowed,upper:upperData},
  gates:{packageIntegrity:'passed',rollbackPackageIntegrity:'passed',browserAndMigration:'separate-ci-steps',physicalDevice:'pending',printVisualAndPhysical:'pending',humanMaterialReview:'pending',officialGradeScopeAndAcceptedForms:'pending',licenseAndPublicationScope:'pending',ownerApproval:'pending',productionHostVerification:'pending'}
 };
 await writeFile(resolve(out,'integrated-readiness.json'),JSON.stringify(report,null,2)+'\n',{flag:'wx'});

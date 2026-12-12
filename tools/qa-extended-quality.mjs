@@ -9,7 +9,13 @@ try{
  await send('Page.navigate',{url:base+'tools/extended-preview/learn.html'});await wait("!!document.querySelector('[data-quality=\"correction\"]')");
  for(const grade of ['pre1','one']){
   if(grade==='one'){await click('[data-grade="one"]');await wait("!!document.querySelector('[data-quality=\"correction\"]')");}
-  assert.equal(await ev('document.querySelectorAll("[data-home-action]").length'),7);
+  assert.deepEqual(await ev('Array.from(document.querySelectorAll("[data-home-action]")).map(e=>e.dataset.homeAction).sort()'),['today','review','diagnostic','fields','final','mock','paper','words','progress'].sort());
+  // 開発用学習室では同じ入口が既存の領域まで移動し、級別記録を書き換えない。
+  await click('[data-home-action=words]');assert.ok(await ev('document.activeElement.closest("[data-reading-context-panel]")!==null'));
+  assert.ok(await ev('document.querySelector("[data-reading-context-start]").getClientRects().length>0'));
+  await click('[data-home-action=progress]');assert.ok(await ev('document.activeElement.closest("[data-upper-progress]")!==null'));
+  assert.equal(await ev('document.querySelector("[data-progress-metric=seen] strong").textContent'),'0枚');
+  assert.equal(await ev('localStorage.length'),0);
   await click('[data-home-action=fields]');assert.ok(await ev('document.activeElement.closest("[data-home-fields]")!==null'));
   await click('[data-home-action=today]');assert.ok(await ev('document.querySelector("#learning h2").textContent.includes("1 / 10枚")'));
   await back();assert.equal(await ev('localStorage.length'),0);
@@ -44,5 +50,5 @@ try{
   assert.equal(await ev('localStorage.length'),0);
  }
  assert.deepEqual(errors,[]);
- console.log('QUALITY BROWSER PASS: correction, glyph pair, no records, both grades, 4 widths');
+ console.log('QUALITY BROWSER PASS: correction, glyph pair, shared nine-action home and words/progress fallback, no records, both grades, 4 widths');
 }finally{await b.close();}

@@ -57,7 +57,7 @@ const actual=await walk(input),manifestPath=resolve(input,'integrated-manifest.j
 assert.ok(actual.includes('integrated-manifest.json'),'統合台帳なし');
 const candidateBytes=await readFile(manifestPath),candidate=JSON.parse(candidateBytes);
 assert.equal(candidate.version,1);assert.equal(candidate.releaseAllowed,false);
-assert.equal(candidate.releaseStatus,'integration-staging-only');assert.equal(candidate.normalCache,'31');
+assert.equal(candidate.releaseStatus,'integration-staging-only');assert.equal(candidate.normalCache,'32');
 assert.equal(candidate.upperServiceWorker,false);
 assert.deepEqual(candidate.referenceCounts,{pre1:10510,one:19649});
 assert.deepEqual(candidate.upperGrades,['pre1','one']);
@@ -136,8 +136,8 @@ for(const grade of candidate.upperGrades){
 }
 const entries=[...files].sort(([a],[b])=>a<b?-1:a>b?1:0).map(([path,bytes])=>({path,bytes:bytes.length,sha256:hash(bytes)}));
 const manifest={
- version:1,cache:'31',releaseStatus:'public-self-check',releaseAllowed:true,sourceCommit,
- previousProductionCommit:'4b2b0c304d06f51306657317bab6cbb1aabc5fc6',
+ version:1,cache:'32',releaseStatus:'public-self-check',releaseAllowed:true,sourceCommit,
+ previousProductionCommit:'340c348b79b339292496ea1ed9f98807f0a3e46e',
  referenceCounts:candidate.referenceCounts,normalGrades:candidate.normalGrades,upperGrades:candidate.upperGrades,
  officialScopeVerified:false,acceptedAnswerVerified:false,approvalDate:'2026-12-12',upperServiceWorker:false,
  candidateManifestSha256:hash(candidateBytes),

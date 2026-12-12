@@ -85,10 +85,10 @@ export async function refreshGamification(options = {}) {
   let events = [];
   let stampResult = null;
   if (options.checkMission) {
-    const retryIds = new Set((snapshot.retryQueue || []).map((item) => item.itemId));
-    const dueRegular = getDueItems(new Date(), snapshot).filter((item) => !retryIds.has(item.itemId));
-    const dueRetry = getDueRetries(Date.now(), snapshot);
     const requireRelearn = getRequireRelearnItems(snapshot);
+    const blockedIds = new Set([...(snapshot.retryQueue || []).map((item) => item.itemId), ...requireRelearn.map((item) => item.itemId)]);
+    const dueRegular = getDueItems(new Date(), snapshot, { excludeIds: blockedIds });
+    const dueRetry = getDueRetries(Date.now(), snapshot);
     const todayLearning = snapshot.learning?.today || {};
     stampResult = awardMissionStamp(gamifyState, {
       newStepCompleted: todayLearning.date === localDateKey() && todayLearning.newStepDone === true,

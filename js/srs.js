@@ -79,10 +79,12 @@ export function addToSrs(itemId, options = {}) {
   });
 }
 
-export function getDueItems(date = new Date(), state = loadState()) {
+export function getDueItems(date = new Date(), state = loadState(), { excludeIds = [] } = {}) {
   const cutoff = localDateText(date);
+  const excluded = new Set(excludeIds);
   return Object.entries(state.srs)
-    .filter(([, item]) => item && item.due && item.due <= cutoff)
+    // 保留中の項目で上限が埋まり、その後の復習が隠れないよう先に除外する。
+    .filter(([itemId, item]) => !excluded.has(itemId) && item && item.due && item.due <= cutoff)
     .sort((left, right) => {
       const dueOrder = left[1].due.localeCompare(right[1].due);
       if (dueOrder !== 0) return dueOrder;

@@ -47,9 +47,11 @@ function scoreLabel(score) {
   return { good: '○ 完璧', again: '△ 惜しい', wrong: '× 書けなかった' }[score] || '';
 }
 
-export async function renderStep({ outlet }) {
+export async function renderStep({ outlet, signal }) {
+  if (signal?.aborted) return;
   outlet.innerHTML = '<section class="loading-card" role="status">教材を準備しています</section>';
   const [allKanji, examConfig] = await Promise.all([loadKanji(), loadExamConfig()]);
+  if (signal?.aborted) return;
   const readingScopeUnverified = examConfig.gradeReadingScopeVerified === false;
   const initialState = loadState();
   const attentionItems = getRequireRelearnItems(initialState);
@@ -76,12 +78,15 @@ export async function renderStep({ outlet }) {
   let canvasApi = null;
   let copyCanvasApi = null;
   let selectedScore = '';
+  let disposed = false;
+  const inactive = () => disposed || signal?.aborted;
   const sessionStartedAt = Date.now();
   const results = [];
   const studyQueue = selection.items.map((item) => ({ ...item, immediateAttempt: 0 }));
   const baseCount = selection.items.length;
 
   function renderCurrent() {
+    if (inactive()) return;
     const item = studyQueue[index];
     selectedScore = '';
     if (canvasApi) canvasApi.destroy();
@@ -147,15 +152,16 @@ export async function renderStep({ outlet }) {
 
     const canvas = outlet.querySelector('.handwrite-canvas');
     canvasApi = createHandwriteCanvas(canvas);
-    outlet.querySelector('[data-action="undo"]').addEventListener('click', () => canvasApi.undo());
-    outlet.querySelector('[data-action="clear"]').addEventListener('click', () => canvasApi.clear());
+    outlet.querySelector('[data-action="undo"]').addEventListener('click', () => { if (!inactive()) canvasApi.undo(); });
+    outlet.querySelector('[data-action="clear"]').addEventListener('click', () => { if (!inactive()) canvasApi.clear(); });
     outlet.querySelector('[data-action="submit"]').addEventListener('click', (event) => {
+      if (inactive()) return;
       canvasApi.showAnswer(item.char);
       event.currentTarget.hidden = true;
       outlet.querySelector('.self-score').hidden = false;
     });
     outlet.querySelectorAll('[data-score]').forEach((button) => button.addEventListener('click', () => {
-      if (selectedScore) return;
+      if (selectedScore || inactive()) return;
       selectedScore = button.dataset.score;
       outlet.querySelectorAll('[data-score]').forEach((candidate) => {
         candidate.classList.toggle('is-selected', candidate === button);
@@ -183,7 +189,7 @@ export async function renderStep({ outlet }) {
   }
 
   function finishOrContinue() {
-    if (!selectedScore) return;
+    if (!selectedScore || inactive()) return;
     if (index < studyQueue.length - 1) {
       index += 1;
       renderCurrent();
@@ -230,6 +236,7 @@ export async function renderStep({ outlet }) {
   }
 
   function renderCopyTwice(item, nextButton) {
+    if (inactive()) return;
     const actions = outlet.querySelector('.practice-actions');
     let copies = 0;
     const gate = document.createElement('div');
@@ -240,7 +247,7 @@ export async function renderStep({ outlet }) {
     copyCanvasApi.showAnswer(item.char);
     const button = gate.querySelector('button');
     button.addEventListener('click', () => {
-      if (!copyCanvasApi.hasInk()) return;
+      if (inactive() || !copyCanvasApi?.hasInk()) return;
       copies += 1;
       if (copies === 1) {
         copyCanvasApi.clear();
@@ -258,7 +265,10 @@ export async function renderStep({ outlet }) {
 
   renderCurrent();
   return () => {
+    disposed = true;
     if (canvasApi) canvasApi.destroy();
     if (copyCanvasApi) copyCanvasApi.destroy();
+    canvasApi = null;
+    copyCanvasApi = null;
   };
 }

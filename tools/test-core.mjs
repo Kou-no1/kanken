@@ -64,6 +64,21 @@ assert(srs.calculateNext(base, "good", new Date("2026-08-10T12:00:00")).level ==
 assert(srs.calculateNext(base, "again", new Date("2026-08-10T12:00:00")).level === 2, "SRSの△で段階が変わりました");
 assert(srs.calculateNext(base, "wrong", new Date("2026-08-10T12:00:00")).level === 0, "SRSの×で段階0に戻りません");
 
+// 待機中のリトライと要注意を除外してから、級別の30/60件上限を適用する。
+for (const limit of [30, 60]) {
+  srs.configureSrsLimit(limit);
+  const excluded = Array.from({ length: limit }, (_, index) => `question:waiting-${index}`);
+  const pending = { srs: Object.fromEntries(excluded.map((id) => [id, { due: '2026-01-01', wrong: 9 }])) };
+  pending.srs['question:due'] = { due: '2026-08-10', wrong: 1 };
+  pending.srs['question:future'] = { due: '2026-08-11', wrong: 1 };
+  const before = JSON.stringify(pending);
+  const visible = srs.getDueItems(new Date('2026-08-10T12:00:00'), pending, { excludeIds: new Set(excluded) });
+  assert(visible.length === 1 && visible[0].itemId === 'question:due', `${limit}件の保留後にある通常復習が隠れました`);
+  assert(srs.getDueItems(new Date('2026-08-10T12:00:00'), pending).length === limit, '既存の復習上限が変わりました');
+  assert(JSON.stringify(pending) === before, '復習候補を調べただけで記録が変わりました');
+}
+srs.configureSrsLimit(60);
+
 // 24時間リトライは日付境界でなく86,400,000msを使う。
 const wrongAt = Date.parse("2026-08-10T23:59:30+09:00");
 retry.registerRetry("kanji:震", "kakitori", wrongAt);
@@ -118,6 +133,23 @@ store.updateState((state) => {
 });
 await gamifyRuntime.refreshGamification({ checkMission: true });
 assert(!store.loadState().gamify.stamps[todayKey], '要注意問題が残っているのに復習完了として押印しました');
+store.resetState();
+store.updateState((state) => {
+  state.learning.today = { date: todayKey, newStepDone: true };
+  state.retryQueue = Array.from({ length: 60 }, (_, index) => ({
+    itemId: `question:waiting-${index}`, field: 'yomi', tries: 0,
+    dueAt: Date.now() + retry.RETRY_DELAY_MS, createdAt: Date.now(), lastWrongAt: Date.now()
+  }));
+  state.srs = Object.fromEntries(state.retryQueue.map((item) => [item.itemId, { due: '2000-01-01', wrong: 2 }]));
+  state.srs['question:still-due'] = { due: todayKey, wrong: 1 };
+  return state;
+});
+const reviewStateBefore = store.loadState();
+await gamifyRuntime.refreshGamification({ checkMission: true });
+const reviewStateAfter = store.loadState();
+assert(!reviewStateAfter.gamify.stamps[todayKey], '保留60件の後ろに通常復習が残るのに押印しました');
+assert(JSON.stringify(reviewStateAfter.srs) === JSON.stringify(reviewStateBefore.srs), '押印確認が復習記録を変更しました');
+assert(JSON.stringify(reviewStateAfter.retryQueue) === JSON.stringify(reviewStateBefore.retryQueue), '押印確認が24時間の期限を変更しました');
 localStorage.clear();
 
 // 分野別配点をすべて正解したとき200点になる。
@@ -158,6 +190,92 @@ const drillReview = await resolver.resolveLearningItem('question:test-yomi');
 assert(drillReview?.field === 'yomi' && drillReview?.answer === 'やま', '現在の分野定義から復習教材を解決できません');
 const fallbackReview = await resolver.resolveLearningItem('kanji:謎');
 assert(fallbackReview.prompt.includes('常用漢字表の音訓「なぞ」') && !fallbackReview.prompt.includes('謎々'), '未確認読みしかない字を安全な音訓ヒントへ切り替えられません');
+
+// 通信断で得られなかった教材だけは次の表示で再取得でき、正規の空教材は保持する。
+const recoveryDataUrl = dataUrl(`
+  export const fixture = { offline: true, empty: false, kanjiFailed: false, questionLoads: 0 };
+  export async function loadKanji() { if (fixture.kanjiFailed) throw Error('offline kanji'); return []; }
+  export async function loadTitles() { return []; }
+  export async function loadBaseYomiQuestions() { return []; }
+  export async function loadQuestions(field) {
+    if (field !== 'yomi') return [];
+    fixture.questionLoads += 1;
+    if (fixture.offline) throw Error('offline questions');
+    return fixture.empty ? [] : [{ id: 'recovered', field: 'yomi', mode: 'kana', answer: 'やま' }];
+  }
+`);
+const recoveryData = await import(recoveryDataUrl);
+const recoveryCode = replaceImport(replaceImport(source('js/item-resolver.js'), './data.js', recoveryDataUrl), './scoring.js', scoringUrl);
+const recoveryResolver = await import(dataUrl(recoveryCode));
+const resolverStorageBefore = JSON.stringify([...localStorage.values]);
+assert(await recoveryResolver.resolveLearningItem('question:recovered') === null, '取得できなかった教材を出題しました');
+recoveryData.fixture.offline = false;
+assert((await recoveryResolver.resolveLearningItem('question:recovered'))?.answer === 'やま', '通信復帰後も空教材が固定されています');
+const completeLoads = recoveryData.fixture.questionLoads;
+await recoveryResolver.resolveLearningItem('question:recovered');
+assert(recoveryData.fixture.questionLoads === completeLoads, '成功した教材キャッシュを再利用できません');
+recoveryResolver.clearResolverCache();
+recoveryData.fixture.empty = true;
+assert(await recoveryResolver.resolveLearningItem('question:recovered') === null, '正規の0件教材を保持できません');
+const emptyLoads = recoveryData.fixture.questionLoads;
+recoveryData.fixture.empty = false;
+assert(await recoveryResolver.resolveLearningItem('question:recovered') === null && recoveryData.fixture.questionLoads === emptyLoads, '正規の0件教材を取得失敗として扱いました');
+recoveryResolver.clearResolverCache();
+recoveryData.fixture.kanjiFailed = true;
+let kanjiFailure = false;
+try { await recoveryResolver.resolveLearningItem('question:recovered'); } catch (_error) { kanjiFailure = true; }
+assert(kanjiFailure, '必須漢字教材の取得エラーが隠れました');
+recoveryData.fixture.kanjiFailed = false;
+assert((await recoveryResolver.resolveLearningItem('question:recovered'))?.answer === 'やま', '漢字教材の失敗promiseが固定されています');
+assert(JSON.stringify([...localStorage.values]) === resolverStorageBefore, '教材の再取得が保存記録を変更しました');
+
+// 実際のルーターでSTEPの教材待機中に別画面へ移り、遅れて戻った教材が上書きしないことを検査する。
+const stepDataUrl = dataUrl(`
+  export function loadKanji() { return globalThis.stepPendingMaterial; }
+  export async function loadExamConfig() { return {}; }
+`);
+let stepCode = source('js/views/step.js');
+for (const [request, url] of [
+  ['../data.js', stepDataUrl], ['../store.js', storeUrl], ['../srs.js', srsUrl],
+  ['../retry24.js', dataUrl(retryCode)], ['../gamify-runtime.js', dataUrl(gamifyRuntimeCode)],
+  ['../step-plan.js', stepPlanUrl], ['../handwrite.js', dataUrl(source('js/handwrite.js'))]
+]) stepCode = replaceImport(stepCode, request, url);
+const { renderStep } = await import(dataUrl(stepCode));
+const { createRouter } = await import(dataUrl(source('js/router.js')));
+globalThis.window = new EventTarget();
+window.location = { hash: '#/step' };
+window.scrollTo = () => undefined;
+globalThis.document = { querySelectorAll: () => [] };
+const outlet = { innerHTML: '', setAttribute() {}, removeAttribute() {} };
+const router = createRouter({ outlet, routes: {
+  step: renderStep,
+  home: () => { outlet.innerHTML = '<h1>ホーム</h1>'; },
+  grades: () => { outlet.innerHTML = '<h1>級を選ぶ</h1>'; }
+} });
+for (const destination of ['home', 'grades']) {
+  let releaseMaterial;
+  globalThis.stepPendingMaterial = new Promise((resolve) => { releaseMaterial = resolve; });
+  window.location.hash = '#/step';
+  const savedBefore = JSON.stringify([...localStorage.values]);
+  const pendingStep = router.render();
+  assert(outlet.innerHTML.includes('教材を準備'), 'STEP待機画面へ入りませんでした');
+  window.location.hash = `#/${destination}`;
+  await router.render();
+  const destinationHtml = outlet.innerHTML;
+  releaseMaterial([]);
+  await pendingStep;
+  assert(outlet.innerHTML === destinationHtml, `教材の遅延読込が${destination}画面を上書きしました`);
+  assert(JSON.stringify([...localStorage.values]) === savedBefore, '中断したSTEPが保存記録を変更しました');
+}
+globalThis.stepPendingMaterial = Promise.resolve([]);
+await renderStep({ outlet, signal: new AbortController().signal });
+assert(outlet.innerHTML.includes('追加分はすべて学びました'), '有効なSTEP画面を描画できません');
+const aborted = new AbortController();
+aborted.abort();
+outlet.innerHTML = '<h1>移動済み</h1>';
+await renderStep({ outlet, signal: aborted.signal });
+assert(outlet.innerHTML === '<h1>移動済み</h1>', '中断済みのSTEPが待機画面を描画しました');
+delete globalThis.stepPendingMaterial;
 
 // オフライン時は送信キューを保持し、オンライン復帰後に正常送信する。
 globalThis.window = new EventTarget();

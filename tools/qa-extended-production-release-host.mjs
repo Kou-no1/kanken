@@ -26,7 +26,6 @@ export const EXCLUDED_PATHS=Object.freeze([
 const MANIFEST_PATH='release-manifest.json',TIMEOUT_MS=15000,CONCURRENCY=4;
 const MAX_MANIFEST_BYTES=512*1024,MAX_FILE_BYTES=32*1024*1024,MAX_TOTAL_BYTES=512*1024*1024;
 const root=fileURLToPath(new URL('../',import.meta.url)),out=resolve(root,'tools/out');
-const site=resolve(out,'production-release');
 const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
 const fail=code=>{const error=new Error(code);error.code=code;throw error;};
 const safePath=path=>typeof path==='string'&&path.length>0&&path.length<=250&&
@@ -39,10 +38,11 @@ function targetUrl(path){
  return url.href;
 }
 
-export function parseReleaseManifest(bytes){
+export function parseReleaseManifest(bytes,{expectedCache='32'}={}){
+ if(!['31','32'].includes(expectedCache))fail('invalid-expected-cache');
  if(!Buffer.isBuffer(bytes)||!bytes.length||bytes.length>MAX_MANIFEST_BYTES)fail('invalid-manifest-size');
  let manifest;try{manifest=JSON.parse(bytes.toString('utf8'));}catch{fail('invalid-manifest-json');}
- if(!manifest||manifest.version!==1||manifest.cache!=='31'||manifest.releaseStatus!=='public-self-check'||
+ if(!manifest||manifest.version!==1||manifest.cache!==expectedCache||manifest.releaseStatus!=='public-self-check'||
   manifest.releaseAllowed!==true||typeof manifest.sourceCommit!=='string'||!/^[a-f0-9]{40}$/.test(manifest.sourceCommit)||
   !Array.isArray(manifest.files)||!manifest.files.length||manifest.files.length>5000||
   !Number.isSafeInteger(manifest.totalBytes)||manifest.totalBytes<0||manifest.totalBytes>MAX_TOTAL_BYTES)fail('invalid-release-manifest');
@@ -128,9 +128,9 @@ async function mapConcurrent(items,work){
 }
 
 // fetcher の差し替えは合成応答による検証用。CLIの配信先は固定で変更できない。
-export async function probeProductionRelease({manifestBytes,mode,fetcher=fetch,now=()=>new Date().toISOString()}){
+export async function probeProductionRelease({manifestBytes,mode,expectedCache='32',fetcher=fetch,now=()=>new Date().toISOString()}){
  if(!['all','sample'].includes(mode))fail('invalid-mode');
- const {manifest,rows,sha256}=parseReleaseManifest(manifestBytes);
+ const {manifest,rows,sha256}=parseReleaseManifest(manifestBytes,{expectedCache});
  const paths=mode==='all'?[...rows.keys()]:[...SAMPLE_PATHS];
  const report={version:1,host:PRODUCTION_BASE,mode,checkedAt:now(),cache:manifest.cache,
   sourceCommit:manifest.sourceCommit,expectedManifestSha256:sha256,expectedFiles:rows.size,
@@ -164,7 +164,7 @@ async function regularFile(base,path){
  return {absolute,stat};
 }
 
-async function verifyLocalPackage(rows){
+async function verifyLocalPackage(site,rows){
  for(const row of rows.values()){
   const {absolute,stat}=await regularFile(site,row.path);
   if(stat.size!==row.bytes)fail('local-package-mismatch');
@@ -175,10 +175,12 @@ async function verifyLocalPackage(rows){
 
 async function run(){
  const args=process.argv.slice(2);
- if(args.length!==1||!['--sample','--all'].includes(args[0])){
-  console.error('usage: node tools/qa-extended-production-release-host.mjs --sample|--all');process.exitCode=1;return;
+ if(!['--sample','--all'].includes(args[0])||args.length>2||(args.length===2&&args[1]!=='--baseline-v31')){
+  console.error('usage: node tools/qa-extended-production-release-host.mjs --sample|--all [--baseline-v31]');process.exitCode=1;return;
  }
- const mode=args[0].slice(2),relative='tools/out/production-release-host-'+mode+'.json';
+ const baseline=args[1]==='--baseline-v31',expectedCache=baseline?'31':'32';
+ const directory=baseline?'production-v31':'production-release',site=resolve(out,directory);
+ const mode=args[0].slice(2),relative='tools/out/production-release-host-'+(baseline?'baseline-v31-':'')+mode+'.json';
  let output;
  try{
   await assertDirectories(root,'tools');
@@ -189,15 +191,16 @@ async function run(){
   let report={version:1,host:PRODUCTION_BASE,mode,checkedAt:new Date().toISOString(),
    status:'blocked',expectedFiles:0,selectedFiles:0,manifest:null,files:[],excluded:[]};
   try{
-   await assertDirectories(root,'tools/out/production-release');
+   await assertDirectories(root,'tools/out/'+directory);
    const {absolute,stat}=await regularFile(site,MANIFEST_PATH);
    if(stat.size>MAX_MANIFEST_BYTES)fail('invalid-manifest-size');
-   const manifestBytes=await readFile(absolute),{manifest,rows}=parseReleaseManifest(manifestBytes);
+   const manifestBytes=await readFile(absolute),{manifest,rows}=parseReleaseManifest(manifestBytes,{expectedCache});
+   if(baseline&&manifest.sourceCommit!=='78b2f71f7831ffdbdf8aaa9eace16c9b144452bf')fail('invalid-baseline-source');
    report.sourceCommit=manifest.sourceCommit;report.cache=manifest.cache;report.expectedFiles=rows.size;
-   await verifyLocalPackage(rows);
-   report=await probeProductionRelease({manifestBytes,mode});report.localFilesVerified=rows.size;
+   await verifyLocalPackage(site,rows);
+   report=await probeProductionRelease({manifestBytes,mode,expectedCache});report.localFilesVerified=rows.size;
   }catch(error){
-   const known=['invalid-manifest-size','invalid-manifest-json','invalid-release-manifest',
+   const known=['invalid-manifest-size','invalid-manifest-json','invalid-release-manifest','invalid-baseline-source',
     'invalid-manifest-file','manifest-total-mismatch','required-release-file-missing',
     'unsafe-local-directory','unsafe-local-file','invalid-local-path','outside-local-root','local-package-mismatch'];
    report.reason=known.includes(error.code)?error.code:'local-package-unavailable';

@@ -2,7 +2,7 @@
 name: Verify public upper-grade release
 on:
   push:
-    branches: ['release/verify-kanken-2026-12-12']
+    branches: ['release/verify-kanken-master-v281-2026-12-12']
 permissions:
   contents: read
 jobs:

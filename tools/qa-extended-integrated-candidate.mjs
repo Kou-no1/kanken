@@ -4,6 +4,7 @@ import {readFile} from 'node:fs/promises';
 import vm from 'node:vm';
 import {openHarness} from './lib/chrome-harness.mjs';
 import {openVisualGroup,keepScreenEvidence} from './lib/visual-evidence.mjs';
+import {upperNavigation,checkUpperNavigation} from './lib/upper-navigation-qa.mjs';
 const args=process.argv.slice(2),production=args.includes('--production'),siteRoot=production?'tools/out/production-release':'tools/out/integrated-candidate';
 const executable=args.find(a=>a!=='--production')||'google-chrome';
 const site=new URL(production?'./out/production-release/':'./out/integrated-candidate/',import.meta.url),manifest=JSON.parse(await readFile(new URL(production?'release-manifest.json':'integrated-manifest.json',site),'utf8'));
@@ -36,7 +37,7 @@ for(const route of ['../other-app/','upper/learn.html?grade=one','?grade=1#/revi
 }
 console.log('INTEGRATED SW VM PASS: scope, navigation result, null/rejection fallback, allowed routes');
 const b=await openHarness(executable,{siteRoot,mount:'/kanken/'}),{base,send,evaluate:ev,wait,errors}=b;
-const click=async s=>{await wait('!!document.querySelector('+JSON.stringify(s)+')');await ev('document.querySelector('+JSON.stringify(s)+').click()');};
+const {click,expectView}=upperNavigation(b);
 const read=k=>ev('localStorage.getItem('+JSON.stringify(k)+')');
 const gradeReady=async(grade,selector='#home-title')=>wait('document.readyState==="complete"&&!!document.querySelector('+JSON.stringify(selector)+')&&!document.querySelector("#app-main[aria-busy]")&&document.querySelector("[data-grade-label]")?.textContent==='+JSON.stringify('漢検'+(grade===2.5?'準2':grade)+'級'),60000);
 const returnToGrades=async()=>{
@@ -62,6 +63,8 @@ const widths=async(label,lowerSelector=null)=>{
 };
 try{
  evidence=await openVisualGroup('integrated-ui');
+ await checkUpperNavigation(b,base+'upper/learn.html');
+ assert.equal(await ev('localStorage.length'),0,'上級の目的・級ナビは初回保存を発生させない');
  // 通常級SWの初回登録前に合成キャッシュを用意。旧版だけを削除し、別アプリを保護する。
  const legacyCache='kanken-manabicho-'+new URL(base).pathname+'-v29',foreignCache='kanken-manabicho-/other-app/-v29',otherCache='unrelated-app-test';
  await send('Page.navigate',{url:base+'upper/sources.html'});await wait('document.title.includes("出典・利用条件")');
@@ -72,6 +75,7 @@ try{
  await widths('grade-menu','[data-upper-grade-choice=pre1]');
  // 初回の端末で上位級へ直接入っても、通常級の選択・記録を初期化しない。
  await click('[data-upper-grade-choice=one]');await wait('location.search==="?grade=one"&&!!document.querySelector("[data-upper-home]")');
+ await expectView('home',{focus:false});
  assert.equal(await ev('localStorage.length'),0);
  await returnToGrades();assert.equal(await ev('localStorage.length'),0);
  assert.equal(await ev('document.querySelectorAll("[data-grade-choice]").length'),10);
@@ -83,6 +87,7 @@ try{
  await wait('document.querySelector("[data-grade-mode=exam]").getAttribute("aria-pressed")==="true"');
  const normalRaw=await read(normalKey);assert.ok(normalRaw);
  await click('[data-upper-grade-choice=pre1]');await wait('!!document.querySelector("[data-upper-home]")');
+ await expectView('home',{focus:false});
  assert.ok(await ev('location.pathname.endsWith("/upper/learn.html")&&location.search==="?grade=pre1"'));
  assert.equal(await read('kanken_selected_grade'),'10');assert.equal(await read(normalKey),normalRaw);assert.equal(await read(pre1Key),null);
  await widths('pre1-home');
@@ -92,6 +97,7 @@ try{
  await returnToGrades();
  const normalRaw2=await read(normalKey);assert.ok(normalRaw2);
  await click('[data-upper-grade-choice=one]');await wait('!!document.querySelector("[data-upper-home]")');
+ await expectView('home',{focus:false});
  assert.ok(await ev('location.search==="?grade=one"'));assert.equal(await read(pre1Key),pre1Raw);
  await widths('one-home');
  await click('[data-home-action=today]');await click('[data-reveal]');await click('.learn-ratings button:nth-child(2)');
@@ -113,5 +119,5 @@ try{
  assert.equal(await read(pre1Key),pre1Raw);assert.equal(await read(oneKey),oneRaw);
  assert.ok(await ev('caches.keys().then(keys=>keys.includes('+JSON.stringify(foreignCache)+')&&keys.includes('+JSON.stringify(otherCache)+'))'));
  assert.deepEqual(errors,[]);
- console.log((production?'PRODUCTION RELEASE':'INTEGRATED CANDIDATE')+' BROWSER PASS: 12 grade entry, both upper grades, ordinary records, scoped SW, notification protection, offline normal, 4 widths, draft exclusion');
+ console.log((production?'PRODUCTION RELEASE':'INTEGRATED CANDIDATE')+' BROWSER PASS: 12 grade entry, upper purpose/grade URL, reload/back/deep links, focus/600px columns, ordinary records, scoped SW, notification protection, offline normal, 4 evidence widths, draft exclusion');
 }finally{await b.close();}

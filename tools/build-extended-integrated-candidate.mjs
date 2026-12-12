@@ -57,7 +57,7 @@ patch('index.html','<meta charset="utf-8">','<meta charset="utf-8">\n    <meta n
 for(const path of ['upper/index.html','upper/learn.html','upper/mock.html','upper/sources.html']){
  patch(path,'</nav>','<a data-normal-grades href="../index.html#/grades?mode=exam">10級〜2級・級選択へ</a></nav>');
 }
-patch('sw.js','v30','v31');
+patch('sw.js','v30','v32');
 patch('sw.js','const existing = clients.find((client) => client.url && client.url.startsWith(self.registration.scope));',[
  'const scope = new URL(self.registration.scope);',
  '      // 上位級の別画面を通常級の通知で置き換えない。',
@@ -91,7 +91,7 @@ assert.ok(!files.has('upper/sw.js')&&!files.has('upper/review.html')&&!files.has
 // 同じファイルの複数変換を一行に集約。入力と最終出力のハッシュを保持する。
 const finalChanges=[...patched].sort().map(path=>({path,before:changed.find(r=>r.path===path).before,after:hash(files.get(path))}));
 const entries=[...files].sort(([a],[b])=>a<b?-1:a>b?1:0).map(([path,b])=>({path,bytes:b.length,sha256:hash(b)}));
-const manifest={version:1,releaseAllowed:false,releaseStatus:'integration-staging-only',normalGrades:grades.grades.map(p=>p.grade),upperGrades:['pre1','one'],referenceCounts:upper.manifest.metadata.referenceCounts,normalCache:'31',upperServiceWorker:false,normalSourceManifestSha256:normal.manifestSha256,upperSourceManifestSha256:upper.manifestSha256,normalSourceFiles:normal.files.size,upperSourceFiles:upper.files.size,changes:finalChanges,files:entries,totalBytes:entries.reduce((n,e)=>n+e.bytes,0)};
+const manifest={version:1,releaseAllowed:false,releaseStatus:'integration-staging-only',normalGrades:grades.grades.map(p=>p.grade),upperGrades:['pre1','one'],referenceCounts:upper.manifest.metadata.referenceCounts,normalCache:'32',upperServiceWorker:false,normalSourceManifestSha256:normal.manifestSha256,upperSourceManifestSha256:upper.manifestSha256,normalSourceFiles:normal.files.size,upperSourceFiles:upper.files.size,changes:finalChanges,files:entries,totalBytes:entries.reduce((n,e)=>n+e.bytes,0)};
 await mkdir(target);
 for(const [path,bytes] of files){const p=resolve(target,path);await mkdir(dirname(p),{recursive:true});await writeFile(p,bytes,{flag:'wx'});}
 await writeFile(resolve(target,'integrated-manifest.json'),JSON.stringify(manifest,null,2)+'\n',{flag:'wx'});
