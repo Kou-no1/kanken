@@ -42,7 +42,8 @@ export async function renderWorksheet({outlet,signal}){
   const focus=schoolWorksheetEvidence(rawFocus,profile.grade,kanji);
   const writing=rawWriting===null?null:schoolWorksheetEvidence(rawWriting,profile.grade,kanji);
   const basics=dailyPracticeOrder([...(reading||[]),...(writing||[])],date);
-  let mode=prepareWorksheet(focus).length?'focus':'basic',field='all',limit=10,withAnswers=true,target='all';
+  const rawChar=new URLSearchParams(location.hash.split('?')[1]||'').get('char')||'',requested=/^\p{Script=Han}$/u.test(rawChar)?rawChar:'';
+  let mode=requested||prepareWorksheet(focus).length?'focus':'basic',field='all',limit=10,withAnswers=true,target=requested||'all';
   outlet.innerHTML='<section class="plan-page worksheet-page" aria-labelledby="worksheet-title"><div class="worksheet-controls"><div class="page-heading"><div><p class="page-eyebrow">'+esc(profile.label)+'・紙で復習</p><h1 id="worksheet-title">わたしの復習プリント</h1></div><a class="secondary-button" href="#/home">ホームへ</a></div>'
     +'<p>間違えた問題から、自分だけの紙のプリントを作ろう。記録を外部へ送らず、端末内で作ります。</p>'
     +'<article class="card plan-controls"><h2>1. 何を練習する？</h2><div class="plan-options" role="group" aria-label="プリントの種類"><button type="button" data-sheet-mode="focus">苦手だけ<br>過去の誤答</button><button type="button" data-sheet-mode="basic">今日の基本<br>級別練習</button></div>'
@@ -58,13 +59,14 @@ export async function renderWorksheet({outlet,signal}){
   function draw(){
     const pool=mode==='focus'?focus:basics;
     const targets=mode==='focus'?worksheetTargets(pool.filter(q=>field==='all'||q.field===field),eligibleQuestion):[];
-    if(target!=='all'&&!targets.some(t=>t.char===target))target='all';
+    if(mode==='basic')target='all';
+    if(mode==='focus'&&target!=='all'&&!targets.some(t=>t.char===target))targets.unshift({char:target,count:0});
     const host=outlet.querySelector('[data-sheet-target-host]');
     host.hidden=mode!=='focus'||!targets.length;
     host.innerHTML=host.hidden?'':'<h2>苦手漢字を選ぶ（任意）</h2><div class="plan-options recovery-targets" role="group" aria-label="苦手漢字">'+[{char:'all',count:null},...targets].map(t=>'<button type="button" data-sheet-target="'+esc(t.char)+'" aria-pressed="'+(target===t.char)+'">'+(t.char==='all'?'すべて':esc(t.char)+'（'+t.count+'問）')+'</button>').join('')+'</div>';
     host.querySelectorAll('[data-sheet-target]').forEach(b=>b.addEventListener('click',()=>{target=b.dataset.sheetTarget;draw();host.querySelector('[aria-pressed=true]')?.focus();}));
     const rows=prepareWorksheet(pool,{limit,field,target});
-    const title=mode==='focus'?'苦手克服プリント':'今日の基本プリント';
+    const title=mode==='focus'?(target==='all'?'苦手克服プリント':target+' の苦手克服プリント'):'今日の基本プリント';
     const pages=splitWorksheet(rows);
     for(const [key,value] of [['mode',mode],['field',field],['limit',String(limit)],['answers',withAnswers?'yes':'no']]){
       outlet.querySelectorAll('[data-sheet-'+key+']').forEach(b=>b.setAttribute('aria-pressed',String(b.getAttribute('data-sheet-'+key)===value)));

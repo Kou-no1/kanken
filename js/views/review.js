@@ -1,5 +1,6 @@
 // 復習と分野別の苦手集中特訓を表示する。
 import {focusFieldCounts} from '../recovery-lab.js';
+import {mapTarget} from '../weakness-analysis.js';
 import {DRILL_FIELD_DEFINITIONS} from '../scoring.js';
 // 漢検4級アプリ — 24時間リトライを最優先する弱点復習
 import { createHandwriteCanvas } from '../handwrite.js';
@@ -28,7 +29,9 @@ function answerText(question) {
 
 export async function renderFocus({outlet,signal}) {
   outlet.innerHTML='<section class="loading-card" role="status">苦手な問題を探しています</section>';
-  const state=loadState(),entries=getFocusCandidates(state),questions=await resolveLearningItems(entries);
+  const state=loadState(),entries=getFocusCandidates(state),allQuestions=await resolveLearningItems(entries);
+  const params=new URLSearchParams(location.hash.split('?')[1]||''),rawChar=params.get('char')||'',char=/^\p{Script=Han}$/u.test(rawChar)?rawChar:'';
+  const questions=char?allQuestions.filter(q=>mapTarget(q)===char):allQuestions;
   if(signal?.aborted)return;
   let sessionCleanup=null,starting=false;
   const fieldCounts=focusFieldCounts(questions),labels=new Map(DRILL_FIELD_DEFINITIONS.map(f=>[f.id,f.label]));
@@ -39,11 +42,12 @@ export async function renderFocus({outlet,signal}) {
   outlet.innerHTML=`<section class="plan-page" aria-labelledby="focus-title">
     <div class="page-heading"><div><p class="page-eyebrow">間違いから学ぶ</p><h1 id="focus-title">苦手集中特訓</h1></div><a class="secondary-button" href="#/home">ホームへ</a></div>
     <article class="card plan-overview"><div class="focus-preview" aria-hidden="true"><span>△</span><b>思い出す</b><span>○</span></div>
-    <h2>特訓できる問題 ${questions.length}問</h2>
+    <h2>${char?escapeHtml(char)+' の特訓：':''}特訓できる問題 ${questions.length}問</h2>
+    ${char?'<a class="secondary-button" href="#/focus">すべての漢字から選び直す</a>':''}
     <p>過去の誤答や「惜しい」の記録から、未習得の問題を優先します。今日まだ特訓していない問題が先に出ます。</p>
     <p>24時間リトライ・要注意の学び直しは通常の復習で扱い、期限を守ります。${blocked?' 現在'+blocked+'件のリトライ・学び直しが登録されています。':''}</p>
     <h3>どの分野を特訓する？</h3><div class="plan-options" data-focus-fields role="group" aria-label="特訓する分野"></div><div data-focus-sets aria-live="polite"></div>
-    ${entries.length!==questions.length?`<p class="source-note">教材から解決できた${questions.length}問だけを表示しています。未取得・削除済みの問題は出題しません。</p>`:''}
+    ${entries.length!==allQuestions.length?`<p class="source-note">教材から解決できた${allQuestions.length}問だけが対象です。未取得・削除済みの問題は出題しません。</p>`:''}
     <div class="button-row"><a class="secondary-button" href="#/review">今日の復習へ</a><a class="secondary-button" href="#/worksheet">苦手プリントを作る</a><a class="secondary-button" href="#/drill">分野別ドリルへ</a></div></article></section>`;
   function drawFocus(){
     const fieldHost=outlet.querySelector('[data-focus-fields]'),setHost=outlet.querySelector('[data-focus-sets]');
