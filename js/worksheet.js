@@ -42,3 +42,29 @@ export function dailyPracticeOrder(questions, day) {
   }
   return out;
 }
+
+// v2.7：解答の長さや正字を使わず、問題の指示に応じて記入欄を決める。
+export function worksheetAnswerStyle(q) {
+  if(q.field==='yomi')return 'reading';
+  // Use the instruction, never the answer length, to choose the pupil's writing area.
+  return /(?:□に入る漢字|漢字一字|漢字1字|一字で|1字で)/u.test(q.prompt)?'single':'writing';
+}
+
+// 旧小学校級の書き取りは信頼度欄を欠く。現級の正本と問題文を完全照合した候補だけを復習プリントで使用する。
+export function schoolWorksheetEvidence(questions, grade, kanji) {
+  if(!Number.isInteger(grade)||grade<5||grade>10)return questions;
+  const master=new Map((kanji||[]).map(k=>[k.char,k]));
+  return (questions||[]).map(q=>{
+    if(!q||q.field!=='kakitori'||q.sourceConfidence!=null||q.sourceEvidence!=null||q.needsReview||q.mode!=='handwrite'||q.answerType!=='targetChar')return q;
+    if(typeof q.id!=='string'||!new RegExp('^g'+grade+'-kakitori-\\d{4}$').test(q.id))return q;
+    const k=master.get(q.targetChar);
+    if(!k||k.bushuConfidence!=='high'||q.answer!==k.char||typeof q.word!=='string'||typeof q.reading!=='string'||!q.word.includes(k.char))return q;
+    const entry=k.words?.find(w=>w.w===q.word&&w.reading===q.reading&&w.confidence==='high'&&w.usableForQuestions===true);
+    if(!entry||k.bushu===k.char)return q;
+    const masked=q.word.replace(k.char,'□');
+    if(masked.includes(k.char))return q;
+    const expected='「'+masked+'」（'+q.reading+'）の□に入る漢字を書きなさい。部首：'+k.bushu+'、画数：'+k.strokes+'画';
+    if(q.prompt!==expected)return q;
+    return {...q,sourceConfidence:'high',sourceEvidence:'school-master-exact-match'};
+  });
+}

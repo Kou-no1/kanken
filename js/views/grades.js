@@ -22,7 +22,7 @@ function gradeCard(p,{mode,current,recorded}){
 export function renderGrades({outlet,initial=false}){
  const current=initial?null:getGradeProfile(),profiles=getGradeProfiles(),groups=gradeGroups(profiles);
  const recorded=new Set(getRecordedGrades()),planned=getPlannedGradeProfiles();
- let mode=initialChoiceMode(current,initial);
+ let mode=location.hash==='#/grades?mode=exam'?'exam':initialChoiceMode(current,initial);
  const root=el('section',undefined,'grade-page grade-guide');
  root.setAttribute('aria-labelledby','grade-title');outlet.replaceChildren(root);
  const head=el('div',undefined,'page-heading'),copy=el('div');
@@ -54,12 +54,13 @@ export function renderGrades({outlet,initial=false}){
   if(mode==='school'){
    const extra=el('button','中学生・高校生以上の漢字を学ぶ','secondary-button');extra.type='button';extra.addEventListener('click',()=>change('exam'));results.append(extra);
   }else if(planned.length){
-   results.append(el('h2','教材整備中の級'));
+   results.append(el('h2','準1級・1級（自己確認版）'),el('p','出典付き教材の自己確認版。通常級の学習・採点とは別の仕組みです。上位級はオンラインで利用してください。','source-note'));
    const grid=el('div',undefined,'grade-grid');
    for(const p of planned){
-    const card=el('article',undefined,'card grade-card is-planned'),seal=el('span',p.mark,'grade-seal'),d=el('div');
-    seal.setAttribute('aria-hidden','true');d.append(el('h3','漢検'+p.label),el('p','対象 '+p.scopeLabel),el('small','通常学習・採点は準備中'));
-    card.append(seal,d,el('strong','準備中'));grid.append(card);
+    const card=el('a',undefined,'card grade-card'),seal=el('span',p.mark,'grade-seal'),d=el('div');
+    const key=p.grade===1.5?'pre1':'one';card.href='./upper/learn.html?grade='+key;card.dataset.upperGradeChoice=key;
+    seal.setAttribute('aria-hidden','true');d.append(el('h3','漢検'+p.label),el('p','対象 '+p.scopeLabel),el('small','出典付き自己確認・公式範囲は未確認'));
+    card.append(seal,d,el('strong','自己確認版へ ›'));grid.append(card);
    }
    results.append(grid);
   }

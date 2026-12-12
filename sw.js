@@ -1,6 +1,6 @@
 // 漢検4級アプリ — オフライン利用のためのService Worker
 const CACHE_PREFIX = `kanken-manabicho-${new URL(self.registration.scope).pathname}-`;
-const CACHE_NAME = `${CACHE_PREFIX}v29`;
+const CACHE_NAME = `${CACHE_PREFIX}v31`;
 const APP_SHELL = [
   './',
   './index.html',
@@ -161,12 +161,23 @@ self.addEventListener('fetch', (event) => {
 
 self.addEventListener('notificationclick', (event) => {
   event.notification.close();
-  const route = event.notification.data?.route || '#/review';
+  const suppliedRoute = event.notification.data?.route;
+  const route = typeof suppliedRoute === 'string' && /^(?:\?grade=(?:10|[2-9]|2\.5))?#\/review$/.test(suppliedRoute) ? suppliedRoute : '#/review';
   const targetUrl = new URL(`./${route}`, self.registration.scope).href;
   event.waitUntil(
     self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((clients) => {
-      const existing = clients.find((client) => client.url && client.url.startsWith(self.registration.scope));
-      if (existing) return existing.navigate(targetUrl).then(() => existing.focus());
+      const scope = new URL(self.registration.scope);
+      // 上位級の別画面を通常級の通知で置き換えない。
+      const existing = clients.find((client) => {
+        try {
+          const url = new URL(client.url);
+          return url.origin === scope.origin && (url.pathname === scope.pathname || url.pathname === scope.pathname + 'index.html');
+        } catch (_error) { return false; }
+      });
+      if (existing) return existing.navigate(targetUrl).then(
+        (navigated) => navigated ? navigated.focus() : self.clients.openWindow(targetUrl),
+        () => self.clients.openWindow(targetUrl)
+      );
       return self.clients.openWindow(targetUrl);
     })
   );
