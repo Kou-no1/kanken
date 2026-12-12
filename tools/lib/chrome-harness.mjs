@@ -6,7 +6,7 @@ import {fileURLToPath} from 'node:url';
 import {resolve,extname,sep} from 'node:path';
 const root=fileURLToPath(new URL('../../',import.meta.url));
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.md':'text/plain; charset=utf-8','.webmanifest':'application/manifest+json'};
+const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.md':'text/plain; charset=utf-8','.webmanifest':'application/manifest+json','.webp':'image/webp','.webm':'video/webm','.mp4':'video/mp4'};
 export async function openHarness(executable, options={}){
  const checkedRoot=path=>{const target=resolve(root,path);if(target!==root&&!target.startsWith(root.endsWith(sep)?root:root+sep))throw Error('検証用サイトはリポジトリ内に限定');return target;};
  const primaryRoot=options.siteRoot?checkedRoot(options.siteRoot):root;
