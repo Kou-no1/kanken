@@ -5,19 +5,29 @@ import { DRILL_FIELD_DEFINITIONS } from './scoring.js';
 let materialPromise = null;
 
 async function materials() {
-  if (!materialPromise) {
-    materialPromise = Promise.all([
-      loadKanji(),
-      loadTitles().catch(() => []),
-      loadBaseYomiQuestions().catch(() => []),
-      ...DRILL_FIELD_DEFINITIONS.map((field) => loadQuestions(field.id).catch(() => []))
-    ]).then(([kanji, titles, baseYomi, ...pools]) => ({
-      kanji: new Map(kanji.map((item) => [item.char, item])),
-      titles: new Map(titles.map((item) => [item.word, item])),
-      questions: new Map([...baseYomi, ...pools.flat()].map((item) => [item.id, item]))
-    }));
+  if (materialPromise) return materialPromise;
+  let incomplete = false;
+  const available = (request) => request.catch(() => { incomplete = true; return []; });
+  const request = Promise.all([
+    loadKanji(),
+    available(loadTitles()),
+    available(loadBaseYomiQuestions()),
+    ...DRILL_FIELD_DEFINITIONS.map((field) => available(loadQuestions(field.id)))
+  ]).then(([kanji, titles, baseYomi, ...pools]) => ({
+    kanji: new Map(kanji.map((item) => [item.char, item])),
+    titles: new Map(titles.map((item) => [item.word, item])),
+    questions: new Map([...baseYomi, ...pools.flat()].map((item) => [item.id, item]))
+  }));
+  materialPromise = request;
+  try {
+    return await request;
+  } catch (error) {
+    incomplete = true;
+    throw error;
+  } finally {
+    // 取得失敗を空教材として固定しない。通信復帰後の表示で再取得する。
+    if (incomplete && materialPromise === request) materialPromise = null;
   }
-  return materialPromise;
 }
 
 function firstAnswer(value) {

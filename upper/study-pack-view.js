@@ -5,10 +5,10 @@ import {openStudyBooklet} from './study-paper-print.js';
 import {openPocketCards} from './pocket-card-print.js';
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
 const btn=(label,fn,cls)=>{const b=el('button',label,cls);b.type='button';b.addEventListener('click',fn);return b;};
-export function studyPackPanel({pool,grade,state,host,referenceOnly=false}){
+export function studyPackPanel({pool,grade,state,host,referenceOnly=false,onNavigate}){
  const s=el('section',undefined,'panel diagnostic-panel study-pack');s.dataset.studyPack='';
  s.append(el('h2','漢検攻略ナビ｜学習パック'),el('p','計画を立てる、紙で解く、苦手を復習する、練習検定で確かめる。今取り組みたい目的を選びましょう。','learn-note'));
- const jump=selector=>{const t=host.querySelector(selector);if(!t)return;const d=t.querySelector('details');if(d)d.open=true;const h=t.querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true});}t.scrollIntoView({block:'start'});};
+ const jump=selector=>{if(onNavigate){onNavigate(selector==='#final-review'?'final-review':selector==='[data-diagnostic]'?'plan':'words');return;}const t=host.querySelector(selector);if(!t)return;const d=t.querySelector('details');if(d)d.open=true;const h=t.querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true});}t.scrollIntoView({block:'start'});};
  const nav=el('div',undefined,'learn-grid');
  for(const [id,title,desc,selector] of [['plan','計画・自己確認診断','今日の学習と受検日を設定','[data-diagnostic]'],['review','受検直前・苦手復習','検定履歴と学習記録から復習','#final-review'],['yoji','四字熟語を深く学ぶ','意味・故事・使い分け','[data-yoji-studio]']]){
   if(referenceOnly&&id==='yoji')continue;

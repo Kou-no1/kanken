@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "cache": "31",
+  "cache": "32",
   "releaseStatus": "public-self-check",
   "releaseAllowed": true,
-  "sourceCommit": "78b2f71f7831ffdbdf8aaa9eace16c9b144452bf",
-  "previousProductionCommit": "4b2b0c304d06f51306657317bab6cbb1aabc5fc6",
+  "sourceCommit": "1ab57fb6797fe352faf54a62141d469e6773c79e",
+  "previousProductionCommit": "340c348b79b339292496ea1ed9f98807f0a3e46e",
   "referenceCounts": {
     "pre1": 10510,
     "one": 19649
@@ -29,7 +29,7 @@
   "acceptedAnswerVerified": false,
   "approvalDate": "2026-12-12",
   "upperServiceWorker": false,
-  "candidateManifestSha256": "2f1fd92baa2d42a941e01ac1e7b2ceb0947a073a73df06fefeb517317752c7bc",
+  "candidateManifestSha256": "c251c0149c92f98c8c34254871773ab638a992ca3d2af49a25b19eba84a2c800",
   "changes": [
     {
       "path": "index.html",
@@ -63,8 +63,8 @@
     },
     {
       "path": "upper/upper-candidate-learn.js",
-      "before": "3c7a5c9aabc2eb047b4d7e0906e438f5d876aa2d302a5445bde30c12e13b6cee",
-      "after": "62e69f3c2f54ec9a8d38c4cdd86251cb63707b61c3988777747d21c58acac840"
+      "before": "46161249260b3909b43fe68b19d081099bb28ce4a1a3b32102541ff71ad8ab82",
+      "after": "acd137cd0f1a2c56661f59a4700459e06519366375080bc312c1e52a5e75608a"
     }
   ],
   "removedFiles": [
@@ -1484,8 +1484,8 @@
     },
     {
       "path": "js/gamify-runtime.js",
-      "bytes": 6374,
-      "sha256": "9162d85d038fd7e8cde5be3d58bc4f09c4b5dcbf06f54cbafa3a4e2f0206b8e3"
+      "bytes": 6410,
+      "sha256": "8c64308da3498f00e37b45c4cf69ee61e828692fdd86ac4ce2a3009c86c5bc00"
     },
     {
       "path": "js/gamify.js",
@@ -1509,8 +1509,8 @@
     },
     {
       "path": "js/item-resolver.js",
-      "bytes": 3676,
-      "sha256": "9c934db21336307b9d194e39c5cb267ed195bb97fbd0fcec1acb6346e0454957"
+      "bytes": 4065,
+      "sha256": "1382aedcf06d7c0c19dce84a8bb0fb0e09d9e94fc6cabfe3d911b5dc986bc60d"
     },
     {
       "path": "js/kanapad.js",
@@ -1559,8 +1559,8 @@
     },
     {
       "path": "js/srs.js",
-      "bytes": 3063,
-      "sha256": "cb9c55e4277059844f3bf490c54db0f4337281e7a55e4fb0b871f2875fac69aa"
+      "bytes": 3270,
+      "sha256": "e14919e0ebcbc6cffb07644a79cc0ad5283198815944f2bce341012b13b9465a"
     },
     {
       "path": "js/step-plan.js",
@@ -1624,8 +1624,8 @@
     },
     {
       "path": "js/views/home.js",
-      "bytes": 19142,
-      "sha256": "8cabbb2892c0151c8f836db001f06e0770e6ba9d4fb5f210a8f92e22ec2044e8"
+      "bytes": 19204,
+      "sha256": "6f3e5d2ededb92f4656ed81c4768ebcf9f19516601693457e2e62de6286cc23b"
     },
     {
       "path": "js/views/mock.js",
@@ -1644,8 +1644,8 @@
     },
     {
       "path": "js/views/review.js",
-      "bytes": 16701,
-      "sha256": "7bccdf3e58ac5bff058d8020fd7efc13b6237d78e14bb54c87d494d6a056d3e1"
+      "bytes": 16682,
+      "sha256": "8f6affe0feceae927ef60c3f60a381c73888e745bc618b59e4090befeb52d262"
     },
     {
       "path": "js/views/settings.js",
@@ -1659,8 +1659,8 @@
     },
     {
       "path": "js/views/step.js",
-      "bytes": 13077,
-      "sha256": "a622d572fda46077c15331837fb584e3bc96b0b50ebe148b9e11ed3167d12372"
+      "bytes": 13467,
+      "sha256": "5287ff670a06bb751e5167881aa2158ed01d56653e2b9f4ba383d0118c4166ef"
     },
     {
       "path": "js/views/strokes.js",
@@ -1690,7 +1690,7 @@
     {
       "path": "sw.js",
       "bytes": 7456,
-      "sha256": "a5fed35cf8875b437e2aa9a5d1b08ac20267b0ec05e14cdf5ec4e1135a2e20cd"
+      "sha256": "087e07df9cab6f675473858d9cf16e95ab635d79952418cbba45f26a0c766b1a"
     },
     {
       "path": "upper/data/reference-one.json",
@@ -1744,8 +1744,8 @@
     },
     {
       "path": "upper/learn.css",
-      "bytes": 9957,
-      "sha256": "9b2ffb7ddd7bab99b271dee54b5822f6b8ba056465d20d42b128bef10c90c733"
+      "bytes": 14659,
+      "sha256": "2c0564c4520462899ab4d2f71f56e6c9fc1683e7aa676d993e6e5f94176620c2"
     },
     {
       "path": "upper/learn.html",
@@ -1829,8 +1829,8 @@
     },
     {
       "path": "upper/study-pack-view.js",
-      "bytes": 6490,
-      "sha256": "96d2fabd246a246fd41ee08d7a33605739a454dcd67fa30ba6ba01c4d1f312e2"
+      "bytes": 6624,
+      "sha256": "5cbf4fa2d0cc3c5e17782db735042798c355ce449e761887e63863b9477314bd"
     },
     {
       "path": "upper/study-paper-model.js",
@@ -1859,8 +1859,8 @@
     },
     {
       "path": "upper/upper-candidate-learn.js",
-      "bytes": 12204,
-      "sha256": "62e69f3c2f54ec9a8d38c4cdd86251cb63707b61c3988777747d21c58acac840"
+      "bytes": 16058,
+      "sha256": "acd137cd0f1a2c56661f59a4700459e06519366375080bc312c1e52a5e75608a"
     },
     {
       "path": "upper/upper-candidate-mock.js",
@@ -1874,13 +1874,13 @@
     },
     {
       "path": "upper/upper-home-model.js",
-      "bytes": 1146,
-      "sha256": "95dbd5ec1b6eae1b1b9d56f245c2b8c3a5748e051c8bcb46fd5b9e956f44881b"
+      "bytes": 2129,
+      "sha256": "a46ce1c4c6d1b4d0ccd4e1635724442ae5a408a2b760bac4dd9d9d58f6bef5c4"
     },
     {
       "path": "upper/upper-home-view.js",
-      "bytes": 3256,
-      "sha256": "3fce8471a11bd289734b6b17dff49eae679aeb7296069931c8221a38c923c67a"
+      "bytes": 7456,
+      "sha256": "0d3be41152ea5f63a7d10f5e84e2f0dd9a60cf96e2f76d06d7f949f0f391bd1c"
     },
     {
       "path": "upper/upper-idiom-context.js",
@@ -1928,5 +1928,5 @@
       "sha256": "6650b187fdec742093934a363c35d78424a401b3a1664545706fd1a7166caba5"
     }
   ],
-  "totalBytes": 35499129
+  "totalBytes": 35514067
 }

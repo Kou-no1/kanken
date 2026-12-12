@@ -61,7 +61,7 @@ export async function renderReview({ outlet, signal, focusQuestions=null }) {
   const attention = getRequireRelearnItems(state);
   const retryDue = getDueRetries(Date.now(), state);
   const blockedIds = new Set([...(state.retryQueue || []).map((item) => item.itemId), ...attention.map((item) => item.itemId)]);
-  const regularDue = getDueItems(new Date(), state).filter((item) => !blockedIds.has(item.itemId));
+  const regularDue = getDueItems(new Date(), state, { excludeIds: blockedIds });
   const entries = [
     ...attention.map((item) => ({ ...item, queueType: 'relearn' })),
     ...retryDue.map((item) => ({ ...item, queueType: 'retry24' })),

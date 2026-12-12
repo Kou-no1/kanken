@@ -1,6 +1,16 @@
 // 学習室の目的別ショートカット。既存の自己確認モデルを再利用し、記録を変更しない。
 import {newState,studyMetrics,selectStudyCards} from './learn-state.js';
 export const QUICK_LIMIT=10;
+// 目的だけをURLへ保存する。学習記録・検定答案・未評価のカードは変更しない。
+export const UPPER_VIEWS=Object.freeze({home:'学習ホーム',fields:'分野を選んで練習',words:'読み・意味・文脈を学ぶ',plan:'診断・学習計画','final-review':'受検直前の復習',paper:'紙の教材を作る',progress:'学習の振り返り','upper-scope':'収録分野と出典','corrected-appendix':'訂正した教材の確認'});
+export function readUpperRoute(href){
+ const url=new URL(href),key=url.hash.slice(1);
+ return {grade:url.searchParams.get('grade')==='one'?'one':'pre1',view:Object.prototype.hasOwnProperty.call(UPPER_VIEWS,key)?key:'home'};
+}
+export function upperRouteHref(href,grade,view){
+ if(!['pre1','one'].includes(grade)||!Object.prototype.hasOwnProperty.call(UPPER_VIEWS,view))throw Error('学習ナビの行き先不正');
+ const url=new URL(href);url.searchParams.set('grade',grade);url.hash=view;return url.href;
+}
 export function upperHomePlan(pool,grade,state,now=Date.now()){
  const initial=newState(grade);
  if(!Array.isArray(pool?.reference)||!(pool.byId instanceof Map)||!Number.isSafeInteger(now)||now<0||state!==null&&state?.grade!==grade)throw Error('学習ナビの条件不正');

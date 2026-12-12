@@ -174,9 +174,10 @@ export async function renderHome({ outlet, signal }) {
   const examTiming = examDateStatus(examDate);
   const countdownLabel = examTiming.status==='future'?'受検日まであと'+examTiming.days+'日':examTiming.status==='today'?'今日は設定した受検日':examTiming.status==='past'?'設定した受検日が過ぎています':'受検日は未設定';
   const dueRetries = getDueRetries(Date.now(), state);
-  const retryIds = new Set((state.retryQueue || []).map((item) => item.itemId));
-  const dueRegular = getDueItems(new Date(), state).filter((item) => !retryIds.has(item.itemId));
-  const relearnCount = getRequireRelearnItems(state).length;
+  const attention = getRequireRelearnItems(state);
+  const blockedIds = new Set([...(state.retryQueue || []).map((item) => item.itemId), ...attention.map((item) => item.itemId)]);
+  const dueRegular = getDueItems(new Date(), state, { excludeIds: blockedIds });
+  const relearnCount = attention.length;
   const dueCount = dueRetries.length + dueRegular.length + relearnCount;
   const focusCount=getFocusCandidates(state).length;
   const today = dateKey();
