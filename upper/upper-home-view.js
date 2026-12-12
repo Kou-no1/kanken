@@ -59,6 +59,6 @@ export function upperHomePanel({pool,grade,state,host,onStart,onNavigate}){
  const support=el('div',undefined,'upper-home-shortcuts');support.append(shortcut('final','受検直前7日間の復習へ',state?'検定履歴と自己評価から、次の復習を選ぶ':'記録を確認できないため利用できません',()=>go('final-review'),!state,'final-review'));s.append(support);
  const details=el('details',undefined,'diagnostic-details upper-home-details');details.append(el('summary','教材の範囲・出典・訂正について'));
  const links=el('div',undefined,'upper-home-shortcuts');
- links.append(shortcut(null,'収録分野と出典を確認する','練習できる内容と未収録の分野',()=>go('upper-scope'),false,'upper-scope'),shortcut(null,'訂正した教材を確認する','常用漢字表付表の4枚をもう一度見る',()=>go('corrected-appendix'),false,'corrected-appendix'));
+ links.append(shortcut(null,'収録分野・出典・読み分けを確認する','収録状況、複数の読み、意味・用例の補足',()=>go('upper-scope'),false,'upper-scope'),shortcut(null,'訂正した教材を確認する','常用漢字表付表の4枚をもう一度見る',()=>go('corrected-appendix'),false,'corrected-appendix'));
  details.append(links,el('p','出典付きの自己確認教材です。公式の出題範囲・許容解答・合格判定を保証するものではありません。','hint'));s.append(details);return s;
 }

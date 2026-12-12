@@ -15,6 +15,7 @@ import {studyBookletPanel} from './study-booklet-view.js';
 import {pocketCardPanel} from './pocket-card-view.js';
 import {studyPackPanel} from './study-pack-view.js';
 import {upperScopePanel} from './upper-scope-view.js';
+import {upperEvidencePanel,upperEvidenceNote} from './upper-evidence-view.js';
 import {upperHomePanel} from './upper-home-view.js';
 import {UPPER_VIEWS,readUpperRoute,upperRouteHref} from './upper-home-model.js';
 import {upperProgressPanel} from './upper-progress-view.js';
@@ -97,6 +98,7 @@ function draw(){
   const scope=upperScopePanel({pool,grade,onChoose:id=>{field=id;sessionSeen.clear();navigate('fields');const target=host.querySelector('[data-field="'+id+'"]');target?.focus({preventScroll:true});target?.scrollIntoView({block:'center',behavior:'auto'});}});
   area.append(scope,el('p','この自己確認版は公式の級別範囲・別解・採点を保証しません。意味・用例の校閲前カード、大問別の編集教材、校閲作業画面は含みません。国字の読み・表記は出典参照ですが、説明・例文は独自編集です。','learn-note'));
   const details=scope.querySelector('details');if(details)details.open=true;
+  area.append(upperEvidencePanel({pool,grade}));
  }
  const heading=area.querySelector('h2');if(heading){heading.id='upper-view-heading';area.setAttribute('role','region');area.setAttribute('aria-labelledby',heading.id);}
 }
@@ -128,6 +130,7 @@ function question(){
  const unicodeNote=upperUnicodeNote(q,grade);if(unicodeNote)answer.append(unicodeNote);
  const contextNote=readingContextNote(q,grade);if(contextNote)answer.append(contextNote);
  const idiomNote=idiomContextNote(q,grade);if(idiomNote)answer.append(idiomNote);
+ answer.append(upperEvidenceNote(q,pool,grade));
  if(pool.specialNotes.has(q.id))answer.append(el('p',pool.specialNotes.get(q.id),'learn-note'));
  if(pool.specialGroups.get('geo-name')?.has(q.id))answer.append(el('p','旧称・歴史的表記を含む辞書掲載の地名・国名です。','hint'));
  if(q.referenceUrl){const a=el('a','出典を確認する');a.href=q.referenceUrl;a.target='_blank';a.rel='noopener noreferrer';answer.append(a);}

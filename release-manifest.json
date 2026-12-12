@@ -1,10 +1,10 @@
 {
   "version": 1,
   "cache": "39",
-  "releaseStatus": "public-self-check",
-  "releaseAllowed": true,
-  "sourceCommit": "4bf3c4096d5f4aa4c1a0e3a618aea8df37b7954c",
-  "previousProductionCommit": "b207710b177f7843cf79b4fc5d4b32eed78c68c5",
+  "releaseStatus": "phase38-qa-candidate",
+  "releaseAllowed": false,
+  "sourceCommit": "7a62a267ed9c42891b5aaa082d4603223c71dc1a",
+  "previousProductionCommit": "53a7ecb6501e56dabd0aee0a4f717b28f942a46a",
   "referenceCounts": {
     "pre1": 10510,
     "one": 19649
@@ -30,44 +30,34 @@
   "upperServiceWorker": false,
   "changes": [
     {
-      "path": "css/drill.css",
-      "before": "e48939ff888771a8d9b5109fc47bc91f67e97eca046a2d006904cd7ea9d53cac",
-      "after": "6bfbead5ad8ec3b8dfe877ee005d0eae1af1f5061d04c2c866a79cc81808dd6f"
+      "path": "upper/learn.css",
+      "before": "2c0564c4520462899ab4d2f71f56e6c9fc1683e7aa676d993e6e5f94176620c2",
+      "after": "e5de457ef843a1ee8c3c47a12fee1658f92ec6d682f92092c317f907894702d6"
     },
     {
-      "path": "js/adaptive-practice.js",
+      "path": "upper/sources.html",
+      "before": "ed72839aafe1fa85707100272ca14dbd768bc2815f08f09b6d8b678dad85b9e9",
+      "after": "d025211923dd4a55c26fee868f25955177f17c085423701350897e92d4c49d73"
+    },
+    {
+      "path": "upper/upper-candidate-learn.js",
+      "before": "acd137cd0f1a2c56661f59a4700459e06519366375080bc312c1e52a5e75608a",
+      "after": "f2835b66db78c2d8ab4f560beb3025ea143a45562e1de061b7244f2c80e4f9f2"
+    },
+    {
+      "path": "upper/upper-evidence-model.js",
       "before": null,
-      "after": "bcba8678c7507549d11c6fdec38df344ac391bb4fbeb9cfdf8ca7b1606042344"
+      "after": "28da2ff440f3c4805c9ad6d47b6cdfdd558fdc867f6dec2bffae89e8fae0f222"
     },
     {
-      "path": "js/main.js",
-      "before": "151dbf9f959b4885bc986f804357d581c6d902ab2c26d9d18f8c44f8dd3acf1e",
-      "after": "36612c7441ab918b1a18756830db67ea2b9d698aa37fbcffab83bf682dc4c47c"
-    },
-    {
-      "path": "js/views/adaptive-practice.js",
+      "path": "upper/upper-evidence-view.js",
       "before": null,
-      "after": "8b0e04a2ef42d97c07e3aad04ef4a5d3eb651506cf3be188602d42889f6f7f08"
+      "after": "ae08c30f408673019c94568facada5688b82d86e2b998bafe1297fbc1a204b3d"
     },
     {
-      "path": "js/views/drill.js",
-      "before": "7bd95dbc6ef312e30bc6cd05d556de2c859772626c09cb7033fd1de5d1a9975b",
-      "after": "b7205428d856a21ec7ce2130689e18eeb75b6b21a21d4e3caa7e263df5322108"
-    },
-    {
-      "path": "js/views/home.js",
-      "before": "d2444ae384c112b5422b925cb7dff418efdbe768032e333a0d4f178c3b14e422",
-      "after": "73401166892166b298eb37f1561fbf15ccec859c2d270ba5d258e811b702f772"
-    },
-    {
-      "path": "js/views/weakness-analysis.js",
-      "before": "eb1e7c156fd88aeda0cb2e6febb321ba0f64afc5d58bbdf33f2f691b31c9db55",
-      "after": "09b249e2c803f9fdf40df1fbe7991b5a95f336ad3261765974744e83337ee3f1"
-    },
-    {
-      "path": "sw.js",
-      "before": "721006297d5dd38bd4097c43ff887a36fb5a3ac538947055574fb5501e737a5f",
-      "after": "5e5156ef3f92806adb45621fe1e42f093cb92c2364c7f2638eb01fcd8cac8b10"
+      "path": "upper/upper-home-view.js",
+      "before": "0d3be41152ea5f63a7d10f5e84e2f0dd9a60cf96e2f76d06d7f949f0f391bd1c",
+      "after": "66d37c5eb0ec8e5a82e02aa05fe6fea3db202903b4ac364e114c1a27e6a3a1c7"
     }
   ],
   "removedFiles": [],
@@ -1844,8 +1834,8 @@
     },
     {
       "path": "upper/learn.css",
-      "bytes": 14659,
-      "sha256": "2c0564c4520462899ab4d2f71f56e6c9fc1683e7aa676d993e6e5f94176620c2"
+      "bytes": 16205,
+      "sha256": "e5de457ef843a1ee8c3c47a12fee1658f92ec6d682f92092c317f907894702d6"
     },
     {
       "path": "upper/learn.html",
@@ -1904,8 +1894,8 @@
     },
     {
       "path": "upper/sources.html",
-      "bytes": 4411,
-      "sha256": "ed72839aafe1fa85707100272ca14dbd768bc2815f08f09b6d8b678dad85b9e9"
+      "bytes": 4671,
+      "sha256": "d025211923dd4a55c26fee868f25955177f17c085423701350897e92d4c49d73"
     },
     {
       "path": "upper/study-booklet-model.js",
@@ -1959,8 +1949,8 @@
     },
     {
       "path": "upper/upper-candidate-learn.js",
-      "bytes": 16058,
-      "sha256": "acd137cd0f1a2c56661f59a4700459e06519366375080bc312c1e52a5e75608a"
+      "bytes": 16235,
+      "sha256": "f2835b66db78c2d8ab4f560beb3025ea143a45562e1de061b7244f2c80e4f9f2"
     },
     {
       "path": "upper/upper-candidate-mock.js",
@@ -1973,14 +1963,24 @@
       "sha256": "43b09c4ffdc27e85b78805de94f44c65e1ec7050faa1af539eba59924b95d51a"
     },
     {
+      "path": "upper/upper-evidence-model.js",
+      "bytes": 5535,
+      "sha256": "28da2ff440f3c4805c9ad6d47b6cdfdd558fdc867f6dec2bffae89e8fae0f222"
+    },
+    {
+      "path": "upper/upper-evidence-view.js",
+      "bytes": 9956,
+      "sha256": "ae08c30f408673019c94568facada5688b82d86e2b998bafe1297fbc1a204b3d"
+    },
+    {
       "path": "upper/upper-home-model.js",
       "bytes": 2129,
       "sha256": "a46ce1c4c6d1b4d0ccd4e1635724442ae5a408a2b760bac4dd9d9d58f6bef5c4"
     },
     {
       "path": "upper/upper-home-view.js",
-      "bytes": 7456,
-      "sha256": "0d3be41152ea5f63a7d10f5e84e2f0dd9a60cf96e2f76d06d7f949f0f391bd1c"
+      "bytes": 7486,
+      "sha256": "66d37c5eb0ec8e5a82e02aa05fe6fea3db202903b4ac364e114c1a27e6a3a1c7"
     },
     {
       "path": "upper/upper-idiom-context.js",
@@ -2028,11 +2028,11 @@
       "sha256": "6650b187fdec742093934a363c35d78424a401b3a1664545706fd1a7166caba5"
     }
   ],
-  "totalBytes": 41158478,
-  "previousSourceCommit": "3f4a4d02838a9259d95e36b31ec2cdfa91ec2899",
-  "previousReleaseManifestSha256": "29eafda3246c3d46399997443cf50dac887cf8899f97e95e6a60f74ba9db8751",
+  "totalBytes": 41175982,
+  "previousSourceCommit": "4bf3c4096d5f4aa4c1a0e3a618aea8df37b7954c",
+  "previousReleaseManifestSha256": "25572b9710259ead38e1037db806d073eba59b3422fa933a1d6644fdf0d90d57",
   "previousCandidateManifestSha256": "c251c0149c92f98c8c34254871773ab638a992ca3d2af49a25b19eba84a2c800",
-  "releaseMethod": "verified-adaptive-practice-overlay",
+  "releaseMethod": "verified-upper-evidence-overlay-candidate",
   "hero": {
     "version": "2",
     "presentationOnly": true,
@@ -2042,14 +2042,5 @@
     "webAssetCount": 6,
     "videoNetworkOnly": true,
     "posterOffline": true
-  },
-  "approvalDate": "2026-12-12",
-  "verifiedCandidateCommit": "7dcc506418438a97aec6271175ae31a4b8db1558",
-  "qaCommit": "023371384b6abcabf381851a6b2064b4c68c3a3e",
-  "qaRunId": 48966999170,
-  "browserRegression": {
-    "passed": 446,
-    "failed": 0,
-    "uncaught": 0
   }
 }
