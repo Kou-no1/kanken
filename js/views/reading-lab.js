@@ -15,7 +15,7 @@ export async function renderReadingLab({outlet,signal}){
  const root=el('section',undefined,'catalog-page reading-lab'),header=el('div',undefined,'page-heading'),head=el('div');
  head.append(el('p','漢検'+profile.label+'・意味と読みをつなぐ','page-eyebrow'));
  const h=el('h1','読み方・ことばの研究室');h.id='reading-lab-title';head.append(h);header.append(head,link('図鑑へ','#/catalog'));root.append(header);outlet.replaceChildren(root);
- let tab=params.get('tab')==='homophone'?'homophone':'reading',mode='mixed',limit=10,offset=0,items=null,atlas=null,drafts=null,draftMode=false,scope='current',query=(params.get('q')||'').slice(0,60),serial=0;
+ let tab=params.get('tab')==='homophone'?'homophone':'reading',mode='mixed',limit=10,offset=0,items=null,atlas=null,drafts=null,draftMode=false,scope=params.get('q')?'all':'current',query=(params.get('q')||'').slice(0,60),serial=0;
  const alive=()=>!signal?.aborted&&root.isConnected;
  const tabs=group('学習する内容'),body=el('div',undefined,'reading-lab-body'),tabButtons=new Map();
  for(const [key,label] of [['reading','音読み・訓読み'],['homophone','同じ読みのことば']]){
@@ -32,16 +32,15 @@ export async function renderReadingLab({outlet,signal}){
   if(items)return items;
   if(!target){items=await loadKanji();return items;}
   // 対象字の級が異なる場合も、学習する級そのものは変えず参照する。
-  const profiles=getGradeProfiles(),sets=await Promise.all(profiles.map(async p=>({profile:p,items:await loadKanjiForProfile(p)})));
-  items=sets.flatMap(s=>s.items).filter(x=>x.char===target);return items;
+  const all=await getAtlas();items=all.chars.filter(x=>x.char===target);return items;
  }
  function drawReading(){
   const token=++serial;body.replaceChildren(sectionTitle(target?target+' の音読み・訓読み':'今の級の音読み・訓読み'));
   if(target)body.append(link('今の級の漢字から選び直す','#/reading-lab'));
   body.append(el('p','常用漢字表に記載された音訓を学びます。語中の読みは音の変化や送りがなで異なる場合があります。この級での正式な出題範囲とは別です。','source-note'));
   const modes=group('練習方法'),sizes=group('問題数'),selection=el('div',undefined,'reading-lab-selection');selection.dataset.readLabSelection='';
-  for(const [k,label] of Object.entries(typeLabel)){const b=button(label,()=>{mode=k;offset=0;drawReading();});b.dataset.readLabMode=k;b.setAttribute('aria-pressed',String(mode===k));modes.append(b);}
-  for(const n of [5,10,20]){const b=button(n+'枚',()=>{limit=n;drawReading();});b.dataset.readLabSize=n;b.setAttribute('aria-pressed',String(limit===n));sizes.append(b);}
+  for(const [k,label] of Object.entries(typeLabel)){const b=button(label,()=>{mode=k;offset=0;drawReading();body.querySelector('[data-read-lab-mode="'+k+'"]')?.focus();});b.dataset.readLabMode=k;b.setAttribute('aria-pressed',String(mode===k));modes.append(b);}
+  for(const n of [5,10,20]){const b=button(n+'枚',()=>{limit=n;drawReading();body.querySelector('[data-read-lab-size="'+n+'"]')?.focus();});b.dataset.readLabSize=n;b.setAttribute('aria-pressed',String(limit===n));sizes.append(b);}
   body.append(modes,sizes,selection);
   const status=el('p','教材を確認しています。');status.setAttribute('role','status');selection.append(status);
   getReadingItems().then(rows=>{
@@ -84,10 +83,10 @@ export async function renderReadingLab({outlet,signal}){
   const token=++serial;body.replaceChildren(sectionTitle('同じ読みのことばを比べる'));
   body.append(el('p','同じ読みでも表記が違う語を並べます。読みの照合は意味の違いの校閲を保証しません。','source-note'));
   const types=group('教材の確認状態');
-  for(const [key,label] of [[false,'読み照合済みの語'],[true,'校閲前の意味・文例']]){const b=button(label,()=>{draftMode=key;drawHomophones();});b.dataset.readLabDraft=key?'yes':'no';b.setAttribute('aria-pressed',String(draftMode===key));types.append(b);}
+  for(const [key,label] of [[false,'読み照合済みの語'],[true,'校閲前の意味・文例']]){const b=button(label,()=>{draftMode=key;drawHomophones();body.querySelector('[data-read-lab-draft="'+(key?'yes':'no')+'"]')?.focus();});b.dataset.readLabDraft=key?'yes':'no';b.setAttribute('aria-pressed',String(draftMode===key));types.append(b);}
   body.append(types);
   if(draftMode)body.append(el('p','校閲前の独自参考教材です。文例の使い分けを確かめるための見本であり、公式範囲・正誤・合否は判定しません。','reading-scope-note'));
-  else{const scopes=group('語の出典範囲');for(const [k,label] of [['current','今の級を含むグループ'],['all','全通常級']]){const b=button(label,()=>{scope=k;drawHomophones();});b.dataset.readLabScope=k;b.setAttribute('aria-pressed',String(scope===k));scopes.append(b);}body.append(scopes);}
+  else{const scopes=group('語の出典範囲');for(const [k,label] of [['current','今の級を含むグループ'],['all','全通常級']]){const b=button(label,()=>{scope=k;drawHomophones();body.querySelector('[data-read-lab-scope="'+k+'"]')?.focus();});b.dataset.readLabScope=k;b.setAttribute('aria-pressed',String(scope===k));scopes.append(b);}body.append(scopes);}
   const label=el('label','読み・ことばを検索','catalog-search'),input=el('input');input.type='search';input.placeholder='例：こうえん、ほしょう';input.value=query;input.dataset.readLabQuery='';label.append(input);
   const status=el('p','教材を確認しています。','source-note');status.setAttribute('role','status');
   const results=el('div',undefined,'reading-group-grid'),detail=el('div',undefined,'reading-lab-detail');detail.hidden=true;results.dataset.readLabGroups='';

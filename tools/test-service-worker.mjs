@@ -9,6 +9,8 @@ assert.match(source, /'\.\/js\/views\/drill-review\.js'/);
 const handlers = {};
 const deleted = [];
 const currentCacheName = 'kanken-manabicho-/kanken4/-v37';
+assert.match(source, /'\.\/js\/reading-lab\.js'/);
+assert.match(source, /'\.\/js\/views\/reading-lab\.js'/);
 assert.match(source, /'\.\/js\/weakness-analysis\.js'/);
 assert.match(source, /'\.\/js\/views\/weakness-analysis\.js'/);
 let cachedResponse;
