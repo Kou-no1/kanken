@@ -1,8 +1,8 @@
 {
   "version": 1,
   "cache": "40",
-  "releaseStatus": "phase40-qa-candidate",
-  "releaseAllowed": false,
+  "releaseStatus": "public-self-check",
+  "releaseAllowed": true,
   "sourceCommit": "4a1044b6b32b0390a62b8b01165e8abd0dbc117c",
   "previousProductionCommit": "1722c1126d6b01d5001bf310e916b4379b045db5",
   "referenceCounts": {
@@ -2052,7 +2052,7 @@
   "previousSourceCommit": "7a62a267ed9c42891b5aaa082d4603223c71dc1a",
   "previousReleaseManifestSha256": "aab0f2584738178a6df177ccbbb54ead3045a0b70111c58007b1ec29fc3b7456",
   "previousCandidateManifestSha256": "c251c0149c92f98c8c34254871773ab638a992ca3d2af49a25b19eba84a2c800",
-  "releaseMethod": "verified-family-pack-overlay-candidate",
+  "releaseMethod": "verified-family-pack-overlay",
   "hero": {
     "version": "2",
     "presentationOnly": true,
@@ -2100,5 +2100,28 @@
       "idiomContext": 19,
       "unparsed": 0
     }
-  ]
+  ],
+  "approvalDate": "2026-12-12",
+  "verifiedCandidateCommit": "2703360f67d069be4cb21cefdbb1c92007de856b",
+  "qaCommit": "7873c9eab48b4d0dee1351e1f1bb0ceb3394b4f2",
+  "qaRunId": 48971319512,
+  "browserRegression": {
+    "passed": 446,
+    "failed": 0,
+    "uncaught": 0
+  },
+  "familyPackAudit": {
+    "days": [
+      7,
+      30
+    ],
+    "questionsPerDay": [
+      5,
+      10
+    ],
+    "maxUniqueQuestions": 300,
+    "singleDayPdfPages": 2,
+    "reservationRecheck": true
+  },
+  "phase": 40
 }
