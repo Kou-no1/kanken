@@ -38,6 +38,8 @@ if(process.argv.includes('--fixtures-only')){
 }else for(const site of sites){
  const b=await openHarness(process.argv[2]||'google-chrome',site.options),{base,send,evaluate:ev,wait,errors}=b;
  const click=async selector=>{await wait('!!document.querySelector('+JSON.stringify(selector)+')');await ev('document.querySelector('+JSON.stringify(selector)+').click()');};
+ // 同じボタンが旧画面にもある場合に備え、再読込後のDocumentへ切り替わったことも待つ。
+ const reload=async selector=>{const origin=await ev('performance.timeOrigin');await send('Page.reload');await wait('performance.timeOrigin !== '+JSON.stringify(origin)+' && !!document.querySelector('+JSON.stringify(selector)+')');};
  const action=key=>click('[data-mock-action="'+key+'"]');
  const jump=async index=>{await click('details.mock-detail > summary');await action('jump-'+index);};
  const readKey=key=>ev('localStorage.getItem('+JSON.stringify(key)+')');
@@ -74,7 +76,7 @@ if(process.argv.includes('--fixtures-only')){
    const initial=[[key,JSON.stringify(f.book)],[otherKey,otherRaw],...selfKeys.map((k,i)=>[k,sentinels[i]])];
    await ev('for(const [k,v] of '+JSON.stringify(initial)+')localStorage.setItem(k,v)');
    // 再読込で画面内の保存比較値も読み直し、別タブ更新の保護を迂回しない。
-   await send('Page.reload');await wait('!!document.querySelector("[data-mock-action=resume]")');await action('resume');
+   await reload('[data-mock-action=resume]');await action('resume');
    await wait('!!document.querySelector("[data-mock-answer]")');await hidden();
    const wrongAnswer='確認用の答案：'+f.reading.word;
    await answer(wrongAnswer);await jump(f.idiomIndex);await hidden();
@@ -93,7 +95,7 @@ if(process.argv.includes('--fixtures-only')){
    assert.deepEqual({score:result.score,good:result.good,again:result.again,blank:result.blank,pending:result.pending},{score:2,good:1,again:1,blank:98,pending:0});
    const before=await snapshot();await checkResult(f);assert.equal(await snapshot(),before);
    await action('home');await action('history');await checkResult(f);assert.equal(await snapshot(),before);
-   await send('Page.reload');await wait('!!document.querySelector("[data-mock-action=history]")');await action('history');await checkResult(f);
+   await reload('[data-mock-action=history]');await action('history');await checkResult(f);
    assert.equal(await snapshot(),before);assert.equal(await readKey(key),completedRaw);assert.equal(await readKey(otherKey),otherRaw);
    for(let i=0;i<selfKeys.length;i++)assert.equal(await readKey(selfKeys[i]),sentinels[i]);
   }
