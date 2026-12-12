@@ -6,6 +6,7 @@ import { createRouter } from './router.js';
 import { renderHome } from './views/home.js';
 import { renderStep } from './views/step.js';
 import { renderDrill } from './views/drill.js';
+import { renderAdaptivePractice } from './views/adaptive-practice.js';
 import { renderSupplement } from './views/supplement.js';
 import { renderStrokes } from './views/strokes.js';
 import { renderMock } from './views/mock.js';
@@ -61,6 +62,7 @@ function buildRouter(){return createRouter({
     diagnostic: renderDiagnostic,
     step: renderStep,
     drill: renderDrill,
+    adaptive: renderAdaptivePractice,
     supplement: renderSupplement,
     strokes: renderStrokes,
     review: renderReview,
