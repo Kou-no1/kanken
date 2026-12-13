@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 1,
+  "productId": "kanken-g6-mini-7d-01",
+  "appId": "kanken",
+  "grade": 6,
+  "schoolYear": 5,
+  "version": "0.1.0-draft",
+  "title": "まちがいから覚える漢字 7日間ミニパック",
+  "subtitle": "小学5年生向け｜読み・書き・意味・使い分け",
+  "reviewStatus": "human-review-required",
+  "rightsStatus": "original-editorial-draft-rights-review-required",
+  "saleAllowed": false,
+  "priceProposalJPY": 500,
+  "referenceCommit": "b46964ce369f139731a163b180ca7e338247d515",
+  "days": [
+    {
+      "day": 1,
+      "title": "学校の役割",
+      "targets": [
+        "任",
+        "備",
+        "務"
+      ],
+      "goal": "「義務」の意味を理解して、場面に合う文を作る。",
+      "parent": "「義務」はどんな場面で使うかな？ 見本を隠して説明し、身近な例を一つ話そう。",
+      "tasks": [
+        {
+          "id": "G6-M01-D01-Q1",
+          "type": "reading",
+          "prompt": "係の仕事の【責任】を持つ。 【 】の読みを書こう。",
+          "answer": "せきにん",
+          "explanation": "引き受けた仕事を果たすべきこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D01-Q2",
+          "type": "writing",
+          "prompt": "明日の持ち物をじゅん「び」する。 「 」内の読みを漢字一字で書こう。",
+          "answer": "備",
+          "explanation": "この文では「備」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D01-Q3",
+          "type": "meaning",
+          "prompt": "「義務」の意味に合うのは？ ①しなければならないと定められたこと　②引き受けた仕事を果たすべきこと",
+          "answer": "①",
+          "explanation": "義務は、しなければならないと定められたこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D01-Q4",
+          "type": "contrast",
+          "prompt": "しなければならないと定められたことを□という。 □に合う言葉を 「権利」「義務」 から選ぼう。",
+          "answer": "義務",
+          "explanation": "義務は、しなければならないと定められたこと。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G6-M01-D01-Q5",
+          "type": "transfer",
+          "prompt": "「義務」を使って、この日のテーマに合う自分の一文を書こう。",
+          "answer": "例：義務と権利について考えた。",
+          "explanation": "義務の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "紙と読書",
+      "targets": [
+        "刊",
+        "編",
+        "版"
+      ],
+      "goal": "「出版」の意味を理解して、場面に合う文を作る。",
+      "parent": "「出版」はどんな場面で使うかな？ 見本を隠して説明し、身近な例を一つ話そう。",
+      "tasks": [
+        {
+          "id": "G6-M01-D02-Q1",
+          "type": "reading",
+          "prompt": "毎月【刊行】される雑誌を読む。 【 】の読みを書こう。",
+          "answer": "かんこう",
+          "explanation": "書物などを発行すること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D02-Q2",
+          "type": "writing",
+          "prompt": "記事を集めて「へん」集する。 「 」内の読みを漢字一字で書こう。",
+          "answer": "編",
+          "explanation": "この文では「編」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D02-Q3",
+          "type": "meaning",
+          "prompt": "「出版」の意味に合うのは？ ①書物などを発行すること　②本などを作って世に出すこと",
+          "answer": "②",
+          "explanation": "出版は、本などを作って世に出すこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D02-Q4",
+          "type": "contrast",
+          "prompt": "本を作って世に出す□の仕事について調べた。 □に合う言葉を 「出版」「印刷機」 から選ぼう。",
+          "answer": "出版",
+          "explanation": "出版は、本などを作って世に出すこと。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G6-M01-D02-Q5",
+          "type": "transfer",
+          "prompt": "「出版」を使って、この日のテーマに合う自分の一文を書こう。",
+          "answer": "例：絵本の出版について調べた。",
+          "explanation": "出版の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "町の安全",
+      "targets": [
+        "災",
+        "救",
+        "防"
+      ],
+      "goal": "「防災」の意味を理解して、場面に合う文を作る。",
+      "parent": "「防災」はどんな場面で使うかな？ 見本を隠して説明し、身近な例を一つ話そう。",
+      "tasks": [
+        {
+          "id": "G6-M01-D03-Q1",
+          "type": "reading",
+          "prompt": "地震などの【災害】に備える。 【 】の読みを書こう。",
+          "answer": "さいがい",
+          "explanation": "自然現象などによって起こる被害。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D03-Q2",
+          "type": "writing",
+          "prompt": "困っている人を「すく」う。 「 」内の読みを漢字一字で書こう。",
+          "answer": "救",
+          "explanation": "この文では「救」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D03-Q3",
+          "type": "meaning",
+          "prompt": "「防災」の意味に合うのは？ ①災害による被害を防いだり減らしたりすること　②自然現象などによって起こる被害",
+          "answer": "①",
+          "explanation": "防災は、災害による被害を防いだり減らしたりすること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D03-Q4",
+          "type": "contrast",
+          "prompt": "避難場所を確認することは□の取り組みだ。 □に合う言葉を 「観光」「防災」 から選ぼう。",
+          "answer": "防災",
+          "explanation": "防災は、災害による被害を防いだり減らしたりすること。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G6-M01-D03-Q5",
+          "type": "transfer",
+          "prompt": "「防災」を使って、この日のテーマに合う自分の一文を書こう。",
+          "answer": "例：地域の防災訓練に参加した。",
+          "explanation": "防災の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "気持ちを伝える",
+      "targets": [
+        "情",
+        "謝",
+        "喜"
+      ],
+      "goal": "「喜び」の意味を理解して、場面に合う文を作る。",
+      "parent": "「喜び」はどんな場面で使うかな？ 見本を隠して説明し、身近な例を一つ話そう。",
+      "tasks": [
+        {
+          "id": "G6-M01-D04-Q1",
+          "type": "reading",
+          "prompt": "友達との【友情】を大切にする。 【 】の読みを書こう。",
+          "answer": "ゆうじょう",
+          "explanation": "友達を大切に思う気持ち。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D04-Q2",
+          "type": "writing",
+          "prompt": "お礼を言って感「しゃ」する。 「 」内の読みを漢字一字で書こう。",
+          "answer": "謝",
+          "explanation": "この文では「謝」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D04-Q3",
+          "type": "meaning",
+          "prompt": "「喜び」の意味に合うのは？ ①友達を大切に思う気持ち　②うれしい気持ち",
+          "answer": "②",
+          "explanation": "喜びは、うれしい気持ち。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D04-Q4",
+          "type": "contrast",
+          "prompt": "目標を達成した□を家族と分かち合った。 □に合う言葉を 「喜び」「悲しみ」 から選ぼう。",
+          "answer": "喜び",
+          "explanation": "喜びは、うれしい気持ち。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G6-M01-D04-Q5",
+          "type": "transfer",
+          "prompt": "「喜び」を使って、この日のテーマに合う自分の一文を書こう。",
+          "answer": "例：勝った喜びを分かち合った。",
+          "explanation": "喜びの意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "title": "観察と実験",
+      "targets": [
+        "測",
+        "液",
+        "混"
+      ],
+      "goal": "「混合」の意味を理解して、場面に合う文を作る。",
+      "parent": "「混合」はどんな場面で使うかな？ 見本を隠して説明し、身近な例を一つ話そう。",
+      "tasks": [
+        {
+          "id": "G6-M01-D05-Q1",
+          "type": "reading",
+          "prompt": "温度を【測定】する。 【 】の読みを書こう。",
+          "answer": "そくてい",
+          "explanation": "量や大きさを測って値を求めること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D05-Q2",
+          "type": "writing",
+          "prompt": "水のような「えき」体を使う。 「 」内の読みを漢字一字で書こう。",
+          "answer": "液",
+          "explanation": "この文では「液」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D05-Q3",
+          "type": "meaning",
+          "prompt": "「混合」の意味に合うのは？ ①異なるものをまぜ合わせること　②量や大きさを測って値を求めること",
+          "answer": "①",
+          "explanation": "混合は、異なるものをまぜ合わせること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D05-Q4",
+          "type": "contrast",
+          "prompt": "二つの色をまぜ合わせる操作を□という。 □に合う言葉を 「分離」「混合」 から選ぼう。",
+          "answer": "混合",
+          "explanation": "混合は、異なるものをまぜ合わせること。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G6-M01-D05-Q5",
+          "type": "transfer",
+          "prompt": "「混合」を使って、この日のテーマに合う自分の一文を書こう。",
+          "answer": "例：二種類の色を混合した。",
+          "explanation": "混合の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "title": "料理と食材",
+      "targets": [
+        "粉",
+        "製",
+        "肥"
+      ],
+      "goal": "「肥料」の意味を理解して、場面に合う文を作る。",
+      "parent": "「肥料」はどんな場面で使うかな？ 見本を隠して説明し、身近な例を一つ話そう。",
+      "tasks": [
+        {
+          "id": "G6-M01-D06-Q1",
+          "type": "reading",
+          "prompt": "小麦の【粉末】を調べる。 【 】の読みを書こう。",
+          "answer": "ふんまつ",
+          "explanation": "細かい粉の状態のもの。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D06-Q2",
+          "type": "writing",
+          "prompt": "工場で品物を「せい」造する。 「 」内の読みを漢字一字で書こう。",
+          "answer": "製",
+          "explanation": "この文では「製」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D06-Q3",
+          "type": "meaning",
+          "prompt": "「肥料」の意味に合うのは？ ①細かい粉の状態のもの　②植物を育てるために養分を与えるもの",
+          "answer": "②",
+          "explanation": "肥料は、植物を育てるために養分を与えるもの。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D06-Q4",
+          "type": "contrast",
+          "prompt": "畑に□を入れて作物を育てる。 □に合う言葉を 「肥料」「文房具」 から選ぼう。",
+          "answer": "肥料",
+          "explanation": "肥料は、植物を育てるために養分を与えるもの。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G6-M01-D06-Q5",
+          "type": "transfer",
+          "prompt": "「肥料」を使って、この日のテーマに合う自分の一文を書こう。",
+          "answer": "例：畑に肥料を入れた。",
+          "explanation": "肥料の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "自然と暮らし",
+      "targets": [
+        "境",
+        "潔",
+        "豊"
+      ],
+      "goal": "「豊か」の意味を理解して、場面に合う文を作る。",
+      "parent": "「豊か」はどんな場面で使うかな？ 見本を隠して説明し、身近な例を一つ話そう。",
+      "tasks": [
+        {
+          "id": "G6-M01-D07-Q1",
+          "type": "reading",
+          "prompt": "川の【環境】を調べる。 【 】の読みを書こう。",
+          "answer": "かんきょう",
+          "explanation": "人や生き物を取り巻く周囲の状況。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D07-Q2",
+          "type": "writing",
+          "prompt": "手や机を清「けつ」にする。 「 」内の読みを漢字一字で書こう。",
+          "answer": "潔",
+          "explanation": "この文では「潔」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D07-Q3",
+          "type": "meaning",
+          "prompt": "「豊か」の意味に合うのは？ ①物や心などが十分に満たされている様子　②人や生き物を取り巻く周囲の状況",
+          "answer": "①",
+          "explanation": "豊かは、物や心などが十分に満たされている様子。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G6-M01-D07-Q4",
+          "type": "contrast",
+          "prompt": "多くの生き物がすむ森を自然が□だと言う。 □に合う言葉を 「乏しい」「豊か」 から選ぼう。",
+          "answer": "豊か",
+          "explanation": "豊かは、物や心などが十分に満たされている様子。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G6-M01-D07-Q5",
+          "type": "transfer",
+          "prompt": "「豊か」を使って、この日のテーマに合う自分の一文を書こう。",
+          "answer": "例：豊かな森を守りたい。",
+          "explanation": "豊かの意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    }
+  ]
+}
