@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 1,
+  "grade": 9,
+  "schoolYear": 2,
+  "reviewStatus": "human-review-required",
+  "rows": [
+    {
+      "char": "万",
+      "word": "一万",
+      "reading": "いちまん",
+      "scene": "□まで かぞえてみたい。"
+    },
+    {
+      "char": "交",
+      "word": "交じる",
+      "reading": "まじる",
+      "scene": "赤と 白が□。"
+    },
+    {
+      "char": "何",
+      "word": "何色",
+      "reading": "なにいろ",
+      "scene": "これは□かな。"
+    },
+    {
+      "char": "今",
+      "word": "今",
+      "reading": "いま",
+      "scene": "□から 本を よむ。"
+    },
+    {
+      "char": "作",
+      "word": "作る",
+      "reading": "つくる",
+      "scene": "紙で はこを□。"
+    },
+    {
+      "char": "体",
+      "word": "体",
+      "reading": "からだ",
+      "scene": "□を うごかす。"
+    },
+    {
+      "char": "元",
+      "word": "元気",
+      "reading": "げんき",
+      "scene": "□に あそぶ。"
+    },
+    {
+      "char": "刀",
+      "word": "刀",
+      "reading": "かたな",
+      "scene": "むかしの□を しらべる。"
+    },
+    {
+      "char": "分",
+      "word": "分ける",
+      "reading": "わける",
+      "scene": "おかしを 二人で□。"
+    },
+    {
+      "char": "午",
+      "word": "午前",
+      "reading": "ごぜん",
+      "scene": "□に 学校へ 行く。"
+    },
+    {
+      "char": "半",
+      "word": "半分",
+      "reading": "はんぶん",
+      "scene": "りんごの□を 食べる。"
+    },
+    {
+      "char": "原",
+      "word": "原っぱ",
+      "reading": "はらっぱ",
+      "scene": "□で あそぶ。"
+    },
+    {
+      "char": "古",
+      "word": "古い",
+      "reading": "ふるい",
+      "scene": "□本を よむ。"
+    },
+    {
+      "char": "合",
+      "word": "合う",
+      "reading": "あう",
+      "scene": "くつの 大きさが 足に□。"
+    },
+    {
+      "char": "台",
+      "word": "台",
+      "reading": "だい",
+      "scene": "□に 本を おく。"
+    },
+    {
+      "char": "同",
+      "word": "同じ",
+      "reading": "おなじ",
+      "scene": "友だちと□色を えらぶ。"
+    },
+    {
+      "char": "回",
+      "word": "回る",
+      "reading": "まわる",
+      "scene": "こまが□。"
+    },
+    {
+      "char": "地",
+      "word": "地面",
+      "reading": "じめん",
+      "scene": "□に 石が ある。"
+    },
+    {
+      "char": "声",
+      "word": "声",
+      "reading": "こえ",
+      "scene": "大きな□で あいさつする。"
+    },
+    {
+      "char": "多",
+      "word": "多い",
+      "reading": "おおい",
+      "scene": "この はこは たまが□。"
+    },
+    {
+      "char": "妹",
+      "word": "妹",
+      "reading": "いもうと",
+      "scene": "□と えを かく。"
+    },
+    {
+      "char": "寺",
+      "word": "お寺",
+      "reading": "おてら",
+      "scene": "町の□を みる。"
+    },
+    {
+      "char": "少",
+      "word": "少ない",
+      "reading": "すくない",
+      "scene": "水が□。"
+    },
+    {
+      "char": "岩",
+      "word": "岩",
+      "reading": "いわ",
+      "scene": "川に 大きな□が ある。"
+    },
+    {
+      "char": "工",
+      "word": "工作",
+      "reading": "こうさく",
+      "scene": "紙で□を する。"
+    },
+    {
+      "char": "帰",
+      "word": "帰る",
+      "reading": "かえる",
+      "scene": "学校から 家に□。"
+    },
+    {
+      "char": "広",
+      "word": "広い",
+      "reading": "ひろい",
+      "scene": "□公園で あそぶ。"
+    },
+    {
+      "char": "引",
+      "word": "引く",
+      "reading": "ひく",
+      "scene": "ひもを□。"
+    },
+    {
+      "char": "弓",
+      "word": "弓",
+      "reading": "ゆみ",
+      "scene": "昔の□を 本で みる。"
+    },
+    {
+      "char": "強",
+      "word": "強い",
+      "reading": "つよい",
+      "scene": "風が□。"
+    },
+    {
+      "char": "弱",
+      "word": "弱い",
+      "reading": "よわい",
+      "scene": "小さな 風は□。"
+    },
+    {
+      "char": "当",
+      "word": "当たる",
+      "reading": "あたる",
+      "scene": "ボールが まとに□。"
+    },
+    {
+      "char": "才",
+      "word": "天才",
+      "reading": "てんさい",
+      "scene": "□と よばれる 人の 本を 読む。"
+    },
+    {
+      "char": "新",
+      "word": "新しい",
+      "reading": "あたらしい",
+      "scene": "□本を よむ。"
+    },
+    {
+      "char": "方",
+      "word": "方",
+      "reading": "ほう",
+      "scene": "あちらの□へ 行く。"
+    },
+    {
+      "char": "時",
+      "word": "時間",
+      "reading": "じかん",
+      "scene": "あそぶ□を きめる。"
+    },
+    {
+      "char": "星",
+      "word": "星",
+      "reading": "ほし",
+      "scene": "夜空に□が 見える。"
+    },
+    {
+      "char": "曜",
+      "word": "月曜日",
+      "reading": "げつようび",
+      "scene": "□に 学校へ 行く。"
+    },
+    {
+      "char": "楽",
+      "word": "楽しい",
+      "reading": "たのしい",
+      "scene": "遠足は□。"
+    },
+    {
+      "char": "来",
+      "word": "来る",
+      "reading": "くる",
+      "scene": "友だちが 家に□。"
+    },
+    {
+      "char": "歌",
+      "word": "歌",
+      "reading": "うた",
+      "scene": "みんなで□を うたう。"
+    },
+    {
+      "char": "毎",
+      "word": "毎日",
+      "reading": "まいにち",
+      "scene": "□水を のむ。"
+    },
+    {
+      "char": "毛",
+      "word": "毛",
+      "reading": "け",
+      "scene": "ねこの□は やわらかい。"
+    },
+    {
+      "char": "活",
+      "word": "生活",
+      "reading": "せいかつ",
+      "scene": "毎日の□を 大切にする。"
+    },
+    {
+      "char": "汽",
+      "word": "汽車",
+      "reading": "きしゃ",
+      "scene": "むかしの□を 本で 見る。"
+    },
+    {
+      "char": "点",
+      "word": "点",
+      "reading": "てん",
+      "scene": "紙に 小さな□を かく。"
+    },
+    {
+      "char": "番",
+      "word": "番",
+      "reading": "ばん",
+      "scene": "つぎは わたしの□だ。"
+    },
+    {
+      "char": "直",
+      "word": "直す",
+      "reading": "なおす",
+      "scene": "こわれた おもちゃを□。"
+    },
+    {
+      "char": "矢",
+      "word": "矢",
+      "reading": "や",
+      "scene": "まとと□の 絵を 見る。"
+    },
+    {
+      "char": "社",
+      "word": "会社",
+      "reading": "かいしゃ",
+      "scene": "□で はたらく 人が いる。"
+    },
+    {
+      "char": "組",
+      "word": "組",
+      "reading": "くみ",
+      "scene": "二年一□で 学ぶ。"
+    },
+    {
+      "char": "羽",
+      "word": "羽",
+      "reading": "はね",
+      "scene": "鳥の□を 見る。"
+    },
+    {
+      "char": "自",
+      "word": "自分",
+      "reading": "じぶん",
+      "scene": "□の 本を かたづける。"
+    },
+    {
+      "char": "行",
+      "word": "行く",
+      "reading": "いく",
+      "scene": "公園へ□。"
+    },
+    {
+      "char": "角",
+      "word": "角",
+      "reading": "かど",
+      "scene": "つくえの□に きをつける。"
+    },
+    {
+      "char": "記",
+      "word": "日記",
+      "reading": "にっき",
+      "scene": "今日の ことを□に 書く。"
+    },
+    {
+      "char": "計",
+      "word": "時計",
+      "reading": "とけい",
+      "scene": "□で 今の 時間を 見る。"
+    },
+    {
+      "char": "谷",
+      "word": "谷",
+      "reading": "たに",
+      "scene": "山と 山の あいだの□を 見る。"
+    },
+    {
+      "char": "週",
+      "word": "今週",
+      "reading": "こんしゅう",
+      "scene": "□は 本を 二さつ よむ。"
+    },
+    {
+      "char": "野",
+      "word": "野原",
+      "reading": "のはら",
+      "scene": "□に 草が はえる。"
+    },
+    {
+      "char": "里",
+      "word": "里",
+      "reading": "さと",
+      "scene": "昔の□の くらしを 学ぶ。"
+    },
+    {
+      "char": "門",
+      "word": "門",
+      "reading": "もん",
+      "scene": "学校の□を くぐる。"
+    },
+    {
+      "char": "雲",
+      "word": "雲",
+      "reading": "くも",
+      "scene": "空に 白い□が うかぶ。"
+    },
+    {
+      "char": "電",
+      "word": "電車",
+      "reading": "でんしゃ",
+      "scene": "□に のって 出かける。"
+    },
+    {
+      "char": "顔",
+      "word": "顔",
+      "reading": "かお",
+      "scene": "朝、□を あらう。"
+    },
+    {
+      "char": "頭",
+      "word": "頭",
+      "reading": "あたま",
+      "scene": "□に ぼうしを かぶる。"
+    },
+    {
+      "char": "首",
+      "word": "首",
+      "reading": "くび",
+      "scene": "□に マフラーを まく。"
+    }
+  ]
+}
