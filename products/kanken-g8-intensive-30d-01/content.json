@@ -1,0 +1,1767 @@
+{
+  "schemaVersion": 1,
+  "productId": "kanken-g8-intensive-30d-01",
+  "appId": "kanken",
+  "grade": 8,
+  "schoolYear": 3,
+  "version": "0.1.0-draft",
+  "title": "まちがいから覚える漢字 30日間集中学習パック",
+  "subtitle": "小学3年生向け｜読み・書き・意味・使い分け",
+  "reviewStatus": "human-review-required",
+  "rightsStatus": "original-editorial-draft-rights-review-required",
+  "saleAllowed": false,
+  "priceProposalJPY": 980,
+  "referenceCommit": "9c255267a0c03d2bcc6a9f0eba13122479ce850c",
+  "companionProductId": "kanken-g8-mini-7d-01",
+  "lessonCounts": {
+    "new": 24,
+    "review": 6,
+    "distinctTargets": 72,
+    "tasks": 150
+  },
+  "weeks": [
+    {
+      "week": 1,
+      "title": "学校と学び",
+      "start": 1,
+      "end": 7,
+      "reflectionDay": 7,
+      "prompt": "「もういちど」の しるしを つけた もんだいを ひとつ えらぼう。いみを はなして、べつの ぶんで つかってみよう。"
+    },
+    {
+      "week": 2,
+      "title": "町と自然",
+      "start": 8,
+      "end": 14,
+      "reflectionDay": 14,
+      "prompt": "「もういちど」の しるしを つけた もんだいを ひとつ えらぼう。いみを はなして、べつの ぶんで つかってみよう。"
+    },
+    {
+      "week": 3,
+      "title": "生き物と生活",
+      "start": 15,
+      "end": 21,
+      "reflectionDay": 21,
+      "prompt": "「もういちど」の しるしを つけた もんだいを ひとつ えらぼう。いみを はなして、べつの ぶんで つかってみよう。"
+    },
+    {
+      "week": 4,
+      "title": "表現・道具",
+      "start": 22,
+      "end": 28,
+      "reflectionDay": 28,
+      "prompt": "「もういちど」の しるしを つけた もんだいを ひとつ えらぼう。いみを はなして、べつの ぶんで つかってみよう。"
+    },
+    {
+      "week": 5,
+      "title": "総まとめ",
+      "start": 29,
+      "end": 30,
+      "reflectionDay": 30,
+      "prompt": "「もういちど」の しるしを つけた もんだいを ひとつ えらぼう。いみを はなして、べつの ぶんで つかってみよう。"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "title": "今日の計画",
+      "targets": [
+        "予",
+        "定",
+        "始"
+      ],
+      "goal": "「始める」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「始める」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 1,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D01-Q1",
+          "type": "reading",
+          "prompt": "明日の学習を【予習】する。 【 】の よみを ひらがなで かこう。",
+          "answer": "よしゅう",
+          "explanation": "「予習」は「よしゅう」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D01-Q2",
+          "type": "writing",
+          "prompt": "みんなで時間を「さだ」める。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "定",
+          "explanation": "正字は「定」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D01-Q3",
+          "type": "meaning",
+          "prompt": "「始める」の いみは どちら？ ①物事に取りかかる　②物事を終える",
+          "answer": "①",
+          "explanation": "「始める」は、物事に取りかかる。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D01-Q4",
+          "type": "contrast",
+          "prompt": "朝の会を□。 □に あう ことばを えらぼう。 「終える」「始める」",
+          "answer": "始める",
+          "explanation": "「始める」を選ぶ見本です。物事に取りかかるという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D01-Q5",
+          "type": "transfer",
+          "prompt": "「始める」を つかって、今日の計画の ことを ひとつの ぶんに しよう。",
+          "answer": "例：今日から読書を始める。",
+          "explanation": "「始める」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "学校の役わり",
+      "targets": [
+        "係",
+        "仕",
+        "事"
+      ],
+      "goal": "「用事」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「用事」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 1,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D02-Q1",
+          "type": "reading",
+          "prompt": "そうじの【係】を決める。 【 】の よみを ひらがなで かこう。",
+          "answer": "かかり",
+          "explanation": "「係」は「かかり」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D02-Q2",
+          "type": "writing",
+          "prompt": "家の「し」ごとを手つだう。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "仕",
+          "explanation": "正字は「仕」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D02-Q3",
+          "type": "meaning",
+          "prompt": "「用事」の いみは どちら？ ①遊ぶための道具　②するひつようがあること",
+          "answer": "②",
+          "explanation": "「用事」は、するひつようがあること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D02-Q4",
+          "type": "contrast",
+          "prompt": "家の□をすませる。 □に あう ことばを えらぼう。 「用事」「道具」",
+          "answer": "用事",
+          "explanation": "「用事」を選ぶ見本です。するひつようがあることという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D02-Q5",
+          "type": "transfer",
+          "prompt": "「用事」を つかって、学校の役わりの ことを ひとつの ぶんに しよう。",
+          "answer": "例：用事をすませてから遊んだ。",
+          "explanation": "「用事」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "絵ときろく",
+      "targets": [
+        "使",
+        "具",
+        "写"
+      ],
+      "goal": "「写す」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「写す」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 1,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D03-Q1",
+          "type": "reading",
+          "prompt": "えんぴつを【使う】。 【 】の よみを ひらがなで かこう。",
+          "answer": "つかう",
+          "explanation": "「使う」は「つかう」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D03-Q2",
+          "type": "writing",
+          "prompt": "文ぼう「ぐ」をそろえる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "具",
+          "explanation": "正字は「具」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D03-Q3",
+          "type": "meaning",
+          "prompt": "「写す」の いみは どちら？ ①文字や絵などをそのままべつのところに書く　②紙をすてる",
+          "answer": "①",
+          "explanation": "「写す」は、文字や絵などをそのままべつのところに書く。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D03-Q4",
+          "type": "contrast",
+          "prompt": "黒板の文をノートに□。 □に あう ことばを えらぼう。 「消す」「写す」",
+          "answer": "写す",
+          "explanation": "「写す」を選ぶ見本です。文字や絵などをそのままべつのところに書くという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D03-Q5",
+          "type": "transfer",
+          "prompt": "「写す」を つかって、絵ときろくの ことを ひとつの ぶんに しよう。",
+          "answer": "例：地図をノートに写す。",
+          "explanation": "「写す」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "考えを深める",
+      "targets": [
+        "問",
+        "申",
+        "題"
+      ],
+      "goal": "「題名」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「題名」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 1,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D04-Q1",
+          "type": "reading",
+          "prompt": "先生に【問う】。 【 】の よみを ひらがなで かこう。",
+          "answer": "とう",
+          "explanation": "「問う」は「とう」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D04-Q2",
+          "type": "writing",
+          "prompt": "教室の行事に「もう」しこむ。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "申",
+          "explanation": "正字は「申」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D04-Q3",
+          "type": "meaning",
+          "prompt": "「題名」の いみは どちら？ ①作品を作った日　②作品などにつけた名前",
+          "answer": "②",
+          "explanation": "「題名」は、作品などにつけた名前。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D04-Q4",
+          "type": "contrast",
+          "prompt": "物語の□を読む。 □に あう ことばを えらぼう。 「題名」「日づけ」",
+          "answer": "題名",
+          "explanation": "「題名」を選ぶ見本です。作品などにつけた名前という意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D04-Q5",
+          "type": "transfer",
+          "prompt": "「題名」を つかって、考えを深めるの ことを ひとつの ぶんに しよう。",
+          "answer": "例：本の題名を考えた。",
+          "explanation": "「題名」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "title": "わたす・もらう",
+      "targets": [
+        "受",
+        "取",
+        "対"
+      ],
+      "goal": "「対」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「対」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 1,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D05-Q1",
+          "type": "reading",
+          "prompt": "荷物を【受ける】。 【 】の よみを ひらがなで かこう。",
+          "answer": "うける",
+          "explanation": "「受ける」は「うける」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D05-Q2",
+          "type": "writing",
+          "prompt": "本を手に「と」る。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "取",
+          "explanation": "正字は「取」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D05-Q3",
+          "type": "meaning",
+          "prompt": "「対」の いみは どちら？ ①二つでひと組になるもの　②一人で行うこと",
+          "answer": "①",
+          "explanation": "「対」は、二つでひと組になるもの。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D05-Q4",
+          "type": "contrast",
+          "prompt": "左右の手ぶくろは一□だ。 □に あう ことばを えらぼう。 「まい」「対」",
+          "answer": "対",
+          "explanation": "「対」を選ぶ見本です。二つでひと組になるものという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D05-Q5",
+          "type": "transfer",
+          "prompt": "「対」を つかって、わたす・もらうの ことを ひとつの ぶんに しよう。",
+          "answer": "例：対になる道具をさがした。",
+          "explanation": "「対」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "title": "気持ちと言葉",
+      "targets": [
+        "意",
+        "感",
+        "想"
+      ],
+      "goal": "「想ぞう」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「想ぞう」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 1,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D06-Q1",
+          "type": "reading",
+          "prompt": "友だちの【意見】を聞く。 【 】の よみを ひらがなで かこう。",
+          "answer": "いけん",
+          "explanation": "「意見」は「いけん」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D06-Q2",
+          "type": "writing",
+          "prompt": "音楽に「かん」動する。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "感",
+          "explanation": "正字は「感」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D06-Q3",
+          "type": "meaning",
+          "prompt": "「想ぞう」の いみは どちら？ ①目の前の物の重さをはかること　②じっさいに見ていないことなどを心に思いえがくこと",
+          "answer": "②",
+          "explanation": "「想ぞう」は、じっさいに見ていないことなどを心に思いえがくこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D06-Q4",
+          "type": "contrast",
+          "prompt": "物語のつづきを□する。 □に あう ことばを えらぼう。 「想ぞう」「計算」",
+          "answer": "想ぞう",
+          "explanation": "「想ぞう」を選ぶ見本です。じっさいに見ていないことなどを心に思いえがくことという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D06-Q5",
+          "type": "transfer",
+          "prompt": "「想ぞう」を つかって、気持ちと言葉の ことを ひとつの ぶんに しよう。",
+          "answer": "例：未来の町を想ぞうした。",
+          "explanation": "「想ぞう」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "考えを話す",
+      "targets": [
+        "意",
+        "係",
+        "想"
+      ],
+      "goal": "「想ぞう」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「想ぞう」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 1,
+      "lessonType": "review",
+      "reviewOf": [
+        2,
+        6
+      ],
+      "tasks": [
+        {
+          "id": "G8-I01-D07-Q1",
+          "type": "reading",
+          "prompt": "自分の【意見】を話す。 【 】の よみを ひらがなで かこう。",
+          "answer": "いけん",
+          "explanation": "「意見」は「いけん」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D07-Q2",
+          "type": "writing",
+          "prompt": "新聞の「かかり」を決める。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "係",
+          "explanation": "正字は「係」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D07-Q3",
+          "type": "meaning",
+          "prompt": "もういちど。「想ぞう」の いみは どちら？ ①見ていないことなどを心に思いえがくこと　②物をはかること",
+          "answer": "①",
+          "explanation": "「想ぞう」は、見ていないことなどを心に思いえがくこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D07-Q4",
+          "type": "contrast",
+          "prompt": "知らない場所のようすを□する。 □に あう ことばを えらぼう。 「計算」「想ぞう」",
+          "answer": "想ぞう",
+          "explanation": "「想ぞう」を選ぶ見本です。見ていないことなどを心に思いえがくことという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D07-Q5",
+          "type": "transfer",
+          "prompt": "「想ぞう」を つかって、考えを話すの ことを ひとつの ぶんに しよう。",
+          "answer": "例：海の中を想ぞうした。",
+          "explanation": "「想ぞう」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "title": "がんばる",
+      "targets": [
+        "練",
+        "習",
+        "勝"
+      ],
+      "goal": "「勝つ」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「勝つ」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 2,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D08-Q1",
+          "type": "reading",
+          "prompt": "ねんどを【練る】。 【 】の よみを ひらがなで かこう。",
+          "answer": "ねる",
+          "explanation": "「練る」は「ねる」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D08-Q2",
+          "type": "writing",
+          "prompt": "新しい字を「なら」う。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "習",
+          "explanation": "正字は「習」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D08-Q3",
+          "type": "meaning",
+          "prompt": "「勝つ」の いみは どちら？ ①ねむる　②きそい合って相手よりよいけっかを出す",
+          "answer": "②",
+          "explanation": "「勝つ」は、きそい合って相手よりよいけっかを出す。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D08-Q4",
+          "type": "contrast",
+          "prompt": "しあいで□ために作せんを考える。 □に あう ことばを えらぼう。 「勝つ」「休む」",
+          "answer": "勝つ",
+          "explanation": "「勝つ」を選ぶ見本です。きそい合って相手よりよいけっかを出すという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D08-Q5",
+          "type": "transfer",
+          "prompt": "「勝つ」を つかって、がんばるの ことを ひとつの ぶんに しよう。",
+          "answer": "例：チームで勝つことを目指した。",
+          "explanation": "「勝つ」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "title": "家のまわり",
+      "targets": [
+        "庭",
+        "屋",
+        "住"
+      ],
+      "goal": "「住む」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「住む」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 2,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D09-Q1",
+          "type": "reading",
+          "prompt": "【庭】に花がさく。 【 】の よみを ひらがなで かこう。",
+          "answer": "にわ",
+          "explanation": "「庭」は「にわ」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D09-Q2",
+          "type": "writing",
+          "prompt": "本を読む部「や」に行く。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "屋",
+          "explanation": "正字は「屋」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D09-Q3",
+          "type": "meaning",
+          "prompt": "「住む」の いみは どちら？ ①ある場所で生活する　②遠くへ行くだけのこと",
+          "answer": "①",
+          "explanation": "「住む」は、ある場所で生活する。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D09-Q4",
+          "type": "contrast",
+          "prompt": "家族とこの町に□。 □に あう ことばを えらぼう。 「通る」「住む」",
+          "answer": "住む",
+          "explanation": "「住む」を選ぶ見本です。ある場所で生活するという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D09-Q5",
+          "type": "transfer",
+          "prompt": "「住む」を つかって、家のまわりの ことを ひとつの ぶんに しよう。",
+          "answer": "例：海の近くに住む。",
+          "explanation": "「住む」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "title": "町を歩く",
+      "targets": [
+        "坂",
+        "橋",
+        "路"
+      ],
+      "goal": "「道路」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「道路」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 2,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D10-Q1",
+          "type": "reading",
+          "prompt": "【坂】を上る。 【 】の よみを ひらがなで かこう。",
+          "answer": "さか",
+          "explanation": "「坂」は「さか」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D10-Q2",
+          "type": "writing",
+          "prompt": "川にかかる「はし」をわたる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "橋",
+          "explanation": "正字は「橋」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D10-Q3",
+          "type": "meaning",
+          "prompt": "「道路」の いみは どちら？ ①たて物の中の部屋　②人や車などが通るための道",
+          "answer": "②",
+          "explanation": "「道路」は、人や車などが通るための道。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D10-Q4",
+          "type": "contrast",
+          "prompt": "車が□を走る。 □に あう ことばを えらぼう。 「道路」「校庭」",
+          "answer": "道路",
+          "explanation": "「道路」を選ぶ見本です。人や車などが通るための道という意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D10-Q5",
+          "type": "transfer",
+          "prompt": "「道路」を つかって、町を歩くの ことを ひとつの ぶんに しよう。",
+          "answer": "例：道路のきまりを守る。",
+          "explanation": "「道路」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "title": "海の近く",
+      "targets": [
+        "港",
+        "岸",
+        "島"
+      ],
+      "goal": "「島」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「島」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 2,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D11-Q1",
+          "type": "reading",
+          "prompt": "船が【港】に着く。 【 】の よみを ひらがなで かこう。",
+          "answer": "みなと",
+          "explanation": "「港」は「みなと」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D11-Q2",
+          "type": "writing",
+          "prompt": "川の「きし」に立つ。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "岸",
+          "explanation": "正字は「岸」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D11-Q3",
+          "type": "meaning",
+          "prompt": "「島」の いみは どちら？ ①海などの水にかこまれたりく地　②空にうかぶ雲",
+          "answer": "①",
+          "explanation": "「島」は、海などの水にかこまれたりく地。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D11-Q4",
+          "type": "contrast",
+          "prompt": "船で小さな□へ行く。 □に あう ことばを えらぼう。 「雲」「島」",
+          "answer": "島",
+          "explanation": "「島」を選ぶ見本です。海などの水にかこまれたりく地という意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D11-Q5",
+          "type": "transfer",
+          "prompt": "「島」を つかって、海の近くの ことを ひとつの ぶんに しよう。",
+          "answer": "例：海にうかぶ島を見た。",
+          "explanation": "「島」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "title": "地図で学ぶ",
+      "targets": [
+        "県",
+        "都",
+        "区"
+      ],
+      "goal": "「区」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「区」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 2,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D12-Q1",
+          "type": "reading",
+          "prompt": "住んでいる【県】を地図で見る。 【 】の よみを ひらがなで かこう。",
+          "answer": "けん",
+          "explanation": "「県」は「けん」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D12-Q2",
+          "type": "writing",
+          "prompt": "大きな町を「と」市という。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "都",
+          "explanation": "正字は「都」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D12-Q3",
+          "type": "meaning",
+          "prompt": "「区」の いみは どちら？ ①食べ物の名前　②分けられた地いきなど",
+          "answer": "②",
+          "explanation": "「区」は、分けられた地いきなど。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D12-Q4",
+          "type": "contrast",
+          "prompt": "地図で町の□をしらべる。 □に あう ことばを えらぼう。 「区」「色」",
+          "answer": "区",
+          "explanation": "「区」を選ぶ見本です。分けられた地いきなどという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D12-Q5",
+          "type": "transfer",
+          "prompt": "「区」を つかって、地図で学ぶの ことを ひとつの ぶんに しよう。",
+          "answer": "例：区の名前を調べた。",
+          "explanation": "「区」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "title": "水のようす",
+      "targets": [
+        "湖",
+        "波",
+        "深"
+      ],
+      "goal": "「深い」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「深い」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 2,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D13-Q1",
+          "type": "reading",
+          "prompt": "【湖】に鳥がいる。 【 】の よみを ひらがなで かこう。",
+          "answer": "みずうみ",
+          "explanation": "「湖」は「みずうみ」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D13-Q2",
+          "type": "writing",
+          "prompt": "海の「なみ」を見る。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "波",
+          "explanation": "正字は「波」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D13-Q3",
+          "type": "meaning",
+          "prompt": "「深い」の いみは どちら？ ①水面などからそこまでのきょりが長い　②とても明るい",
+          "answer": "①",
+          "explanation": "「深い」は、水面などからそこまでのきょりが長い。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D13-Q4",
+          "type": "contrast",
+          "prompt": "そこまでのきょりが長い池は□。 □に あう ことばを えらぼう。 「広い」「深い」",
+          "answer": "深い",
+          "explanation": "「深い」を選ぶ見本です。水面などからそこまでのきょりが長いという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D13-Q5",
+          "type": "transfer",
+          "prompt": "「深い」を つかって、水のようすの ことを ひとつの ぶんに しよう。",
+          "answer": "例：深い池には近づかない。",
+          "explanation": "「深い」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "title": "町を見直す",
+      "targets": [
+        "島",
+        "橋",
+        "住"
+      ],
+      "goal": "「住む」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「住む」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 2,
+      "lessonType": "review",
+      "reviewOf": [
+        9,
+        10,
+        11
+      ],
+      "tasks": [
+        {
+          "id": "G8-I01-D14-Q1",
+          "type": "reading",
+          "prompt": "海の【島】を地図でさがす。 【 】の よみを ひらがなで かこう。",
+          "answer": "しま",
+          "explanation": "「島」は「しま」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D14-Q2",
+          "type": "writing",
+          "prompt": "木でできた「はし」をわたる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "橋",
+          "explanation": "正字は「橋」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D14-Q3",
+          "type": "meaning",
+          "prompt": "もういちど。「住む」の いみは どちら？ ①旅行でおとずれるだけのこと　②ある場所で生活する",
+          "answer": "②",
+          "explanation": "「住む」は、ある場所で生活する。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D14-Q4",
+          "type": "contrast",
+          "prompt": "毎日そこで生活することは、そこに□ことだ。 □に あう ことばを えらぼう。 「住む」「通る」",
+          "answer": "住む",
+          "explanation": "「住む」を選ぶ見本です。ある場所で生活するという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D14-Q5",
+          "type": "transfer",
+          "prompt": "「住む」を つかって、町を見直すの ことを ひとつの ぶんに しよう。",
+          "answer": "例：山の近くに住む。",
+          "explanation": "「住む」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "title": "台所のふしぎ",
+      "targets": [
+        "氷",
+        "湯",
+        "油"
+      ],
+      "goal": "「油」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「油」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 3,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D15-Q1",
+          "type": "reading",
+          "prompt": "水が【氷】になる。 【 】の よみを ひらがなで かこう。",
+          "answer": "こおり",
+          "explanation": "「氷」は「こおり」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D15-Q2",
+          "type": "writing",
+          "prompt": "お「ゆ」を用意する。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "湯",
+          "explanation": "正字は「湯」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D15-Q3",
+          "type": "meaning",
+          "prompt": "「油」の いみは どちら？ ①水とまざりにくいえき体の一しゅ　②かたい石",
+          "answer": "①",
+          "explanation": "「油」は、水とまざりにくいえき体の一しゅ。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D15-Q4",
+          "type": "contrast",
+          "prompt": "りょうりに□を使うことがある。 □に あう ことばを えらぼう。 「石」「油」",
+          "answer": "油",
+          "explanation": "「油」を選ぶ見本です。水とまざりにくいえき体の一しゅという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D15-Q5",
+          "type": "transfer",
+          "prompt": "「油」を つかって、台所のふしぎの ことを ひとつの ぶんに しよう。",
+          "answer": "例：水と油のちがいを調べた。",
+          "explanation": "「油」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "title": "植物を育てる",
+      "targets": [
+        "植",
+        "根",
+        "葉"
+      ],
+      "goal": "「葉」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「葉」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 3,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D16-Q1",
+          "type": "reading",
+          "prompt": "花を【植える】。 【 】の よみを ひらがなで かこう。",
+          "answer": "うえる",
+          "explanation": "「植える」は「うえる」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D16-Q2",
+          "type": "writing",
+          "prompt": "植物の「ね」を見る。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "根",
+          "explanation": "正字は「根」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D16-Q3",
+          "type": "meaning",
+          "prompt": "「葉」の いみは どちら？ ①動物の足　②植物の、光を受ける平たい部分など",
+          "answer": "②",
+          "explanation": "「葉」は、植物の、光を受ける平たい部分など。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D16-Q4",
+          "type": "contrast",
+          "prompt": "木の□が風でゆれる。 □に あう ことばを えらぼう。 「葉」「足」",
+          "answer": "葉",
+          "explanation": "「葉」を選ぶ見本です。植物の、光を受ける平たい部分などという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D16-Q5",
+          "type": "transfer",
+          "prompt": "「葉」を つかって、植物を育てるの ことを ひとつの ぶんに しよう。",
+          "answer": "例：秋の葉が赤くなった。",
+          "explanation": "「葉」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "title": "食べ物の育ち",
+      "targets": [
+        "農",
+        "畑",
+        "実"
+      ],
+      "goal": "「実」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「実」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 3,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D17-Q1",
+          "type": "reading",
+          "prompt": "【農業】について学ぶ。 【 】の よみを ひらがなで かこう。",
+          "answer": "のうぎょう",
+          "explanation": "「農業」は「のうぎょう」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D17-Q2",
+          "type": "writing",
+          "prompt": "野さいを育てる「はたけ」へ行く。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "畑",
+          "explanation": "正字は「畑」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D17-Q3",
+          "type": "meaning",
+          "prompt": "「実」の いみは どちら？ ①植物の花のあとなどにできるもの　②雲のかたまり",
+          "answer": "①",
+          "explanation": "「実」は、植物の花のあとなどにできるもの。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D17-Q4",
+          "type": "contrast",
+          "prompt": "木にりんごの□がなる。 □に あう ことばを えらぼう。 「雲」「実」",
+          "answer": "実",
+          "explanation": "「実」を選ぶ見本です。植物の花のあとなどにできるものという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D17-Q5",
+          "type": "transfer",
+          "prompt": "「実」を つかって、食べ物の育ちの ことを ひとつの ぶんに しよう。",
+          "answer": "例：木の実を見つけた。",
+          "explanation": "「実」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "title": "食べ物を味わう",
+      "targets": [
+        "皮",
+        "皿",
+        "豆"
+      ],
+      "goal": "「豆」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「豆」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 3,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D18-Q1",
+          "type": "reading",
+          "prompt": "みかんの【皮】をむく。 【 】の よみを ひらがなで かこう。",
+          "answer": "かわ",
+          "explanation": "「皮」は「かわ」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D18-Q2",
+          "type": "writing",
+          "prompt": "食事を「さら」にのせる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "皿",
+          "explanation": "正字は「皿」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D18-Q3",
+          "type": "meaning",
+          "prompt": "「豆」の いみは どちら？ ①道にある石　②豆のなかまの植物のたねなど",
+          "answer": "②",
+          "explanation": "「豆」は、豆のなかまの植物のたねなど。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D18-Q4",
+          "type": "contrast",
+          "prompt": "□を使ったりょう理を食べる。 □に あう ことばを えらぼう。 「豆」「石」",
+          "answer": "豆",
+          "explanation": "「豆」を選ぶ見本です。豆のなかまの植物のたねなどという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D18-Q5",
+          "type": "transfer",
+          "prompt": "「豆」を つかって、食べ物を味わうの ことを ひとつの ぶんに しよう。",
+          "answer": "例：豆のりょう理を食べた。",
+          "explanation": "「豆」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "title": "生き物とくらし",
+      "targets": [
+        "羊",
+        "育",
+        "族"
+      ],
+      "goal": "「家族」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「家族」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 3,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D19-Q1",
+          "type": "reading",
+          "prompt": "【羊】が草を食べる。 【 】の よみを ひらがなで かこう。",
+          "answer": "ひつじ",
+          "explanation": "「羊」は「ひつじ」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D19-Q2",
+          "type": "writing",
+          "prompt": "小さな花を「そだ」てる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "育",
+          "explanation": "正字は「育」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D19-Q3",
+          "type": "meaning",
+          "prompt": "「家族」の いみは どちら？ ①親や子などのつながりのある人たち　②遠くの山やま",
+          "answer": "①",
+          "explanation": "「家族」は、親や子などのつながりのある人たち。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D19-Q4",
+          "type": "contrast",
+          "prompt": "□で夕ごはんを食べる。 □に あう ことばを えらぼう。 「山やま」「家族」",
+          "answer": "家族",
+          "explanation": "「家族」を選ぶ見本です。親や子などのつながりのある人たちという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D19-Q5",
+          "type": "transfer",
+          "prompt": "「家族」を つかって、生き物とくらしの ことを ひとつの ぶんに しよう。",
+          "answer": "例：家族と話をした。",
+          "explanation": "「家族」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "title": "体のはたらき",
+      "targets": [
+        "歯",
+        "鼻",
+        "息"
+      ],
+      "goal": "「息」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「息」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 3,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D20-Q1",
+          "type": "reading",
+          "prompt": "【歯】をみがく。 【 】の よみを ひらがなで かこう。",
+          "answer": "は",
+          "explanation": "「歯」は「は」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D20-Q2",
+          "type": "writing",
+          "prompt": "「はな」でにおいをかぐ。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "鼻",
+          "explanation": "正字は「鼻」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D20-Q3",
+          "type": "meaning",
+          "prompt": "「息」の いみは どちら？ ①ものの色　②体に出入りする空気",
+          "answer": "②",
+          "explanation": "「息」は、体に出入りする空気。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D20-Q4",
+          "type": "contrast",
+          "prompt": "ゆっくり□をはく。 □に あう ことばを えらぼう。 「息」「色」",
+          "answer": "息",
+          "explanation": "「息」を選ぶ見本です。体に出入りする空気という意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D20-Q5",
+          "type": "transfer",
+          "prompt": "「息」を つかって、体のはたらきの ことを ひとつの ぶんに しよう。",
+          "answer": "例：走ったあと息をととのえた。",
+          "explanation": "「息」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "title": "しぜんをふりかえる",
+      "targets": [
+        "葉",
+        "油",
+        "実"
+      ],
+      "goal": "「実」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「実」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 3,
+      "lessonType": "review",
+      "reviewOf": [
+        15,
+        16,
+        17
+      ],
+      "tasks": [
+        {
+          "id": "G8-I01-D21-Q1",
+          "type": "reading",
+          "prompt": "木の【葉】をかんさつする。 【 】の よみを ひらがなで かこう。",
+          "answer": "は",
+          "explanation": "「葉」は「は」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D21-Q2",
+          "type": "writing",
+          "prompt": "りょう理用の「あぶら」を用意する。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "油",
+          "explanation": "正字は「油」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D21-Q3",
+          "type": "meaning",
+          "prompt": "もういちど。「実」の いみは どちら？ ①植物の花のあとなどにできるもの　②雨のしずく",
+          "answer": "①",
+          "explanation": "「実」は、植物の花のあとなどにできるもの。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D21-Q4",
+          "type": "contrast",
+          "prompt": "花がさき、やがて□ができる。 □に あう ことばを えらぼう。 「雨」「実」",
+          "answer": "実",
+          "explanation": "「実」を選ぶ見本です。植物の花のあとなどにできるものという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D21-Q5",
+          "type": "transfer",
+          "prompt": "「実」を つかって、しぜんをふりかえるの ことを ひとつの ぶんに しよう。",
+          "answer": "例：木の実をかんさつした。",
+          "explanation": "「実」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "title": "けんこうを考える",
+      "targets": [
+        "医",
+        "病",
+        "薬"
+      ],
+      "goal": "「薬」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「薬」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 4,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D22-Q1",
+          "type": "reading",
+          "prompt": "【医者】に体のようすをつたえる。 【 】の よみを ひらがなで かこう。",
+          "answer": "いしゃ",
+          "explanation": "「医者」は「いしゃ」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D22-Q2",
+          "type": "writing",
+          "prompt": "「びょう」気になった。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "病",
+          "explanation": "正字は「病」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D22-Q3",
+          "type": "meaning",
+          "prompt": "「薬」の いみは どちら？ ①遊びの道具　②体のしょうじょうをやわらげたりなおしたりするために使うもの",
+          "answer": "②",
+          "explanation": "「薬」は、体のしょうじょうをやわらげたりなおしたりするために使うもの。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D22-Q4",
+          "type": "contrast",
+          "prompt": "大人にかくにんして□を使う。 □に あう ことばを えらぼう。 「薬」「おもちゃ」",
+          "answer": "薬",
+          "explanation": "「薬」を選ぶ見本です。体のしょうじょうをやわらげたりなおしたりするために使うものという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D22-Q5",
+          "type": "transfer",
+          "prompt": "「薬」を つかって、けんこうを考えるの ことを ひとつの ぶんに しよう。",
+          "answer": "例：薬の使い方を大人に聞いた。",
+          "explanation": "「薬」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "title": "音楽を楽しむ",
+      "targets": [
+        "曲",
+        "笛",
+        "童"
+      ],
+      "goal": "「童話」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「童話」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 4,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D23-Q1",
+          "type": "reading",
+          "prompt": "すきな【曲】を聞く。 【 】の よみを ひらがなで かこう。",
+          "answer": "きょく",
+          "explanation": "「曲」は「きょく」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D23-Q2",
+          "type": "writing",
+          "prompt": "「ふえ」をふく。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "笛",
+          "explanation": "正字は「笛」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D23-Q3",
+          "type": "meaning",
+          "prompt": "「童話」の いみは どちら？ ①子ども向けの物語　②乗り物の名前",
+          "answer": "①",
+          "explanation": "「童話」は、子ども向けの物語。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D23-Q4",
+          "type": "contrast",
+          "prompt": "子ども向けの□を読む。 □に あう ことばを えらぼう。 「電車」「童話」",
+          "answer": "童話",
+          "explanation": "「童話」を選ぶ見本です。子ども向けの物語という意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D23-Q5",
+          "type": "transfer",
+          "prompt": "「童話」を つかって、音楽を楽しむの ことを ひとつの ぶんに しよう。",
+          "answer": "例：童話を読んだ。",
+          "explanation": "「童話」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "title": "ことばをつたえる",
+      "targets": [
+        "詩",
+        "章",
+        "表"
+      ],
+      "goal": "「表」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「表」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 4,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D24-Q1",
+          "type": "reading",
+          "prompt": "【詩】を読む。 【 】の よみを ひらがなで かこう。",
+          "answer": "し",
+          "explanation": "「詩」は「し」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D24-Q2",
+          "type": "writing",
+          "prompt": "文の「しょう」を読む。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "章",
+          "explanation": "正字は「章」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D24-Q3",
+          "type": "meaning",
+          "prompt": "「表」の いみは どちら？ ①もののにおい　②物事を見やすくまとめたもの",
+          "answer": "②",
+          "explanation": "「表」は、物事を見やすくまとめたもの。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D24-Q4",
+          "type": "contrast",
+          "prompt": "数を□にまとめる。 □に あう ことばを えらぼう。 「表」「におい」",
+          "answer": "表",
+          "explanation": "「表」を選ぶ見本です。物事を見やすくまとめたものという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D24-Q5",
+          "type": "transfer",
+          "prompt": "「表」を つかって、ことばをつたえるの ことを ひとつの ぶんに しよう。",
+          "answer": "例：表でけっかを比べた。",
+          "explanation": "「表」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "title": "動くもの",
+      "targets": [
+        "運",
+        "転",
+        "速"
+      ],
+      "goal": "「速い」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「速い」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 4,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D25-Q1",
+          "type": "reading",
+          "prompt": "荷物を【運ぶ】。 【 】の よみを ひらがなで かこう。",
+          "answer": "はこぶ",
+          "explanation": "「運ぶ」は「はこぶ」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D25-Q2",
+          "type": "writing",
+          "prompt": "自動車を運「てん」する。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "転",
+          "explanation": "正字は「転」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D25-Q3",
+          "type": "meaning",
+          "prompt": "「速い」の いみは どちら？ ①動きなどにかかる時間が短い　②重さが大きい",
+          "answer": "①",
+          "explanation": "「速い」は、動きなどにかかる時間が短い。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D25-Q4",
+          "type": "contrast",
+          "prompt": "走るのが□せん手を見る。 □に あう ことばを えらぼう。 「重い」「速い」",
+          "answer": "速い",
+          "explanation": "「速い」を選ぶ見本です。動きなどにかかる時間が短いという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D25-Q5",
+          "type": "transfer",
+          "prompt": "「速い」を つかって、動くものの ことを ひとつの ぶんに しよう。",
+          "answer": "例：速い電車に乗った。",
+          "explanation": "「速い」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "title": "くらべる",
+      "targets": [
+        "軽",
+        "重",
+        "短"
+      ],
+      "goal": "「短い」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「短い」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 4,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D26-Q1",
+          "type": "reading",
+          "prompt": "【軽い】荷物を持つ。 【 】の よみを ひらがなで かこう。",
+          "answer": "かるい",
+          "explanation": "「軽い」は「かるい」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D26-Q2",
+          "type": "writing",
+          "prompt": "荷物の「おも」さをはかる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "重",
+          "explanation": "正字は「重」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D26-Q3",
+          "type": "meaning",
+          "prompt": "「短い」の いみは どちら？ ①色がこい　②長さや時間が少ない",
+          "answer": "②",
+          "explanation": "「短い」は、長さや時間が少ない。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D26-Q4",
+          "type": "contrast",
+          "prompt": "長さが少ない方のひもは□。 □に あう ことばを えらぼう。 「短い」「長い」",
+          "answer": "短い",
+          "explanation": "「短い」を選ぶ見本です。長さや時間が少ないという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D26-Q5",
+          "type": "transfer",
+          "prompt": "「短い」を つかって、くらべるの ことを ひとつの ぶんに しよう。",
+          "answer": "例：短い文を書いた。",
+          "explanation": "「短い」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "title": "まとめてとどける",
+      "targets": [
+        "集",
+        "配",
+        "面"
+      ],
+      "goal": "「面」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「面」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 4,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G8-I01-D27-Q1",
+          "type": "reading",
+          "prompt": "落ち葉を【集める】。 【 】の よみを ひらがなで かこう。",
+          "answer": "あつめる",
+          "explanation": "「集める」は「あつめる」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D27-Q2",
+          "type": "writing",
+          "prompt": "プリントを「くば」る。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "配",
+          "explanation": "正字は「配」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D27-Q3",
+          "type": "meaning",
+          "prompt": "「面」の いみは どちら？ ①物の平らな部分など　②ものの温度",
+          "answer": "①",
+          "explanation": "「面」は、物の平らな部分など。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D27-Q4",
+          "type": "contrast",
+          "prompt": "箱の横の□をさわる。 □に あう ことばを えらぼう。 「温度」「面」",
+          "answer": "面",
+          "explanation": "「面」を選ぶ見本です。物の平らな部分などという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D27-Q5",
+          "type": "transfer",
+          "prompt": "「面」を つかって、まとめてとどけるの ことを ひとつの ぶんに しよう。",
+          "answer": "例：箱の面に絵をかいた。",
+          "explanation": "「面」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "title": "体とくらし",
+      "targets": [
+        "歯",
+        "病",
+        "薬"
+      ],
+      "goal": "「薬」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「薬」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 4,
+      "lessonType": "review",
+      "reviewOf": [
+        20,
+        22
+      ],
+      "tasks": [
+        {
+          "id": "G8-I01-D28-Q1",
+          "type": "reading",
+          "prompt": "【歯】の形をかがみで見る。 【 】の よみを ひらがなで かこう。",
+          "answer": "は",
+          "explanation": "「歯」は「は」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D28-Q2",
+          "type": "writing",
+          "prompt": "「びょう」院の場所を聞く。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "病",
+          "explanation": "正字は「病」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D28-Q3",
+          "type": "meaning",
+          "prompt": "もういちど。「薬」の いみは どちら？ ①楽きの一しゅ　②体のしょうじょうをやわらげたりなおしたりするために使うもの",
+          "answer": "②",
+          "explanation": "「薬」は、体のしょうじょうをやわらげたりなおしたりするために使うもの。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D28-Q4",
+          "type": "contrast",
+          "prompt": "使う前に大人と□のせつ明を読む。 □に あう ことばを えらぼう。 「薬」「楽き」",
+          "answer": "薬",
+          "explanation": "「薬」を選ぶ見本です。体のしょうじょうをやわらげたりなおしたりするために使うものという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D28-Q5",
+          "type": "transfer",
+          "prompt": "「薬」を つかって、体とくらしの ことを ひとつの ぶんに しよう。",
+          "answer": "例：薬について大人に聞いた。",
+          "explanation": "「薬」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "title": "表げんのふり返り",
+      "targets": [
+        "詩",
+        "笛",
+        "表"
+      ],
+      "goal": "「表」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「表」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 5,
+      "lessonType": "review",
+      "reviewOf": [
+        23,
+        24
+      ],
+      "tasks": [
+        {
+          "id": "G8-I01-D29-Q1",
+          "type": "reading",
+          "prompt": "短い【詩】を書いてみる。 【 】の よみを ひらがなで かこう。",
+          "answer": "し",
+          "explanation": "「詩」は「し」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D29-Q2",
+          "type": "writing",
+          "prompt": "「ふえ」の音を聞く。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "笛",
+          "explanation": "正字は「笛」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D29-Q3",
+          "type": "meaning",
+          "prompt": "もういちど。「表」の いみは どちら？ ①見やすくまとめたもの　②食べ物の味",
+          "answer": "①",
+          "explanation": "「表」は、見やすくまとめたもの。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D29-Q4",
+          "type": "contrast",
+          "prompt": "かんさつした数を□にまとめる。 □に あう ことばを えらぼう。 「味」「表」",
+          "answer": "表",
+          "explanation": "「表」を選ぶ見本です。見やすくまとめたものという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D29-Q5",
+          "type": "transfer",
+          "prompt": "「表」を つかって、表げんのふり返りの ことを ひとつの ぶんに しよう。",
+          "answer": "例：表を見て数を比べた。",
+          "explanation": "「表」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "title": "次の学び",
+      "targets": [
+        "速",
+        "重",
+        "集"
+      ],
+      "goal": "「集める」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「集める」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 5,
+      "lessonType": "review",
+      "reviewOf": [
+        25,
+        26,
+        27
+      ],
+      "tasks": [
+        {
+          "id": "G8-I01-D30-Q1",
+          "type": "reading",
+          "prompt": "【速い】流れを見る。 【 】の よみを ひらがなで かこう。",
+          "answer": "はやい",
+          "explanation": "「速い」は「はやい」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D30-Q2",
+          "type": "writing",
+          "prompt": "荷物が「おも」い。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "重",
+          "explanation": "正字は「重」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D30-Q3",
+          "type": "meaning",
+          "prompt": "もういちど。「集める」の いみは どちら？ ①物をばらばらにする　②いろいろな物を一か所にまとめる",
+          "answer": "②",
+          "explanation": "「集める」は、いろいろな物を一か所にまとめる。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-I01-D30-Q4",
+          "type": "contrast",
+          "prompt": "工作に使う紙を一か所に□。 □に あう ことばを えらぼう。 「集める」「分ける」",
+          "answer": "集める",
+          "explanation": "「集める」を選ぶ見本です。いろいろな物を一か所にまとめるという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-I01-D30-Q5",
+          "type": "transfer",
+          "prompt": "「集める」を つかって、次の学びの ことを ひとつの ぶんに しよう。",
+          "answer": "例：色紙を集める。",
+          "explanation": "「集める」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    }
+  ]
+}

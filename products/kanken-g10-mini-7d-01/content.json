@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 1,
+  "productId": "kanken-g10-mini-7d-01",
+  "appId": "kanken",
+  "grade": 10,
+  "schoolYear": 1,
+  "version": "0.1.0-draft",
+  "title": "まちがいから覚える漢字 7日間ミニパック",
+  "subtitle": "小学1年生向け｜読み・書き・意味・使い分け",
+  "reviewStatus": "human-review-required",
+  "rightsStatus": "original-editorial-draft-rights-review-required",
+  "saleAllowed": false,
+  "priceProposalJPY": 500,
+  "referenceCommit": "9c255267a0c03d2bcc6a9f0eba13122479ce850c",
+  "days": [
+    {
+      "day": 1,
+      "title": "ひにち",
+      "targets": [
+        "日",
+        "月",
+        "年"
+      ],
+      "goal": "「年」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「年」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G10-M01-D01-Q1",
+          "type": "reading",
+          "prompt": "【日】が のぼる。 【 】の よみを ひらがなで かこう。",
+          "answer": "ひ",
+          "explanation": "「日」は「ひ」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D01-Q2",
+          "type": "writing",
+          "prompt": "よるの そらに「つき」が でる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "月",
+          "explanation": "正字は「月」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D01-Q3",
+          "type": "meaning",
+          "prompt": "「年」の いみは どちら？ ①としを かぞえる ことば　②ものの いろ",
+          "answer": "①",
+          "explanation": "「年」は、としを かぞえる ことば。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D01-Q4",
+          "type": "contrast",
+          "prompt": "としを あらわす じは□だ。 □に あう ことばを えらぼう。 「いろ」「年」",
+          "answer": "年",
+          "explanation": "「年」を選ぶ見本です。としを かぞえる ことばという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-M01-D01-Q5",
+          "type": "transfer",
+          "prompt": "「年」を つかって、ひにちの ことを ひとつの ぶんに しよう。",
+          "answer": "例：ことしは たのしい 年だ。",
+          "explanation": "「年」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "しぜん",
+      "targets": [
+        "山",
+        "川",
+        "田"
+      ],
+      "goal": "「田」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「田」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G10-M01-D02-Q1",
+          "type": "reading",
+          "prompt": "【山】を みる。 【 】の よみを ひらがなで かこう。",
+          "answer": "やま",
+          "explanation": "「山」は「やま」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D02-Q2",
+          "type": "writing",
+          "prompt": "「かわ」に みずが ながれる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "川",
+          "explanation": "正字は「川」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D02-Q3",
+          "type": "meaning",
+          "prompt": "「田」の いみは どちら？ ①ほんを よむ ばしょ　②おこめを つくる ための ばしょ",
+          "answer": "②",
+          "explanation": "「田」は、おこめを つくる ための ばしょ。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D02-Q4",
+          "type": "contrast",
+          "prompt": "いねを そだてる□を みる。 □に あう ことばを えらぼう。 「田」「ほんや」",
+          "answer": "田",
+          "explanation": "「田」を選ぶ見本です。おこめを つくる ための ばしょという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-M01-D02-Q5",
+          "type": "transfer",
+          "prompt": "「田」を つかって、しぜんの ことを ひとつの ぶんに しよう。",
+          "answer": "例：田で いねを そだてる。",
+          "explanation": "「田」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "きの ある ばしょ",
+      "targets": [
+        "木",
+        "林",
+        "森"
+      ],
+      "goal": "「森」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「森」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G10-M01-D03-Q1",
+          "type": "reading",
+          "prompt": "【木】が おおきく なる。 【 】の よみを ひらがなで かこう。",
+          "answer": "き",
+          "explanation": "「木」は「き」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D03-Q2",
+          "type": "writing",
+          "prompt": "きが たくさん ある「はやし」を あるく。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "林",
+          "explanation": "正字は「林」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D03-Q3",
+          "type": "meaning",
+          "prompt": "「森」の いみは どちら？ ①きが たくさん しげる ばしょ　②うみの まんなか",
+          "answer": "①",
+          "explanation": "「森」は、きが たくさん しげる ばしょ。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D03-Q4",
+          "type": "contrast",
+          "prompt": "きが しげる□に とりが いる。 □に あう ことばを えらぼう。 「うみ」「森」",
+          "answer": "森",
+          "explanation": "「森」を選ぶ見本です。きが たくさん しげる ばしょという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-M01-D03-Q5",
+          "type": "transfer",
+          "prompt": "「森」を つかって、きの ある ばしょの ことを ひとつの ぶんに しよう。",
+          "answer": "例：森に とりが いる。",
+          "explanation": "「森」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "いきもの",
+      "targets": [
+        "犬",
+        "虫",
+        "貝"
+      ],
+      "goal": "「貝」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「貝」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G10-M01-D04-Q1",
+          "type": "reading",
+          "prompt": "【犬】と さんぽする。 【 】の よみを ひらがなで かこう。",
+          "answer": "いぬ",
+          "explanation": "「犬」は「いぬ」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D04-Q2",
+          "type": "writing",
+          "prompt": "はっぱに「むし」が いる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "虫",
+          "explanation": "正字は「虫」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D04-Q3",
+          "type": "meaning",
+          "prompt": "「貝」の いみは どちら？ ①そらに ある くも　②かたい からを もつ いきものの なかま",
+          "answer": "②",
+          "explanation": "「貝」は、かたい からを もつ いきものの なかま。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D04-Q4",
+          "type": "contrast",
+          "prompt": "うみの すなはまで□を さがす。 □に あう ことばを えらぼう。 「貝」「くも」",
+          "answer": "貝",
+          "explanation": "「貝」を選ぶ見本です。かたい からを もつ いきものの なかまという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-M01-D04-Q5",
+          "type": "transfer",
+          "prompt": "「貝」を つかって、いきものの ことを ひとつの ぶんに しよう。",
+          "answer": "例：貝を みつけた。",
+          "explanation": "「貝」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "title": "からだ",
+      "targets": [
+        "目",
+        "耳",
+        "口"
+      ],
+      "goal": "「口」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「口」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G10-M01-D05-Q1",
+          "type": "reading",
+          "prompt": "【目】で みる。 【 】の よみを ひらがなで かこう。",
+          "answer": "め",
+          "explanation": "「目」は「め」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D05-Q2",
+          "type": "writing",
+          "prompt": "「みみ」で おとを きく。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "耳",
+          "explanation": "正字は「耳」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D05-Q3",
+          "type": "meaning",
+          "prompt": "「口」の いみは どちら？ ①たべたり はなしたり する ときに つかう ところ　②はしる ときに つかう あし",
+          "answer": "①",
+          "explanation": "「口」は、たべたり はなしたり する ときに つかう ところ。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D05-Q4",
+          "type": "contrast",
+          "prompt": "ごはんを□に いれる。 □に あう ことばを えらぼう。 「あし」「口」",
+          "answer": "口",
+          "explanation": "「口」を選ぶ見本です。たべたり はなしたり する ときに つかう ところという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-M01-D05-Q5",
+          "type": "transfer",
+          "prompt": "「口」を つかって、からだの ことを ひとつの ぶんに しよう。",
+          "answer": "例：口を あける。",
+          "explanation": "「口」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "title": "うごき",
+      "targets": [
+        "手",
+        "足",
+        "力"
+      ],
+      "goal": "「力」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「力」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G10-M01-D06-Q1",
+          "type": "reading",
+          "prompt": "【手】を あらう。 【 】の よみを ひらがなで かこう。",
+          "answer": "て",
+          "explanation": "「手」は「て」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D06-Q2",
+          "type": "writing",
+          "prompt": "「あし」で あるく。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "足",
+          "explanation": "正字は「足」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D06-Q3",
+          "type": "meaning",
+          "prompt": "「力」の いみは どちら？ ①ものの におい　②ものを うごかす ときなどに つかう ちから",
+          "answer": "②",
+          "explanation": "「力」は、ものを うごかす ときなどに つかう ちから。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D06-Q4",
+          "type": "contrast",
+          "prompt": "おもい はこを もつ ために□を いれる。 □に あう ことばを えらぼう。 「力」「におい」",
+          "answer": "力",
+          "explanation": "「力」を選ぶ見本です。ものを うごかす ときなどに つかう ちからという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-M01-D06-Q5",
+          "type": "transfer",
+          "prompt": "「力」を つかって、うごきの ことを ひとつの ぶんに しよう。",
+          "answer": "例：力を あわせる。",
+          "explanation": "「力」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "いろ",
+      "targets": [
+        "赤",
+        "青",
+        "白"
+      ],
+      "goal": "「白い」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「白い」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G10-M01-D07-Q1",
+          "type": "reading",
+          "prompt": "【赤い】 りんごを みる。 【 】の よみを ひらがなで かこう。",
+          "answer": "あかい",
+          "explanation": "「赤い」は「あかい」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D07-Q2",
+          "type": "writing",
+          "prompt": "そらは「あお」い。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "青",
+          "explanation": "正字は「青」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D07-Q3",
+          "type": "meaning",
+          "prompt": "「白い」の いみは どちら？ ①ゆきの ような いろ　②すみの ような いろ",
+          "answer": "①",
+          "explanation": "「白い」は、ゆきの ような いろ。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-M01-D07-Q4",
+          "type": "contrast",
+          "prompt": "ゆきは□。 □に あう ことばを えらぼう。 「くろい」「白い」",
+          "answer": "白い",
+          "explanation": "「白い」を選ぶ見本です。ゆきの ような いろという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-M01-D07-Q5",
+          "type": "transfer",
+          "prompt": "「白い」を つかって、いろの ことを ひとつの ぶんに しよう。",
+          "answer": "例：白い はなを みつけた。",
+          "explanation": "「白い」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    }
+  ]
+}

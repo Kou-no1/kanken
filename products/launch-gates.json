@@ -235,6 +235,240 @@
         "sellerTermsEvidence": null,
         "operatorApprovalEvidence": null
       }
+    },
+    {
+      "productId": "kanken-g8-mini-7d-01",
+      "version": "0.1.0-draft",
+      "publicCopy": {
+        "title": "まちがいから覚える漢字 7日間ミニパック",
+        "description": "7日間、毎日5課題。 学校と学び、町と自然、生き物と生活などの身近な場面。ひらがな中心の短い指示。",
+        "fullPages": 16,
+        "samplePages": 4,
+        "targets": 21,
+        "feature": "1週間チェック表と保護者向け声かけ"
+      },
+      "sample": {
+        "approved": false,
+        "url": null,
+        "kind": null,
+        "sha256": null,
+        "checkedOn": null,
+        "publicNoLogin": false,
+        "reviewEvidence": null,
+        "rightsEvidence": null,
+        "approvalEvidence": null
+      },
+      "sale": {
+        "approved": false,
+        "url": null,
+        "sellerHandle": null,
+        "confirmedPriceJPY": null,
+        "checkedOn": null,
+        "httpStatus": null,
+        "productVersion": null,
+        "pdfSha256": null,
+        "humanReviewEvidence": null,
+        "rightsEvidence": null,
+        "printEvidence": null,
+        "listingEvidence": null,
+        "sellerTermsEvidence": null,
+        "operatorApprovalEvidence": null
+      }
+    },
+    {
+      "productId": "kanken-g8-intensive-30d-01",
+      "version": "0.1.0-draft",
+      "publicCopy": {
+        "title": "まちがいから覚える漢字 30日間集中学習パック",
+        "description": "24日間の新しい対象字、6日間の学び直し、5回の振り返り。 学校と学び、町と自然、生き物と生活などの身近な場面。ひらがな中心の短い指示。",
+        "fullPages": 68,
+        "samplePages": 6,
+        "targets": 72,
+        "feature": "30日チェック表・振り返り・保護者向け声かけ"
+      },
+      "sample": {
+        "approved": false,
+        "url": null,
+        "kind": null,
+        "sha256": null,
+        "checkedOn": null,
+        "publicNoLogin": false,
+        "reviewEvidence": null,
+        "rightsEvidence": null,
+        "approvalEvidence": null
+      },
+      "sale": {
+        "approved": false,
+        "url": null,
+        "sellerHandle": null,
+        "confirmedPriceJPY": null,
+        "checkedOn": null,
+        "httpStatus": null,
+        "productVersion": null,
+        "pdfSha256": null,
+        "humanReviewEvidence": null,
+        "rightsEvidence": null,
+        "printEvidence": null,
+        "listingEvidence": null,
+        "sellerTermsEvidence": null,
+        "operatorApprovalEvidence": null
+      }
+    },
+    {
+      "productId": "kanken-g9-mini-7d-01",
+      "version": "0.1.0-draft",
+      "publicCopy": {
+        "title": "まちがいから覚える漢字 7日間ミニパック",
+        "description": "7日間、毎日5課題。 学校と学び、町と道、色・自然・動物などの身近な場面。ひらがな中心の短い指示。",
+        "fullPages": 16,
+        "samplePages": 4,
+        "targets": 21,
+        "feature": "1週間チェック表と保護者向け声かけ"
+      },
+      "sample": {
+        "approved": false,
+        "url": null,
+        "kind": null,
+        "sha256": null,
+        "checkedOn": null,
+        "publicNoLogin": false,
+        "reviewEvidence": null,
+        "rightsEvidence": null,
+        "approvalEvidence": null
+      },
+      "sale": {
+        "approved": false,
+        "url": null,
+        "sellerHandle": null,
+        "confirmedPriceJPY": null,
+        "checkedOn": null,
+        "httpStatus": null,
+        "productVersion": null,
+        "pdfSha256": null,
+        "humanReviewEvidence": null,
+        "rightsEvidence": null,
+        "printEvidence": null,
+        "listingEvidence": null,
+        "sellerTermsEvidence": null,
+        "operatorApprovalEvidence": null
+      }
+    },
+    {
+      "productId": "kanken-g9-intensive-30d-01",
+      "version": "0.1.0-draft",
+      "publicCopy": {
+        "title": "まちがいから覚える漢字 30日間集中学習パック",
+        "description": "24日間の新しい対象字、6日間の学び直し、5回の振り返り。 学校と学び、町と道、色・自然・動物などの身近な場面。ひらがな中心の短い指示。",
+        "fullPages": 68,
+        "samplePages": 6,
+        "targets": 72,
+        "feature": "30日チェック表・振り返り・保護者向け声かけ"
+      },
+      "sample": {
+        "approved": false,
+        "url": null,
+        "kind": null,
+        "sha256": null,
+        "checkedOn": null,
+        "publicNoLogin": false,
+        "reviewEvidence": null,
+        "rightsEvidence": null,
+        "approvalEvidence": null
+      },
+      "sale": {
+        "approved": false,
+        "url": null,
+        "sellerHandle": null,
+        "confirmedPriceJPY": null,
+        "checkedOn": null,
+        "httpStatus": null,
+        "productVersion": null,
+        "pdfSha256": null,
+        "humanReviewEvidence": null,
+        "rightsEvidence": null,
+        "printEvidence": null,
+        "listingEvidence": null,
+        "sellerTermsEvidence": null,
+        "operatorApprovalEvidence": null
+      }
+    },
+    {
+      "productId": "kanken-g10-mini-7d-01",
+      "version": "0.1.0-draft",
+      "publicCopy": {
+        "title": "まちがいから覚える漢字 7日間ミニパック",
+        "description": "7日間、毎日5課題。 数とばしょ、人とがっこう、かたちとしぜんなどの身近な場面。ひらがな中心の短い指示。",
+        "fullPages": 16,
+        "samplePages": 4,
+        "targets": 21,
+        "feature": "1週間チェック表と保護者向け声かけ"
+      },
+      "sample": {
+        "approved": false,
+        "url": null,
+        "kind": null,
+        "sha256": null,
+        "checkedOn": null,
+        "publicNoLogin": false,
+        "reviewEvidence": null,
+        "rightsEvidence": null,
+        "approvalEvidence": null
+      },
+      "sale": {
+        "approved": false,
+        "url": null,
+        "sellerHandle": null,
+        "confirmedPriceJPY": null,
+        "checkedOn": null,
+        "httpStatus": null,
+        "productVersion": null,
+        "pdfSha256": null,
+        "humanReviewEvidence": null,
+        "rightsEvidence": null,
+        "printEvidence": null,
+        "listingEvidence": null,
+        "sellerTermsEvidence": null,
+        "operatorApprovalEvidence": null
+      }
+    },
+    {
+      "productId": "kanken-g10-intensive-30d-01",
+      "version": "0.1.0-draft",
+      "publicCopy": {
+        "title": "まちがいから覚える漢字 30日間集中学習パック",
+        "description": "20日間の新しい対象字、10日間の学び直し、5回の振り返り。 数とばしょ、人とがっこう、かたちとしぜんなどの身近な場面。ひらがな中心の短い指示。",
+        "fullPages": 68,
+        "samplePages": 6,
+        "targets": 59,
+        "feature": "30日チェック表・振り返り・保護者向け声かけ"
+      },
+      "sample": {
+        "approved": false,
+        "url": null,
+        "kind": null,
+        "sha256": null,
+        "checkedOn": null,
+        "publicNoLogin": false,
+        "reviewEvidence": null,
+        "rightsEvidence": null,
+        "approvalEvidence": null
+      },
+      "sale": {
+        "approved": false,
+        "url": null,
+        "sellerHandle": null,
+        "confirmedPriceJPY": null,
+        "checkedOn": null,
+        "httpStatus": null,
+        "productVersion": null,
+        "pdfSha256": null,
+        "humanReviewEvidence": null,
+        "rightsEvidence": null,
+        "printEvidence": null,
+        "listingEvidence": null,
+        "sellerTermsEvidence": null,
+        "operatorApprovalEvidence": null
+      }
     }
   ]
 }

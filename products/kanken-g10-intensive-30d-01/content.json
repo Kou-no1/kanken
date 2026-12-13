@@ -1,0 +1,1777 @@
+{
+  "schemaVersion": 1,
+  "productId": "kanken-g10-intensive-30d-01",
+  "appId": "kanken",
+  "grade": 10,
+  "schoolYear": 1,
+  "version": "0.1.0-draft",
+  "title": "まちがいから覚える漢字 30日間集中学習パック",
+  "subtitle": "小学1年生向け｜読み・書き・意味・使い分け",
+  "reviewStatus": "human-review-required",
+  "rightsStatus": "original-editorial-draft-rights-review-required",
+  "saleAllowed": false,
+  "priceProposalJPY": 980,
+  "referenceCommit": "9c255267a0c03d2bcc6a9f0eba13122479ce850c",
+  "companionProductId": "kanken-g10-mini-7d-01",
+  "lessonCounts": {
+    "new": 20,
+    "review": 10,
+    "distinctTargets": 59,
+    "tasks": 150
+  },
+  "weeks": [
+    {
+      "week": 1,
+      "title": "数とばしょ",
+      "start": 1,
+      "end": 7,
+      "reflectionDay": 7,
+      "prompt": "「もういちど」の しるしを つけた もんだいを ひとつ えらぼう。いみを はなして、べつの ぶんで つかってみよう。"
+    },
+    {
+      "week": 2,
+      "title": "人とがっこう",
+      "start": 8,
+      "end": 14,
+      "reflectionDay": 14,
+      "prompt": "「もういちど」の しるしを つけた もんだいを ひとつ えらぼう。いみを はなして、べつの ぶんで つかってみよう。"
+    },
+    {
+      "week": 3,
+      "title": "かたちとしぜん",
+      "start": 15,
+      "end": 21,
+      "reflectionDay": 21,
+      "prompt": "「もういちど」の しるしを つけた もんだいを ひとつ えらぼう。いみを はなして、べつの ぶんで つかってみよう。"
+    },
+    {
+      "week": 4,
+      "title": "くらし",
+      "start": 22,
+      "end": 28,
+      "reflectionDay": 28,
+      "prompt": "「もういちど」の しるしを つけた もんだいを ひとつ えらぼう。いみを はなして、べつの ぶんで つかってみよう。"
+    },
+    {
+      "week": 5,
+      "title": "まとめ",
+      "start": 29,
+      "end": 30,
+      "reflectionDay": 30,
+      "prompt": "「もういちど」の しるしを つけた もんだいを ひとつ えらぼう。いみを はなして、べつの ぶんで つかってみよう。"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "title": "かず その1",
+      "targets": [
+        "一",
+        "二",
+        "三"
+      ],
+      "goal": "「三」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「三」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 1,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G10-I01-D01-Q1",
+          "type": "reading",
+          "prompt": "【一】から かぞえる。 【 】の よみを ひらがなで かこう。",
+          "answer": "いち",
+          "explanation": "「一」は「いち」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D01-Q2",
+          "type": "writing",
+          "prompt": "いち、「に」、さんと かぞえる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "二",
+          "explanation": "正字は「二」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D01-Q3",
+          "type": "meaning",
+          "prompt": "「三」の いみは どちら？ ①ふたつの つぎの かず　②ひとつの まえの かず",
+          "answer": "①",
+          "explanation": "「三」は、ふたつの つぎの かず。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D01-Q4",
+          "type": "contrast",
+          "prompt": "ふたつの つぎの かずは□だ。 □に あう ことばを えらぼう。 「五」「三」",
+          "answer": "三",
+          "explanation": "「三」を選ぶ見本です。ふたつの つぎの かずという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D01-Q5",
+          "type": "transfer",
+          "prompt": "「三」を つかって、かず その1の ことを ひとつの ぶんに しよう。",
+          "answer": "例：三つの みかんを たべる。",
+          "explanation": "「三」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "かず その2",
+      "targets": [
+        "四",
+        "五",
+        "六"
+      ],
+      "goal": "「六」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「六」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 1,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G10-I01-D02-Q1",
+          "type": "reading",
+          "prompt": "【四】まで かぞえる。 【 】の よみを ひらがなで かこう。",
+          "answer": "よん",
+          "explanation": "「四」は「よん」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D02-Q2",
+          "type": "writing",
+          "prompt": "よん、「ご」、ろくと かぞえる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "五",
+          "explanation": "正字は「五」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D02-Q3",
+          "type": "meaning",
+          "prompt": "「六」の いみは どちら？ ①みっつの つぎの かず　②いつつの つぎの かず",
+          "answer": "②",
+          "explanation": "「六」は、いつつの つぎの かず。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D02-Q4",
+          "type": "contrast",
+          "prompt": "いつつの つぎの かずは□だ。 □に あう ことばを えらぼう。 「六」「三」",
+          "answer": "六",
+          "explanation": "「六」を選ぶ見本です。いつつの つぎの かずという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D02-Q5",
+          "type": "transfer",
+          "prompt": "「六」を つかって、かず その2の ことを ひとつの ぶんに しよう。",
+          "answer": "例：六つの いしを ならべる。",
+          "explanation": "「六」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "かず その3",
+      "targets": [
+        "七",
+        "八",
+        "九"
+      ],
+      "goal": "「九」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「九」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 1,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G10-I01-D03-Q1",
+          "type": "reading",
+          "prompt": "【七】まで かぞえる。 【 】の よみを ひらがなで かこう。",
+          "answer": "なな",
+          "explanation": "「七」は「なな」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D03-Q2",
+          "type": "writing",
+          "prompt": "なな、「はち」、きゅうと かぞえる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "八",
+          "explanation": "正字は「八」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D03-Q3",
+          "type": "meaning",
+          "prompt": "「九」の いみは どちら？ ①やっつの つぎの かず　②みっつの つぎの かず",
+          "answer": "①",
+          "explanation": "「九」は、やっつの つぎの かず。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D03-Q4",
+          "type": "contrast",
+          "prompt": "やっつの つぎの かずは□だ。 □に あう ことばを えらぼう。 「三」「九」",
+          "answer": "九",
+          "explanation": "「九」を選ぶ見本です。やっつの つぎの かずという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D03-Q5",
+          "type": "transfer",
+          "prompt": "「九」を つかって、かず その3の ことを ひとつの ぶんに しよう。",
+          "answer": "例：九つの たまを かぞえる。",
+          "explanation": "「九」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "かずを ふりかえる",
+      "targets": [
+        "三",
+        "一",
+        "四"
+      ],
+      "goal": "「四」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「四」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 1,
+      "lessonType": "review",
+      "reviewOf": [
+        1,
+        2
+      ],
+      "tasks": [
+        {
+          "id": "G10-I01-D04-Q1",
+          "type": "reading",
+          "prompt": "【三】まで かぞえる。 【 】の よみを ひらがなで かこう。",
+          "answer": "さん",
+          "explanation": "「三」は「さん」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D04-Q2",
+          "type": "writing",
+          "prompt": "「いち」から かぞえる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "一",
+          "explanation": "正字は「一」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D04-Q3",
+          "type": "meaning",
+          "prompt": "もういちど。「四」の いみは どちら？ ①いつつの つぎの かず　②みっつの つぎの かず",
+          "answer": "②",
+          "explanation": "「四」は、みっつの つぎの かず。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D04-Q4",
+          "type": "contrast",
+          "prompt": "みっつの つぎの かずは□だ。 □に あう ことばを えらぼう。 「四」「六」",
+          "answer": "四",
+          "explanation": "「四」を選ぶ見本です。みっつの つぎの かずという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D04-Q5",
+          "type": "transfer",
+          "prompt": "「四」を つかって、かずを ふりかえるの ことを ひとつの ぶんに しよう。",
+          "answer": "例：四つの ほんを おく。",
+          "explanation": "「四」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "title": "おおきな かず",
+      "targets": [
+        "十",
+        "百",
+        "千"
+      ],
+      "goal": "「千」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「千」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 1,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G10-I01-D05-Q1",
+          "type": "reading",
+          "prompt": "【十】まで かぞえる。 【 】の よみを ひらがなで かこう。",
+          "answer": "じゅう",
+          "explanation": "「十」は「じゅう」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D05-Q2",
+          "type": "writing",
+          "prompt": "ひゃくえんの「ひゃく」を かく。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "百",
+          "explanation": "正字は「百」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D05-Q3",
+          "type": "meaning",
+          "prompt": "「千」の いみは どちら？ ①ひゃくを じゅっこ あつめた かず　②ひとつの かず",
+          "answer": "①",
+          "explanation": "「千」は、ひゃくを じゅっこ あつめた かず。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D05-Q4",
+          "type": "contrast",
+          "prompt": "ひゃくが じゅっこで□になる。 □に あう ことばを えらぼう。 「一」「千」",
+          "answer": "千",
+          "explanation": "「千」を選ぶ見本です。ひゃくを じゅっこ あつめた かずという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D05-Q5",
+          "type": "transfer",
+          "prompt": "「千」を つかって、おおきな かずの ことを ひとつの ぶんに しよう。",
+          "answer": "例：千まで かぞえたい。",
+          "explanation": "「千」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "title": "ばしょ その1",
+      "targets": [
+        "上",
+        "下",
+        "中"
+      ],
+      "goal": "「中」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「中」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 1,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G10-I01-D06-Q1",
+          "type": "reading",
+          "prompt": "つくえの【上】に ほんを おく。 【 】の よみを ひらがなで かこう。",
+          "answer": "うえ",
+          "explanation": "「上」は「うえ」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D06-Q2",
+          "type": "writing",
+          "prompt": "つくえの「した」に はこを おく。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "下",
+          "explanation": "正字は「下」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D06-Q3",
+          "type": "meaning",
+          "prompt": "「中」の いみは どちら？ ①そらの とおい ところ　②はこの ないぶなどの ばしょ",
+          "answer": "②",
+          "explanation": "「中」は、はこの ないぶなどの ばしょ。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D06-Q4",
+          "type": "contrast",
+          "prompt": "はこの□に たまを いれる。 □に あう ことばを えらぼう。 「中」「そら」",
+          "answer": "中",
+          "explanation": "「中」を選ぶ見本です。はこの ないぶなどの ばしょという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D06-Q5",
+          "type": "transfer",
+          "prompt": "「中」を つかって、ばしょ その1の ことを ひとつの ぶんに しよう。",
+          "answer": "例：はこの 中を みる。",
+          "explanation": "「中」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "かずと ばしょ",
+      "targets": [
+        "中",
+        "千",
+        "上"
+      ],
+      "goal": "「上」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「上」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 1,
+      "lessonType": "review",
+      "reviewOf": [
+        5,
+        6
+      ],
+      "tasks": [
+        {
+          "id": "G10-I01-D07-Q1",
+          "type": "reading",
+          "prompt": "はこの【中】を みる。 【 】の よみを ひらがなで かこう。",
+          "answer": "なか",
+          "explanation": "「中」は「なか」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D07-Q2",
+          "type": "writing",
+          "prompt": "ひゃくの じゅうばいを「せん」と いう。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "千",
+          "explanation": "正字は「千」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D07-Q3",
+          "type": "meaning",
+          "prompt": "もういちど。「上」の いみは どちら？ ①したより たかい ほう　②したの ほう",
+          "answer": "①",
+          "explanation": "「上」は、したより たかい ほう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D07-Q4",
+          "type": "contrast",
+          "prompt": "つくえの□に えんぴつを おく。 □に あう ことばを えらぼう。 「した」「上」",
+          "answer": "上",
+          "explanation": "「上」を選ぶ見本です。したより たかい ほうという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D07-Q5",
+          "type": "transfer",
+          "prompt": "「上」を つかって、かずと ばしょの ことを ひとつの ぶんに しよう。",
+          "answer": "例：つくえの 上を かたづける。",
+          "explanation": "「上」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "title": "ばしょ その2",
+      "targets": [
+        "左",
+        "右",
+        "出"
+      ],
+      "goal": "「出る」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「出る」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 2,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G10-I01-D08-Q1",
+          "type": "reading",
+          "prompt": "【左】を むく。 【 】の よみを ひらがなで かこう。",
+          "answer": "ひだり",
+          "explanation": "「左」は「ひだり」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D08-Q2",
+          "type": "writing",
+          "prompt": "「みぎ」の ほうを みる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "右",
+          "explanation": "正字は「右」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D08-Q3",
+          "type": "meaning",
+          "prompt": "「出る」の いみは どちら？ ①ある ばしょの なかへ いく　②ある ばしょの そとへ いく",
+          "answer": "②",
+          "explanation": "「出る」は、ある ばしょの そとへ いく。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D08-Q4",
+          "type": "contrast",
+          "prompt": "へやから そとへ□。 □に あう ことばを えらぼう。 「出る」「はいる」",
+          "answer": "出る",
+          "explanation": "「出る」を選ぶ見本です。ある ばしょの そとへ いくという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D08-Q5",
+          "type": "transfer",
+          "prompt": "「出る」を つかって、ばしょ その2の ことを ひとつの ぶんに しよう。",
+          "answer": "例：いえから 出る。",
+          "explanation": "「出る」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "title": "うごき その2",
+      "targets": [
+        "入",
+        "立",
+        "休"
+      ],
+      "goal": "「休む」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「休む」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 2,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G10-I01-D09-Q1",
+          "type": "reading",
+          "prompt": "へやに【入る】。 【 】の よみを ひらがなで かこう。",
+          "answer": "はいる",
+          "explanation": "「入る」は「はいる」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D09-Q2",
+          "type": "writing",
+          "prompt": "いすから「た」つ。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "立",
+          "explanation": "正字は「立」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D09-Q3",
+          "type": "meaning",
+          "prompt": "「休む」の いみは どちら？ ①つかれを とるため することを やめる　②ずっと はしりつづける",
+          "answer": "①",
+          "explanation": "「休む」は、つかれを とるため することを やめる。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D09-Q4",
+          "type": "contrast",
+          "prompt": "つかれたら□。 □に あう ことばを えらぼう。 「はしる」「休む」",
+          "answer": "休む",
+          "explanation": "「休む」を選ぶ見本です。つかれを とるため することを やめるという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D09-Q5",
+          "type": "transfer",
+          "prompt": "「休む」を つかって、うごき その2の ことを ひとつの ぶんに しよう。",
+          "answer": "例：すこし 休む。",
+          "explanation": "「休む」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "title": "ひと",
+      "targets": [
+        "人",
+        "男",
+        "女"
+      ],
+      "goal": "「女の子」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「女の子」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 2,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G10-I01-D10-Q1",
+          "type": "reading",
+          "prompt": "おおぜいの【人】が いる。 【 】の よみを ひらがなで かこう。",
+          "answer": "ひと",
+          "explanation": "「人」は「ひと」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D10-Q2",
+          "type": "writing",
+          "prompt": "おとこのこの「おとこ」を かく。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "男",
+          "explanation": "正字は「男」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D10-Q3",
+          "type": "meaning",
+          "prompt": "「女の子」の いみは どちら？ ①おとこの こども　②おんなの こども",
+          "answer": "②",
+          "explanation": "「女の子」は、おんなの こども。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D10-Q4",
+          "type": "contrast",
+          "prompt": "おんなの こどもを□と いう。 □に あう ことばを えらぼう。 「女の子」「おとこのこ」",
+          "answer": "女の子",
+          "explanation": "「女の子」を選ぶ見本です。おんなの こどもという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D10-Q5",
+          "type": "transfer",
+          "prompt": "「女の子」を つかって、ひとの ことを ひとつの ぶんに しよう。",
+          "answer": "例：女の子が ほんを よむ。",
+          "explanation": "「女の子」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "title": "ひとの うごき",
+      "targets": [
+        "人",
+        "入",
+        "出"
+      ],
+      "goal": "「出る」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「出る」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 2,
+      "lessonType": "review",
+      "reviewOf": [
+        8,
+        9,
+        10
+      ],
+      "tasks": [
+        {
+          "id": "G10-I01-D11-Q1",
+          "type": "reading",
+          "prompt": "【人】が あるいて いる。 【 】の よみを ひらがなで かこう。",
+          "answer": "ひと",
+          "explanation": "「人」は「ひと」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D11-Q2",
+          "type": "writing",
+          "prompt": "へやに「はい」る。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "入",
+          "explanation": "正字は「入」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D11-Q3",
+          "type": "meaning",
+          "prompt": "もういちど。「出る」の いみは どちら？ ①ある ばしょから そとへ いく　②そこで とまる",
+          "answer": "①",
+          "explanation": "「出る」は、ある ばしょから そとへ いく。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D11-Q4",
+          "type": "contrast",
+          "prompt": "へやの なかから そとへ□。 □に あう ことばを えらぼう。 「とまる」「出る」",
+          "answer": "出る",
+          "explanation": "「出る」を選ぶ見本です。ある ばしょから そとへ いくという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D11-Q5",
+          "type": "transfer",
+          "prompt": "「出る」を つかって、ひとの うごきの ことを ひとつの ぶんに しよう。",
+          "answer": "例：いえから 出る。",
+          "explanation": "「出る」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "title": "がっこう",
+      "targets": [
+        "子",
+        "校",
+        "学"
+      ],
+      "goal": "「学ぶ」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「学ぶ」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 2,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G10-I01-D12-Q1",
+          "type": "reading",
+          "prompt": "【子ども】が あそぶ。 【 】の よみを ひらがなで かこう。",
+          "answer": "こども",
+          "explanation": "「子ども」は「こども」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D12-Q2",
+          "type": "writing",
+          "prompt": "がっ「こう」の もんを とおる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "校",
+          "explanation": "正字は「校」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D12-Q3",
+          "type": "meaning",
+          "prompt": "「学ぶ」の いみは どちら？ ①ねむる　②しらない ことを しったり れんしゅうしたり する",
+          "answer": "②",
+          "explanation": "「学ぶ」は、しらない ことを しったり れんしゅうしたり する。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D12-Q4",
+          "type": "contrast",
+          "prompt": "ほんで いきものの ことを□。 □に あう ことばを えらぼう。 「学ぶ」「ねむる」",
+          "answer": "学ぶ",
+          "explanation": "「学ぶ」を選ぶ見本です。しらない ことを しったり れんしゅうしたり するという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D12-Q5",
+          "type": "transfer",
+          "prompt": "「学ぶ」を つかって、がっこうの ことを ひとつの ぶんに しよう。",
+          "answer": "例：がっこうで 学ぶ。",
+          "explanation": "「学ぶ」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "title": "ほんと もじ",
+      "targets": [
+        "本",
+        "名",
+        "字"
+      ],
+      "goal": "「字」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「字」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 2,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G10-I01-D13-Q1",
+          "type": "reading",
+          "prompt": "【本】を よむ。 【 】の よみを ひらがなで かこう。",
+          "answer": "ほん",
+          "explanation": "「本」は「ほん」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D13-Q2",
+          "type": "writing",
+          "prompt": "なまえの「な」を かく。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "名",
+          "explanation": "正字は「名」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D13-Q3",
+          "type": "meaning",
+          "prompt": "「字」の いみは どちら？ ①ことばを あらわす しるし　②たべものの なかま",
+          "answer": "①",
+          "explanation": "「字」は、ことばを あらわす しるし。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D13-Q4",
+          "type": "contrast",
+          "prompt": "ひらがなの□を かく。 □に あう ことばを えらぼう。 「くだもの」「字」",
+          "answer": "字",
+          "explanation": "「字」を選ぶ見本です。ことばを あらわす しるしという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D13-Q5",
+          "type": "transfer",
+          "prompt": "「字」を つかって、ほんと もじの ことを ひとつの ぶんに しよう。",
+          "answer": "例：字を れんしゅうする。",
+          "explanation": "「字」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "title": "がっこうの ふりかえり",
+      "targets": [
+        "学",
+        "校",
+        "字"
+      ],
+      "goal": "「字」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「字」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 2,
+      "lessonType": "review",
+      "reviewOf": [
+        12,
+        13
+      ],
+      "tasks": [
+        {
+          "id": "G10-I01-D14-Q1",
+          "type": "reading",
+          "prompt": "【学ぶ】ことは たのしい。 【 】の よみを ひらがなで かこう。",
+          "answer": "まなぶ",
+          "explanation": "「学ぶ」は「まなぶ」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D14-Q2",
+          "type": "writing",
+          "prompt": "がっ「こう」で あそぶ。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "校",
+          "explanation": "正字は「校」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D14-Q3",
+          "type": "meaning",
+          "prompt": "もういちど。「字」の いみは どちら？ ①ものの あじ　②ことばを あらわす しるし",
+          "answer": "②",
+          "explanation": "「字」は、ことばを あらわす しるし。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D14-Q4",
+          "type": "contrast",
+          "prompt": "ノートに□を かく。 □に あう ことばを えらぼう。 「字」「あじ」",
+          "answer": "字",
+          "explanation": "「字」を選ぶ見本です。ことばを あらわす しるしという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D14-Q5",
+          "type": "transfer",
+          "prompt": "「字」を つかって、がっこうの ふりかえりの ことを ひとつの ぶんに しよう。",
+          "answer": "例：字を おぼえる。",
+          "explanation": "「字」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "title": "ことばと じかん",
+      "targets": [
+        "文",
+        "早",
+        "先"
+      ],
+      "goal": "「先に」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「先に」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 3,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G10-I01-D15-Q1",
+          "type": "reading",
+          "prompt": "みじかい【文】を よむ。 【 】の よみを ひらがなで かこう。",
+          "answer": "ぶん",
+          "explanation": "「文」は「ぶん」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D15-Q2",
+          "type": "writing",
+          "prompt": "あさ「はや」く おきる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "早",
+          "explanation": "正字は「早」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D15-Q3",
+          "type": "meaning",
+          "prompt": "「先に」の いみは どちら？ ①ほかの ものより まえに　②ほかの ものより あとに",
+          "answer": "①",
+          "explanation": "「先に」は、ほかの ものより まえに。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D15-Q4",
+          "type": "contrast",
+          "prompt": "ごはんの まえに□てを あらう。 □に あう ことばを えらぼう。 「あとで」「先に」",
+          "answer": "先に",
+          "explanation": "「先に」を選ぶ見本です。ほかの ものより まえにという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D15-Q5",
+          "type": "transfer",
+          "prompt": "「先に」を つかって、ことばと じかんの ことを ひとつの ぶんに しよう。",
+          "answer": "例：先に ほんを よむ。",
+          "explanation": "「先に」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "title": "かたちと おおきさ",
+      "targets": [
+        "大",
+        "小",
+        "円"
+      ],
+      "goal": "「円」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「円」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 3,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G10-I01-D16-Q1",
+          "type": "reading",
+          "prompt": "【大きい】 いしを みる。 【 】の よみを ひらがなで かこう。",
+          "answer": "おおきい",
+          "explanation": "「大きい」は「おおきい」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D16-Q2",
+          "type": "writing",
+          "prompt": "「ちい」さい はこを えらぶ。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "小",
+          "explanation": "正字は「小」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D16-Q3",
+          "type": "meaning",
+          "prompt": "「円」の いみは どちら？ ①さんかくの かたち　②まるい かたち",
+          "answer": "②",
+          "explanation": "「円」は、まるい かたち。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D16-Q4",
+          "type": "contrast",
+          "prompt": "まるい かたちを□と いう。 □に あう ことばを えらぼう。 「円」「さんかく」",
+          "answer": "円",
+          "explanation": "「円」を選ぶ見本です。まるい かたちという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D16-Q5",
+          "type": "transfer",
+          "prompt": "「円」を つかって、かたちと おおきさの ことを ひとつの ぶんに しよう。",
+          "answer": "例：円を かく。",
+          "explanation": "「円」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "title": "そらと てんき",
+      "targets": [
+        "天",
+        "空",
+        "雨"
+      ],
+      "goal": "「雨」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「雨」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 3,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G10-I01-D17-Q1",
+          "type": "reading",
+          "prompt": "【天気】の ようすを みる。 【 】の よみを ひらがなで かこう。",
+          "answer": "てんき",
+          "explanation": "「天気」は「てんき」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D17-Q2",
+          "type": "writing",
+          "prompt": "あおい「そら」を みあげる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "空",
+          "explanation": "正字は「空」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D17-Q3",
+          "type": "meaning",
+          "prompt": "「雨」の いみは どちら？ ①そらから おちてくる みずの つぶ　②そらに みえる ほし",
+          "answer": "①",
+          "explanation": "「雨」は、そらから おちてくる みずの つぶ。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D17-Q4",
+          "type": "contrast",
+          "prompt": "□が ふるので かさを さす。 □に あう ことばを えらぼう。 「ほし」「雨」",
+          "answer": "雨",
+          "explanation": "「雨」を選ぶ見本です。そらから おちてくる みずの つぶという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D17-Q5",
+          "type": "transfer",
+          "prompt": "「雨」を つかって、そらと てんきの ことを ひとつの ぶんに しよう。",
+          "answer": "例：雨が ふっている。",
+          "explanation": "「雨」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "title": "ことばと かたち",
+      "targets": [
+        "大",
+        "文",
+        "先"
+      ],
+      "goal": "「先に」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「先に」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 3,
+      "lessonType": "review",
+      "reviewOf": [
+        15,
+        16
+      ],
+      "tasks": [
+        {
+          "id": "G10-I01-D18-Q1",
+          "type": "reading",
+          "prompt": "【大きな】 まるを かく。 【 】の よみを ひらがなで かこう。",
+          "answer": "おおきな",
+          "explanation": "「大きな」は「おおきな」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D18-Q2",
+          "type": "writing",
+          "prompt": "みじかい「ぶん」を かく。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "文",
+          "explanation": "正字は「文」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D18-Q3",
+          "type": "meaning",
+          "prompt": "もういちど。「先に」の いみは どちら？ ①ほかの ものより あとに　②ほかの ものより まえに",
+          "answer": "②",
+          "explanation": "「先に」は、ほかの ものより まえに。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D18-Q4",
+          "type": "contrast",
+          "prompt": "でかける まえに□くつを はく。 □に あう ことばを えらぼう。 「先に」「あとで」",
+          "answer": "先に",
+          "explanation": "「先に」を選ぶ見本です。ほかの ものより まえにという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D18-Q5",
+          "type": "transfer",
+          "prompt": "「先に」を つかって、ことばと かたちの ことを ひとつの ぶんに しよう。",
+          "answer": "例：先に てを あらう。",
+          "explanation": "「先に」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "title": "みのまわり",
+      "targets": [
+        "水",
+        "火",
+        "土"
+      ],
+      "goal": "「土」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「土」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 3,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G10-I01-D19-Q1",
+          "type": "reading",
+          "prompt": "【水】を のむ。 【 】の よみを ひらがなで かこう。",
+          "answer": "みず",
+          "explanation": "「水」は「みず」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D19-Q2",
+          "type": "writing",
+          "prompt": "たきぎに「ひ」が つく。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "火",
+          "explanation": "正字は「火」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D19-Q3",
+          "type": "meaning",
+          "prompt": "「土」の いみは どちら？ ①じめんを つくる こまかな つぶなど　②そらに みえる ほし",
+          "answer": "①",
+          "explanation": "「土」は、じめんを つくる こまかな つぶなど。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D19-Q4",
+          "type": "contrast",
+          "prompt": "たねを□に うえる。 □に あう ことばを えらぼう。 「ほし」「土」",
+          "answer": "土",
+          "explanation": "「土」を選ぶ見本です。じめんを つくる こまかな つぶなどという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D19-Q5",
+          "type": "transfer",
+          "prompt": "「土」を つかって、みのまわりの ことを ひとつの ぶんに しよう。",
+          "answer": "例：土に たねを まく。",
+          "explanation": "「土」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "title": "ものの しゅるい",
+      "targets": [
+        "石",
+        "玉",
+        "金"
+      ],
+      "goal": "「金」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「金」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 3,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G10-I01-D20-Q1",
+          "type": "reading",
+          "prompt": "【石】を ひろう。 【 】の よみを ひらがなで かこう。",
+          "answer": "いし",
+          "explanation": "「石」は「いし」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D20-Q2",
+          "type": "writing",
+          "prompt": "ビーだまの「たま」を かく。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "玉",
+          "explanation": "正字は「玉」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D20-Q3",
+          "type": "meaning",
+          "prompt": "「金」の いみは どちら？ ①じめんを つくる つぶ　②きいろく ひかる きんぞくの なかま",
+          "answer": "②",
+          "explanation": "「金」は、きいろく ひかる きんぞくの なかま。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D20-Q4",
+          "type": "contrast",
+          "prompt": "きいろく ひかる きんぞくの ひとつは□だ。 □に あう ことばを えらぼう。 「金」「つち」",
+          "answer": "金",
+          "explanation": "「金」を選ぶ見本です。きいろく ひかる きんぞくの なかまという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D20-Q5",
+          "type": "transfer",
+          "prompt": "「金」を つかって、ものの しゅるいの ことを ひとつの ぶんに しよう。",
+          "answer": "例：金が ひかっている。",
+          "explanation": "「金」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "title": "そらと みず",
+      "targets": [
+        "水",
+        "空",
+        "雨"
+      ],
+      "goal": "「雨」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「雨」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 3,
+      "lessonType": "review",
+      "reviewOf": [
+        17,
+        19
+      ],
+      "tasks": [
+        {
+          "id": "G10-I01-D21-Q1",
+          "type": "reading",
+          "prompt": "【水】が ながれる。 【 】の よみを ひらがなで かこう。",
+          "answer": "みず",
+          "explanation": "「水」は「みず」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D21-Q2",
+          "type": "writing",
+          "prompt": "「そら」に くもが ある。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "空",
+          "explanation": "正字は「空」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D21-Q3",
+          "type": "meaning",
+          "prompt": "もういちど。「雨」の いみは どちら？ ①くもから おちてくる みずの つぶ　②たべものの なまえ",
+          "answer": "①",
+          "explanation": "「雨」は、くもから おちてくる みずの つぶ。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D21-Q4",
+          "type": "contrast",
+          "prompt": "□が ふるので かさを つかう。 □に あう ことばを えらぼう。 「パン」「雨」",
+          "answer": "雨",
+          "explanation": "「雨」を選ぶ見本です。くもから おちてくる みずの つぶという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D21-Q5",
+          "type": "transfer",
+          "prompt": "「雨」を つかって、そらと みずの ことを ひとつの ぶんに しよう。",
+          "answer": "例：雨が やんだ。",
+          "explanation": "「雨」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "title": "しょくぶつ",
+      "targets": [
+        "竹",
+        "草",
+        "花"
+      ],
+      "goal": "「花」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「花」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 4,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G10-I01-D22-Q1",
+          "type": "reading",
+          "prompt": "【竹】が のびる。 【 】の よみを ひらがなで かこう。",
+          "answer": "たけ",
+          "explanation": "「竹」は「たけ」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D22-Q2",
+          "type": "writing",
+          "prompt": "「くさ」が はえる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "草",
+          "explanation": "正字は「草」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D22-Q3",
+          "type": "meaning",
+          "prompt": "「花」の いみは どちら？ ①そらに うかぶ くも　②しょくぶつに さく もの",
+          "answer": "②",
+          "explanation": "「花」は、しょくぶつに さく もの。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D22-Q4",
+          "type": "contrast",
+          "prompt": "はるに□が さく。 □に あう ことばを えらぼう。 「花」「くも」",
+          "answer": "花",
+          "explanation": "「花」を選ぶ見本です。しょくぶつに さく ものという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D22-Q5",
+          "type": "transfer",
+          "prompt": "「花」を つかって、しょくぶつの ことを ひとつの ぶんに しよう。",
+          "answer": "例：花に みずを やる。",
+          "explanation": "「花」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "title": "どうぐと おと",
+      "targets": [
+        "糸",
+        "車",
+        "音"
+      ],
+      "goal": "「音」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「音」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 4,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G10-I01-D23-Q1",
+          "type": "reading",
+          "prompt": "【糸】を つかう。 【 】の よみを ひらがなで かこう。",
+          "answer": "いと",
+          "explanation": "「糸」は「いと」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D23-Q2",
+          "type": "writing",
+          "prompt": "「くるま」が はしる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "車",
+          "explanation": "正字は「車」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D23-Q3",
+          "type": "meaning",
+          "prompt": "「音」の いみは どちら？ ①みみで きくことが できる もの　②めで みる いろ",
+          "answer": "①",
+          "explanation": "「音」は、みみで きくことが できる もの。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D23-Q4",
+          "type": "contrast",
+          "prompt": "すずの□を きく。 □に あう ことばを えらぼう。 「いろ」「音」",
+          "answer": "音",
+          "explanation": "「音」を選ぶ見本です。みみで きくことが できる ものという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D23-Q5",
+          "type": "transfer",
+          "prompt": "「音」を つかって、どうぐと おとの ことを ひとつの ぶんに しよう。",
+          "answer": "例：音が きこえた。",
+          "explanation": "「音」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "title": "くらし",
+      "targets": [
+        "村",
+        "町",
+        "生"
+      ],
+      "goal": "「生きる」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「生きる」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 4,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G10-I01-D24-Q1",
+          "type": "reading",
+          "prompt": "【村】で くらす。 【 】の よみを ひらがなで かこう。",
+          "answer": "むら",
+          "explanation": "「村」は「むら」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D24-Q2",
+          "type": "writing",
+          "prompt": "「まち」を あるく。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "町",
+          "explanation": "正字は「町」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D24-Q3",
+          "type": "meaning",
+          "prompt": "「生きる」の いみは どちら？ ①ねむるだけの こと　②いのちが ある じょうたいを つづける",
+          "answer": "②",
+          "explanation": "「生きる」は、いのちが ある じょうたいを つづける。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D24-Q4",
+          "type": "contrast",
+          "prompt": "どうぶつも しょくぶつも□。 □に あう ことばを えらぼう。 「生きる」「ねむる」",
+          "answer": "生きる",
+          "explanation": "「生きる」を選ぶ見本です。いのちが ある じょうたいを つづけるという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D24-Q5",
+          "type": "transfer",
+          "prompt": "「生きる」を つかって、くらしの ことを ひとつの ぶんに しよう。",
+          "answer": "例：いきものは 生きる。",
+          "explanation": "「生きる」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "title": "しぜんを ふりかえる",
+      "targets": [
+        "花",
+        "石",
+        "土"
+      ],
+      "goal": "「土」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「土」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 4,
+      "lessonType": "review",
+      "reviewOf": [
+        19,
+        20,
+        22
+      ],
+      "tasks": [
+        {
+          "id": "G10-I01-D25-Q1",
+          "type": "reading",
+          "prompt": "【花】を そだてる。 【 】の よみを ひらがなで かこう。",
+          "answer": "はな",
+          "explanation": "「花」は「はな」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D25-Q2",
+          "type": "writing",
+          "prompt": "「いし」を ならべる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "石",
+          "explanation": "正字は「石」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D25-Q3",
+          "type": "meaning",
+          "prompt": "もういちど。「土」の いみは どちら？ ①じめんを つくる こまかな つぶなど　②うみの みず",
+          "answer": "①",
+          "explanation": "「土」は、じめんを つくる こまかな つぶなど。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D25-Q4",
+          "type": "contrast",
+          "prompt": "たねを□に まく。 □に あう ことばを えらぼう。 「うみ」「土」",
+          "answer": "土",
+          "explanation": "「土」を選ぶ見本です。じめんを つくる こまかな つぶなどという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D25-Q5",
+          "type": "transfer",
+          "prompt": "「土」を つかって、しぜんを ふりかえるの ことを ひとつの ぶんに しよう。",
+          "answer": "例：土を ほる。",
+          "explanation": "「土」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "title": "よく みる",
+      "targets": [
+        "正",
+        "気",
+        "見"
+      ],
+      "goal": "「見る」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「見る」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 4,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G10-I01-D26-Q1",
+          "type": "reading",
+          "prompt": "【正しい】 こたえを えらぶ。 【 】の よみを ひらがなで かこう。",
+          "answer": "ただしい",
+          "explanation": "「正しい」は「ただしい」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D26-Q2",
+          "type": "writing",
+          "prompt": "げん「き」に あそぶ。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "気",
+          "explanation": "正字は「気」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D26-Q3",
+          "type": "meaning",
+          "prompt": "「見る」の いみは どちら？ ①みみで おとを きく　②めで ものの ようすを たしかめる",
+          "answer": "②",
+          "explanation": "「見る」は、めで ものの ようすを たしかめる。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D26-Q4",
+          "type": "contrast",
+          "prompt": "すずの□を きく。 □に あう ことばを えらぼう。 「見る」「きく」",
+          "answer": "見る",
+          "explanation": "「見る」を選ぶ見本です。めで ものの ようすを たしかめるという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D26-Q5",
+          "type": "transfer",
+          "prompt": "「見る」を つかって、よく みるの ことを ひとつの ぶんに しよう。",
+          "answer": "例：ほんの えを 見る。",
+          "explanation": "「見る」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "title": "おはなしと じかん",
+      "targets": [
+        "王",
+        "夕"
+      ],
+      "goal": "「王」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「王」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 4,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G10-I01-D27-Q1",
+          "type": "reading",
+          "prompt": "【王】が でてくる おはなしを よむ。 【 】の よみを ひらがなで かこう。",
+          "answer": "おう",
+          "explanation": "「王」は「おう」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D27-Q2",
+          "type": "writing",
+          "prompt": "「ゆう」がたに いえへ かえる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "夕",
+          "explanation": "正字は「夕」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D27-Q3",
+          "type": "meaning",
+          "prompt": "「王」の いみは どちら？ ①くにを おさめる ひとの ひとつの よびかた　②たべものの なまえ",
+          "answer": "①",
+          "explanation": "「王」は、くにを おさめる ひとの ひとつの よびかた。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D27-Q4",
+          "type": "contrast",
+          "prompt": "おはなしに□が でてくる。 □に あう ことばを えらぼう。 「りんご」「王」",
+          "answer": "王",
+          "explanation": "「王」を選ぶ見本です。くにを おさめる ひとの ひとつの よびかたという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D27-Q5",
+          "type": "transfer",
+          "prompt": "「王」を つかって、おはなしと じかんの ことを ひとつの ぶんに しよう。",
+          "answer": "例：王が おしろに すむ。",
+          "explanation": "「王」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "title": "くらしの ふりかえり",
+      "targets": [
+        "音",
+        "村",
+        "車"
+      ],
+      "goal": "「車」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「車」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 4,
+      "lessonType": "review",
+      "reviewOf": [
+        23,
+        24
+      ],
+      "tasks": [
+        {
+          "id": "G10-I01-D28-Q1",
+          "type": "reading",
+          "prompt": "すずの【音】が する。 【 】の よみを ひらがなで かこう。",
+          "answer": "おと",
+          "explanation": "「音」は「おと」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D28-Q2",
+          "type": "writing",
+          "prompt": "「むら」に いく。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "村",
+          "explanation": "正字は「村」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D28-Q3",
+          "type": "meaning",
+          "prompt": "もういちど。「車」の いみは どちら？ ①はなを さかせる しょくぶつ　②わなどで うごく のりもの",
+          "answer": "②",
+          "explanation": "「車」は、わなどで うごく のりもの。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D28-Q4",
+          "type": "contrast",
+          "prompt": "どうろを□が はしる。 □に あう ことばを えらぼう。 「車」「はな」",
+          "answer": "車",
+          "explanation": "「車」を選ぶ見本です。わなどで うごく のりものという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D28-Q5",
+          "type": "transfer",
+          "prompt": "「車」を つかって、くらしの ふりかえりの ことを ひとつの ぶんに しよう。",
+          "answer": "例：車を みる。",
+          "explanation": "「車」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "title": "あしたの くらし",
+      "targets": [
+        "見",
+        "気",
+        "早"
+      ],
+      "goal": "「早い」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「早い」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 5,
+      "lessonType": "review",
+      "reviewOf": [
+        15,
+        26
+      ],
+      "tasks": [
+        {
+          "id": "G10-I01-D29-Q1",
+          "type": "reading",
+          "prompt": "そらを【見る】。 【 】の よみを ひらがなで かこう。",
+          "answer": "みる",
+          "explanation": "「見る」は「みる」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D29-Q2",
+          "type": "writing",
+          "prompt": "げん「き」に すごす。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "気",
+          "explanation": "正字は「気」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D29-Q3",
+          "type": "meaning",
+          "prompt": "もういちど。「早い」の いみは どちら？ ①じかんが ふつうより まえで ある　②じかんが ふつうより あとで ある",
+          "answer": "①",
+          "explanation": "「早い」は、じかんが ふつうより まえで ある。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D29-Q4",
+          "type": "contrast",
+          "prompt": "いつもより じかんが□ときに おきる。 □に あう ことばを えらぼう。 「おそい」「早い」",
+          "answer": "早い",
+          "explanation": "「早い」を選ぶ見本です。じかんが ふつうより まえで あるという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D29-Q5",
+          "type": "transfer",
+          "prompt": "「早い」を つかって、あしたの くらしの ことを ひとつの ぶんに しよう。",
+          "answer": "例：早い じかんに おきた。",
+          "explanation": "「早い」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "title": "おはなしを ふりかえる",
+      "targets": [
+        "夕",
+        "王",
+        "正"
+      ],
+      "goal": "「正しい」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「正しい」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "week": 5,
+      "lessonType": "review",
+      "reviewOf": [
+        26,
+        27
+      ],
+      "tasks": [
+        {
+          "id": "G10-I01-D30-Q1",
+          "type": "reading",
+          "prompt": "【夕日】が しずむ。 【 】の よみを ひらがなで かこう。",
+          "answer": "ゆうひ",
+          "explanation": "「夕日」は「ゆうひ」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D30-Q2",
+          "type": "writing",
+          "prompt": "くにを おさめる ひとの ひとつの よびかたは「おう」。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "王",
+          "explanation": "正字は「王」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D30-Q3",
+          "type": "meaning",
+          "prompt": "もういちど。「正しい」の いみは どちら？ ①まちがって いる　②まちがいが ない",
+          "answer": "②",
+          "explanation": "「正しい」は、まちがいが ない。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G10-I01-D30-Q4",
+          "type": "contrast",
+          "prompt": "まちがいが ない こたえは□。 □に あう ことばを えらぼう。 「正しい」「まちがい」",
+          "answer": "正しい",
+          "explanation": "「正しい」を選ぶ見本です。まちがいが ないという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G10-I01-D30-Q5",
+          "type": "transfer",
+          "prompt": "「正しい」を つかって、おはなしを ふりかえるの ことを ひとつの ぶんに しよう。",
+          "answer": "例：正しい こたえを えらぶ。",
+          "explanation": "「正しい」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    }
+  ]
+}

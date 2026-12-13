@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 1,
+  "productId": "kanken-g9-mini-7d-01",
+  "appId": "kanken",
+  "grade": 9,
+  "schoolYear": 2,
+  "version": "0.1.0-draft",
+  "title": "まちがいから覚える漢字 7日間ミニパック",
+  "subtitle": "小学2年生向け｜読み・書き・意味・使い分け",
+  "reviewStatus": "human-review-required",
+  "rightsStatus": "original-editorial-draft-rights-review-required",
+  "saleAllowed": false,
+  "priceProposalJPY": 500,
+  "referenceCommit": "9c255267a0c03d2bcc6a9f0eba13122479ce850c",
+  "days": [
+    {
+      "day": 1,
+      "title": "きせつ",
+      "targets": [
+        "春",
+        "夏",
+        "秋"
+      ],
+      "goal": "「秋」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「秋」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G9-M01-D01-Q1",
+          "type": "reading",
+          "prompt": "【春】に花がさく。 【 】の よみを ひらがなで かこう。",
+          "answer": "はる",
+          "explanation": "「春」は「はる」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D01-Q2",
+          "type": "writing",
+          "prompt": "「なつ」は あつい。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "夏",
+          "explanation": "正字は「夏」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D01-Q3",
+          "type": "meaning",
+          "prompt": "「秋」の いみは どちら？ ①なつの つぎの きせつ　②春の つぎの きせつ",
+          "answer": "①",
+          "explanation": "「秋」は、なつの つぎの きせつ。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D01-Q4",
+          "type": "contrast",
+          "prompt": "なつの つぎの きせつは□だ。 □に あう ことばを えらぼう。 「ふゆ」「秋」",
+          "answer": "秋",
+          "explanation": "「秋」を選ぶ見本です。なつの つぎの きせつという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G9-M01-D01-Q5",
+          "type": "transfer",
+          "prompt": "「秋」を つかって、きせつの ことを ひとつの ぶんに しよう。",
+          "answer": "例：秋に はの 色が かわる。",
+          "explanation": "「秋」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "さむい日",
+      "targets": [
+        "冬",
+        "雪",
+        "風"
+      ],
+      "goal": "「風」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「風」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G9-M01-D02-Q1",
+          "type": "reading",
+          "prompt": "【冬】に てぶくろを つける。 【 】の よみを ひらがなで かこう。",
+          "answer": "ふゆ",
+          "explanation": "「冬」は「ふゆ」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D02-Q2",
+          "type": "writing",
+          "prompt": "「ゆき」が ふる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "雪",
+          "explanation": "正字は「雪」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D02-Q3",
+          "type": "meaning",
+          "prompt": "「風」の いみは どちら？ ①つめたい 水　②空気の うごき",
+          "answer": "②",
+          "explanation": "「風」は、空気の うごき。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D02-Q4",
+          "type": "contrast",
+          "prompt": "□で かざぐるまが 回る。 □に あう ことばを えらぼう。 「風」「水」",
+          "answer": "風",
+          "explanation": "「風」を選ぶ見本です。空気の うごきという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G9-M01-D02-Q5",
+          "type": "transfer",
+          "prompt": "「風」を つかって、さむい日の ことを ひとつの ぶんに しよう。",
+          "answer": "例：風が ふいている。",
+          "explanation": "「風」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "一日の くらし",
+      "targets": [
+        "朝",
+        "昼",
+        "夜"
+      ],
+      "goal": "「夜」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「夜」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G9-M01-D03-Q1",
+          "type": "reading",
+          "prompt": "【朝】に おきる。 【 】の よみを ひらがなで かこう。",
+          "answer": "あさ",
+          "explanation": "「朝」は「あさ」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D03-Q2",
+          "type": "writing",
+          "prompt": "「ひる」に ごはんを 食べる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "昼",
+          "explanation": "正字は「昼」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D03-Q3",
+          "type": "meaning",
+          "prompt": "「夜」の いみは どちら？ ①日が しずんだ あとの 時間　②日の 出る ころ",
+          "answer": "①",
+          "explanation": "「夜」は、日が しずんだ あとの 時間。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D03-Q4",
+          "type": "contrast",
+          "prompt": "日がしずみ、くらくなった□に 月を 見る。 □に あう ことばを えらぼう。 「朝」「夜」",
+          "answer": "夜",
+          "explanation": "「夜」を選ぶ見本です。日が しずんだ あとの 時間という意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G9-M01-D03-Q5",
+          "type": "transfer",
+          "prompt": "「夜」を つかって、一日の くらしの ことを ひとつの ぶんに しよう。",
+          "answer": "例：夜に 本を 読む。",
+          "explanation": "「夜」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "かぞく",
+      "targets": [
+        "父",
+        "母",
+        "親"
+      ],
+      "goal": "「親」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「親」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G9-M01-D04-Q1",
+          "type": "reading",
+          "prompt": "【父】と さんぽする。 【 】の よみを ひらがなで かこう。",
+          "answer": "ちち",
+          "explanation": "「父」は「ちち」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D04-Q2",
+          "type": "writing",
+          "prompt": "「はは」と 本を 読む。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "母",
+          "explanation": "正字は「母」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D04-Q3",
+          "type": "meaning",
+          "prompt": "「親」の いみは どちら？ ①道に ある 石　②子どもを 生み そだてる 立場の 人など",
+          "answer": "②",
+          "explanation": "「親」は、子どもを 生み そだてる 立場の 人など。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D04-Q4",
+          "type": "contrast",
+          "prompt": "子どもの□と いっしょに 出かける。 □に あう ことばを えらぼう。 「親」「石」",
+          "answer": "親",
+          "explanation": "「親」を選ぶ見本です。子どもを 生み そだてる 立場の 人などという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G9-M01-D04-Q5",
+          "type": "transfer",
+          "prompt": "「親」を つかって、かぞくの ことを ひとつの ぶんに しよう。",
+          "answer": "例：親と 公園に 行った。",
+          "explanation": "「親」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "title": "きょうだい",
+      "targets": [
+        "兄",
+        "弟",
+        "姉"
+      ],
+      "goal": "「姉」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「姉」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G9-M01-D05-Q1",
+          "type": "reading",
+          "prompt": "【兄】と あそぶ。 【 】の よみを ひらがなで かこう。",
+          "answer": "あに",
+          "explanation": "「兄」は「あに」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D05-Q2",
+          "type": "writing",
+          "prompt": "「おとうと」と はしる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "弟",
+          "explanation": "正字は「弟」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D05-Q3",
+          "type": "meaning",
+          "prompt": "「姉」の いみは どちら？ ①自分より 年上の 女の きょうだい　②自分より 年下の 男の きょうだい",
+          "answer": "①",
+          "explanation": "「姉」は、自分より 年上の 女の きょうだい。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D05-Q4",
+          "type": "contrast",
+          "prompt": "年上の 女の きょうだいは□だ。 □に あう ことばを えらぼう。 「おじ」「姉」",
+          "answer": "姉",
+          "explanation": "「姉」を選ぶ見本です。自分より 年上の 女の きょうだいという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G9-M01-D05-Q5",
+          "type": "transfer",
+          "prompt": "「姉」を つかって、きょうだいの ことを ひとつの ぶんに しよう。",
+          "answer": "例：姉と 絵を かいた。",
+          "explanation": "「姉」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "title": "友だち",
+      "targets": [
+        "友",
+        "会",
+        "話"
+      ],
+      "goal": "「話す」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「話す」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G9-M01-D06-Q1",
+          "type": "reading",
+          "prompt": "【友だち】と あそぶ。 【 】の よみを ひらがなで かこう。",
+          "answer": "ともだち",
+          "explanation": "「友だち」は「ともだち」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D06-Q2",
+          "type": "writing",
+          "prompt": "公園で 友だちに「あ」う。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "会",
+          "explanation": "正字は「会」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D06-Q3",
+          "type": "meaning",
+          "prompt": "「話す」の いみは どちら？ ①ねむる　②ことばで つたえる",
+          "answer": "②",
+          "explanation": "「話す」は、ことばで つたえる。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D06-Q4",
+          "type": "contrast",
+          "prompt": "今日の できごとを□。 □に あう ことばを えらぼう。 「話す」「ねむる」",
+          "answer": "話す",
+          "explanation": "「話す」を選ぶ見本です。ことばで つたえるという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G9-M01-D06-Q5",
+          "type": "transfer",
+          "prompt": "「話す」を つかって、友だちの ことを ひとつの ぶんに しよう。",
+          "answer": "例：家ぞくに できごとを 話す。",
+          "explanation": "「話す」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "本と え",
+      "targets": [
+        "書",
+        "読",
+        "絵"
+      ],
+      "goal": "「絵」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「絵」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G9-M01-D07-Q1",
+          "type": "reading",
+          "prompt": "手がみを【書く】。 【 】の よみを ひらがなで かこう。",
+          "answer": "かく",
+          "explanation": "「書く」は「かく」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D07-Q2",
+          "type": "writing",
+          "prompt": "本を「よ」む。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "読",
+          "explanation": "正字は「読」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D07-Q3",
+          "type": "meaning",
+          "prompt": "「絵」の いみは どちら？ ①ものや けしきを かいた もの　②ものの におい",
+          "answer": "①",
+          "explanation": "「絵」は、ものや けしきを かいた もの。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G9-M01-D07-Q4",
+          "type": "contrast",
+          "prompt": "花の□を かく。 □に あう ことばを えらぼう。 「におい」「絵」",
+          "answer": "絵",
+          "explanation": "「絵」を選ぶ見本です。ものや けしきを かいた ものという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G9-M01-D07-Q5",
+          "type": "transfer",
+          "prompt": "「絵」を つかって、本と えの ことを ひとつの ぶんに しよう。",
+          "answer": "例：絵を かいて あそんだ。",
+          "explanation": "「絵」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    }
+  ]
+}

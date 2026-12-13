@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 1,
+  "productId": "kanken-g8-mini-7d-01",
+  "appId": "kanken",
+  "grade": 8,
+  "schoolYear": 3,
+  "version": "0.1.0-draft",
+  "title": "まちがいから覚える漢字 7日間ミニパック",
+  "subtitle": "小学3年生向け｜読み・書き・意味・使い分け",
+  "reviewStatus": "human-review-required",
+  "rightsStatus": "original-editorial-draft-rights-review-required",
+  "saleAllowed": false,
+  "priceProposalJPY": 500,
+  "referenceCommit": "9c255267a0c03d2bcc6a9f0eba13122479ce850c",
+  "days": [
+    {
+      "day": 1,
+      "title": "世界を知る",
+      "targets": [
+        "世",
+        "旅",
+        "界"
+      ],
+      "goal": "「世界」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「世界」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G8-M01-D01-Q1",
+          "type": "reading",
+          "prompt": "【世の中】のことを学ぶ。 【 】の よみを ひらがなで かこう。",
+          "answer": "よのなか",
+          "explanation": "「世の中」は「よのなか」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D01-Q2",
+          "type": "writing",
+          "prompt": "遠い町へ「たび」に出る。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "旅",
+          "explanation": "正字は「旅」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D01-Q3",
+          "type": "meaning",
+          "prompt": "「世界」の いみは どちら？ ①地球上の国や人びとなどの全体　②ひとつの教室",
+          "answer": "①",
+          "explanation": "「世界」は、地球上の国や人びとなどの全体。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D01-Q4",
+          "type": "contrast",
+          "prompt": "□の国ぐにについて調べる。 □に あう ことばを えらぼう。 「教室」「世界」",
+          "answer": "世界",
+          "explanation": "「世界」を選ぶ見本です。地球上の国や人びとなどの全体という意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-M01-D01-Q5",
+          "type": "transfer",
+          "prompt": "「世界」を つかって、世界を知るの ことを ひとつの ぶんに しよう。",
+          "answer": "例：世界の国ぐにに興味を持った。",
+          "explanation": "「世界」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "電車で出かける",
+      "targets": [
+        "乗",
+        "駅",
+        "送"
+      ],
+      "goal": "「送る」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「送る」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G8-M01-D02-Q1",
+          "type": "reading",
+          "prompt": "電車に【乗る】。 【 】の よみを ひらがなで かこう。",
+          "answer": "のる",
+          "explanation": "「乗る」は「のる」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D02-Q2",
+          "type": "writing",
+          "prompt": "電車が止まる「えき」へ行く。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "駅",
+          "explanation": "正字は「駅」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D02-Q3",
+          "type": "meaning",
+          "prompt": "「送る」の いみは どちら？ ①物を受け取る　②人や物をべつの場所へ行かせる、とどける",
+          "answer": "②",
+          "explanation": "「送る」は、人や物をべつの場所へ行かせる、とどける。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D02-Q4",
+          "type": "contrast",
+          "prompt": "遠くの友だちに手紙を□。 □に あう ことばを えらぼう。 「送る」「拾う」",
+          "answer": "送る",
+          "explanation": "「送る」を選ぶ見本です。人や物をべつの場所へ行かせる、とどけるという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-M01-D02-Q5",
+          "type": "transfer",
+          "prompt": "「送る」を つかって、電車で出かけるの ことを ひとつの ぶんに しよう。",
+          "answer": "例：友だちに手紙を送る。",
+          "explanation": "「送る」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "店と食べ物",
+      "targets": [
+        "品",
+        "商",
+        "味"
+      ],
+      "goal": "「味」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「味」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G8-M01-D03-Q1",
+          "type": "reading",
+          "prompt": "店の【品物】を見る。 【 】の よみを ひらがなで かこう。",
+          "answer": "しなもの",
+          "explanation": "「品物」は「しなもの」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D03-Q2",
+          "type": "writing",
+          "prompt": "店を開いて「しょう」売する。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "商",
+          "explanation": "正字は「商」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D03-Q3",
+          "type": "meaning",
+          "prompt": "「味」の いみは どちら？ ①食べ物などを口に入れたときに感じるもの　②ものの重さ",
+          "answer": "①",
+          "explanation": "「味」は、食べ物などを口に入れたときに感じるもの。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D03-Q4",
+          "type": "contrast",
+          "prompt": "りんごの□をたしかめる。 □に あう ことばを えらぼう。 「形」「味」",
+          "answer": "味",
+          "explanation": "「味」を選ぶ見本です。食べ物などを口に入れたときに感じるものという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-M01-D03-Q5",
+          "type": "transfer",
+          "prompt": "「味」を つかって、店と食べ物の ことを ひとつの ぶんに しよう。",
+          "answer": "例：みかんの味がすきだ。",
+          "explanation": "「味」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "身の回り",
+      "targets": [
+        "持",
+        "拾",
+        "所"
+      ],
+      "goal": "「場所」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「場所」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G8-M01-D04-Q1",
+          "type": "reading",
+          "prompt": "かばんを【持つ】。 【 】の よみを ひらがなで かこう。",
+          "answer": "もつ",
+          "explanation": "「持つ」は「もつ」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D04-Q2",
+          "type": "writing",
+          "prompt": "道で落とした紙を「ひろ」う。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "拾",
+          "explanation": "正字は「拾」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D04-Q3",
+          "type": "meaning",
+          "prompt": "「場所」の いみは どちら？ ①時間の長さ　②ある物や人がいるところ",
+          "answer": "②",
+          "explanation": "「場所」は、ある物や人がいるところ。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D04-Q4",
+          "type": "contrast",
+          "prompt": "集合する□を決めよう。 □に あう ことばを えらぼう。 「場所」「時間」",
+          "answer": "場所",
+          "explanation": "「場所」を選ぶ見本です。ある物や人がいるところという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-M01-D04-Q5",
+          "type": "transfer",
+          "prompt": "「場所」を つかって、身の回りの ことを ひとつの ぶんに しよう。",
+          "answer": "例：集合場所を友だちに知らせた。",
+          "explanation": "「場所」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "title": "安心してくらす",
+      "targets": [
+        "助",
+        "守",
+        "安"
+      ],
+      "goal": "「安全」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「安全」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G8-M01-D05-Q1",
+          "type": "reading",
+          "prompt": "友だちを【助ける】。 【 】の よみを ひらがなで かこう。",
+          "answer": "たすける",
+          "explanation": "「助ける」は「たすける」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D05-Q2",
+          "type": "writing",
+          "prompt": "交通のきまりを「まも」る。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "守",
+          "explanation": "正字は「守」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D05-Q3",
+          "type": "meaning",
+          "prompt": "「安全」の いみは どちら？ ①きけんが少なく安心できること　②ものがとても速いこと",
+          "answer": "①",
+          "explanation": "「安全」は、きけんが少なく安心できること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D05-Q4",
+          "type": "contrast",
+          "prompt": "道路をわたるときは□をたしかめる。 □に あう ことばを えらぼう。 「速さ」「安全」",
+          "answer": "安全",
+          "explanation": "「安全」を選ぶ見本です。きけんが少なく安心できることという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-M01-D05-Q5",
+          "type": "transfer",
+          "prompt": "「安全」を つかって、安心してくらすの ことを ひとつの ぶんに しよう。",
+          "answer": "例：安全に気をつけて帰る。",
+          "explanation": "「安全」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "title": "天気と気温",
+      "targets": [
+        "暑",
+        "寒",
+        "温"
+      ],
+      "goal": "「温度」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「温度」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G8-M01-D06-Q1",
+          "type": "reading",
+          "prompt": "夏は【暑い】。 【 】の よみを ひらがなで かこう。",
+          "answer": "あつい",
+          "explanation": "「暑い」は「あつい」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D06-Q2",
+          "type": "writing",
+          "prompt": "冬は「さむ」い。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "寒",
+          "explanation": "正字は「寒」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D06-Q3",
+          "type": "meaning",
+          "prompt": "「温度」の いみは どちら？ ①ものの色　②もののあたたかさやつめたさのていど",
+          "answer": "②",
+          "explanation": "「温度」は、もののあたたかさやつめたさのていど。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D06-Q4",
+          "type": "contrast",
+          "prompt": "水の□を温度計ではかる。 □に あう ことばを えらぼう。 「温度」「長さ」",
+          "answer": "温度",
+          "explanation": "「温度」を選ぶ見本です。もののあたたかさやつめたさのていどという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-M01-D06-Q5",
+          "type": "transfer",
+          "prompt": "「温度」を つかって、天気と気温の ことを ひとつの ぶんに しよう。",
+          "answer": "例：おふろの温度をたしかめた。",
+          "explanation": "「温度」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "学ぶ道具",
+      "targets": [
+        "箱",
+        "筆",
+        "帳"
+      ],
+      "goal": "「帳面」を場面で使い、読み・書き・意味をつなぐ。",
+      "parent": "「帳面」をどんなときに使うか話しましょう。見本と違う文でも意味が伝わればよいことを確かめてください。",
+      "tasks": [
+        {
+          "id": "G8-M01-D07-Q1",
+          "type": "reading",
+          "prompt": "道具を【箱】に入れる。 【 】の よみを ひらがなで かこう。",
+          "answer": "はこ",
+          "explanation": "「箱」は「はこ」と読みます。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D07-Q2",
+          "type": "writing",
+          "prompt": "書道で使う「ふで」を用意する。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "筆",
+          "explanation": "正字は「筆」。見本と形を比べ、もう一度書いてみましょう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D07-Q3",
+          "type": "meaning",
+          "prompt": "「帳面」の いみは どちら？ ①書くために紙をとじたもの　②ものを切る道具",
+          "answer": "①",
+          "explanation": "「帳面」は、書くために紙をとじたもの。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G8-M01-D07-Q4",
+          "type": "contrast",
+          "prompt": "□に今日のできごとを書く。 □に あう ことばを えらぼう。 「はさみ」「帳面」",
+          "answer": "帳面",
+          "explanation": "「帳面」を選ぶ見本です。書くために紙をとじたものという意味で使っています。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G8-M01-D07-Q5",
+          "type": "transfer",
+          "prompt": "「帳面」を つかって、学ぶ道具の ことを ひとつの ぶんに しよう。",
+          "answer": "例：帳面に絵をかいた。",
+          "explanation": "「帳面」の意味が伝わる文なら、見本と違う表現も認めましょう。",
+          "grading": "example-self-check"
+        }
+      ]
+    }
+  ]
+}
