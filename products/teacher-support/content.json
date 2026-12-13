@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 1,
+  "productId": "kanken-teacher-classroom-kit-01",
+  "appId": "kanken",
+  "version": "0.1.0-draft",
+  "title": "漢字のつまずき 授業・個別支援サポートBOX",
+  "reviewStatus": "human-review-required",
+  "rightsStatus": "original-editorial-draft-rights-review-required",
+  "saleAllowed": false,
+  "sampleUrl": null,
+  "salesUrl": null,
+  "priceProposalJPY": 1480,
+  "referenceCommit": "bc97acbe2a058b09cc6c7caeb3509f432c2233b4",
+  "units": [
+    {
+      "schoolYear": 1,
+      "targets": [
+        "空",
+        "雨",
+        "天"
+      ],
+      "title": "そらの ようす",
+      "focus": "空・雨・天のうち、身近な空の様子を表す語を使う。",
+      "word": "空",
+      "reading": "そら",
+      "writeChar": "雨",
+      "modelWord": "雨",
+      "modelReading": "あめ",
+      "modelScene": "そらから あめが ふる。",
+      "meaningWord": "天気",
+      "meaning": "空の様子を表すことば。晴れ・くもり・雨などがある。",
+      "foil": "音",
+      "ask": "空を見たとき、何が分かるかな。空の様子を一つ言ってみよう。",
+      "observe": "読みの正誤、雨の字形の見比べ、天気の意味を自分のことばで説明できたかを、別々に見取る。",
+      "promptSupport": "空から 水の つぶが おちてくる ようすを 思いうかべよう。",
+      "compare": "見本と自分の字を並べ、外側・内側の点の位置を比べる。筆順や字形の細部は教科書の見本も参照する。",
+      "supportHint": "ゆっくり よんでから かこう。",
+      "standard": [
+        {
+          "id": "T50-S1-A1",
+          "kind": "reading",
+          "prompt": "【空】を みあげる。 【 】の よみを かこう。",
+          "answer": "そら",
+          "explanation": "この文では「空」を「そら」と読む。"
+        },
+        {
+          "id": "T50-S1-A2",
+          "kind": "writing",
+          "prompt": "そらから「あめ」が ふる。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "雨",
+          "explanation": "雨は空から降る水滴などを表す。"
+        },
+        {
+          "id": "T50-S1-A3",
+          "kind": "choice",
+          "prompt": "そらの ようすを あらわす ことばは？ ①天気 ②音",
+          "answer": "①天気",
+          "explanation": "天気は空の様子。音は耳で聞くことができるもの。"
+        },
+        {
+          "id": "T50-S1-A4",
+          "kind": "sentence",
+          "prompt": "「天気」を つかって、みじかい ぶんを ひとつ かこう。",
+          "answer": "例：きょうの 天気は はれだ。",
+          "explanation": "天気が空の様子を表す語として使われているか確かめる。"
+        }
+      ],
+      "recall": [
+        {
+          "id": "T50-S1-C1",
+          "kind": "reading",
+          "prompt": "あおい【空】に とりが とぶ。 【 】の よみを かこう。",
+          "answer": "そら",
+          "explanation": "別の場面でも「そら」と読めるか確かめる。"
+        },
+        {
+          "id": "T50-S1-C2",
+          "kind": "writing",
+          "prompt": "「あめ」の 日は かさを さす。 「 」の ひらがなを かん字ひと字で かこう。",
+          "answer": "雨",
+          "explanation": "見本を隠した状態で自分で書く。"
+        },
+        {
+          "id": "T50-S1-C3",
+          "kind": "choice",
+          "prompt": "はれ、くもり など、そらの ようすを しらべる ことばは？ ①音 ②天気",
+          "answer": "②天気",
+          "explanation": "空の様子を表す語を選ぶ。"
+        }
+      ],
+      "grade": 10,
+      "unitId": "T50-S1"
+    },
+    {
+      "schoolYear": 2,
+      "targets": [
+        "歌",
+        "声",
+        "聞"
+      ],
+      "title": "音と ことば",
+      "focus": "歌・声・聞を、声を出す活動と耳で受け取る活動に結び付ける。",
+      "word": "歌",
+      "reading": "うた",
+      "writeChar": "声",
+      "modelWord": "声",
+      "modelReading": "こえ",
+      "modelScene": "口から こえを 出す。",
+      "meaningWord": "聞く",
+      "meaning": "音やことばを耳で受け取る。質問して答えを求める意味もある。",
+      "foil": "書く",
+      "ask": "声を出すことと、耳で音を受け取ることはどう違うかな。",
+      "observe": "歌の読み、声の字形、聞くという動作の理解を分けて記録する。耳で音を確認しにくい児童には、文字・指さしなど別の応答方法を用意する。",
+      "promptSupport": "人が 口から 出す おとの ことを いうよ。",
+      "compare": "見本の上部・下部の形と位置を、教科書の文字見本に沿って見比べる。音声による応答は必須にしない。",
+      "supportHint": "指で 形を たしかめても よい。",
+      "standard": [
+        {
+          "id": "T50-S2-A1",
+          "kind": "reading",
+          "prompt": "音楽の 時間に【歌】を うたう。 【 】の よみを かこう。",
+          "answer": "うた",
+          "explanation": "歌は、この文では「うた」と読む。"
+        },
+        {
+          "id": "T50-S2-A2",
+          "kind": "writing",
+          "prompt": "口から 出す おとの「こえ」。 「 」を かん字ひと字で かこう。",
+          "answer": "声",
+          "explanation": "声は人や動物が発する音などを指す。"
+        },
+        {
+          "id": "T50-S2-A3",
+          "kind": "choice",
+          "prompt": "耳で 音や ことばを うけとる ことは？ ①書く ②聞く",
+          "answer": "②聞く",
+          "explanation": "書くは文字などを記す。聞くは耳で音やことばを受け取る。"
+        },
+        {
+          "id": "T50-S2-A4",
+          "kind": "sentence",
+          "prompt": "「聞く」を つかって、一つの 文を かこう。",
+          "answer": "例：友だちの 話を 聞く。",
+          "explanation": "聞くという動作が分かる文になっているかを見る。"
+        }
+      ],
+      "recall": [
+        {
+          "id": "T50-S2-C1",
+          "kind": "reading",
+          "prompt": "好きな【歌】を 一つ えらぶ。 【 】の よみを かこう。",
+          "answer": "うた",
+          "explanation": "別の文でも「うた」と読む。"
+        },
+        {
+          "id": "T50-S2-C2",
+          "kind": "writing",
+          "prompt": "大きな「こえ」で あいさつする。 「 」を かん字ひと字で かこう。",
+          "answer": "声",
+          "explanation": "手本を見ずに書いた結果と、見て書いた結果を区別する。"
+        },
+        {
+          "id": "T50-S2-C3",
+          "kind": "choice",
+          "prompt": "友だちの 話を 耳で うけとる ときは？ ①聞く ②書く",
+          "answer": "①聞く",
+          "explanation": "話を受け取る場面。"
+        }
+      ],
+      "grade": 9,
+      "unitId": "T50-S2"
+    },
+    {
+      "schoolYear": 3,
+      "targets": [
+        "温",
+        "流",
+        "氷"
+      ],
+      "title": "水の ようす",
+      "focus": "温・流・氷を、観察する量や水の状態・動きと結び付ける。",
+      "word": "温度",
+      "reading": "おんど",
+      "writeChar": "流",
+      "modelWord": "流れる",
+      "modelReading": "ながれる",
+      "modelScene": "水が 低い 方へ ながれる。",
+      "meaningWord": "氷",
+      "meaning": "水がこおって固体になったもの。",
+      "foil": "湯",
+      "ask": "水を観察するとき、あたたかさ・動き・こおった状態をどんな言葉で伝えられるかな。",
+      "observe": "温度の読み、流の書字、氷と湯の意味を別の項目として扱う。理科の知識そのものの評価と漢字の評価を混同しない。",
+      "promptSupport": "水が 動いて 進む ようすを あらわす 字。",
+      "compare": "左の三つの点と右の形を、見本に照らして確認する。筆順は教科書で確かめる。",
+      "supportHint": "「ながれる」の 最初の かん字を かこう。",
+      "standard": [
+        {
+          "id": "T50-S3-A1",
+          "kind": "reading",
+          "prompt": "水の【温度】を はかる。 【 】の よみを かこう。",
+          "answer": "おんど",
+          "explanation": "温度は温かさ・冷たさの程度を表す量。"
+        },
+        {
+          "id": "T50-S3-A2",
+          "kind": "writing",
+          "prompt": "水が 低い 方へ「なが」れる。 「 」を かん字ひと字で かこう。",
+          "answer": "流",
+          "explanation": "流れるは水などが移動すること。"
+        },
+        {
+          "id": "T50-S3-A3",
+          "kind": "choice",
+          "prompt": "水が こおって かたく なった ものは？ ①湯 ②氷",
+          "answer": "②氷",
+          "explanation": "氷はこおった水。湯はあたたかい水を指す。"
+        },
+        {
+          "id": "T50-S3-A4",
+          "kind": "sentence",
+          "prompt": "「氷」を 使って、水の ようすが 分かる 文を 一つ 書こう。",
+          "answer": "例：氷が とけて 水に なった。",
+          "explanation": "物の状態が伝わるか確認する。"
+        }
+      ],
+      "recall": [
+        {
+          "id": "T50-S3-C1",
+          "kind": "reading",
+          "prompt": "水そうの【温度】を 記ろくする。 【 】の よみを かこう。",
+          "answer": "おんど",
+          "explanation": "異なる容器の場面での読み。"
+        },
+        {
+          "id": "T50-S3-C2",
+          "kind": "writing",
+          "prompt": "川の 水が 海へ「なが」れる。 「 」を かん字ひと字で かこう。",
+          "answer": "流",
+          "explanation": "「流れる」の字を自分で思い出す。"
+        },
+        {
+          "id": "T50-S3-C3",
+          "kind": "choice",
+          "prompt": "こおった 水を 表す のは？ ①氷 ②湯",
+          "answer": "①氷",
+          "explanation": "水がこおった状態を表す。"
+        }
+      ],
+      "grade": 8,
+      "unitId": "T50-S3"
+    },
+    {
+      "schoolYear": 4,
+      "targets": [
+        "観",
+        "験",
+        "録"
+      ],
+      "title": "調べたことを残す",
+      "focus": "観・験・録を、見る、試す、記録するという学習の行動と結び付ける。",
+      "word": "観察",
+      "reading": "かんさつ",
+      "writeChar": "験",
+      "modelWord": "実験",
+      "modelReading": "じっけん",
+      "modelScene": "条件をそろえて実けんする。",
+      "meaningWord": "記録",
+      "meaning": "出来事や結果などをあとで分かるように残すこと、または残したもの。",
+      "foil": "予想",
+      "ask": "調べる前の考えと、実際に確かめた結果をどう区別して残すかな。",
+      "observe": "観察の読み、験の字形、記録と予想の区別を別々に見取る。調べた事実と予想を児童自身のことばで分けられるか確かめる。",
+      "promptSupport": "条件をそろえて試し、結果を確かめる活動を思い出そう。",
+      "compare": "左の馬と右の部分の位置・形を見本で確認する。左右の大きさを比べる。",
+      "supportHint": "「じっけん」の 後ろの 一字を 書こう。",
+      "standard": [
+        {
+          "id": "T50-S4-A1",
+          "kind": "reading",
+          "prompt": "葉の形を【観察】して、ちがいを見つけた。 【 】の読みを書こう。",
+          "answer": "かんさつ",
+          "explanation": "観察はよく見て様子や変化を確かめること。"
+        },
+        {
+          "id": "T50-S4-A2",
+          "kind": "writing",
+          "prompt": "水を使って実「けん」する。 「 」を漢字一字で書こう。",
+          "answer": "験",
+          "explanation": "実験は条件などを考え、実際に試して確かめること。"
+        },
+        {
+          "id": "T50-S4-A3",
+          "kind": "choice",
+          "prompt": "調べた結果をあとで分かるように残すことは？ ①予想 ②記録",
+          "answer": "②記録",
+          "explanation": "予想は前もって考えること。記録は結果などを残すこと。"
+        },
+        {
+          "id": "T50-S4-A4",
+          "kind": "sentence",
+          "prompt": "「記録」を使って、調べ学習の一文を書こう。",
+          "answer": "例：葉の長さを毎日記録する。",
+          "explanation": "何を残すのかが伝わるとよい。"
+        }
+      ],
+      "recall": [
+        {
+          "id": "T50-S4-C1",
+          "kind": "reading",
+          "prompt": "雲の形を【観察】する。 【 】の読みを書こう。",
+          "answer": "かんさつ",
+          "explanation": "別の観察対象でも読みを思い出す。"
+        },
+        {
+          "id": "T50-S4-C2",
+          "kind": "writing",
+          "prompt": "理科室で空気について実「けん」する。 「 」を漢字一字で書こう。",
+          "answer": "験",
+          "explanation": "書く部分は「験」の一字。"
+        },
+        {
+          "id": "T50-S4-C3",
+          "kind": "choice",
+          "prompt": "調べた数を表にして残すのは？ ①記録 ②予想",
+          "answer": "①記録",
+          "explanation": "結果を残す活動を指す。"
+        }
+      ],
+      "grade": 7,
+      "unitId": "T50-S4"
+    },
+    {
+      "schoolYear": 5,
+      "targets": [
+        "確",
+        "証",
+        "解"
+      ],
+      "title": "事実と考えを分ける",
+      "focus": "確・証・解を、確かめること、根拠を示すこと、問題を解決することと結び付ける。",
+      "word": "確かめる",
+      "reading": "たしかめる",
+      "writeChar": "証",
+      "modelWord": "証明",
+      "modelReading": "しょうめい",
+      "modelScene": "理由を示して、正しいことをしょう明する。",
+      "meaningWord": "解決",
+      "meaning": "問題や困ったことを解きほぐして、決着をつけること。",
+      "foil": "放置",
+      "ask": "自分の考えが正しいと言うだけでなく、どんな事実を示すと伝わるかな。",
+      "observe": "確かめるの読み、証の形、解決と放置の語義を区別する。根拠が示せるかは、漢字の得点とは別欄に記録する。",
+      "promptSupport": "正しいことを理由や事実で明らかにするときの熟語。",
+      "compare": "言へんと右の正の組み合わせを、文字見本と照らし合わせる。",
+      "supportHint": "「しょうめい」の はじめの 一字を 書こう。",
+      "standard": [
+        {
+          "id": "T50-S5-A1",
+          "kind": "reading",
+          "prompt": "二つの資料を比べて事実を【確かめる】。 【 】の読みを書こう。",
+          "answer": "たしかめる",
+          "explanation": "間違いがないか調べる意味で使う。"
+        },
+        {
+          "id": "T50-S5-A2",
+          "kind": "writing",
+          "prompt": "理由を示して、正しいことを「しょう」明する。 「 」を漢字一字で書こう。",
+          "answer": "証",
+          "explanation": "証明は、事実・正しさなどを明らかにすること。"
+        },
+        {
+          "id": "T50-S5-A3",
+          "kind": "choice",
+          "prompt": "困っていることを話し合いなどで解きほぐし、決着をつけるのは？ ①解決 ②放置",
+          "answer": "①解決",
+          "explanation": "解決は問題に決着をつけること。放置は手を加えないこと。"
+        },
+        {
+          "id": "T50-S5-A4",
+          "kind": "sentence",
+          "prompt": "「解決」を使って、学級会での一文を書こう。",
+          "answer": "例：話し合いで係の問題を解決した。",
+          "explanation": "どのような困りごとに決着をつけたか分かるか確かめる。"
+        }
+      ],
+      "recall": [
+        {
+          "id": "T50-S5-C1",
+          "kind": "reading",
+          "prompt": "答えを別の方法でも【確かめる】。 【 】の読みを書こう。",
+          "answer": "たしかめる",
+          "explanation": "別の場面でも同じ読みで使える。"
+        },
+        {
+          "id": "T50-S5-C2",
+          "kind": "writing",
+          "prompt": "事実だと分かる資料を示して「しょう」明する。 「 」を漢字一字で書こう。",
+          "answer": "証",
+          "explanation": "言へんの証。"
+        },
+        {
+          "id": "T50-S5-C3",
+          "kind": "choice",
+          "prompt": "問題をそのままにせず、決着をつけることは？ ①放置 ②解決",
+          "answer": "②解決",
+          "explanation": "問題を解決するという表現が合う。"
+        }
+      ],
+      "grade": 6,
+      "unitId": "T50-S5"
+    },
+    {
+      "schoolYear": 6,
+      "targets": [
+        "推",
+        "策",
+        "認"
+      ],
+      "title": "根拠から判断する",
+      "focus": "推・策・認を、手がかりから考えること、対応方法、事実の確認と結び付ける。",
+      "word": "推理",
+      "reading": "すいり",
+      "writeChar": "策",
+      "modelWord": "対策",
+      "modelReading": "たいさく",
+      "modelScene": "忘れ物を防ぐために対さくを考える。",
+      "meaningWord": "確認",
+      "meaning": "確かであるかどうかを調べること。",
+      "foil": "想像",
+      "ask": "実際に調べたことと、手がかりから考えたことをどう区別して説明できるかな。",
+      "observe": "推理の読み、策の書字、確認と想像の使い分けを別々に見る。手がかりと結論を言葉で説明できるかを補足する。",
+      "promptSupport": "困ったことを防いだり、起きたときに対応したりするための方法。",
+      "compare": "竹かんむりと下の部分の配置を見本に照らす。書き方の順序は教科書の見本で扱う。",
+      "supportHint": "「たいさく」の 後ろの 一字を 書こう。",
+      "standard": [
+        {
+          "id": "T50-S6-A1",
+          "kind": "reading",
+          "prompt": "手がかりから出来事の理由を【推理】する。 【 】の読みを書こう。",
+          "answer": "すいり",
+          "explanation": "推理は手がかりや事実から考えを組み立てること。"
+        },
+        {
+          "id": "T50-S6-A2",
+          "kind": "writing",
+          "prompt": "忘れ物を防ぐために対「さく」を考える。 「 」を漢字一字で書こう。",
+          "answer": "策",
+          "explanation": "対策は、問題に対応するための方法。"
+        },
+        {
+          "id": "T50-S6-A3",
+          "kind": "choice",
+          "prompt": "予定表と実際の日付を照らし合わせ、正しいか調べるのは？ ①想像 ②確認",
+          "answer": "②確認",
+          "explanation": "確認は確かかどうかを調べる。想像は心に思い描くこと。"
+        },
+        {
+          "id": "T50-S6-A4",
+          "kind": "sentence",
+          "prompt": "「確認」を使って、学校生活の一文を書こう。",
+          "answer": "例：出発する前に持ち物を確認した。",
+          "explanation": "何が確かかを調べる行動が伝わればよい。"
+        }
+      ],
+      "recall": [
+        {
+          "id": "T50-S6-C1",
+          "kind": "reading",
+          "prompt": "足あとを手がかりに動物の行動を【推理】した。 【 】の読みを書こう。",
+          "answer": "すいり",
+          "explanation": "手がかりから考える語を読み直す。"
+        },
+        {
+          "id": "T50-S6-C2",
+          "kind": "writing",
+          "prompt": "混雑を減らす対「さく」を話し合う。 「 」を漢字一字で書こう。",
+          "answer": "策",
+          "explanation": "対策の策。"
+        },
+        {
+          "id": "T50-S6-C3",
+          "kind": "choice",
+          "prompt": "実際の資料を見て名前が合っているか調べることは？ ①確認 ②想像",
+          "answer": "①確認",
+          "explanation": "資料を使って確かめている。"
+        }
+      ],
+      "grade": 5,
+      "unitId": "T50-S6"
+    }
+  ]
+}
