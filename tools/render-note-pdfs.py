@@ -15,7 +15,9 @@ parser = argparse.ArgumentParser()
 parser.add_argument('--source', type=Path, default=root/'tools/out')
 parser.add_argument('--output', type=Path, default=root/'tools/out/note-pdfs-draft')
 parser.add_argument('--chrome', default=shutil.which('google-chrome') or shutil.which('chromium'))
-parser.add_argument('--school-packs', action='store_true')
+group = parser.add_mutually_exclusive_group()
+group.add_argument('--school-packs', action='store_true')
+group.add_argument('--lower-grade-packs', action='store_true')
 args = parser.parse_args()
 if not args.chrome:
     raise RuntimeError('Chrome / Chromium が必要です')
@@ -28,13 +30,14 @@ files = [
     ('note-intensive-pack-draft/intensive-pack-full-DRAFT.html','manabitane_kanji_30days_draft.pdf',68),
     ('note-intensive-pack-draft/intensive-pack-sample-DRAFT.html','manabitane_kanji_30days_sample_draft.pdf',6),
 ]
-if args.school_packs:
+if args.school_packs or args.lower_grade_packs:
     files = []
-    for grade in (6,7):
+    folder = 'note-lower-grade-packs-draft' if args.lower_grade_packs else 'note-school-packs-draft'
+    for grade in ((8,9,10) if args.lower_grade_packs else (6,7)):
         for kind,full_pages,sample_pages in (('mini-7d',16,4),('intensive-30d',68,6)):
             product=f'kanken-g{grade}-{kind}-01'
             prefix=f'manabitane_kanji_school{11-grade}_{kind}'
-            files.extend([(f'note-school-packs-draft/{product}/full-DRAFT.html',f'{prefix}_draft.pdf',full_pages),(f'note-school-packs-draft/{product}/sample-DRAFT.html',f'{prefix}_sample_draft.pdf',sample_pages)])
+            files.extend([(f'{folder}/{product}/full-DRAFT.html',f'{prefix}_draft.pdf',full_pages),(f'{folder}/{product}/sample-DRAFT.html',f'{prefix}_sample_draft.pdf',sample_pages)])
 labels={'cover':'表紙','guide':'使い方','tracker':'学習チェック','problem':'問題','answer':'解答','reflection':'振り返り'}
 report=[]
 def norm(s):
@@ -50,7 +53,12 @@ with sync_playwright() as p:
         src=args.source/name
         original=src.read_text(encoding='utf-8')
         assert original.count('</style>')==1 and '校閲前の制作見本・販売不可' in original
-        html=original.replace('</style>','\n'+css+'\n</style>')
+        local_css=css
+        # 小1・2は書字欄を22mmにし、指示文をかな中心にしたページを少し大きな字で組む。
+        low_grade=args.lower_grade_packs and ('school1_' in dest or 'school2_' in dest)
+        if low_grade:
+            local_css += '\n[data-page-kind=problem] .response.square{width:22mm;height:22mm}[data-page-kind=problem] .task p{font-size:13pt;line-height:1.4}[data-page-kind=problem] .task{gap:1.15mm;padding:1.7mm 0 1mm}[data-page-kind=problem] .response.long{height:20mm}[data-page-kind=problem] .task-title{font-size:10.5pt}[data-page-kind=problem] .checks{font-size:9pt}\n'
+        html=original.replace('</style>','\n'+local_css+'\n</style>')
         html=re.sub(r'(<span>)(cover|guide|tracker|problem|answer|reflection) (\d+)(</span></footer>)',lambda m:m[1]+labels[m[2]]+' '+m[3]+m[4],html)
         soup=BeautifulSoup(original,'html.parser')
         sections=soup.select('.sheet')
@@ -83,10 +91,10 @@ with sync_playwright() as p:
         font_rows=subprocess.check_output(['pdffonts',str(pdf)],text=True).splitlines()[2:]
         assert font_rows and all(row.split()[-5]=='yes' and row.split()[-3]=='yes' for row in font_rows),(dest,'font embed / unicode')
         record={'file':dest,'pages':expected,'problemPages':len(soup.select('[data-page-kind=problem]')),'answerPages':len(soup.select('[data-page-kind=answer]')),'minFooterGapMm':round(min(x['footerClear'] for x in layout)*25.4/96,2),'writingBoxMm':round(min((x['boxWidth'] for x in layout if x['boxWidth']),default=0),2),'allFontsEmbeddedAndUnicode':True,'htmlSha256':digest(src),'pdfSha256':digest(pdf),'saleAllowed':False}
-        assert record['writingBoxMm']>=17.9
+        assert record['writingBoxMm']>=(21.9 if low_grade else 17.9)
         report.append(record)
         print('NOTE PDF PASS '+json.dumps(record,ensure_ascii=False),flush=True)
     browser.close()
 (out/'pdf-qa-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-assert sum(r['pages'] for r in report)==(188 if args.school_packs else 94)
+assert sum(r['pages'] for r in report)==(282 if args.lower_grade_packs else 188 if args.school_packs else 94)
 print(f'NOTE PDF PASS: {len(report)} files / {sum(r["pages"] for r in report)} A4 pages; text, bounds, answers separated, embedded fonts; NOT FOR SALE')

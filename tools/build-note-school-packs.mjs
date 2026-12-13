@@ -6,7 +6,7 @@ import {fileURLToPath} from 'node:url';
 const root=fileURLToPath(new URL('../',import.meta.url)),read=async path=>JSON.parse(await readFile(resolve(root,path),'utf8'));
 const types=['reading','writing','meaning','contrast','transfer'],typeLabels={reading:'読む',writing:'書く',meaning:'意味',contrast:'使い分け',transfer:'文づくり'};
 const catalog=await read('products/catalog.json'),gates=await read('products/launch-gates.json');
-assert.equal(catalog.products.length,6);assert.equal(gates.products.length,6);
+assert.equal(catalog.products.length,12);assert.equal(gates.products.length,12);
 const reviewDays=new Set([7,14,21,28,29,30]),allIds=new Set();
 function renderMini(product){
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
