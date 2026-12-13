@@ -15,6 +15,7 @@ parser = argparse.ArgumentParser()
 parser.add_argument('--source', type=Path, default=root/'tools/out')
 parser.add_argument('--output', type=Path, default=root/'tools/out/note-pdfs-draft')
 parser.add_argument('--chrome', default=shutil.which('google-chrome') or shutil.which('chromium'))
+parser.add_argument('--school-packs', action='store_true')
 args = parser.parse_args()
 if not args.chrome:
     raise RuntimeError('Chrome / Chromium が必要です')
@@ -27,6 +28,13 @@ files = [
     ('note-intensive-pack-draft/intensive-pack-full-DRAFT.html','manabitane_kanji_30days_draft.pdf',68),
     ('note-intensive-pack-draft/intensive-pack-sample-DRAFT.html','manabitane_kanji_30days_sample_draft.pdf',6),
 ]
+if args.school_packs:
+    files = []
+    for grade in (6,7):
+        for kind,full_pages,sample_pages in (('mini-7d',16,4),('intensive-30d',68,6)):
+            product=f'kanken-g{grade}-{kind}-01'
+            prefix=f'manabitane_kanji_school{11-grade}_{kind}'
+            files.extend([(f'note-school-packs-draft/{product}/full-DRAFT.html',f'{prefix}_draft.pdf',full_pages),(f'note-school-packs-draft/{product}/sample-DRAFT.html',f'{prefix}_sample_draft.pdf',sample_pages)])
 labels={'cover':'表紙','guide':'使い方','tracker':'学習チェック','problem':'問題','answer':'解答','reflection':'振り返り'}
 report=[]
 def norm(s):
@@ -80,5 +88,5 @@ with sync_playwright() as p:
         print('NOTE PDF PASS '+json.dumps(record,ensure_ascii=False),flush=True)
     browser.close()
 (out/'pdf-qa-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-assert sum(r['pages'] for r in report)==94
-print('PHASE43 PDF PASS: 4 files / 94 A4 pages; text, bounds, answers separated, embedded fonts; NOT FOR SALE')
+assert sum(r['pages'] for r in report)==(188 if args.school_packs else 94)
+print(f'NOTE PDF PASS: {len(report)} files / {sum(r["pages"] for r in report)} A4 pages; text, bounds, answers separated, embedded fonts; NOT FOR SALE')

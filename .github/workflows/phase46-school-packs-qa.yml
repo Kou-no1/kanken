@@ -1,0 +1,66 @@
+name: Kanken Phase46 grade-five and grade-four workbook QA
+on:
+  push:
+    branches: ['feature/phase46-school-grade-packs-20261213']
+permissions:
+  contents: read
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate six product records and render four new workbooks
+        run: |
+          node tools/build-note-mini-pack.mjs
+          node tools/build-note-intensive-pack.mjs
+          node tools/build-note-school-packs.mjs
+          node tools/build-family-guide.mjs --check
+          node tools/test-family-guide.mjs
+          node tools/test-note-promotion.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phase46-school-pack-html-not-for-sale
+          path: tools/out/note-school-packs-draft/
+          retention-days: 30
+  pdf:
+    needs: content
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: phase46-school-pack-html-not-for-sale
+          path: tools/out/note-school-packs-draft/
+      - name: Install PDF verification dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y fonts-noto-cjk poppler-utils
+          python -m pip install playwright==1.51.0 beautifulsoup4==4.13.3 PyMuPDF==1.25.5
+      - name: Render all four new workbooks and four samples as PDFs
+        run: python tools/render-note-pdfs.py --school-packs --output tools/out/note-school-pdfs-draft
+      - name: Render representative pages for visual review
+        run: |
+          mkdir -p tools/out/note-school-pdfs-draft/previews
+          for f in tools/out/note-school-pdfs-draft/*_sample_draft.pdf; do
+            pdftoppm -f 1 -l 1 -r 100 -png "$f" "tools/out/note-school-pdfs-draft/previews/$(basename "$f" .pdf)-cover"
+            p=3
+            case "$f" in *intensive*) p=4 ;; esac
+            pdftoppm -f "$p" -l "$p" -r 140 -png "$f" "tools/out/note-school-pdfs-draft/previews/$(basename "$f" .pdf)-problem"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phase46-school-pack-pdfs-not-for-sale
+          path: tools/out/note-school-pdfs-draft/
+          retention-days: 30
