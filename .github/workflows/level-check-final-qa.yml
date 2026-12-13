@@ -1,0 +1,39 @@
+name: Kanken cross-grade level check final QA
+on:
+  push:
+    branches: ['qa/kanken-level-check-20261213']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: '67ff38a427f99c9086ae173c2bb00dbdaf52fecf'
+          path: tools/out/level-live
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: '1ed33e67cd81163c0151e477de4a69577d78670c'
+          path: tools/out/level-candidate
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify exact candidate and level-check model
+        run: |
+          node tools/validate.mjs
+          node tools/verify-level-candidate.mjs
+          node tools/test-level-check.mjs
+          node tools/test-service-worker.mjs
+      - name: Browser level check and offline update
+        run: node tools/qa-level-check.mjs
+      - name: Existing browser regression
+        env:
+          KANKEN_SITE_ROOT: tools/out/level-candidate
+        run: node tools/qa-browser.mjs
