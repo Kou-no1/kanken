@@ -133,7 +133,7 @@
         {
           "id": "G6-M01-D03-Q1",
           "type": "reading",
-          "prompt": "地震などの【災害】に備える。 【 】の読みを書こう。",
+          "prompt": "地震などの【災害】から身を守る方法を学ぶ。 【 】の読みを書こう。",
           "answer": "さいがい",
           "explanation": "自然現象などによって起こる被害。",
           "grading": "reference-answer"

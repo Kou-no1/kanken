@@ -79,6 +79,162 @@
         "sellerTermsEvidence": null,
         "operatorApprovalEvidence": null
       }
+    },
+    {
+      "productId": "kanken-g6-mini-7d-01",
+      "version": "0.1.0-draft",
+      "publicCopy": {
+        "title": "まちがいから覚える漢字 7日間ミニパック",
+        "description": "7日間、毎日5課題。 学校の役割、紙と読書、町の安全、気持ちを伝える、観察と実験など、学年に合う場面を使って学ぶ。",
+        "fullPages": 16,
+        "samplePages": 4,
+        "targets": 21,
+        "feature": "1週間のチェック表・保護者向け声かけ"
+      },
+      "sample": {
+        "approved": false,
+        "url": null,
+        "kind": null,
+        "sha256": null,
+        "checkedOn": null,
+        "publicNoLogin": false,
+        "reviewEvidence": null,
+        "rightsEvidence": null,
+        "approvalEvidence": null
+      },
+      "sale": {
+        "approved": false,
+        "url": null,
+        "sellerHandle": null,
+        "confirmedPriceJPY": null,
+        "checkedOn": null,
+        "httpStatus": null,
+        "productVersion": null,
+        "pdfSha256": null,
+        "humanReviewEvidence": null,
+        "rightsEvidence": null,
+        "printEvidence": null,
+        "listingEvidence": null,
+        "sellerTermsEvidence": null,
+        "operatorApprovalEvidence": null
+      }
+    },
+    {
+      "productId": "kanken-g6-intensive-30d-01",
+      "version": "0.1.0-draft",
+      "publicCopy": {
+        "title": "まちがいから覚える漢字 30日間集中学習パック",
+        "description": "24日間の新しい対象字と6日間の学び直し。5回の振り返り。 考えを確かめる、きまりを考える、計画と行動、学びを深める、伝え方を工夫など、学年に合う場面を使って学ぶ。",
+        "fullPages": 68,
+        "samplePages": 6,
+        "targets": 72,
+        "feature": "30日チェック表・5回の振り返り・保護者向け声かけ"
+      },
+      "sample": {
+        "approved": false,
+        "url": null,
+        "kind": null,
+        "sha256": null,
+        "checkedOn": null,
+        "publicNoLogin": false,
+        "reviewEvidence": null,
+        "rightsEvidence": null,
+        "approvalEvidence": null
+      },
+      "sale": {
+        "approved": false,
+        "url": null,
+        "sellerHandle": null,
+        "confirmedPriceJPY": null,
+        "checkedOn": null,
+        "httpStatus": null,
+        "productVersion": null,
+        "pdfSha256": null,
+        "humanReviewEvidence": null,
+        "rightsEvidence": null,
+        "printEvidence": null,
+        "listingEvidence": null,
+        "sellerTermsEvidence": null,
+        "operatorApprovalEvidence": null
+      }
+    },
+    {
+      "productId": "kanken-g7-mini-7d-01",
+      "version": "0.1.0-draft",
+      "publicCopy": {
+        "title": "まちがいから覚える漢字 7日間ミニパック",
+        "description": "7日間、毎日5課題。 遊びと仲間、元気な生活、季節の行事、学校で学ぶ、まちの施設など、学年に合う場面を使って学ぶ。",
+        "fullPages": 16,
+        "samplePages": 4,
+        "targets": 21,
+        "feature": "1週間のチェック表・保護者向け声かけ"
+      },
+      "sample": {
+        "approved": false,
+        "url": null,
+        "kind": null,
+        "sha256": null,
+        "checkedOn": null,
+        "publicNoLogin": false,
+        "reviewEvidence": null,
+        "rightsEvidence": null,
+        "approvalEvidence": null
+      },
+      "sale": {
+        "approved": false,
+        "url": null,
+        "sellerHandle": null,
+        "confirmedPriceJPY": null,
+        "checkedOn": null,
+        "httpStatus": null,
+        "productVersion": null,
+        "pdfSha256": null,
+        "humanReviewEvidence": null,
+        "rightsEvidence": null,
+        "printEvidence": null,
+        "listingEvidence": null,
+        "sellerTermsEvidence": null,
+        "operatorApprovalEvidence": null
+      }
+    },
+    {
+      "productId": "kanken-g7-intensive-30d-01",
+      "version": "0.1.0-draft",
+      "publicCopy": {
+        "title": "まちがいから覚える漢字 30日間集中学習パック",
+        "description": "24日間の新しい対象字と6日間の学び直し。5回の振り返り。 話し合い、目標に向かう、本や資料、道具を使う、物の動きなど、学年に合う場面を使って学ぶ。",
+        "fullPages": 68,
+        "samplePages": 6,
+        "targets": 72,
+        "feature": "30日チェック表・5回の振り返り・保護者向け声かけ"
+      },
+      "sample": {
+        "approved": false,
+        "url": null,
+        "kind": null,
+        "sha256": null,
+        "checkedOn": null,
+        "publicNoLogin": false,
+        "reviewEvidence": null,
+        "rightsEvidence": null,
+        "approvalEvidence": null
+      },
+      "sale": {
+        "approved": false,
+        "url": null,
+        "sellerHandle": null,
+        "confirmedPriceJPY": null,
+        "checkedOn": null,
+        "httpStatus": null,
+        "productVersion": null,
+        "pdfSha256": null,
+        "humanReviewEvidence": null,
+        "rightsEvidence": null,
+        "printEvidence": null,
+        "listingEvidence": null,
+        "sellerTermsEvidence": null,
+        "operatorApprovalEvidence": null
+      }
     }
   ]
 }

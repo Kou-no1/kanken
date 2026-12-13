@@ -14,7 +14,7 @@ export function validSampleUrl(url,p,g){
 }
 
 export function publishedProduct(p,g,source){
- if(!p||!g||!source||p.productId!==g.productId||p.productId!==source.productId||p.version!==g.version||p.version!==source.version||p.appId!=="kanken"||p.schoolYear!==6||p.grade!==5||typeof p.saleAllowed!=="boolean"||p.saleAllowed!==source.saleAllowed||!Array.isArray(p.contentIds)||!Array.isArray(p.worksheetIds)||!Array.isArray(source.days))throw Error("商品台帳の不一致");
+ if(!p||!g||!source||p.productId!==g.productId||p.productId!==source.productId||p.version!==g.version||p.version!==source.version||p.appId!=="kanken"||!Number.isInteger(p.grade)||p.grade<5||p.grade>7||p.schoolYear!==11-p.grade||source.grade!==p.grade||source.schoolYear!==p.schoolYear||typeof p.saleAllowed!=="boolean"||p.saleAllowed!==source.saleAllowed||!Array.isArray(p.contentIds)||!Array.isArray(p.worksheetIds)||!Array.isArray(source.days))throw Error("商品台帳の不一致");
  if(!/^[a-z0-9-]+$/.test(p.productId)||!/^(\d+\.){2}\d+(?:-draft)?$/.test(p.version))throw Error("商品ID・版不正");
  const copy=g.publicCopy,targets=new Set(source.days.flatMap(d=>d.targets)),tasks=source.days.flatMap(d=>d.tasks.map(q=>q.id)),days=source.days.length;
  if(!copy||copy.title!==source.title||!["description","feature"].every(k=>typeof copy[k]==="string"&&copy[k].trim())||copy.targets!==targets.size||!Number.isInteger(copy.fullPages)||copy.fullPages<days||!Number.isInteger(copy.samplePages)||copy.samplePages<1||copy.samplePages>copy.fullPages||p.contentIds.length!==tasks.length||p.worksheetIds.length!==days||p.contentIds.some((v,i)=>v!==tasks[i])||new Set(tasks).size!==tasks.length)throw Error("公開用説明と教材の不一致 "+p.productId);
@@ -29,7 +29,7 @@ export function publishedProduct(p,g,source){
   if(p.saleAllowed!==true||sale.approved!==true||p.reviewStatus!=="human-reviewed"||p.rightsStatus!=="approved-for-sale"||source.reviewStatus!==p.reviewStatus||source.rightsStatus!==p.rightsStatus||p.version.endsWith("-draft")||!sampleUrl||!note||sale.url!==p.salesUrl||note.handle!==sale.sellerHandle||sale.productVersion!==p.version||sale.httpStatus!==200||!validDate(sale.checkedOn)||!validSha(sale.pdfSha256)||!Number.isSafeInteger(sale.confirmedPriceJPY)||sale.confirmedPriceJPY<=0||![sale.humanReviewEvidence,sale.rightsEvidence,sale.printEvidence,sale.listingEvidence,sale.sellerTermsEvidence,sale.operatorApprovalEvidence].every(evidence))throw Error("販売ゲート未通過");
   salesUrl=p.salesUrl;price=sale.confirmedPriceJPY;
  }else if(p.salesUrl!==null||sale.url!==null)throw Error("未承認の販売URL");
- return {productId:p.productId,title:copy.title,description:copy.description,feature:copy.feature,days,tasks:tasks.length,targets:targets.size,fullPages:copy.fullPages,samplePages:copy.samplePages,status:salesUrl?"on-sale":sampleUrl?"sample-ready":"preparing",sampleUrl,salesUrl,price};
+ return {productId:p.productId,schoolYear:p.schoolYear,title:copy.title,description:copy.description,feature:copy.feature,days,tasks:tasks.length,targets:targets.size,fullPages:copy.fullPages,samplePages:copy.samplePages,status:salesUrl?"on-sale":sampleUrl?"sample-ready":"preparing",sampleUrl,salesUrl,price};
 }
 
 export function buildPublicCatalog(catalog,gates,sources){

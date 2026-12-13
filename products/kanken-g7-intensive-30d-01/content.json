@@ -982,7 +982,7 @@
         {
           "id": "G7-I01-D17-Q1",
           "type": "reading",
-          "prompt": "友達と【連絡】を取る。 【 】の読みを書こう。",
+          "prompt": "家族と【連絡】を取る。 【 】の読みを書こう。",
           "answer": "れんらく",
           "explanation": "必要なことを伝え合うこと。",
           "grading": "reference-answer"
@@ -1402,7 +1402,7 @@
         {
           "id": "G7-I01-D24-Q4",
           "type": "contrast",
-          "prompt": "みんなが□で持ち物を確認する。 □に合う言葉を 「各自」「全員同時」 から選ぼう。",
+          "prompt": "一人一人が自分の持ち物を□で確認する。 □に合う言葉を「各自」「代理」から選ぼう。",
           "answer": "各自",
           "explanation": "各自は、一人一人がそれぞれに。文の場面と合うか確かめよう。",
           "grading": "reference-self-check"

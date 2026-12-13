@@ -5,8 +5,8 @@ import {buildPublicCatalog,publishedProduct,noteArticle,validDate} from './famil
 const read=async p=>JSON.parse(await readFile(new URL('../'+p,import.meta.url),'utf8'));
 const catalog=await read('products/catalog.json'),gates=await read('products/launch-gates.json'),sources=await Promise.all(catalog.products.map(p=>read(p.files.source)));
 const before=JSON.stringify([catalog,gates,sources]),out=buildPublicCatalog(catalog,gates,sources);
-assert.equal(out.length,2);assert.deepEqual(out.map(p=>[p.days,p.tasks,p.targets,p.fullPages]),[[7,35,21,16],[30,150,72,68]]);
-for(const p of out){assert.equal(p.status,'preparing');assert.equal(p.sampleUrl,null);assert.equal(p.salesUrl,null);assert.equal(p.price,null);assert.deepEqual(Object.keys(p).sort(),['productId','title','description','feature','days','tasks','targets','fullPages','samplePages','status','sampleUrl','salesUrl','price'].sort());}
+assert.equal(out.length,6);assert.deepEqual(out.map(p=>[p.schoolYear,p.days,p.tasks,p.targets,p.fullPages]),[6,5,4].flatMap(s=>[[s,7,35,21,16],[s,30,150,72,68]]));
+for(const p of out){assert.equal(p.status,'preparing');assert.equal(p.sampleUrl,null);assert.equal(p.salesUrl,null);assert.equal(p.price,null);assert.deepEqual(Object.keys(p).sort(),['productId','schoolYear','title','description','feature','days','tasks','targets','fullPages','samplePages','status','sampleUrl','salesUrl','price'].sort());}
 const [p,g,s]=[catalog.products[0],gates.products[0],sources[0]];
 assert.throws(()=>publishedProduct({...p,saleAllowed:true},g,s));
 assert.throws(()=>publishedProduct({...p,salesUrl:'https://note.com/fixture/n/n0123456789ab'},g,s));
@@ -14,7 +14,7 @@ assert.throws(()=>publishedProduct({...p,sampleUrl:'https://example.invalid/samp
 assert.throws(()=>publishedProduct(p,{...g,version:'9.0.0'},s));
 assert.throws(()=>publishedProduct(p,{...g,publicCopy:{...g.publicCopy,targets:99}},s));
 assert.throws(()=>publishedProduct(p,g,{...s,days:s.days.slice(0,1)}));
-assert.throws(()=>buildPublicCatalog(catalog,{...gates,products:[g,g]},sources));
+assert.throws(()=>buildPublicCatalog(catalog,{...gates,products:gates.products.map((x,i)=>i===1?g:x)},sources));
 for(const url of ['http://note.com/fixture/n/n0123456789ab','https://note.com.evil.invalid/fixture/n/n0123456789ab','https://note.com@evil.invalid/fixture/n/n0123456789ab','https://note.com:444/fixture/n/n0123456789ab','https://note.com/fixture/n/n0123456789ab?ref=tracking','https://note.com/fixture/n/n0123456789ab#part','javascript:alert(1)','https://note.com/fixture/n/invalid','https://note.com/fixture/n/n0123456789ab/'])assert.equal(noteArticle(url),null);
 assert.equal(validDate('2026-02-30'),false);assert.equal(validDate('2026-12-13'),true);
 // 以下は仮想テストデータ。実在する商品・URL・承認・価格を意味しない。
@@ -34,7 +34,7 @@ assert.throws(()=>publishedProduct(approved,{...gg,sample:{...sample,approved:fa
 assert.throws(()=>publishedProduct(approved,{...gg,sale},{...approvedSource,rightsStatus:'draft'}));
 assert.equal(JSON.stringify([catalog,gates,sources]),before);
 const html=await readFile(new URL('../family-guide.html',import.meta.url),'utf8');
-assert.equal((html.match(/data-product-status="preparing"/g)||[]).length,2);
+assert.equal((html.match(/data-product-status="preparing"/g)||[]).length,6);
 assert.doesNotMatch(html,/<script|<form|<iframe|data-sale|data-sample|note\.com\/|priceProposalJPY|500円|980円|content\.json|\.pdf|localStorage|sessionStorage|analytics/);
 assert.match(html,/grade=5#\/family-pack/);
-console.log('FAMILY GUIDE GATES PASS: real 2 drafts, malformed and unapproved metadata rejected, synthetic approval paths, no price/paid file/third-party script');
+console.log('FAMILY GUIDE GATES PASS: real 6 drafts, malformed and unapproved metadata rejected, synthetic approval paths, no price/paid file/third-party script');
