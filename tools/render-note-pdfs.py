@@ -65,6 +65,9 @@ with sync_playwright() as p:
         low_grade=args.lower_grade_packs and ('school1_' in dest or 'school2_' in dest)
         if low_grade:
             local_css += '\n[data-page-kind=problem] .response.square{width:22mm;height:22mm}[data-page-kind=problem] .task p{font-size:13pt;line-height:1.4}[data-page-kind=problem] .task{gap:1.15mm;padding:1.7mm 0 1mm}[data-page-kind=problem] .response.long{height:20mm}[data-page-kind=problem] .task-title{font-size:10.5pt}[data-page-kind=problem] .checks{font-size:9pt}\n'
+        # 中学生版は複数マスを残したまま、長い分野別設問に十分な余白を取る。
+        if args.middle_school_packs:
+            local_css += '\n[data-page-kind=problem] .task{padding:1.6mm 0 1mm;gap:1.3mm}[data-page-kind=problem] .task p{font-size:12pt;line-height:1.4}[data-page-kind=problem] .response.long{height:20mm}[data-page-kind=problem] .task-title{font-size:10.5pt}[data-page-kind=problem] .checks{font-size:9pt}\n'
         html=original.replace('</style>','\n'+local_css+'\n</style>')
         html=re.sub(r'(<span>)(cover|guide|tracker|problem|answer|reflection) (\d+)(</span></footer>)',lambda m:m[1]+labels[m[2]]+' '+m[3]+m[4],html)
         soup=BeautifulSoup(original,'html.parser')
