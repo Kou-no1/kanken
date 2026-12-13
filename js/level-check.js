@@ -111,7 +111,7 @@ export const LEVEL_BANK = [
         "grade": 9,
         "kind": "usage",
         "target": "近",
-        "prompt": "学校の すぐ そばに 家が ある。 学校は どんな ばしょ？",
+        "prompt": "家から 学校までの きょりが みじかい。 学校は 家から？",
         "answer": "近い",
         "options": [
           "遠い",

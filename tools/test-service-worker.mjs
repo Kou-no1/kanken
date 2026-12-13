@@ -39,6 +39,7 @@ const cacheNames = [
   'kanken-manabicho-/kanken4/-v38',
   'kanken-manabicho-/kanken4/-v39',
   'kanken-manabicho-/kanken4/-v40',
+  'kanken-manabicho-/kanken4/-v41',
   'kanken4-shell-v7',
   'kanken4-shell-v7-extra',
   'kanken4-shell-preview',
@@ -70,7 +71,7 @@ vm.runInNewContext(source, { self, caches, fetch, URL, Response, Promise, Set },
 let activation;
 handlers.activate({ waitUntil: (promise) => { activation = promise; } });
 await activation;
-assert.deepEqual(deleted.sort(), ['kanken-manabicho-/kanken4/-v7', 'kanken-manabicho-/kanken4/-v32', 'kanken-manabicho-/kanken4/-v34', 'kanken-manabicho-/kanken4/-v35', 'kanken-manabicho-/kanken4/-v36', 'kanken-manabicho-/kanken4/-v37', 'kanken-manabicho-/kanken4/-v38', 'kanken-manabicho-/kanken4/-v39', 'kanken-manabicho-/kanken4/-v40', 'kanken4-shell-v7'].sort(), '現行系の旧版と既知の旧4級キャッシュだけを削除する');
+assert.deepEqual(deleted.sort(), ['kanken-manabicho-/kanken4/-v7', 'kanken-manabicho-/kanken4/-v32', 'kanken-manabicho-/kanken4/-v34', 'kanken-manabicho-/kanken4/-v35', 'kanken-manabicho-/kanken4/-v36', 'kanken-manabicho-/kanken4/-v37', 'kanken-manabicho-/kanken4/-v38', 'kanken-manabicho-/kanken4/-v39', 'kanken-manabicho-/kanken4/-v40', 'kanken-manabicho-/kanken4/-v41', 'kanken4-shell-v7'].sort(), '現行系の旧版と既知の旧4級キャッシュだけを削除する');
 
 const request = { method: 'GET', url: 'https://example.test/kanken4/js/main.js', mode: 'same-origin' };
 cachedResponse = new Response('cached-current');
@@ -94,6 +95,13 @@ for(const url of ['https://example.test/other-app/index.html','https://example.t
   handlers.fetch({request:{method:'GET',url,mode:'same-origin'},respondWith:()=>{intercepted=true;}});
   assert.equal(intercepted,false,url);
 }
+for(const relative of ['level-check.html','level-check.html?from=4','js/level-check.js','js/level-check-ui.js','css/level-check.css']){
+  let intercepted=false;
+  cachedResponse=new Response('level-check-cache');
+  handlers.fetch({request:{method:'GET',url:'https://example.test/kanken4/'+relative,mode:relative.startsWith('level-check')?'navigate':'same-origin'},respondWith:p=>{intercepted=true;responsePromise=p;}});
+  assert.ok(intercepted,relative);assert.equal(await (await responsePromise).text(),'level-check-cache');
+}
+for(const path of ['level-check.html','js/level-check.js','js/level-check-ui.js','css/level-check.css'])assert.ok(source.includes("'./"+path+"'"));
 let notifiedUrl = '';
 let notificationWork;
 self.clients.matchAll = async () => [

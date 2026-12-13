@@ -11,7 +11,7 @@ const link=(text,href,cls='lc-button lc-secondary')=>{const a=e('a',text,cls);a.
 let state=null;
 function heading(title,kicker){
  const h=e('h1',title,'lc-title');h.tabIndex=-1;h.id='lc-title';
- root.replaceChildren(e('p',kicker,'lc-kicker'),h);root.setAttribute('aria-labelledby','lc-title');h.focus({preventScroll:true});
+ root.replaceChildren(e('p',kicker,'lc-kicker'),h);root.setAttribute('aria-labelledby','lc-title');h.focus({preventScroll:true});window.scrollTo(0,0);
 }
 function row(...nodes){const r=e('div',undefined,'lc-actions');r.append(...nodes);return r;}
 function landing(){
@@ -38,7 +38,8 @@ function question(){
   locked=true;state=submitLevelAnswer(state,value);
   if(state.done)result();else question();
  }
- for(const option of q.options)options.append(button(option,()=>choose(option),'lc-button lc-option'));
+ const shuffled=q.options.slice();for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];}
+ for(const option of shuffled)options.append(button(option,()=>choose(option),'lc-button lc-option'));
  panel.append(options,button('わからない',()=>choose(null),'lc-button lc-unknown'));root.append(panel);
  root.append(row(button('ここまでで 結果を見る',()=>{if(locked)return;locked=true;state=stopLevelCheck(state);result();},'lc-button lc-secondary'),link('やめて 級を選ぶ',gradeList)));
  root.append(e('p','速さではなく、選んだ答えだけを使います。間違いを気にせず、分かるものから答えてね。','lc-fine'));
@@ -58,7 +59,15 @@ function result(){
   const report=e('section',undefined,'lc-report');report.append(e('h2','チェックした級だけの結果'));
   for(const c of r.checked){const item=e('div',undefined,'lc-result-row');item.append(e('strong',gradeLabel(c.grade)),e('span','正解 '+c.correct+' / '+c.total+' 問'),e('small','わからない '+c.skipped+' 問'));report.append(item);}
   if(state.answers.length)report.append(e('p','途中の級の'+state.answers.length+'問は級のおすすめ判定には使っていません。','lc-fine'));
-  root.append(report);
+  const fieldStats=e('div',undefined,'lc-field-stats');
+  fieldStats.append(e('h2','今回の出題分野'));
+  const answers=r.checked.flatMap(c=>c.answers);
+  for(const [kind,label] of [['reading','読み'],['form','漢字を選ぶ'],['usage','ことばの意味']]){
+   const items=answers.filter(a=>a.kind===kind);
+   fieldStats.append(e('p',label+'：'+items.filter(a=>a.correct).length+' / '+items.length+'問'));
+  }
+  fieldStats.append(e('p','まちがえた問題の分野は、選んだ級のドリルでもう一度練習しよう。','lc-fine'));
+  report.append(fieldStats);root.append(report);
   root.append(row(link('自分で 別の級を選ぶ',gradeList),button('もう一度チェックする',landing,'lc-button lc-secondary')));
  }
  root.append(e('p','受けた問題は'+r.answered+'問です。各級の少数の選択問題による目安で、未確認の級や手書きの力・合格可能性は判定できません。前の級にも苦手な漢字があるかもしれません。','lc-fine'),link('ホームへ戻る',home));
