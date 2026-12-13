@@ -1,0 +1,66 @@
+name: Kanken Phase49 middle-school workbook QA
+on:
+  push:
+    branches: ['feature/phase49-middle-school-20261213']
+permissions:
+  contents: read
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check existing boxes and both new grade-specific products
+        run: |
+          node tools/build-note-mini-pack.mjs
+          node tools/build-note-intensive-pack.mjs
+          node tools/build-note-school-packs.mjs
+          node tools/build-note-lower-grade-packs.mjs
+          node tools/build-complete-box.mjs
+          node tools/build-family-guide.mjs --check
+          node tools/test-family-guide.mjs
+          node tools/build-note-middle-school.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phase49-middle-school-html-not-for-sale
+          path: tools/out/note-middle-school-draft/
+          retention-days: 30
+  pdf:
+    needs: content
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: phase49-middle-school-html-not-for-sale
+          path: tools/out/note-middle-school-draft/
+      - name: Install PDF verification dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y fonts-noto-cjk poppler-utils
+          python -m pip install playwright==1.51.0 beautifulsoup4==4.13.3 PyMuPDF==1.25.5
+      - name: Render and verify both workbooks and samples
+        run: python tools/render-note-pdfs.py --middle-school-packs --output tools/out/note-middle-school-pdfs-draft
+      - name: Render representative pages
+        run: |
+          mkdir -p tools/out/note-middle-school-pdfs-draft/previews
+          for f in tools/out/note-middle-school-pdfs-draft/*_sample_draft.pdf; do
+            pdftoppm -f 1 -l 1 -r 110 -png "$f" "tools/out/note-middle-school-pdfs-draft/previews/$(basename "$f" .pdf)-cover"
+            pdftoppm -f 4 -l 6 -r 140 -png "$f" "tools/out/note-middle-school-pdfs-draft/previews/$(basename "$f" .pdf)-detail"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phase49-middle-school-pdfs-not-for-sale
+          path: tools/out/note-middle-school-pdfs-draft/
+          retention-days: 30

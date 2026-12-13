@@ -18,6 +18,7 @@ parser.add_argument('--chrome', default=shutil.which('google-chrome') or shutil.
 group = parser.add_mutually_exclusive_group()
 group.add_argument('--school-packs', action='store_true')
 group.add_argument('--lower-grade-packs', action='store_true')
+group.add_argument('--middle-school-packs', action='store_true')
 args = parser.parse_args()
 if not args.chrome:
     raise RuntimeError('Chrome / Chromium が必要です')
@@ -38,6 +39,12 @@ if args.school_packs or args.lower_grade_packs:
             product=f'kanken-g{grade}-{kind}-01'
             prefix=f'manabitane_kanji_school{11-grade}_{kind}'
             files.extend([(f'{folder}/{product}/full-DRAFT.html',f'{prefix}_draft.pdf',full_pages),(f'{folder}/{product}/sample-DRAFT.html',f'{prefix}_sample_draft.pdf',sample_pages)])
+if args.middle_school_packs:
+    files = []
+    for grade in (4,3):
+        product=f'kanken-g{grade}-middle-30d-01'
+        prefix=f'manabitane_kanji_grade{grade}_middle_30days'
+        files.extend([(f'note-middle-school-draft/{product}/full-DRAFT.html',f'{prefix}_draft.pdf',68),(f'note-middle-school-draft/{product}/sample-DRAFT.html',f'{prefix}_sample_draft.pdf',6)])
 labels={'cover':'表紙','guide':'使い方','tracker':'学習チェック','problem':'問題','answer':'解答','reflection':'振り返り'}
 report=[]
 def norm(s):
@@ -67,6 +74,9 @@ with sync_playwright() as p:
         page.emulate_media(media='print')
         page.evaluate('document.fonts.ready')
         layout=page.evaluate("""()=>Array.from(document.querySelectorAll('.sheet')).map(s=>{const r=s.getBoundingClientRect(),foot=s.querySelector('footer').getBoundingClientRect();let bottom=-Infinity,right=-Infinity,left=Infinity;for(const e of s.querySelectorAll('*')){if(e.closest('footer'))continue;const x=e.getBoundingClientRect();bottom=Math.max(bottom,x.bottom);right=Math.max(right,x.right);left=Math.min(left,x.left);}return {page:+s.dataset.page,kind:s.dataset.pageKind,height:r.height,footerClear:foot.top-bottom,footerWithin:r.bottom-foot.bottom,overflowX:Math.max(right-r.right,r.left-left,0),boxWidth:(s.querySelector('.response.square')?.getBoundingClientRect().width||0)*25.4/96}})""")
+        if args.middle_school_packs:
+            counts=page.evaluate("""()=>Array.from(document.querySelectorAll('[data-write-length]')).map(r=>({n:+r.dataset.writeLength,boxes:Array.from(r.querySelectorAll('.square')).map(s=>{const b=s.getBoundingClientRect();return [b.width*25.4/96,b.height*25.4/96];})}))""")
+            assert counts and all(x['n']==len(x['boxes']) and all(w>=17.9 and h>=17.9 for w,h in x['boxes']) for x in counts),(name,counts)
         bad=[x for x in layout if x['footerClear']<-.8 or x['footerWithin']<-.8 or x['overflowX']>1]
         assert not bad,(name,bad)
         pdf=out/dest
@@ -96,5 +106,5 @@ with sync_playwright() as p:
         print('NOTE PDF PASS '+json.dumps(record,ensure_ascii=False),flush=True)
     browser.close()
 (out/'pdf-qa-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-assert sum(r['pages'] for r in report)==(282 if args.lower_grade_packs else 188 if args.school_packs else 94)
+assert sum(r['pages'] for r in report)==(148 if args.middle_school_packs else 282 if args.lower_grade_packs else 188 if args.school_packs else 94)
 print(f'NOTE PDF PASS: {len(report)} files / {sum(r["pages"] for r in report)} A4 pages; text, bounds, answers separated, embedded fonts; NOT FOR SALE')
