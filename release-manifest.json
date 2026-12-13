@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "cache": "41",
-  "releaseStatus": "public-self-check",
-  "releaseAllowed": true,
-  "sourceCommit": "b46964ce369f139731a163b180ca7e338247d515",
-  "previousProductionCommit": "918e725639d66dc2114f173e8a0c4d5edce7677e",
+  "cache": "42",
+  "releaseStatus": "level-check-qa-candidate",
+  "releaseAllowed": false,
+  "sourceCommit": "50f1cf214deee51b32caa224a3776f54ecbc2f48",
+  "previousProductionCommit": "67ff38a427f99c9086ae173c2bb00dbdaf52fecf",
   "referenceCounts": {
     "pre1": 10510,
     "one": 19649
@@ -30,29 +30,44 @@
   "upperServiceWorker": false,
   "changes": [
     {
-      "path": "css/family-guide.css",
+      "path": "css/level-check.css",
       "before": null,
-      "after": "6bc8beb2c221eb26f2e658d8c95b2d9f72ad1d50a864ed80be68a24fe236571e"
+      "after": "9b027b0e0b8c225f41268f122fca944264be77065824d1652344a8ef2e646018"
     },
     {
-      "path": "family-guide.html",
+      "path": "index.html",
+      "before": "8e09384303d98de8fe5e140ed70645fb390c4e7e1c24a7bffa3b8b0163ba92e2",
+      "after": "ac6c0f8ea105b6e2470b7b0ce4fcb313d5d96a7cf916a184e19897feb170f623"
+    },
+    {
+      "path": "js/level-check-ui.js",
       "before": null,
-      "after": "015ffe7028e4968dcb11ab34e767263dbcec6e905598610312d0c95e4c58a758"
+      "after": "cf2f1f3ea188bc59ba2f0b1dd8691352e5c532fe7b970b97fed8e815ea9260f4"
     },
     {
-      "path": "js/views/settings.js",
-      "before": "c094c2b40e8dfd78614631e0c333ef00270c2faa474b17b771ae271a78c027da",
-      "after": "ebc5ef25e75412e0972328a3b97bfc473f5f07af69aead4b93cb68fdfd4785c7"
+      "path": "js/level-check.js",
+      "before": null,
+      "after": "bfc7586f7d1da018cbe1fb77974b0a433b6f8d72cb028c4dea2593b6f17f2324"
     },
     {
-      "path": "js/views/stats.js",
-      "before": "5bab0aefa33dc0b19ef2c6cbad93172135116c8d3d4e739e54e94c861452e17a",
-      "after": "83b2ee0a2e2ee3a1efd97ab61f302d9185e5dbd5dcec8a2b54b0db778d174b6a"
+      "path": "js/views/grades.js",
+      "before": "af9f43c52877f86e308fbb993635b7a2fd459f8fb3bcd140b292a67962ed794b",
+      "after": "10eefc5e009e467d548f25aa42fc7e45c0bbd992934b7db47c715e5142454772"
+    },
+    {
+      "path": "js/views/home.js",
+      "before": "efabb52a5962ef5e6560901f42551747caf857cf48c058cb6f0fe7d130fac45d",
+      "after": "ab5833f57a18c6404ba16cd2242015a066a39f50f66e16e85c74b6f96184f19e"
+    },
+    {
+      "path": "level-check.html",
+      "before": null,
+      "after": "4d99f6696fbc66001f6fa9333a6a50f4fb2429a1e96f109f4a1d997668faf18b"
     },
     {
       "path": "sw.js",
-      "before": "09e0696722d5e73ca76888bdc10273148c754c95915a69b906d71353d83fe891",
-      "after": "efe64e3e6ad04c62a417e408c29dcce16bb1ffc4b77ae3056a592d5bad6af41a"
+      "before": "efe64e3e6ad04c62a417e408c29dcce16bb1ffc4b77ae3056a592d5bad6af41a",
+      "after": "3f1cd5c0a16b0652a1603305e83659a2b689586daecd735e65d0e28e007bcf5a"
     }
   ],
   "removedFiles": [],
@@ -141,6 +156,11 @@
       "path": "css/learn.css",
       "bytes": 5737,
       "sha256": "f5f8ded489dd2cecfcd574723540632c7deea1fc5b69098a20ab53ae2db5da91"
+    },
+    {
+      "path": "css/level-check.css",
+      "bytes": 3910,
+      "sha256": "9b027b0e0b8c225f41268f122fca944264be77065824d1652344a8ef2e646018"
     },
     {
       "path": "css/mock-review.css",
@@ -1454,8 +1474,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 3184,
-      "sha256": "8e09384303d98de8fe5e140ed70645fb390c4e7e1c24a7bffa3b8b0163ba92e2"
+      "bytes": 3241,
+      "sha256": "ac6c0f8ea105b6e2470b7b0ce4fcb313d5d96a7cf916a184e19897feb170f623"
     },
     {
       "path": "js/action-cards.js",
@@ -1571,6 +1591,16 @@
       "path": "js/learning-nav.js",
       "bytes": 2364,
       "sha256": "95c24ec438dedced320a8805980413daf4d157ab4487cc0fcc5f9af90a483582"
+    },
+    {
+      "path": "js/level-check-ui.js",
+      "bytes": 7352,
+      "sha256": "cf2f1f3ea188bc59ba2f0b1dd8691352e5c532fe7b970b97fed8e815ea9260f4"
+    },
+    {
+      "path": "js/level-check.js",
+      "bytes": 16853,
+      "sha256": "bfc7586f7d1da018cbe1fb77974b0a433b6f8d72cb028c4dea2593b6f17f2324"
     },
     {
       "path": "js/main.js",
@@ -1694,13 +1724,13 @@
     },
     {
       "path": "js/views/grades.js",
-      "bytes": 5506,
-      "sha256": "af9f43c52877f86e308fbb993635b7a2fd459f8fb3bcd140b292a67962ed794b"
+      "bytes": 6057,
+      "sha256": "10eefc5e009e467d548f25aa42fc7e45c0bbd992934b7db47c715e5142454772"
     },
     {
       "path": "js/views/home.js",
-      "bytes": 20139,
-      "sha256": "efabb52a5962ef5e6560901f42551747caf857cf48c058cb6f0fe7d130fac45d"
+      "bytes": 20520,
+      "sha256": "ab5833f57a18c6404ba16cd2242015a066a39f50f66e16e85c74b6f96184f19e"
     },
     {
       "path": "js/views/mock.js",
@@ -1788,14 +1818,19 @@
       "sha256": "bab77681ce83227ab807115d56f1a9b042005b7c034dc4ff3ab63eb6a70c6d59"
     },
     {
+      "path": "level-check.html",
+      "bytes": 988,
+      "sha256": "4d99f6696fbc66001f6fa9333a6a50f4fb2429a1e96f109f4a1d997668faf18b"
+    },
+    {
       "path": "manifest.json",
       "bytes": 483,
       "sha256": "abd541e3b9c898b869da8f7b5944f915afe73bc49792b855e18d8a0644c37d08"
     },
     {
       "path": "sw.js",
-      "bytes": 8007,
-      "sha256": "efe64e3e6ad04c62a417e408c29dcce16bb1ffc4b77ae3056a592d5bad6af41a"
+      "bytes": 8233,
+      "sha256": "3f1cd5c0a16b0652a1603305e83659a2b689586daecd735e65d0e28e007bcf5a"
     },
     {
       "path": "upper/data/reference-one.json",
@@ -2043,11 +2078,11 @@
       "sha256": "6650b187fdec742093934a363c35d78424a401b3a1664545706fd1a7166caba5"
     }
   ],
-  "totalBytes": 41202730,
-  "previousSourceCommit": "4a1044b6b32b0390a62b8b01165e8abd0dbc117c",
-  "previousReleaseManifestSha256": "5f6393d38fb73a0bef04a69923797cb7c42efa0d51fe40611126d9a77e2dcaa6",
+  "totalBytes": 41233048,
+  "previousSourceCommit": "b46964ce369f139731a163b180ca7e338247d515",
+  "previousReleaseManifestSha256": "5735790ff1096edec67dbf24ac5e8a1d9bb5a61147b7df09047f1b4ae966bab8",
   "previousCandidateManifestSha256": "c251c0149c92f98c8c34254871773ab638a992ca3d2af49a25b19eba84a2c800",
-  "releaseMethod": "verified-adult-guide-overlay",
+  "releaseMethod": "verified-level-check-overlay-candidate",
   "hero": {
     "version": "2",
     "presentationOnly": true,
@@ -2109,7 +2144,7 @@
     "singleDayPdfPages": 2,
     "reservationRecheck": true
   },
-  "phase": 45,
+  "phase": 51,
   "familyGuide": {
     "products": 2,
     "saleLinks": 0,
@@ -2117,13 +2152,26 @@
     "onlineOnly": true,
     "privateMaterialsIncluded": false
   },
-  "approvalDate": "2026-12-13",
-  "verifiedCandidateCommit": "5e3a21f9480ff4eeb37fe97c53d120cdb7dfcaf1",
-  "qaCommit": "bc54be146c809736224eb1331833202e8e6e0292",
-  "qaRunId": 49032685695,
-  "browserRegression": {
-    "passed": 446,
-    "failed": 0,
-    "uncaught": 0
+  "levelCheck": {
+    "grades": [
+      10,
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2.5,
+      2
+    ],
+    "questionBankSize": 40,
+    "maxQuestions": 16,
+    "approximateMinutes": 5,
+    "placementOnly": true,
+    "handwritingAssessed": false,
+    "officialScopeVerified": false,
+    "storageWrites": false,
+    "explicitGradeChoice": true
   }
 }

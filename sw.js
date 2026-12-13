@@ -1,9 +1,13 @@
 // 漢検4級アプリ — オフライン利用のためのService Worker
 const CACHE_PREFIX = `kanken-manabicho-${new URL(self.registration.scope).pathname}-`;
-const CACHE_NAME = `${CACHE_PREFIX}v41`;
+const CACHE_NAME = `${CACHE_PREFIX}v42`;
 const APP_SHELL = [
   './',
   './index.html',
+  './level-check.html',
+  './css/level-check.css',
+  './js/level-check.js',
+  './js/level-check-ui.js',
   './manifest.json',
   './ATTRIBUTION.md',
   './css/style.css',
@@ -159,7 +163,7 @@ function isAppRequest(request) {
   const url = new URL(request.url), scope = new URL(self.registration.scope);
   if (url.origin !== scope.origin || !url.pathname.startsWith(scope.pathname)) return false;
   const relative = url.pathname.slice(scope.pathname.length);
-  if (request.mode === 'navigate') return relative === '' || relative === 'index.html';
+  if (request.mode === 'navigate') return relative === '' || relative === 'index.html' || relative === 'level-check.html';
   if (APP_SHELL.includes('./' + relative)) return true;
   return /^data\/grades\/(?:10|[2-9]|2\.5)\/(?:kanji|base|steps|config|titles|coverage|exam_config)\.json$/.test(relative)
     || /^data\/grades\/(?:10|[2-9]|2\.5)\/questions\/q_[A-Za-z0-9_]+\.json$/.test(relative)
@@ -173,7 +177,7 @@ self.addEventListener('fetch', (event) => {
       const copy = response.clone();
       cache.put(event.request, copy);
       return response;
-    }).catch(() => event.request.mode === 'navigate' ? cache.match('./index.html') : Response.error())))
+    }).catch(() => event.request.mode === 'navigate' ? cache.match(new URL(event.request.url).pathname.endsWith('/level-check.html')?'./level-check.html':'./index.html') : Response.error())))
   );
 });
 

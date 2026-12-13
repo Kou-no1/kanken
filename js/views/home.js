@@ -203,6 +203,8 @@ export async function renderHome({ outlet, signal }) {
     <section class="home-page" aria-labelledby="home-title">
       <div class="page-heading"><div><p class="page-eyebrow">${profile.schoolYear?'小学'+profile.schoolYear+'年生・':''}漢検${profile.label}・きょうの学び</p><h1 id="home-title">一歩ずつ、合格へ。</h1></div><div class="grade-heading-actions"><p class="date-label">${DATE_FORMAT.format(new Date())}</p><a class="grade-switch-link" href="#/grades">学年・級を選ぶ</a></div></div>
 
+      <a class="level-check-entry" data-level-check-link href="./level-check.html?from=${profile.grade}"><span class="lc-entry-mark" aria-hidden="true">5分</span><span><strong>どの級を学べばいい？</strong><small>レベルチェックで おすすめの級を見つけよう（10級〜2級）</small></span><span class="lc-entry-arrow" aria-hidden="true">›</span></a>
+
       <section class="study-launcher" aria-label="学習を選ぶ">
         ${renderHomeGuide(profile,{nextStepCount,stepNumber:nextStep.step,stepDone,dueCount,urgentCount:dueRetries.length+relearnCount,diagnosticDone,diagnosedCount,mockInProgress:Boolean(state.mockInProgress),durationMinutes:exam.durationMinutes,totalPoints:exam.totalPoints})}
       </section>
