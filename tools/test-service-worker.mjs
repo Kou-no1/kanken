@@ -8,7 +8,7 @@ assert.match(source, /'\.\/js\/drill-review\.js'/);
 assert.match(source, /'\.\/js\/views\/drill-review\.js'/);
 const handlers = {};
 const deleted = [];
-const currentCacheName = 'kanken-manabicho-/kanken4/-v41';
+const currentCacheName = 'kanken-manabicho-/kanken4/-v42';
 assert.match(source, /'\.\/js\/family-pack\.js'/);
 assert.match(source, /'\.\/js\/views\/family-pack\.js'/);
 assert.match(source, /'\.\/js\/adaptive-practice\.js'/);

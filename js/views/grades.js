@@ -32,6 +32,7 @@ export function renderGrades({outlet,initial=false}){
  if(current){
   const keep=el('a','漢検'+current.label+'の学習を続ける','secondary-button grade-continue');keep.href='#/home';root.append(keep);
  }
+ const check=el('a',undefined,'level-check-entry');check.dataset.levelCheckLink='';check.href='./level-check.html'+(current?'?from='+current.grade:'');const mark=el('span','5分','lc-entry-mark');mark.setAttribute('aria-hidden','true');const words=el('span');words.append(el('strong','どの級から学べばいい？'),el('small','レベルチェックで おすすめの級を見つける（10級〜2級）'));const arrow=el('span','›','lc-entry-arrow');arrow.setAttribute('aria-hidden','true');check.append(mark,words,arrow);root.append(check);
  const modes=el('div',undefined,'grade-mode-grid');modes.setAttribute('role','group');modes.setAttribute('aria-label','選び方');
  const results=el('div',undefined,'grade-guide-results');
  function change(next){
