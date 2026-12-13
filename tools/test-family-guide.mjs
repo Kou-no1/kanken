@@ -5,7 +5,7 @@ import {buildPublicCatalog,publishedProduct,noteArticle,validDate} from './famil
 const read=async p=>JSON.parse(await readFile(new URL('../'+p,import.meta.url),'utf8'));
 const catalog=await read('products/catalog.json'),gates=await read('products/launch-gates.json'),sources=await Promise.all(catalog.products.map(p=>read(p.files.source)));
 const before=JSON.stringify([catalog,gates,sources]),out=buildPublicCatalog(catalog,gates,sources);
-assert.equal(out.length,6);assert.deepEqual(out.map(p=>[p.schoolYear,p.days,p.tasks,p.targets,p.fullPages]),[6,5,4].flatMap(s=>[[s,7,35,21,16],[s,30,150,72,68]]));
+assert.equal(out.length,12);assert.deepEqual(out.map(p=>[p.schoolYear,p.days,p.tasks,p.targets,p.fullPages]),[6,5,4,3,2,1].flatMap(s=>[[s,7,35,21,16],[s,30,150,s===1?59:72,68]]));
 for(const p of out){assert.equal(p.status,'preparing');assert.equal(p.sampleUrl,null);assert.equal(p.salesUrl,null);assert.equal(p.price,null);assert.deepEqual(Object.keys(p).sort(),['productId','schoolYear','title','description','feature','days','tasks','targets','fullPages','samplePages','status','sampleUrl','salesUrl','price'].sort());}
 const [p,g,s]=[catalog.products[0],gates.products[0],sources[0]];
 assert.throws(()=>publishedProduct({...p,saleAllowed:true},g,s));
@@ -34,7 +34,7 @@ assert.throws(()=>publishedProduct(approved,{...gg,sample:{...sample,approved:fa
 assert.throws(()=>publishedProduct(approved,{...gg,sale},{...approvedSource,rightsStatus:'draft'}));
 assert.equal(JSON.stringify([catalog,gates,sources]),before);
 const html=await readFile(new URL('../family-guide.html',import.meta.url),'utf8');
-assert.equal((html.match(/data-product-status="preparing"/g)||[]).length,6);
+assert.equal((html.match(/data-product-status="preparing"/g)||[]).length,12);
 assert.doesNotMatch(html,/<script|<form|<iframe|data-sale|data-sample|note\.com\/|priceProposalJPY|500円|980円|content\.json|\.pdf|localStorage|sessionStorage|analytics/);
 assert.match(html,/grade=5#\/family-pack/);
-console.log('FAMILY GUIDE GATES PASS: real 6 drafts, malformed and unapproved metadata rejected, synthetic approval paths, no price/paid file/third-party script');
+console.log('FAMILY GUIDE GATES PASS: real 12 drafts, malformed and unapproved metadata rejected, synthetic approval paths, no price/paid file/third-party script');
