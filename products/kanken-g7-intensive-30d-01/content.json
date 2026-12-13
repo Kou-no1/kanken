@@ -1,0 +1,1769 @@
+{
+  "schemaVersion": 1,
+  "productId": "kanken-g7-intensive-30d-01",
+  "appId": "kanken",
+  "grade": 7,
+  "schoolYear": 4,
+  "version": "0.1.0-draft",
+  "title": "まちがいから覚える漢字 30日間集中学習パック",
+  "subtitle": "小学4年生向け｜読み・書き・意味・使い分け",
+  "reviewStatus": "human-review-required",
+  "rightsStatus": "original-editorial-draft-rights-review-required",
+  "saleAllowed": false,
+  "priceProposalJPY": 980,
+  "referenceCommit": "b46964ce369f139731a163b180ca7e338247d515",
+  "companionProductId": "kanken-g7-mini-7d-01",
+  "lessonCounts": {
+    "new": 24,
+    "review": 6,
+    "distinctTargets": 72,
+    "tasks": 150
+  },
+  "weeks": [
+    {
+      "week": 1,
+      "title": "学校生活と道具",
+      "start": 1,
+      "end": 7,
+      "reflectionDay": 7,
+      "prompt": "「もう一度」が付いた課題を選び、言葉の意味を説明して別の文で使ってみよう。"
+    },
+    {
+      "week": 2,
+      "title": "地域と自然",
+      "start": 8,
+      "end": 14,
+      "reflectionDay": 14,
+      "prompt": "「もう一度」が付いた課題を選び、言葉の意味を説明して別の文で使ってみよう。"
+    },
+    {
+      "week": 3,
+      "title": "数量と暮らし",
+      "start": 15,
+      "end": 21,
+      "reflectionDay": 21,
+      "prompt": "「もう一度」が付いた課題を選び、言葉の意味を説明して別の文で使ってみよう。"
+    },
+    {
+      "week": 4,
+      "title": "言葉と身近な生活",
+      "start": 22,
+      "end": 28,
+      "reflectionDay": 28,
+      "prompt": "「もう一度」が付いた課題を選び、言葉の意味を説明して別の文で使ってみよう。"
+    },
+    {
+      "week": 5,
+      "title": "総まとめ",
+      "start": 29,
+      "end": 30,
+      "reflectionDay": 30,
+      "prompt": "「もう一度」が付いた課題を選び、言葉の意味を説明して別の文で使ってみよう。"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "title": "話し合い",
+      "targets": [
+        "議",
+        "司",
+        "案"
+      ],
+      "goal": "「提案」の意味を理解して、場面に合う文を作る。",
+      "parent": "「提案」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 1,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D01-Q1",
+          "type": "reading",
+          "prompt": "学級会で【議題】を話し合う。 【 】の読みを書こう。",
+          "answer": "ぎだい",
+          "explanation": "話し合うことがら。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D01-Q2",
+          "type": "writing",
+          "prompt": "会を進める「し」会をする。 「 」内の読みを漢字一字で書こう。",
+          "answer": "司",
+          "explanation": "この文では「司」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D01-Q3",
+          "type": "meaning",
+          "prompt": "「提案」の意味に合うのは？ ①考えや方法を示して話し合うことを求めること　②話し合うことがら",
+          "answer": "①",
+          "explanation": "提案は、考えや方法を示して話し合うことを求めること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D01-Q4",
+          "type": "contrast",
+          "prompt": "新しい遊びのルールを□する。 □に合う言葉を 「実行」「提案」 から選ぼう。",
+          "answer": "提案",
+          "explanation": "提案は、考えや方法を示して話し合うことを求めること。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D01-Q5",
+          "type": "transfer",
+          "prompt": "「提案」を使って、話し合いに関する一文を書こう。",
+          "answer": "例：係の仕事について提案した。",
+          "explanation": "提案の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "目標に向かう",
+      "targets": [
+        "努",
+        "功",
+        "望"
+      ],
+      "goal": "「希望」の意味を理解して、場面に合う文を作る。",
+      "parent": "「希望」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 1,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D02-Q1",
+          "type": "reading",
+          "prompt": "毎日【努力】する。 【 】の読みを書こう。",
+          "answer": "どりょく",
+          "explanation": "目標のために力を尽くすこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D02-Q2",
+          "type": "writing",
+          "prompt": "実験に成「こう」する。 「 」内の読みを漢字一字で書こう。",
+          "answer": "功",
+          "explanation": "この文では「功」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D02-Q3",
+          "type": "meaning",
+          "prompt": "「希望」の意味に合うのは？ ①目標のために力を尽くすこと　②こうなってほしいと願うこと",
+          "answer": "②",
+          "explanation": "希望は、こうなってほしいと願うこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D02-Q4",
+          "type": "contrast",
+          "prompt": "これからどうなってほしいかという□を話す。 □に合う言葉を 「希望」「結果」 から選ぼう。",
+          "answer": "希望",
+          "explanation": "希望は、こうなってほしいと願うこと。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D02-Q5",
+          "type": "transfer",
+          "prompt": "「希望」を使って、目標に向かうに関する一文を書こう。",
+          "answer": "例：将来への希望を持つ。",
+          "explanation": "希望の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "本や資料",
+      "targets": [
+        "典",
+        "録",
+        "刷"
+      ],
+      "goal": "「印刷」の意味を理解して、場面に合う文を作る。",
+      "parent": "「印刷」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 1,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D03-Q1",
+          "type": "reading",
+          "prompt": "【辞典】で言葉を調べる。 【 】の読みを書こう。",
+          "answer": "じてん",
+          "explanation": "言葉の意味や使い方などを説明した本。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D03-Q2",
+          "type": "writing",
+          "prompt": "観察したことを記「ろく」する。 「 」内の読みを漢字一字で書こう。",
+          "answer": "録",
+          "explanation": "この文では「録」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D03-Q3",
+          "type": "meaning",
+          "prompt": "「印刷」の意味に合うのは？ ①文字や絵などを紙などに写し出すこと　②言葉の意味や使い方などを説明した本",
+          "answer": "①",
+          "explanation": "印刷は、文字や絵などを紙などに写し出すこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D03-Q4",
+          "type": "contrast",
+          "prompt": "新聞を紙に□する。 □に合う言葉を 「配布」「印刷」 から選ぼう。",
+          "answer": "印刷",
+          "explanation": "印刷は、文字や絵などを紙などに写し出すこと。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D03-Q5",
+          "type": "transfer",
+          "prompt": "「印刷」を使って、本や資料に関する一文を書こう。",
+          "answer": "例：学級新聞を印刷した。",
+          "explanation": "印刷の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "道具を使う",
+      "targets": [
+        "械",
+        "器",
+        "材"
+      ],
+      "goal": "「材料」の意味を理解して、場面に合う文を作る。",
+      "parent": "「材料」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 1,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D04-Q1",
+          "type": "reading",
+          "prompt": "工場の【機械】を見る。 【 】の読みを書こう。",
+          "answer": "きかい",
+          "explanation": "力を使って仕事を行う仕組みのある道具。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D04-Q2",
+          "type": "writing",
+          "prompt": "水を入れる容「き」を用意する。 「 」内の読みを漢字一字で書こう。",
+          "answer": "器",
+          "explanation": "この文では「器」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D04-Q3",
+          "type": "meaning",
+          "prompt": "「材料」の意味に合うのは？ ①力を使って仕事を行う仕組みのある道具　②物を作るために使うもの",
+          "answer": "②",
+          "explanation": "材料は、物を作るために使うもの。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D04-Q4",
+          "type": "contrast",
+          "prompt": "工作に使う木や紙などの□をそろえる。 □に合う言葉を 「材料」「完成品」 から選ぼう。",
+          "answer": "材料",
+          "explanation": "材料は、物を作るために使うもの。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D04-Q5",
+          "type": "transfer",
+          "prompt": "「材料」を使って、道具を使うに関する一文を書こう。",
+          "answer": "例：木を材料に工作した。",
+          "explanation": "材料の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "title": "物の動き",
+      "targets": [
+        "輪",
+        "飛",
+        "変"
+      ],
+      "goal": "「変化」の意味を理解して、場面に合う文を作る。",
+      "parent": "「変化」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 1,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D05-Q1",
+          "type": "reading",
+          "prompt": "自転車の【車輪】を見る。 【 】の読みを書こう。",
+          "answer": "しゃりん",
+          "explanation": "車などにつけた回る輪。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D05-Q2",
+          "type": "writing",
+          "prompt": "鳥が空を「と」ぶ。 「 」内の読みを漢字一字で書こう。",
+          "answer": "飛",
+          "explanation": "この文では「飛」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D05-Q3",
+          "type": "meaning",
+          "prompt": "「変化」の意味に合うのは？ ①様子や形などが変わること　②車などにつけた回る輪",
+          "answer": "①",
+          "explanation": "変化は、様子や形などが変わること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D05-Q4",
+          "type": "contrast",
+          "prompt": "水が氷になる□を調べる。 □に合う言葉を 「停止」「変化」 から選ぼう。",
+          "answer": "変化",
+          "explanation": "変化は、様子や形などが変わること。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D05-Q5",
+          "type": "transfer",
+          "prompt": "「変化」を使って、物の動きに関する一文を書こう。",
+          "answer": "例：雲の形の変化を観察した。",
+          "explanation": "変化の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "title": "町を守る",
+      "targets": [
+        "察",
+        "隊",
+        "害"
+      ],
+      "goal": "「被害」の意味を理解して、場面に合う文を作る。",
+      "parent": "「被害」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 1,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D06-Q1",
+          "type": "reading",
+          "prompt": "【警察】の仕事を学ぶ。 【 】の読みを書こう。",
+          "answer": "けいさつ",
+          "explanation": "社会の安全を守る機関やその活動。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D06-Q2",
+          "type": "writing",
+          "prompt": "みんなで「たい」列を組む。 「 」内の読みを漢字一字で書こう。",
+          "answer": "隊",
+          "explanation": "この文では「隊」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D06-Q3",
+          "type": "meaning",
+          "prompt": "「被害」の意味に合うのは？ ①社会の安全を守る機関やその活動　②災害などによって受ける損失や害",
+          "answer": "②",
+          "explanation": "被害は、災害などによって受ける損失や害。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D06-Q4",
+          "type": "contrast",
+          "prompt": "大雨による□を減らす方法を考える。 □に合う言葉を 「被害」「利益」 から選ぼう。",
+          "answer": "被害",
+          "explanation": "被害は、災害などによって受ける損失や害。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D06-Q5",
+          "type": "transfer",
+          "prompt": "「被害」を使って、町を守るに関する一文を書こう。",
+          "answer": "例：災害の被害について調べた。",
+          "explanation": "被害の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "話し合いの復習",
+      "targets": [
+        "案",
+        "議",
+        "録"
+      ],
+      "goal": "「記録」の意味を理解して、場面に合う文を作る。",
+      "parent": "「記録」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 1,
+      "lessonType": "review",
+      "reviewOf": [
+        1,
+        3
+      ],
+      "tasks": [
+        {
+          "id": "G7-I01-D07-Q1",
+          "type": "reading",
+          "prompt": "みんなの【案】を聞く。 【 】の読みを書こう。",
+          "answer": "あん",
+          "explanation": "考えた計画や方法。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D07-Q2",
+          "type": "writing",
+          "prompt": "新しい方法について会「ぎ」する。 「 」内の読みを漢字一字で書こう。",
+          "answer": "議",
+          "explanation": "この文では「議」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D07-Q3",
+          "type": "meaning",
+          "prompt": "「記録」の意味に合うのは？ ①あとで分かるように書き残したもの　②考えた計画や方法",
+          "answer": "①",
+          "explanation": "記録は、あとで分かるように書き残したもの。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D07-Q4",
+          "type": "contrast",
+          "prompt": "実験の結果を□に残す。 □に合う言葉を 「予想」「記録」 から選ぼう。",
+          "answer": "記録",
+          "explanation": "記録は、あとで分かるように書き残したもの。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D07-Q5",
+          "type": "transfer",
+          "prompt": "「記録」を使い、前に学んだ場面とはちがう一文を書こう（第7日）。",
+          "answer": "例：観察の記録を読み返した。",
+          "explanation": "記録の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "title": "町の昔と今",
+      "targets": [
+        "城",
+        "民",
+        "改"
+      ],
+      "goal": "「改修」の意味を理解して、場面に合う文を作る。",
+      "parent": "「改修」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 2,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D08-Q1",
+          "type": "reading",
+          "prompt": "昔の【城】の跡を見学する。 【 】の読みを書こう。",
+          "answer": "しろ",
+          "explanation": "敵から守るためなどに作った建物やその場所。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D08-Q2",
+          "type": "writing",
+          "prompt": "町の住「みん」が集まる。 「 」内の読みを漢字一字で書こう。",
+          "answer": "民",
+          "explanation": "この文では「民」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D08-Q3",
+          "type": "meaning",
+          "prompt": "「改修」の意味に合うのは？ ①敵から守るためなどに作った建物やその場所　②建物などの悪くなったところを直したり作り変えたりすること",
+          "answer": "②",
+          "explanation": "改修は、建物などの悪くなったところを直したり作り変えたりすること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D08-Q4",
+          "type": "contrast",
+          "prompt": "古くなった建物を直すため□工事を行う。 □に合う言葉を 「改修」「新築」 から選ぼう。",
+          "answer": "改修",
+          "explanation": "改修は、建物などの悪くなったところを直したり作り変えたりすること。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D08-Q5",
+          "type": "transfer",
+          "prompt": "「改修」を使って、町の昔と今に関する一文を書こう。",
+          "answer": "例：公園の施設を改修した。",
+          "explanation": "改修の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "title": "地図で旅する",
+      "targets": [
+        "陸",
+        "辺",
+        "沖"
+      ],
+      "goal": "「沖」の意味を理解して、場面に合う文を作る。",
+      "parent": "「沖」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 2,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D09-Q1",
+          "type": "reading",
+          "prompt": "【陸地】の形を地図で見る。 【 】の読みを書こう。",
+          "answer": "りくち",
+          "explanation": "水におおわれていない地面。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D09-Q2",
+          "type": "writing",
+          "prompt": "川の周「へん」を歩く。 「 」内の読みを漢字一字で書こう。",
+          "answer": "辺",
+          "explanation": "この文では「辺」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D09-Q3",
+          "type": "meaning",
+          "prompt": "「沖」の意味に合うのは？ ①岸から離れた海や湖などの場所　②水におおわれていない地面",
+          "answer": "①",
+          "explanation": "沖は、岸から離れた海や湖などの場所。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D09-Q4",
+          "type": "contrast",
+          "prompt": "船が海岸から離れた□へ進む。 □に合う言葉を 「海岸」「沖」 から選ぼう。",
+          "answer": "沖",
+          "explanation": "沖は、岸から離れた海や湖などの場所。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D09-Q5",
+          "type": "transfer",
+          "prompt": "「沖」を使って、地図で旅するに関する一文を書こう。",
+          "answer": "例：沖に船が見えた。",
+          "explanation": "沖の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "title": "水の様子",
+      "targets": [
+        "浅",
+        "底",
+        "満"
+      ],
+      "goal": "「満水」の意味を理解して、場面に合う文を作る。",
+      "parent": "「満水」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 2,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D10-Q1",
+          "type": "reading",
+          "prompt": "川の【浅い】場所を調べる。 【 】の読みを書こう。",
+          "answer": "あさい",
+          "explanation": "水面などから深い部分までの距離が短い様子。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D10-Q2",
+          "type": "writing",
+          "prompt": "池の「そこ」を見る。 「 」内の読みを漢字一字で書こう。",
+          "answer": "底",
+          "explanation": "この文では「底」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D10-Q3",
+          "type": "meaning",
+          "prompt": "「満水」の意味に合うのは？ ①水面などから深い部分までの距離が短い様子　②水がいっぱいになっている状態",
+          "answer": "②",
+          "explanation": "満水は、水がいっぱいになっている状態。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D10-Q4",
+          "type": "contrast",
+          "prompt": "タンクが□になったので水を止める。 □に合う言葉を 「満水」「空」 から選ぼう。",
+          "answer": "満水",
+          "explanation": "満水は、水がいっぱいになっている状態。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D10-Q5",
+          "type": "transfer",
+          "prompt": "「満水」を使って、水の様子に関する一文を書こう。",
+          "answer": "例：タンクが満水になった。",
+          "explanation": "満水の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "title": "火と光",
+      "targets": [
+        "熱",
+        "灯",
+        "照"
+      ],
+      "goal": "「照明」の意味を理解して、場面に合う文を作る。",
+      "parent": "「照明」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 2,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D11-Q1",
+          "type": "reading",
+          "prompt": "太陽の【熱】を感じる。 【 】の読みを書こう。",
+          "answer": "ねつ",
+          "explanation": "物をあたたかくする働きやあたたかさ。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D11-Q2",
+          "type": "writing",
+          "prompt": "部屋の電「とう」をつける。 「 」内の読みを漢字一字で書こう。",
+          "answer": "灯",
+          "explanation": "この文では「灯」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D11-Q3",
+          "type": "meaning",
+          "prompt": "「照明」の意味に合うのは？ ①光であたりを明るくすることやその道具　②物をあたたかくする働きやあたたかさ",
+          "answer": "①",
+          "explanation": "照明は、光であたりを明るくすることやその道具。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D11-Q4",
+          "type": "contrast",
+          "prompt": "暗い部屋を明るくする□を使う。 □に合う言葉を 「暖房」「照明」 から選ぼう。",
+          "answer": "照明",
+          "explanation": "照明は、光であたりを明るくすることやその道具。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D11-Q5",
+          "type": "transfer",
+          "prompt": "「照明」を使って、火と光に関する一文を書こう。",
+          "answer": "例：舞台の照明を見た。",
+          "explanation": "照明の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "title": "土と植物",
+      "targets": [
+        "牧",
+        "産",
+        "梨"
+      ],
+      "goal": "「梨」の意味を理解して、場面に合う文を作る。",
+      "parent": "「梨」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 2,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D12-Q1",
+          "type": "reading",
+          "prompt": "動物を育てる【牧場】を見る。 【 】の読みを書こう。",
+          "answer": "ぼくじょう",
+          "explanation": "家畜を放して育てる場所。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D12-Q2",
+          "type": "writing",
+          "prompt": "地元で作られた生「さん」物を調べる。 「 」内の読みを漢字一字で書こう。",
+          "answer": "産",
+          "explanation": "この文では「産」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D12-Q3",
+          "type": "meaning",
+          "prompt": "「梨」の意味に合うのは？ ①家畜を放して育てる場所　②食用の果実をつける木やその実",
+          "answer": "②",
+          "explanation": "梨は、食用の果実をつける木やその実。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D12-Q4",
+          "type": "contrast",
+          "prompt": "秋にとれた□を食べる。 □に合う言葉を 「梨」「木材」 から選ぼう。",
+          "answer": "梨",
+          "explanation": "梨は、食用の果実をつける木やその実。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D12-Q5",
+          "type": "transfer",
+          "prompt": "「梨」を使って、土と植物に関する一文を書こう。",
+          "answer": "例：梨を家族で食べた。",
+          "explanation": "梨の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "title": "鳥と動物",
+      "targets": [
+        "巣",
+        "熊",
+        "鹿"
+      ],
+      "goal": "「鹿」の意味を理解して、場面に合う文を作る。",
+      "parent": "「鹿」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 2,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D13-Q1",
+          "type": "reading",
+          "prompt": "鳥が木に【巣】を作る。 【 】の読みを書こう。",
+          "answer": "す",
+          "explanation": "動物がすむためや子育てのために作る場所。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D13-Q2",
+          "type": "writing",
+          "prompt": "山にすむ「くま」を漢字で書く。 「 」内の読みを漢字一字で書こう。",
+          "answer": "熊",
+          "explanation": "この文では「熊」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D13-Q3",
+          "type": "meaning",
+          "prompt": "「鹿」の意味に合うのは？ ①草などを食べる動物の一種　②動物がすむためや子育てのために作る場所",
+          "answer": "①",
+          "explanation": "鹿は、草などを食べる動物の一種。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D13-Q4",
+          "type": "contrast",
+          "prompt": "森にすむ角のある動物として□を思い浮かべる。 □に合う言葉を 「うさぎ」「鹿」 から選ぼう。",
+          "answer": "鹿",
+          "explanation": "鹿は、草などを食べる動物の一種。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D13-Q5",
+          "type": "transfer",
+          "prompt": "「鹿」を使って、鳥と動物に関する一文を書こう。",
+          "answer": "例：鹿が草を食べていた。",
+          "explanation": "鹿の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "title": "自然の復習",
+      "targets": [
+        "陸",
+        "熱",
+        "満"
+      ],
+      "goal": "「満員」の意味を理解して、場面に合う文を作る。",
+      "parent": "「満員」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 2,
+      "lessonType": "review",
+      "reviewOf": [
+        9,
+        10,
+        11
+      ],
+      "tasks": [
+        {
+          "id": "G7-I01-D14-Q1",
+          "type": "reading",
+          "prompt": "広い【大陸】の形を見る。 【 】の読みを書こう。",
+          "answer": "たいりく",
+          "explanation": "海に囲まれた大きな陸地。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D14-Q2",
+          "type": "writing",
+          "prompt": "水を加「ねつ」する。 「 」内の読みを漢字一字で書こう。",
+          "answer": "熱",
+          "explanation": "この文では「熱」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D14-Q3",
+          "type": "meaning",
+          "prompt": "「満員」の意味に合うのは？ ①水を温めること　②人がいっぱいになっている状態",
+          "answer": "②",
+          "explanation": "満員は、人がいっぱいになっている状態。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D14-Q4",
+          "type": "contrast",
+          "prompt": "定員いっぱいのバスは□と表示される。 □に合う言葉を 「満員」「空車」 から選ぼう。",
+          "answer": "満員",
+          "explanation": "満員は、人がいっぱいになっている状態。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D14-Q5",
+          "type": "transfer",
+          "prompt": "「満員」を使い、前に学んだ場面とはちがう一文を書こう（第14日）。",
+          "answer": "例：電車が満員だった。",
+          "explanation": "満員の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "title": "ものの数と量",
+      "targets": [
+        "量",
+        "単",
+        "積"
+      ],
+      "goal": "「積」の意味を理解して、場面に合う文を作る。",
+      "parent": "「積」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 3,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D15-Q1",
+          "type": "reading",
+          "prompt": "水の【量】を調べる。 【 】の読みを書こう。",
+          "answer": "りょう",
+          "explanation": "物の多さや大きさを表すもの。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D15-Q2",
+          "type": "writing",
+          "prompt": "長さの「たん」位を確かめる。 「 」内の読みを漢字一字で書こう。",
+          "answer": "単",
+          "explanation": "この文では「単」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D15-Q3",
+          "type": "meaning",
+          "prompt": "「積」の意味に合うのは？ ①かけ算の答え　②物の多さや大きさを表すもの",
+          "answer": "①",
+          "explanation": "積は、かけ算の答え。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D15-Q4",
+          "type": "contrast",
+          "prompt": "かけ算で求めた数を□という。 □に合う言葉を 「和」「積」 から選ぼう。",
+          "answer": "積",
+          "explanation": "積は、かけ算の答え。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D15-Q5",
+          "type": "transfer",
+          "prompt": "「積」を使って、ものの数と量に関する一文を書こう。",
+          "answer": "例：二つの数の積を求めた。",
+          "explanation": "積の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "title": "買い物とお金",
+      "targets": [
+        "貨",
+        "借",
+        "料"
+      ],
+      "goal": "「料金」の意味を理解して、場面に合う文を作る。",
+      "parent": "「料金」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 3,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D16-Q1",
+          "type": "reading",
+          "prompt": "日本の【貨幣】について学ぶ。 【 】の読みを書こう。",
+          "answer": "かへい",
+          "explanation": "支払いなどに使うお金。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D16-Q2",
+          "type": "writing",
+          "prompt": "本を「か」りる。 「 」内の読みを漢字一字で書こう。",
+          "answer": "借",
+          "explanation": "この文では「借」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D16-Q3",
+          "type": "meaning",
+          "prompt": "「料金」の意味に合うのは？ ①支払いなどに使うお金　②利用したサービスなどに払うお金",
+          "answer": "②",
+          "explanation": "料金は、利用したサービスなどに払うお金。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D16-Q4",
+          "type": "contrast",
+          "prompt": "施設を利用するために□を払う。 □に合う言葉を 「料金」「時間」 から選ぼう。",
+          "answer": "料金",
+          "explanation": "料金は、利用したサービスなどに払うお金。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D16-Q5",
+          "type": "transfer",
+          "prompt": "「料金」を使って、買い物とお金に関する一文を書こう。",
+          "answer": "例：施設の料金を確かめた。",
+          "explanation": "料金の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "title": "移動と連絡",
+      "targets": [
+        "連",
+        "達",
+        "信"
+      ],
+      "goal": "「信号」の意味を理解して、場面に合う文を作る。",
+      "parent": "「信号」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 3,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D17-Q1",
+          "type": "reading",
+          "prompt": "友達と【連絡】を取る。 【 】の読みを書こう。",
+          "answer": "れんらく",
+          "explanation": "必要なことを伝え合うこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D17-Q2",
+          "type": "writing",
+          "prompt": "手紙を配「たつ」する。 「 」内の読みを漢字一字で書こう。",
+          "answer": "達",
+          "explanation": "この文では「達」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D17-Q3",
+          "type": "meaning",
+          "prompt": "「信号」の意味に合うのは？ ①意味や指示を伝えるための合図　②必要なことを伝え合うこと",
+          "answer": "①",
+          "explanation": "信号は、意味や指示を伝えるための合図。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D17-Q4",
+          "type": "contrast",
+          "prompt": "交差点で□の色を確かめる。 □に合う言葉を 「歩道」「信号」 から選ぼう。",
+          "answer": "信号",
+          "explanation": "信号は、意味や指示を伝えるための合図。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D17-Q5",
+          "type": "transfer",
+          "prompt": "「信号」を使って、移動と連絡に関する一文を書こう。",
+          "answer": "例：信号を守って道を渡った。",
+          "explanation": "信号の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "title": "運動の工夫",
+      "targets": [
+        "競",
+        "勇",
+        "戦"
+      ],
+      "goal": "「作戦」の意味を理解して、場面に合う文を作る。",
+      "parent": "「作戦」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 3,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D18-Q1",
+          "type": "reading",
+          "prompt": "走る速さを【競う】。 【 】の読みを書こう。",
+          "answer": "きそう",
+          "explanation": "互いに負けまいとして力を比べること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D18-Q2",
+          "type": "writing",
+          "prompt": "こわくても「ゆう」気を出す。 「 」内の読みを漢字一字で書こう。",
+          "answer": "勇",
+          "explanation": "この文では「勇」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D18-Q3",
+          "type": "meaning",
+          "prompt": "「作戦」の意味に合うのは？ ①互いに負けまいとして力を比べること　②目的を達成するために考えた方法や計画",
+          "answer": "②",
+          "explanation": "作戦は、目的を達成するために考えた方法や計画。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D18-Q4",
+          "type": "contrast",
+          "prompt": "試合でうまく動くため□を立てる。 □に合う言葉を 「作戦」「記録」 から選ぼう。",
+          "answer": "作戦",
+          "explanation": "作戦は、目的を達成するために考えた方法や計画。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D18-Q5",
+          "type": "transfer",
+          "prompt": "「作戦」を使って、運動の工夫に関する一文を書こう。",
+          "answer": "例：班で作戦を考えた。",
+          "explanation": "作戦の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "title": "人と仕事",
+      "targets": [
+        "働",
+        "労",
+        "給"
+      ],
+      "goal": "「給食」の意味を理解して、場面に合う文を作る。",
+      "parent": "「給食」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 3,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D19-Q1",
+          "type": "reading",
+          "prompt": "工場で【働く】人を見る。 【 】の読みを書こう。",
+          "answer": "はたらく",
+          "explanation": "仕事をすること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D19-Q2",
+          "type": "writing",
+          "prompt": "仕事の苦「ろう」を話す。 「 」内の読みを漢字一字で書こう。",
+          "answer": "労",
+          "explanation": "この文では「労」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D19-Q3",
+          "type": "meaning",
+          "prompt": "「給食」の意味に合うのは？ ①学校などで用意される食事　②仕事をすること",
+          "answer": "①",
+          "explanation": "給食は、学校などで用意される食事。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D19-Q4",
+          "type": "contrast",
+          "prompt": "学校で用意された昼の食事を□という。 □に合う言葉を 「おやつ」「給食」 から選ぼう。",
+          "answer": "給食",
+          "explanation": "給食は、学校などで用意される食事。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D19-Q5",
+          "type": "transfer",
+          "prompt": "「給食」を使って、人と仕事に関する一文を書こう。",
+          "answer": "例：給食を食べた。",
+          "explanation": "給食の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "title": "きまりと安全",
+      "targets": [
+        "法",
+        "令",
+        "例"
+      ],
+      "goal": "「例」の意味を理解して、場面に合う文を作る。",
+      "parent": "「例」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 3,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D20-Q1",
+          "type": "reading",
+          "prompt": "交通の【法律】を学ぶ。 【 】の読みを書こう。",
+          "answer": "ほうりつ",
+          "explanation": "国などが定めたきまり。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D20-Q2",
+          "type": "writing",
+          "prompt": "集合の号「れい」をかける。 「 」内の読みを漢字一字で書こう。",
+          "answer": "令",
+          "explanation": "この文では「令」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D20-Q3",
+          "type": "meaning",
+          "prompt": "「例」の意味に合うのは？ ①国などが定めたきまり　②考え方や内容を分かりやすくするための具体的なもの",
+          "answer": "②",
+          "explanation": "例は、考え方や内容を分かりやすくするための具体的なもの。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D20-Q4",
+          "type": "contrast",
+          "prompt": "説明が分かるよう身近な□をあげる。 □に合う言葉を 「例」「結論」 から選ぼう。",
+          "answer": "例",
+          "explanation": "例は、考え方や内容を分かりやすくするための具体的なもの。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D20-Q5",
+          "type": "transfer",
+          "prompt": "「例」を使って、きまりと安全に関する一文を書こう。",
+          "answer": "例：説明に例を使った。",
+          "explanation": "例の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "title": "暮らしの復習",
+      "targets": [
+        "貨",
+        "連",
+        "量"
+      ],
+      "goal": "「数量」の意味を理解して、場面に合う文を作る。",
+      "parent": "「数量」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 3,
+      "lessonType": "review",
+      "reviewOf": [
+        15,
+        16,
+        17
+      ],
+      "tasks": [
+        {
+          "id": "G7-I01-D21-Q1",
+          "type": "reading",
+          "prompt": "荷物を運ぶ【貨車】を調べる。 【 】の読みを書こう。",
+          "answer": "かしゃ",
+          "explanation": "貨物を運ぶための鉄道車両。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D21-Q2",
+          "type": "writing",
+          "prompt": "友達に「れん」絡する。 「 」内の読みを漢字一字で書こう。",
+          "answer": "連",
+          "explanation": "この文では「連」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D21-Q3",
+          "type": "meaning",
+          "prompt": "「数量」の意味に合うのは？ ①物の数や量　②貨物を運ぶための鉄道車両",
+          "answer": "①",
+          "explanation": "数量は、物の数や量。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D21-Q4",
+          "type": "contrast",
+          "prompt": "商品がいくつあるか□を確かめる。 □に合う言葉を 「色」「数量」 から選ぼう。",
+          "answer": "数量",
+          "explanation": "数量は、物の数や量。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D21-Q5",
+          "type": "transfer",
+          "prompt": "「数量」を使い、前に学んだ場面とはちがう一文を書こう（第21日）。",
+          "answer": "例：道具の数量を調べた。",
+          "explanation": "数量の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "title": "形を比べる",
+      "targets": [
+        "固",
+        "折",
+        "鏡"
+      ],
+      "goal": "「鏡」の意味を理解して、場面に合う文を作る。",
+      "parent": "「鏡」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 4,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D22-Q1",
+          "type": "reading",
+          "prompt": "【固体】の形を観察する。 【 】の読みを書こう。",
+          "answer": "こたい",
+          "explanation": "一定の形を保つ状態の物質。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D22-Q2",
+          "type": "writing",
+          "prompt": "紙を半分に「お」る。 「 」内の読みを漢字一字で書こう。",
+          "answer": "折",
+          "explanation": "この文では「折」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D22-Q3",
+          "type": "meaning",
+          "prompt": "「鏡」の意味に合うのは？ ①一定の形を保つ状態の物質　②光を反射して姿などを映す道具",
+          "answer": "②",
+          "explanation": "鏡は、光を反射して姿などを映す道具。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D22-Q4",
+          "type": "contrast",
+          "prompt": "自分の姿を□で見る。 □に合う言葉を 「鏡」「定規」 から選ぼう。",
+          "answer": "鏡",
+          "explanation": "鏡は、光を反射して姿などを映す道具。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D22-Q5",
+          "type": "transfer",
+          "prompt": "「鏡」を使って、形を比べるに関する一文を書こう。",
+          "answer": "例：鏡で身だしなみを確かめた。",
+          "explanation": "鏡の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "title": "道の順番",
+      "targets": [
+        "順",
+        "標",
+        "側"
+      ],
+      "goal": "「側面」の意味を理解して、場面に合う文を作る。",
+      "parent": "「側面」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 4,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D23-Q1",
+          "type": "reading",
+          "prompt": "【順番】を守って並ぶ。 【 】の読みを書こう。",
+          "answer": "じゅんばん",
+          "explanation": "決められた順序。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D23-Q2",
+          "type": "writing",
+          "prompt": "進む方向の目「ひょう」を決める。 「 」内の読みを漢字一字で書こう。",
+          "answer": "標",
+          "explanation": "この文では「標」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D23-Q3",
+          "type": "meaning",
+          "prompt": "「側面」の意味に合うのは？ ①横の面　②決められた順序",
+          "answer": "①",
+          "explanation": "側面は、横の面。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D23-Q4",
+          "type": "contrast",
+          "prompt": "箱の横の面を□という。 □に合う言葉を 「上面」「側面」 から選ぼう。",
+          "answer": "側面",
+          "explanation": "側面は、横の面。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D23-Q5",
+          "type": "transfer",
+          "prompt": "「側面」を使って、道の順番に関する一文を書こう。",
+          "answer": "例：箱の側面に名前を書いた。",
+          "explanation": "側面の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "title": "やり方を選ぶ",
+      "targets": [
+        "選",
+        "別",
+        "各"
+      ],
+      "goal": "「各自」の意味を理解して、場面に合う文を作る。",
+      "parent": "「各自」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 4,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D24-Q1",
+          "type": "reading",
+          "prompt": "好きな本を【選ぶ】。 【 】の読みを書こう。",
+          "answer": "えらぶ",
+          "explanation": "いくつかの中からよいと思うものを決めること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D24-Q2",
+          "type": "writing",
+          "prompt": "種類ごとに区「べつ」する。 「 」内の読みを漢字一字で書こう。",
+          "answer": "別",
+          "explanation": "この文では「別」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D24-Q3",
+          "type": "meaning",
+          "prompt": "「各自」の意味に合うのは？ ①いくつかの中からよいと思うものを決めること　②一人一人がそれぞれに",
+          "answer": "②",
+          "explanation": "各自は、一人一人がそれぞれに。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D24-Q4",
+          "type": "contrast",
+          "prompt": "みんなが□で持ち物を確認する。 □に合う言葉を 「各自」「全員同時」 から選ぼう。",
+          "answer": "各自",
+          "explanation": "各自は、一人一人がそれぞれに。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D24-Q5",
+          "type": "transfer",
+          "prompt": "「各自」を使って、やり方を選ぶに関する一文を書こう。",
+          "answer": "例：各自で道具を片づけた。",
+          "explanation": "各自の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "title": "時間と予定",
+      "targets": [
+        "昨",
+        "初",
+        "末"
+      ],
+      "goal": "「週末」の意味を理解して、場面に合う文を作る。",
+      "parent": "「週末」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 4,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D25-Q1",
+          "type": "reading",
+          "prompt": "【昨日】の出来事を話す。 【 】の読みを書こう。",
+          "answer": "きのう",
+          "explanation": "今日の一日前。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D25-Q2",
+          "type": "writing",
+          "prompt": "物語の最「しょ」を読む。 「 」内の読みを漢字一字で書こう。",
+          "answer": "初",
+          "explanation": "この文では「初」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D25-Q3",
+          "type": "meaning",
+          "prompt": "「週末」の意味に合うのは？ ①一週間の終わりごろ　②今日の一日前",
+          "answer": "①",
+          "explanation": "週末は、一週間の終わりごろ。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D25-Q4",
+          "type": "contrast",
+          "prompt": "土曜日などの□に家族で出かける。 □に合う言葉を 「週明け」「週末」 から選ぼう。",
+          "answer": "週末",
+          "explanation": "週末は、一週間の終わりごろ。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D25-Q5",
+          "type": "transfer",
+          "prompt": "「週末」を使って、時間と予定に関する一文を書こう。",
+          "answer": "例：週末に公園へ行った。",
+          "explanation": "週末の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "title": "花と木",
+      "targets": [
+        "梅",
+        "松",
+        "果"
+      ],
+      "goal": "「果実」の意味を理解して、場面に合う文を作る。",
+      "parent": "「果実」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 4,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D26-Q1",
+          "type": "reading",
+          "prompt": "庭の【梅】の花を見る。 【 】の読みを書こう。",
+          "answer": "うめ",
+          "explanation": "早春に花を咲かせる木やその実。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D26-Q2",
+          "type": "writing",
+          "prompt": "「まつ」の木を漢字で書く。 「 」内の読みを漢字一字で書こう。",
+          "answer": "松",
+          "explanation": "この文では「松」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D26-Q3",
+          "type": "meaning",
+          "prompt": "「果実」の意味に合うのは？ ①早春に花を咲かせる木やその実　②植物の実",
+          "answer": "②",
+          "explanation": "果実は、植物の実。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D26-Q4",
+          "type": "contrast",
+          "prompt": "花が咲いたあとにできる□を観察する。 □に合う言葉を 「果実」「根」 から選ぼう。",
+          "answer": "果実",
+          "explanation": "果実は、植物の実。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D26-Q5",
+          "type": "transfer",
+          "prompt": "「果実」を使って、花と木に関する一文を書こう。",
+          "answer": "例：木に果実が実った。",
+          "explanation": "果実の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "title": "手紙と知らせ",
+      "targets": [
+        "伝",
+        "札",
+        "付"
+      ],
+      "goal": "「受付」の意味を理解して、場面に合う文を作る。",
+      "parent": "「受付」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 4,
+      "lessonType": "new",
+      "reviewOf": [],
+      "tasks": [
+        {
+          "id": "G7-I01-D27-Q1",
+          "type": "reading",
+          "prompt": "大切なことを【伝える】。 【 】の読みを書こう。",
+          "answer": "つたえる",
+          "explanation": "内容や気持ちを相手に知らせること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D27-Q2",
+          "type": "writing",
+          "prompt": "名前を書いた「ふだ」をつける。 「 」内の読みを漢字一字で書こう。",
+          "answer": "札",
+          "explanation": "この文では「札」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D27-Q3",
+          "type": "meaning",
+          "prompt": "「受付」の意味に合うのは？ ①申し込みや来客などを受けることや場所　②内容や気持ちを相手に知らせること",
+          "answer": "①",
+          "explanation": "受付は、申し込みや来客などを受けることや場所。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D27-Q4",
+          "type": "contrast",
+          "prompt": "会場に着いたらまず□で名前を伝える。 □に合う言葉を 「出口」「受付」 から選ぼう。",
+          "answer": "受付",
+          "explanation": "受付は、申し込みや来客などを受けることや場所。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D27-Q5",
+          "type": "transfer",
+          "prompt": "「受付」を使って、手紙と知らせに関する一文を書こう。",
+          "answer": "例：会場の受付で手続きした。",
+          "explanation": "受付の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "title": "ものづくりの復習",
+      "targets": [
+        "折",
+        "昨",
+        "果"
+      ],
+      "goal": "「結果」の意味を理解して、場面に合う文を作る。",
+      "parent": "「結果」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 4,
+      "lessonType": "review",
+      "reviewOf": [
+        22,
+        25,
+        26
+      ],
+      "tasks": [
+        {
+          "id": "G7-I01-D28-Q1",
+          "type": "reading",
+          "prompt": "紙を【折る】。 【 】の読みを書こう。",
+          "answer": "おる",
+          "explanation": "曲げて重ねたり曲がり目をつけたりすること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D28-Q2",
+          "type": "writing",
+          "prompt": "「さく」日の出来事を書く。 「 」内の読みを漢字一字で書こう。",
+          "answer": "昨",
+          "explanation": "この文では「昨」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D28-Q3",
+          "type": "meaning",
+          "prompt": "「結果」の意味に合うのは？ ①曲げて重ねたり曲がり目をつけたりすること　②あることをしたあとに生じたこと",
+          "answer": "②",
+          "explanation": "結果は、あることをしたあとに生じたこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D28-Q4",
+          "type": "contrast",
+          "prompt": "実験を行った□をまとめる。 □に合う言葉を 「結果」「予定」 から選ぼう。",
+          "answer": "結果",
+          "explanation": "結果は、あることをしたあとに生じたこと。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D28-Q5",
+          "type": "transfer",
+          "prompt": "「結果」を使い、前に学んだ場面とはちがう一文を書こう（第28日）。",
+          "answer": "例：実験の結果を発表した。",
+          "explanation": "結果の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "title": "まとめの学び",
+      "targets": [
+        "選",
+        "典",
+        "功"
+      ],
+      "goal": "「成功」の意味を理解して、場面に合う文を作る。",
+      "parent": "「成功」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 5,
+      "lessonType": "review",
+      "reviewOf": [
+        2,
+        3,
+        24
+      ],
+      "tasks": [
+        {
+          "id": "G7-I01-D29-Q1",
+          "type": "reading",
+          "prompt": "本を【選んで】読む。 【 】の読みを書こう。",
+          "answer": "えらんで",
+          "explanation": "いくつかから決めること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D29-Q2",
+          "type": "writing",
+          "prompt": "言葉の意味を辞「てん」で調べる。 「 」内の読みを漢字一字で書こう。",
+          "answer": "典",
+          "explanation": "この文では「典」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D29-Q3",
+          "type": "meaning",
+          "prompt": "「成功」の意味に合うのは？ ①目標としたことを成しとげること　②いくつかから決めること",
+          "answer": "①",
+          "explanation": "成功は、目標としたことを成しとげること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D29-Q4",
+          "type": "contrast",
+          "prompt": "目指した通りにできることを□という。 □に合う言葉を 「失敗」「成功」 から選ぼう。",
+          "answer": "成功",
+          "explanation": "成功は、目標としたことを成しとげること。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D29-Q5",
+          "type": "transfer",
+          "prompt": "「成功」を使い、前に学んだ場面とはちがう一文を書こう（第29日）。",
+          "answer": "例：工作が成功した。",
+          "explanation": "成功の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "title": "次の学びへ",
+      "targets": [
+        "信",
+        "材",
+        "望"
+      ],
+      "goal": "「希望」の意味を理解して、場面に合う文を作る。",
+      "parent": "「希望」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "week": 5,
+      "lessonType": "review",
+      "reviewOf": [
+        2,
+        4,
+        17
+      ],
+      "tasks": [
+        {
+          "id": "G7-I01-D30-Q1",
+          "type": "reading",
+          "prompt": "友達を【信じる】。 【 】の読みを書こう。",
+          "answer": "しんじる",
+          "explanation": "本当だと思う、相手を頼りにすること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D30-Q2",
+          "type": "writing",
+          "prompt": "工作の「ざい」料を集める。 「 」内の読みを漢字一字で書こう。",
+          "answer": "材",
+          "explanation": "この文では「材」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D30-Q3",
+          "type": "meaning",
+          "prompt": "「希望」の意味に合うのは？ ①本当だと思う、相手を頼りにすること　②こうなってほしいと願うこと",
+          "answer": "②",
+          "explanation": "希望は、こうなってほしいと願うこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-I01-D30-Q4",
+          "type": "contrast",
+          "prompt": "将来こうなりたいという□を持つ。 □に合う言葉を 「希望」「出来事」 から選ぼう。",
+          "answer": "希望",
+          "explanation": "希望は、こうなってほしいと願うこと。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-I01-D30-Q5",
+          "type": "transfer",
+          "prompt": "「希望」を使い、前に学んだ場面とはちがう一文を書こう（第30日）。",
+          "answer": "例：将来への希望を話した。",
+          "explanation": "希望の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    }
+  ]
+}

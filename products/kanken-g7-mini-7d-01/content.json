@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 1,
+  "productId": "kanken-g7-mini-7d-01",
+  "appId": "kanken",
+  "grade": 7,
+  "schoolYear": 4,
+  "version": "0.1.0-draft",
+  "title": "まちがいから覚える漢字 7日間ミニパック",
+  "subtitle": "小学4年生向け｜読み・書き・意味・使い分け",
+  "reviewStatus": "human-review-required",
+  "rightsStatus": "original-editorial-draft-rights-review-required",
+  "saleAllowed": false,
+  "priceProposalJPY": 500,
+  "referenceCommit": "b46964ce369f139731a163b180ca7e338247d515",
+  "days": [
+    {
+      "day": 1,
+      "title": "遊びと仲間",
+      "targets": [
+        "仲",
+        "協",
+        "争"
+      ],
+      "goal": "「競争」の意味を理解して、場面に合う文を作る。",
+      "parent": "「競争」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "tasks": [
+        {
+          "id": "G7-M01-D01-Q1",
+          "type": "reading",
+          "prompt": "友達と【仲良く】遊ぶ。 【 】の読みを書こう。",
+          "answer": "なかよく",
+          "explanation": "親しく、うまく付き合う様子。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D01-Q2",
+          "type": "writing",
+          "prompt": "班のみんなで「きょう」力する。 「 」内の読みを漢字一字で書こう。",
+          "answer": "協",
+          "explanation": "この文では「協」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D01-Q3",
+          "type": "meaning",
+          "prompt": "「競争」の意味に合うのは？ ①互いに勝とうとして競い合うこと　②親しく、うまく付き合う様子",
+          "answer": "①",
+          "explanation": "競争は、互いに勝とうとして競い合うこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D01-Q4",
+          "type": "contrast",
+          "prompt": "かけっこで速さを□する。 □に合う言葉を 「話し合い」「競争」 から選ぼう。",
+          "answer": "競争",
+          "explanation": "競争は、互いに勝とうとして競い合うこと。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-M01-D01-Q5",
+          "type": "transfer",
+          "prompt": "「競争」を使って、遊びと仲間に関する一文を書こう。",
+          "answer": "例：競争でも相手を大切にしたい。",
+          "explanation": "競争の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "元気な生活",
+      "targets": [
+        "健",
+        "冷",
+        "康"
+      ],
+      "goal": "「健康診断」の意味を理解して、場面に合う文を作る。",
+      "parent": "「健康診断」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "tasks": [
+        {
+          "id": "G7-M01-D02-Q1",
+          "type": "reading",
+          "prompt": "【健やか】に育つ。 【 】の読みを書こう。",
+          "answer": "すこやか",
+          "explanation": "元気で心身がしっかりしている様子。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D02-Q2",
+          "type": "writing",
+          "prompt": "飲み物を「ひ」やす。 「 」内の読みを漢字一字で書こう。",
+          "answer": "冷",
+          "explanation": "この文では「冷」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D02-Q3",
+          "type": "meaning",
+          "prompt": "「健康診断」の意味に合うのは？ ①一日の時間割　②体の状態を調べる検査",
+          "answer": "②",
+          "explanation": "健康診断は、体の状態を調べる検査。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D02-Q4",
+          "type": "contrast",
+          "prompt": "学校で□を受けて体の状態を確かめる。 □に合う言葉を 「健康診断」「読書」 から選ぼう。",
+          "answer": "健康診断",
+          "explanation": "健康診断は、体の状態を調べる検査。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-M01-D02-Q5",
+          "type": "transfer",
+          "prompt": "「健康診断」を使って、元気な生活に関する一文を書こう。",
+          "answer": "例：健康診断で身長を測った。",
+          "explanation": "健康診断の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "季節の行事",
+      "targets": [
+        "季",
+        "祝",
+        "節"
+      ],
+      "goal": "「節分」の意味を理解して、場面に合う文を作る。",
+      "parent": "「節分」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "tasks": [
+        {
+          "id": "G7-M01-D03-Q1",
+          "type": "reading",
+          "prompt": "春夏秋冬の【季節】を感じる。 【 】の読みを書こう。",
+          "answer": "きせつ",
+          "explanation": "一年の中の気候などの変化による区切り。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D03-Q2",
+          "type": "writing",
+          "prompt": "誕生日を「いわ」う。 「 」内の読みを漢字一字で書こう。",
+          "answer": "祝",
+          "explanation": "この文では「祝」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D03-Q3",
+          "type": "meaning",
+          "prompt": "「節分」の意味に合うのは？ ①季節の変わり目を表し、今は主に立春の前の日を指す日　②一年の長さを日数で表すこと",
+          "answer": "①",
+          "explanation": "節分は、季節の変わり目を表し、今は主に立春の前の日を指す日。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D03-Q4",
+          "type": "contrast",
+          "prompt": "豆まきなどをする□の行事を調べる。 □に合う言葉を 「七夕」「節分」 から選ぼう。",
+          "answer": "節分",
+          "explanation": "節分は、季節の変わり目を表し、今は主に立春の前の日を指す日。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-M01-D03-Q5",
+          "type": "transfer",
+          "prompt": "「節分」を使って、季節の行事に関する一文を書こう。",
+          "answer": "例：節分に豆をまいた。",
+          "explanation": "節分の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "学校で学ぶ",
+      "targets": [
+        "課",
+        "試",
+        "説"
+      ],
+      "goal": "「説明」の意味を理解して、場面に合う文を作る。",
+      "parent": "「説明」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "tasks": [
+        {
+          "id": "G7-M01-D04-Q1",
+          "type": "reading",
+          "prompt": "今日の【課題】を考える。 【 】の読みを書こう。",
+          "answer": "かだい",
+          "explanation": "取り組むべき問題や仕事。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D04-Q2",
+          "type": "writing",
+          "prompt": "実験の方法を「ため」す。 「 」内の読みを漢字一字で書こう。",
+          "answer": "試",
+          "explanation": "この文では「試」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D04-Q3",
+          "type": "meaning",
+          "prompt": "「説明」の意味に合うのは？ ①取り組むべき問題や仕事　②相手に分かるように伝えること",
+          "answer": "②",
+          "explanation": "説明は、相手に分かるように伝えること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D04-Q4",
+          "type": "contrast",
+          "prompt": "実験のやり方を友達に□する。 □に合う言葉を 「説明」「質問」 から選ぼう。",
+          "answer": "説明",
+          "explanation": "説明は、相手に分かるように伝えること。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-M01-D04-Q5",
+          "type": "transfer",
+          "prompt": "「説明」を使って、学校で学ぶに関する一文を書こう。",
+          "answer": "例：絵を使って説明した。",
+          "explanation": "説明の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "title": "まちの施設",
+      "targets": [
+        "街",
+        "建",
+        "便"
+      ],
+      "goal": "「便利」の意味を理解して、場面に合う文を作る。",
+      "parent": "「便利」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "tasks": [
+        {
+          "id": "G7-M01-D05-Q1",
+          "type": "reading",
+          "prompt": "【街】の様子を見て歩く。 【 】の読みを書こう。",
+          "answer": "まち",
+          "explanation": "建物や人の集まりがある場所。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D05-Q2",
+          "type": "writing",
+          "prompt": "新しい家を「た」てる。 「 」内の読みを漢字一字で書こう。",
+          "answer": "建",
+          "explanation": "この文では「建」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D05-Q3",
+          "type": "meaning",
+          "prompt": "「便利」の意味に合うのは？ ①役に立ち、使いやすいこと　②建物や人の集まりがある場所",
+          "answer": "①",
+          "explanation": "便利は、役に立ち、使いやすいこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D05-Q4",
+          "type": "contrast",
+          "prompt": "近くに店があると買い物に□だ。 □に合う言葉を 「不便」「便利」 から選ぼう。",
+          "answer": "便利",
+          "explanation": "便利は、役に立ち、使いやすいこと。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-M01-D05-Q5",
+          "type": "transfer",
+          "prompt": "「便利」を使って、まちの施設に関する一文を書こう。",
+          "answer": "例：便利な道具を使った。",
+          "explanation": "便利の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "title": "食事と体",
+      "targets": [
+        "飯",
+        "養",
+        "菜"
+      ],
+      "goal": "「野菜」の意味を理解して、場面に合う文を作る。",
+      "parent": "「野菜」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "tasks": [
+        {
+          "id": "G7-M01-D06-Q1",
+          "type": "reading",
+          "prompt": "昼の【ご飯】を食べる。 【 】の読みを書こう。",
+          "answer": "ごはん",
+          "explanation": "炊いた米や食事のこと。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D06-Q2",
+          "type": "writing",
+          "prompt": "食事から栄「よう」をとる。 「 」内の読みを漢字一字で書こう。",
+          "answer": "養",
+          "explanation": "この文では「養」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D06-Q3",
+          "type": "meaning",
+          "prompt": "「野菜」の意味に合うのは？ ①炊いた米や食事のこと　②食用にする植物の仲間",
+          "answer": "②",
+          "explanation": "野菜は、食用にする植物の仲間。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D06-Q4",
+          "type": "contrast",
+          "prompt": "畑で育てた□を食べる。 □に合う言葉を 「野菜」「魚」 から選ぼう。",
+          "answer": "野菜",
+          "explanation": "野菜は、食用にする植物の仲間。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-M01-D06-Q5",
+          "type": "transfer",
+          "prompt": "「野菜」を使って、食事と体に関する一文を書こう。",
+          "answer": "例：給食で野菜を食べた。",
+          "explanation": "野菜の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "自然の発見",
+      "targets": [
+        "芽",
+        "種",
+        "観"
+      ],
+      "goal": "「観察」の意味を理解して、場面に合う文を作る。",
+      "parent": "「観察」を使うのはどんな場面かな？ 今日の例文以外の身近な出来事を一つ話そう。",
+      "tasks": [
+        {
+          "id": "G7-M01-D07-Q1",
+          "type": "reading",
+          "prompt": "植物の【芽】が出る。 【 】の読みを書こう。",
+          "answer": "め",
+          "explanation": "植物の新しく伸び始める部分。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D07-Q2",
+          "type": "writing",
+          "prompt": "花の「たね」をまく。 「 」内の読みを漢字一字で書こう。",
+          "answer": "種",
+          "explanation": "この文では「種」を使う。書いた字の形を見本と比べよう。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D07-Q3",
+          "type": "meaning",
+          "prompt": "「観察」の意味に合うのは？ ①よく見て様子や変化を確かめること　②植物の新しく伸び始める部分",
+          "answer": "①",
+          "explanation": "観察は、よく見て様子や変化を確かめること。",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G7-M01-D07-Q4",
+          "type": "contrast",
+          "prompt": "葉の形をよく見て□する。 □に合う言葉を 「想像」「観察」 から選ぼう。",
+          "answer": "観察",
+          "explanation": "観察は、よく見て様子や変化を確かめること。文の場面と合うか確かめよう。",
+          "grading": "reference-self-check"
+        },
+        {
+          "id": "G7-M01-D07-Q5",
+          "type": "transfer",
+          "prompt": "「観察」を使って、自然の発見に関する一文を書こう。",
+          "answer": "例：朝顔を毎日観察した。",
+          "explanation": "観察の意味が文から伝わるか確かめよう。",
+          "grading": "example-self-check"
+        }
+      ]
+    }
+  ]
+}
