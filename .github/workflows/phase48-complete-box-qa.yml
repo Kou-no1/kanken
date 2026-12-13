@@ -1,0 +1,76 @@
+name: Kanken Phase48 complete box QA
+on:
+  push:
+    branches: ['feature/phase48-complete-box-20261213']
+permissions:
+  contents: read
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate all elementary grade targets and generate boxes
+        run: |
+          node tools/build-note-mini-pack.mjs
+          node tools/build-note-intensive-pack.mjs
+          node tools/build-note-school-packs.mjs
+          node tools/build-note-lower-grade-packs.mjs
+          node tools/build-family-guide.mjs --check
+          node tools/test-family-guide.mjs
+          node tools/test-note-promotion.mjs
+          node tools/build-complete-box.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phase48-html-not-for-sale
+          path: |
+            tools/out/note-mini-pack-draft/
+            tools/out/note-intensive-pack-draft/
+            tools/out/note-school-packs-draft/
+            tools/out/note-lower-grade-packs-draft/
+            tools/out/note-complete-box-draft/
+          retention-days: 30
+  pdf:
+    needs: content
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: phase48-html-not-for-sale
+          path: tools/out/
+      - name: Install PDF verification dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y fonts-noto-cjk poppler-utils
+          python -m pip install playwright==1.51.0 beautifulsoup4==4.13.3 PyMuPDF==1.25.5
+      - name: Rebuild existing 12 workbooks and 12 samples
+        run: |
+          python tools/render-note-pdfs.py --output tools/out/box-base-school6
+          python tools/render-note-pdfs.py --school-packs --output tools/out/box-base-school45
+          python tools/render-note-pdfs.py --lower-grade-packs --output tools/out/box-base-school123
+      - name: Generate indexes and supplements, combine six grade boxes
+        run: python tools/render-complete-box.py
+      - name: Render representative pages for visual review
+        run: |
+          mkdir -p tools/out/note-complete-box-pdfs/previews
+          for f in tools/out/note-complete-box-pdfs/*_complete_box_sample_DRAFT.pdf; do
+            pdftoppm -f 1 -l 2 -r 100 -png "$f" "tools/out/note-complete-box-pdfs/previews/$(basename "$f" .pdf)"
+            case "$f" in *school1_*) ;; *) pdftoppm -f 5 -l 7 -r 100 -png "$f" "tools/out/note-complete-box-pdfs/previews/$(basename "$f" .pdf)" ;; esac
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phase48-complete-box-pdfs-not-for-sale
+          path: tools/out/note-complete-box-pdfs/
+          retention-days: 30
