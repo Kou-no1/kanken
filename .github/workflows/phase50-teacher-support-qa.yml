@@ -1,0 +1,65 @@
+name: Kanken Phase50 teacher support workbook QA
+on:
+  push:
+    branches: ['feature/phase50-teacher-support-20261213']
+permissions:
+  contents: read
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check all existing products and new teacher kit
+        run: |
+          node tools/build-note-mini-pack.mjs
+          node tools/build-note-intensive-pack.mjs
+          node tools/build-note-school-packs.mjs
+          node tools/build-note-lower-grade-packs.mjs
+          node tools/build-complete-box.mjs
+          node tools/build-note-middle-school.mjs
+          node tools/build-family-guide.mjs --check
+          node tools/test-family-guide.mjs
+          node tools/build-teacher-support.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phase50-teacher-support-html-not-for-sale
+          path: tools/out/teacher-support-draft/
+          retention-days: 30
+  pdf:
+    needs: content
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: phase50-teacher-support-html-not-for-sale
+          path: tools/out/teacher-support-draft/
+      - name: Install PDF verification dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y fonts-noto-cjk poppler-utils
+          python -m pip install playwright==1.51.0 beautifulsoup4==4.13.3 PyMuPDF==1.25.5
+      - name: Render and verify teacher kit
+        run: python tools/render-teacher-support.py
+      - name: Render representative pages
+        run: |
+          mkdir -p tools/out/teacher-support-pdfs/previews
+          pdftoppm -f 1 -l 7 -r 125 -png tools/out/teacher-support-pdfs/manabitane_teacher_support_sample_DRAFT.pdf tools/out/teacher-support-pdfs/previews/sample
+          pdftoppm -f 3 -l 10 -r 100 -png tools/out/teacher-support-pdfs/manabitane_teacher_support_full_DRAFT.pdf tools/out/teacher-support-pdfs/previews/shared
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phase50-teacher-support-pdfs-not-for-sale
+          path: tools/out/teacher-support-pdfs/
+          retention-days: 30
