@@ -1,0 +1,2111 @@
+{
+  "schemaVersion": 1,
+  "productId": "kanken-g3-middle-30d-01",
+  "appId": "kanken",
+  "grade": 3,
+  "version": "0.1.0-draft",
+  "title": "まちがいから覚える漢字 3級向け30日間対策ワーク",
+  "subtitle": "中学生・級別学習者向け｜読み書きと分野別の練習",
+  "reviewStatus": "human-review-required",
+  "rightsStatus": "original-editorial-draft-rights-review-required",
+  "saleAllowed": false,
+  "sampleUrl": null,
+  "salesUrl": null,
+  "priceProposalJPY": 980,
+  "referenceCommit": "331effce2464c459e16b278bbb88d2f2929d1e9d",
+  "officialScopeVerified": false,
+  "acceptedAnswerVerified": false,
+  "lessonCounts": {
+    "new": 24,
+    "review": 6,
+    "distinctTargets": 72,
+    "tasks": 150
+  },
+  "weeks": [
+    {
+      "week": 1,
+      "title": "基礎を確かめる",
+      "start": 1,
+      "end": 7,
+      "reflectionDay": 7,
+      "prompt": "迷った課題を一つ選び、答えの根拠を説明してから、別の文で使ってみよう。"
+    },
+    {
+      "week": 2,
+      "title": "言葉の意味と場面",
+      "start": 8,
+      "end": 14,
+      "reflectionDay": 14,
+      "prompt": "迷った課題を一つ選び、答えの根拠を説明してから、別の文で使ってみよう。"
+    },
+    {
+      "week": 3,
+      "title": "使い分けと表現",
+      "start": 15,
+      "end": 21,
+      "reflectionDay": 21,
+      "prompt": "迷った課題を一つ選び、答えの根拠を説明してから、別の文で使ってみよう。"
+    },
+    {
+      "week": 4,
+      "title": "分野別の学び直し",
+      "start": 22,
+      "end": 28,
+      "reflectionDay": 28,
+      "prompt": "迷った課題を一つ選び、答えの根拠を説明してから、別の文で使ってみよう。"
+    },
+    {
+      "week": 5,
+      "title": "総まとめ",
+      "start": 29,
+      "end": 30,
+      "reflectionDay": 30,
+      "prompt": "迷った課題を一つ選び、答えの根拠を説明してから、別の文で使ってみよう。"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "week": 1,
+      "title": "計画と出来事",
+      "targets": [
+        "乏",
+        "企",
+        "偶"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "欠乏・企画・偶然を場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D01-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "水分の【欠乏】に注意する。 【 】の読みをひらがなで書こう。",
+          "answer": "けつぼう",
+          "explanation": "「欠乏」は「けつぼう」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D01-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "文化祭で新しい催しを【きかく】する。 【 】を漢字まじりで正しく書こう。",
+          "answer": "企画",
+          "explanation": "この場面では「企画」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D01-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "予定していなかった友人に道で会ったことは□だ。 □に合う語を選ぼう。①偶然　②必然",
+          "answer": "①偶然",
+          "explanation": "偶然はたまたま起こること。必然はそうなることが避けられないこと。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D01-Q4",
+          "field": "doon",
+          "type": "doon",
+          "prompt": "国や会社の資金についての「さいけん」。借り手が発行する証券は①債券 ②債権のどちら？",
+          "answer": "①債券",
+          "explanation": "債券は借り入れなどのため発行される証券。債権は相手に一定の行為を求める権利。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D01-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「欠乏」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：物資の欠乏で困った地域を支援する。",
+          "explanation": "「欠乏」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "title": "お金と行事",
+      "targets": [
+        "倹",
+        "債",
+        "催"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "倹約・債券・開催を場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D02-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "無駄な出費をおさえるため【倹約】する。 【 】の読みをひらがなで書こう。",
+          "answer": "けんやく",
+          "explanation": "「倹約」は「けんやく」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D02-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "国や会社などが資金を借りる際に発行する証券を【さいけん】という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "債券",
+          "explanation": "この場面では「債券」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D02-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "大会を予定どおり行うことを大会の□と表す。 □に合う語を選ぼう。①中止　②開催",
+          "answer": "②開催",
+          "explanation": "開催は会や催しを行うこと。中止は途中や開始前にやめること。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D02-Q4",
+          "field": "okurigana",
+          "type": "okurigana",
+          "prompt": "「承」を使う言葉（読み：うけたまわる）。漢字のあとに書く送り仮名だけを書こう。",
+          "answer": "る",
+          "explanation": "承ると書く。送り仮名は「る」。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D02-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「倹約」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：家計を考えて倹約した。",
+          "explanation": "「倹約」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "week": 1,
+      "title": "成長と変化",
+      "targets": [
+        "伸",
+        "促",
+        "伴"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "伸びる・促す・伴うを場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D03-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "練習を重ねると記録が【伸びる】ことがある。 【 】の読みをひらがなで書こう。",
+          "answer": "のびる",
+          "explanation": "「伸びる」は「のびる」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D03-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "相手が行動するよう働きかけることを【うながす】という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "促す",
+          "explanation": "この場面では「促す」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D03-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "大雨とともに強風が起きるとき、大雨が強風を□と表す。 □に合う語を選ぼう。①伴う　②離れる",
+          "answer": "①伴う",
+          "explanation": "伴うは一緒に起こることや連れ立つこと。離れるは距離ができることなど。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D03-Q4",
+          "field": "kousei",
+          "type": "kousei",
+          "prompt": "「明暗」の構成は？ ①似た意味 ②対になる意味",
+          "answer": "②",
+          "explanation": "明るいと暗いという対になる意味。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D03-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「伸びる」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：努力を重ねると実力が伸びる。",
+          "explanation": "「伸びる」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "week": 1,
+      "title": "学び方を工夫する",
+      "targets": [
+        "伏",
+        "倣",
+        "克"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "起伏・倣う・克服を場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D04-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "地面の【起伏】が大きい場所を地図で見る。 【 】の読みをひらがなで書こう。",
+          "answer": "きふく",
+          "explanation": "「起伏」は「きふく」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D04-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "見本と同じように作るときは、見本に【ならう】。 【 】を漢字まじりで正しく書こう。",
+          "answer": "倣う",
+          "explanation": "この場面では「倣う」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D04-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "苦手な課題を努力して乗りこえることは□だ。 □に合う語を選ぼう。①放置　②克服",
+          "answer": "②克服",
+          "explanation": "克服は困難などを乗りこえること。放置は手を加えずそのままにすること。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D04-Q4",
+          "field": "taigi",
+          "type": "taigi",
+          "prompt": "「拡大」の対義語を書こう。",
+          "answer": "縮小",
+          "explanation": "拡大は広げること。縮小は小さくすること。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D04-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「起伏」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：山道には起伏がある。",
+          "explanation": "「起伏」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "week": 1,
+      "title": "知識と集中",
+      "targets": [
+        "免",
+        "冠",
+        "凝"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "免除・王冠・凝るを場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D05-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "特別な事情で当番の【免除】が認められた。 【 】の読みをひらがなで書こう。",
+          "answer": "めんじょ",
+          "explanation": "「免除」は「めんじょ」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D05-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "王が身につけるかぶり物を【おうかん】という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "王冠",
+          "explanation": "この場面では「王冠」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D05-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "趣味に熱中して細かな工夫まで楽しむ様子は、その趣味に□と表せる。 □に合う語を選ぼう。①凝る　②飽きる",
+          "answer": "①凝る",
+          "explanation": "凝るは熱中する意味がある。飽きるは興味が薄れること。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D05-Q4",
+          "field": "yoji",
+          "type": "yoji",
+          "prompt": "心を一つにしてまとまり、力を合わせること。①一致団結 ②独立独歩",
+          "answer": "①一致団結",
+          "explanation": "一致団結は心を一つにしてまとまること。独立独歩は他に頼らず自分の道を進むこと。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D05-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「免除」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：事情を説明して作業の免除を受けた。",
+          "explanation": "「免除」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "week": 1,
+      "title": "改善する力",
+      "targets": [
+        "凍",
+        "削",
+        "励"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "冷凍・削除・励ますを場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D06-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "食品を低温で保存するため【冷凍】する。 【 】の読みをひらがなで書こう。",
+          "answer": "れいとう",
+          "explanation": "「冷凍」は「れいとう」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D06-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "文章から不要な部分を【さくじょ】する。 【 】を漢字まじりで正しく書こう。",
+          "answer": "削除",
+          "explanation": "この場面では「削除」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D06-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "失敗した友人に元気づける言葉をかけることは□ことだ。 □に合う語を選ぼう。①責める　②励ます",
+          "answer": "②励ます",
+          "explanation": "励ますは力づけること。責めるは非難すること。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D06-Q4",
+          "field": "goji",
+          "type": "goji",
+          "prompt": "「町の変化を記録するために、写進を撮る。」【写進】の誤字一字を直し、熟語を書こう。",
+          "answer": "写真",
+          "explanation": "「進」ではなく「真」。写真は光などを利用して像を記録したもの。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D06-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「冷凍」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：食品を冷凍して保存した。",
+          "explanation": "「冷凍」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "week": 1,
+      "title": "学び直し・人の行動",
+      "targets": [
+        "偶",
+        "免",
+        "励"
+      ],
+      "lessonType": "review",
+      "reviewOf": [
+        1,
+        5,
+        6
+      ],
+      "goal": "偶然・免許・励ますを場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D07-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "旅先で友人と【偶然】会った。 【 】の読みをひらがなで書こう。",
+          "answer": "ぐうぜん",
+          "explanation": "「偶然」は「ぐうぜん」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D07-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "法律などに基づいて特定の行為を認めることを【めんきょ】という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "免許",
+          "explanation": "この場面では「免許」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D07-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "不安を感じる仲間に力づける言葉をかけることは□ことだ。 □に合う語を選ぼう。①励ます　②責める",
+          "answer": "①励ます",
+          "explanation": "励ますは元気づけること。責めるは非難すること。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D07-Q4",
+          "field": "doon",
+          "type": "doon",
+          "prompt": "規則の「かいせい」を行う。①改正 ②快晴",
+          "answer": "①改正",
+          "explanation": "改正は規則などを改めること。快晴は空がよく晴れること。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D07-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「偶然」を使い、前とは異なる場面で一文を書こう。",
+          "answer": "例：偶然の出会いから会話が始まった。",
+          "explanation": "「偶然」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "week": 2,
+      "title": "技術と工夫",
+      "targets": [
+        "匠",
+        "匿",
+        "卓"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "匠・匿名・卓越を場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D08-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "伝統工芸の【匠】の技に感心した。 【 】の読みをひらがなで書こう。",
+          "answer": "たくみ",
+          "explanation": "「匠」は「たくみ」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D08-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "名前を明かさないことを【とくめい】という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "匿名",
+          "explanation": "この場面では「匿名」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D08-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "他よりも非常に優れていることを□という。 □に合う語を選ぼう。①平凡　②卓越",
+          "answer": "②卓越",
+          "explanation": "卓越は抜きん出て優れること。平凡は特に変わったところがないこと。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D08-Q4",
+          "field": "okurigana",
+          "type": "okurigana",
+          "prompt": "「著」を使う言葉（読み：いちじるしい）。漢字のあとに書く送り仮名だけを書こう。",
+          "answer": "しい",
+          "explanation": "著しいと書く。送り仮名は「しい」。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D08-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「匠」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：匠の技を間近で見た。",
+          "explanation": "「匠」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "week": 2,
+      "title": "立場と思いやり",
+      "targets": [
+        "卸",
+        "双",
+        "哀"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "卸売・双方・哀れむを場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D09-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "店に品物を販売する【卸売】業について学ぶ。 【 】の読みをひらがなで書こう。",
+          "answer": "おろしうり",
+          "explanation": "「卸売」は「おろしうり」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D09-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "対立する二つの側を合わせて【そうほう】という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "双方",
+          "explanation": "この場面では「双方」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D09-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "苦しむ人に同情する気持ちを抱くことは□ことだ。 □に合う語を選ぼう。①哀れむ　②非難する",
+          "answer": "①哀れむ",
+          "explanation": "哀れむは不幸な人などに同情すること。非難するは責めること。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D09-Q4",
+          "field": "kousei",
+          "type": "kousei",
+          "prompt": "「登山」の構成は？ ①動作とその対象 ②似た意味",
+          "answer": "①",
+          "explanation": "山に登る。登が動作、山がその対象。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D09-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「卸売」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：卸売の仕組みを調べた。",
+          "explanation": "「卸売」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "week": 2,
+      "title": "時間を楽しむ",
+      "targets": [
+        "喚",
+        "吉",
+        "喫"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "召喚・吉日・満喫を場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D10-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "物語では魔法で生き物を【召喚】する。 【 】の読みをひらがなで書こう。",
+          "answer": "しょうかん",
+          "explanation": "「召喚」は「しょうかん」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D10-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "縁起がよいとされる日を【きちじつ】という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "吉日",
+          "explanation": "この場面では「吉日」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D10-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "休暇を十分に楽しむことを休暇の□と表す。 □に合う語を選ぼう。①中断　②満喫",
+          "answer": "②満喫",
+          "explanation": "満喫は十分に味わい楽しむこと。中断は途中で止めること。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D10-Q4",
+          "field": "taigi",
+          "type": "taigi",
+          "prompt": "「消極的」と反対の意味を表す語を書こう。",
+          "answer": "積極的",
+          "explanation": "消極的は進んで行動しない傾向。積極的は自ら進んで行動する傾向。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 3
+        },
+        {
+          "id": "G3-J01-D10-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「召喚」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：物語に召喚の場面があった。",
+          "explanation": "「召喚」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "week": 2,
+      "title": "学びを広げる",
+      "targets": [
+        "啓",
+        "嘱",
+        "哲"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "啓発・委嘱・哲学を場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D11-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "地域で交通安全の【啓発】活動を行う。 【 】の読みをひらがなで書こう。",
+          "answer": "けいはつ",
+          "explanation": "「啓発」は「けいはつ」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D11-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "特定の仕事を正式に頼むことを【いしょく】という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "委嘱",
+          "explanation": "この場面では「委嘱」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D11-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "存在や知識、生き方などを根本から考える学問を□という。 □に合う語を選ぼう。①哲学　②算術",
+          "answer": "①哲学",
+          "explanation": "哲学は物事の根本的な問題を考察する学問。算術は数の計算など。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D11-Q4",
+          "field": "yoji",
+          "type": "yoji",
+          "prompt": "古いことを学んで新しい知識や見方を得ること。①温故知新 ②自業自得",
+          "answer": "①温故知新",
+          "explanation": "温故知新は昔のことを学び直し、新しい知識を得ること。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D11-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「啓発」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：防災の啓発活動に参加した。",
+          "explanation": "「啓発」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "week": 2,
+      "title": "自然と発表",
+      "targets": [
+        "塊",
+        "坑",
+        "壇"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "塊・坑道・壇上を場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D12-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "土の【塊】を手でくずす。 【 】の読みをひらがなで書こう。",
+          "answer": "かたまり",
+          "explanation": "「塊」は「かたまり」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D12-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "鉱山などで地中に掘った通路を【こうどう】という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "坑道",
+          "explanation": "この場面では「坑道」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D12-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "式で発表者が立つ演台などの上を□という。 □に合う語を選ぼう。①客席　②壇上",
+          "answer": "②壇上",
+          "explanation": "壇上は壇の上。客席は見る人が座る場所。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D12-Q4",
+          "field": "goji",
+          "type": "goji",
+          "prompt": "「質問に回当する。」【回当】の誤字一字を直し、熟語を書こう。",
+          "answer": "回答",
+          "explanation": "「当」ではなく「答」。質問などへの答え。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D12-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「塊」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：氷の塊が少しずつとけた。",
+          "explanation": "「塊」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "week": 2,
+      "title": "ものづくりと約束",
+      "targets": [
+        "塗",
+        "埋",
+        "契"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "塗る・埋設・契約を場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D13-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "板に絵の具を【塗る】。 【 】の読みをひらがなで書こう。",
+          "answer": "ぬる",
+          "explanation": "「塗る」は「ぬる」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D13-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "地中に管などを設けることを【まいせつ】という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "埋設",
+          "explanation": "この場面では「埋設」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D13-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "当事者が取り決めに合意して約束を成立させることは□だ。 □に合う語を選ぼう。①契約　②感想",
+          "answer": "①契約",
+          "explanation": "契約は当事者の合意により成立する取り決め。感想は感じたこと。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D13-Q4",
+          "field": "doon",
+          "type": "doon",
+          "prompt": "本に文章を「きこう」する。①寄稿 ②気候",
+          "answer": "①寄稿",
+          "explanation": "寄稿は原稿を寄せること。気候は地域の長期的な天気の特徴。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D13-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「塗る」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：模型に色を塗る。",
+          "explanation": "「塗る」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "week": 2,
+      "title": "学び直し・考え方",
+      "targets": [
+        "卓",
+        "契",
+        "啓"
+      ],
+      "lessonType": "review",
+      "reviewOf": [
+        8,
+        11,
+        13
+      ],
+      "goal": "卓越・契約・啓発を場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D14-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "技術が他よりも優れていることを【卓越】という。 【 】の読みをひらがなで書こう。",
+          "answer": "たくえつ",
+          "explanation": "「卓越」は「たくえつ」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D14-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "仕事の条件に合意し【けいやく】を結ぶ。 【 】を漢字まじりで正しく書こう。",
+          "answer": "契約",
+          "explanation": "この場面では「契約」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D14-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "理解を深めるよう人々に働きかける活動は□だ。 □に合う語を選ぼう。①放置　②啓発",
+          "answer": "②啓発",
+          "explanation": "啓発は知識や意識を高めるよう導くこと。放置はそのままにすること。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D14-Q4",
+          "field": "okurigana",
+          "type": "okurigana",
+          "prompt": "「補」を使う言葉（読み：おぎなう）。漢字のあとに書く送り仮名だけを書こう。",
+          "answer": "う",
+          "explanation": "補うと書く。送り仮名は「う」。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D14-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「卓越」を使い、前とは異なる場面で一文を書こう。",
+          "answer": "例：卓越した技術を持つ職人に話を聞いた。",
+          "explanation": "「卓越」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "week": 3,
+      "title": "社会と余暇",
+      "targets": [
+        "奪",
+        "奉",
+        "娯"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "奪う・奉仕・娯楽を場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D15-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "相手の自由を【奪う】行為について考える。 【 】の読みをひらがなで書こう。",
+          "answer": "うばう",
+          "explanation": "「奪う」は「うばう」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D15-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "地域のために尽くす活動を【ほうし】活動という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "奉仕",
+          "explanation": "この場面では「奉仕」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D15-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "気晴らしや楽しみのための活動は□だ。 □に合う語を選ぼう。①娯楽　②義務",
+          "answer": "①娯楽",
+          "explanation": "娯楽は楽しみとなる活動など。義務は果たすべきこと。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D15-Q4",
+          "field": "kousei",
+          "type": "kousei",
+          "prompt": "「強弱」の構成は？ ①対になる意味 ②動作と対象",
+          "answer": "①",
+          "explanation": "強いと弱いという対になる意味。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D15-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「奪う」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：災害が人々の生活の場を奪うこともある。",
+          "explanation": "「奪う」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "week": 3,
+      "title": "集団で生活する",
+      "targets": [
+        "妨",
+        "孤",
+        "宴"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "妨げる・孤立・宴会を場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D16-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "騒音が集中を【妨げる】ことがある。 【 】の読みをひらがなで書こう。",
+          "answer": "さまたげる",
+          "explanation": "「妨げる」は「さまたげる」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D16-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "他とのつながりがなく一人きりになることを【こりつ】という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "孤立",
+          "explanation": "この場面では「孤立」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D16-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "集まって食事などを楽しむ会を□という。 □に合う語を選ぼう。①講義　②宴会",
+          "answer": "②宴会",
+          "explanation": "宴会は飲食などを楽しむ集まり。講義は学問などを説明すること。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D16-Q4",
+          "field": "taigi",
+          "type": "taigi",
+          "prompt": "「供給」と対になる、欲しいと求める量などを指す熟語を書こう。",
+          "answer": "需要",
+          "explanation": "供給と需要は経済などで対をなす語。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D16-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「妨げる」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：通行を妨げる場所に物を置かない。",
+          "explanation": "「妨げる」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "week": 3,
+      "title": "確かめて届ける",
+      "targets": [
+        "審",
+        "寿",
+        "封"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "審査・寿命・封書を場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D17-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "提出された作品を基準に沿って【審査】する。 【 】の読みをひらがなで書こう。",
+          "answer": "しんさ",
+          "explanation": "「審査」は「しんさ」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D17-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "生物が生きられる期間などを【じゅみょう】という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "寿命",
+          "explanation": "この場面では「寿命」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D17-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "手紙を入れて封をした郵便物は□だ。 □に合う語を選ぼう。①封書　②はがき",
+          "answer": "①封書",
+          "explanation": "封書は封をした手紙。はがきは通常、封をせずに送る。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D17-Q4",
+          "field": "yoji",
+          "type": "yoji",
+          "prompt": "周囲の状況に応じて適切な対処をすること。①臨機応変 ②順風満帆",
+          "answer": "①臨機応変",
+          "explanation": "臨機応変はその時の状況に応じて対応すること。順風満帆は順調に進むこと。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D17-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「審査」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：作品の審査結果を待つ。",
+          "explanation": "「審査」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "week": 3,
+      "title": "地形を学ぶ",
+      "targets": [
+        "岳",
+        "峡",
+        "崩"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "山岳・峡谷・崩れるを場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D18-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "地図で【山岳】地帯の特徴を調べる。 【 】の読みをひらがなで書こう。",
+          "answer": "さんがく",
+          "explanation": "「山岳」は「さんがく」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D18-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "両側が険しい深い谷を【きょうこく】という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "峡谷",
+          "explanation": "この場面では「峡谷」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D18-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "積んだ物の形が保てなくなるとき、物が□と表す。 □に合う語を選ぼう。①固まる　②崩れる",
+          "answer": "②崩れる",
+          "explanation": "崩れるは形やまとまりを失うこと。固まるはまとまって固くなることなど。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D18-Q4",
+          "field": "goji",
+          "type": "goji",
+          "prompt": "「相手の話に耳を傾け、意見を尊中する。」【尊中】の誤字一字を直し、熟語を書こう。",
+          "answer": "尊重",
+          "explanation": "「中」ではなく「重」。価値や立場などを大切にすること。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D18-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「山岳」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：山岳地域の気候を調べた。",
+          "explanation": "「山岳」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "week": 3,
+      "title": "考えと価値",
+      "targets": [
+        "巧",
+        "幻",
+        "廉"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "巧妙・幻想・廉価を場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D19-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "よく工夫された【巧妙】な仕組みに感心する。 【 】の読みをひらがなで書こう。",
+          "answer": "こうみょう",
+          "explanation": "「巧妙」は「こうみょう」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D19-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "現実にはないことを心に思い描くことを【げんそう】という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "幻想",
+          "explanation": "この場面では「幻想」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D19-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "値段が安いことを□という。 □に合う語を選ぼう。①廉価　②高価",
+          "answer": "①廉価",
+          "explanation": "廉価は価格が安いこと。高価は価格が高いこと。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D19-Q4",
+          "field": "doon",
+          "type": "doon",
+          "prompt": "研究会の「こうざ」に参加する。①講座 ②口座",
+          "answer": "①講座",
+          "explanation": "講座は講義や学習の機会。口座は金融機関などでの取引の単位。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D19-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「巧妙」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：巧妙な仕掛けの模型を観察した。",
+          "explanation": "「巧妙」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "week": 3,
+      "title": "形と美術",
+      "targets": [
+        "廊",
+        "弧",
+        "彫"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "廊下・円弧・彫刻を場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D20-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "学校の【廊下】を静かに歩く。 【 】の読みをひらがなで書こう。",
+          "answer": "ろうか",
+          "explanation": "「廊下」は「ろうか」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D20-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "円周の一部を【えんこ】という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "円弧",
+          "explanation": "この場面では「円弧」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D20-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "木や石などを彫って立体を作る美術作品は□だ。 □に合う語を選ぼう。①素描　②彫刻",
+          "answer": "②彫刻",
+          "explanation": "彫刻は彫るなどして立体を作る表現や作品。素描は線などで描く絵。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D20-Q4",
+          "field": "okurigana",
+          "type": "okurigana",
+          "prompt": "「慎」を使う言葉（読み：つつしむ）。漢字のあとに書く送り仮名だけを書こう。",
+          "answer": "む",
+          "explanation": "慎むと書く。送り仮名は「む」。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D20-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「廊下」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：廊下に絵が展示されている。",
+          "explanation": "「廊下」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "week": 3,
+      "title": "学び直し・資料と自然",
+      "targets": [
+        "封",
+        "崩",
+        "巧"
+      ],
+      "lessonType": "review",
+      "reviewOf": [
+        17,
+        18,
+        19
+      ],
+      "goal": "封書・崩壊・巧妙を場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D21-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "【封書】で知らせを送る。 【 】の読みをひらがなで書こう。",
+          "answer": "ふうしょ",
+          "explanation": "「封書」は「ふうしょ」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D21-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "建物や仕組みなどがくずれて成り立たなくなることを【ほうかい】という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "崩壊",
+          "explanation": "この場面では「崩壊」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D21-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "細部までよく考えられた仕組みは□だ。 □に合う語を選ぼう。①巧妙　②粗雑",
+          "answer": "①巧妙",
+          "explanation": "巧妙はうまく工夫されていること。粗雑は大ざっぱで質が悪いこと。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D21-Q4",
+          "field": "kousei",
+          "type": "kousei",
+          "prompt": "「日没」の構成は？ ①上の字が主語、下の字が述語に当たる ②反対の意味",
+          "answer": "①",
+          "explanation": "日が没する。主語・述語の関係。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D21-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「封書」を使い、前とは異なる場面で一文を書こう。",
+          "answer": "例：友人に封書を送った。",
+          "explanation": "「封書」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "week": 4,
+      "title": "変化と気持ち",
+      "targets": [
+        "徐",
+        "慰",
+        "悔"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "徐々・慰める・悔しいを場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D22-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "植物の葉が【徐々】に色づく。 【 】の読みをひらがなで書こう。",
+          "answer": "じょじょ",
+          "explanation": "「徐々」は「じょじょ」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D22-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "悲しむ友人の気持ちをやわらげるために【なぐさめる】。 【 】を漢字まじりで正しく書こう。",
+          "answer": "慰める",
+          "explanation": "この場面では「慰める」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 3
+        },
+        {
+          "id": "G3-J01-D22-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "努力したのに目標に届かず残念に思う気持ちは□。 □に合う語を選ぼう。①満足　②悔しい",
+          "answer": "②悔しい",
+          "explanation": "悔しいは思いどおりにならず残念な気持ち。満足は望みが満たされること。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D22-Q4",
+          "field": "taigi",
+          "type": "taigi",
+          "prompt": "「抽象」と対になる、実際に形などをはっきり示す語を書こう。",
+          "answer": "具体",
+          "explanation": "抽象は共通の性質などを取り出して考えること。具体は現実の個別的な形などを示すこと。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D22-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「徐々」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：気温が徐々に下がってきた。",
+          "explanation": "「徐々」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "week": 4,
+      "title": "振り返りと休息",
+      "targets": [
+        "慨",
+        "愚",
+        "憩"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "感慨・愚か・休憩を場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D23-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "卒業を前に深い【感慨】を抱く。 【 】の読みをひらがなで書こう。",
+          "answer": "かんがい",
+          "explanation": "「感慨」は「かんがい」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D23-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "浅はかな行いをすることを【おろか】な行いという。 【 】を漢字まじりで正しく書こう。",
+          "answer": "愚か",
+          "explanation": "この場面では「愚か」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D23-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "作業を一時中断して休むことは□だ。 □に合う語を選ぼう。①休憩　②作業",
+          "answer": "①休憩",
+          "explanation": "休憩はひと休みすること。作業は仕事や活動。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D23-Q4",
+          "field": "yoji",
+          "type": "yoji",
+          "prompt": "自分のした行いの結果を自分で受けること。①自業自得 ②一朝一夕",
+          "answer": "①自業自得",
+          "explanation": "自業自得は自分の行いの報いを受けること。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D23-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「感慨」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：昔の写真を見て感慨にふけった。",
+          "explanation": "「感慨」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "week": 4,
+      "title": "落ち着いて考える",
+      "targets": [
+        "悟",
+        "慌",
+        "惜"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "悟る・慌てる・惜しいを場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D24-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "自分の誤りに気づき、事情を【悟る】。 【 】の読みをひらがなで書こう。",
+          "answer": "さとる",
+          "explanation": "「悟る」は「さとる」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D24-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "急な出来事で落ち着きを失うことを【あわてる】という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "慌てる",
+          "explanation": "この場面では「慌てる」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 3
+        },
+        {
+          "id": "G3-J01-D24-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "あと一点で目標に届く結果を、もう少しだったという意味で□と表す。 □に合う語を選ぼう。①十分　②惜しい",
+          "answer": "②惜しい",
+          "explanation": "惜しいは残念だったり大切に思ったりすること。十分は不足がないこと。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D24-Q4",
+          "field": "goji",
+          "type": "goji",
+          "prompt": "「作品を評可する。」【評可】の誤字一字を直し、熟語を書こう。",
+          "answer": "評価",
+          "explanation": "「可」ではなく「価」。価値などを判断すること。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D24-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「悟る」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：問題の本質を悟る。",
+          "explanation": "「悟る」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "week": 4,
+      "title": "気持ちと努力",
+      "targets": [
+        "憎",
+        "怠",
+        "慕"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "憎む・怠る・慕うを場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D25-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "人を【憎む】気持ちについて考える。 【 】の読みをひらがなで書こう。",
+          "answer": "にくむ",
+          "explanation": "「憎む」は「にくむ」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D25-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "必要な点検をしないことを点検を【おこたる】と表す。 【 】を漢字まじりで正しく書こう。",
+          "answer": "怠る",
+          "explanation": "この場面では「怠る」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D25-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "尊敬する人を親しく思い、心を寄せることを□という。 □に合う語を選ぼう。①慕う　②避ける",
+          "answer": "①慕う",
+          "explanation": "慕うは恋しく思ったり尊敬して心を寄せたりすること。避けるは近づかないこと。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D25-Q4",
+          "field": "doon",
+          "type": "doon",
+          "prompt": "友達の活躍に「かんしん」した。①感心 ②関心",
+          "answer": "①感心",
+          "explanation": "感心は心を動かされて立派だと思うこと。関心は興味を持つこと。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D25-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「憎む」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：争いを憎む人々の声を聞いた。",
+          "explanation": "「憎む」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "week": 4,
+      "title": "暮らしを整える",
+      "targets": [
+        "憂",
+        "掛",
+        "換"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "憂える・掛ける・交換を場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D26-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "将来の問題を心配し、社会を【憂える】人もいる。 【 】の読みをひらがなで書こう。",
+          "answer": "うれえる",
+          "explanation": "「憂える」は「うれえる」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D26-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "壁に時計を【かける】。 【 】を漢字まじりで正しく書こう。",
+          "answer": "掛ける",
+          "explanation": "この場面では「掛ける」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 3
+        },
+        {
+          "id": "G3-J01-D26-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "互いに物を取りかえることを□という。 □に合う語を選ぼう。①保存　②交換",
+          "answer": "②交換",
+          "explanation": "交換は取りかえること。保存はそのまま保つこと。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D26-Q4",
+          "field": "okurigana",
+          "type": "okurigana",
+          "prompt": "「異」を使う言葉（読み：ことなる）。漢字のあとに書く送り仮名だけを書こう。",
+          "answer": "なる",
+          "explanation": "異なると書く。送り仮名は「なる」。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D26-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「憂える」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：地域の環境の悪化を憂える。",
+          "explanation": "「憂える」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "week": 4,
+      "title": "情報の扱い",
+      "targets": [
+        "掲",
+        "携",
+        "控"
+      ],
+      "lessonType": "new",
+      "reviewOf": [],
+      "goal": "掲示・携帯・控えるを場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D27-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "知らせを廊下に【掲示】する。 【 】の読みをひらがなで書こう。",
+          "answer": "けいじ",
+          "explanation": "「掲示」は「けいじ」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D27-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "必要な道具を身につけて持ち歩くことを【けいたい】という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "携帯",
+          "explanation": "この場面では「携帯」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D27-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "必要以上の使用を少なくすることを、使用を□と表す。 □に合う語を選ぼう。①控える　②増やす",
+          "answer": "①控える",
+          "explanation": "控えるは程度をおさえることなど。増やすは多くすること。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D27-Q4",
+          "field": "kousei",
+          "type": "kousei",
+          "prompt": "「細道」の構成は？ ①上の字が下の字を修飾する ②似た意味",
+          "answer": "①",
+          "explanation": "細い道。細が道を修飾する。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D27-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「掲示」を使い、今日のテーマに関連する一文を書こう。",
+          "answer": "例：行事のお知らせを掲示した。",
+          "explanation": "「掲示」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "week": 4,
+      "title": "学び直し・日々の工夫",
+      "targets": [
+        "憩",
+        "怠",
+        "換"
+      ],
+      "lessonType": "review",
+      "reviewOf": [
+        23,
+        25,
+        26
+      ],
+      "goal": "休憩・怠慢・交換を場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D28-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "作業の合間に【休憩】を取る。 【 】の読みをひらがなで書こう。",
+          "answer": "きゅうけい",
+          "explanation": "「休憩」は「きゅうけい」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D28-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "すべきことをなまけてしない態度を【たいまん】という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "怠慢",
+          "explanation": "この場面では「怠慢」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D28-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "互いの本を取りかえることを本の□という。 □に合う語を選ぼう。①保管　②交換",
+          "answer": "②交換",
+          "explanation": "交換は取りかえること。保管は物を管理して保つこと。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D28-Q4",
+          "field": "taigi",
+          "type": "taigi",
+          "prompt": "「収入」と対になる、お金を出して支払うことを表す熟語を書こう。",
+          "answer": "支出",
+          "explanation": "収入はお金などが入ること。支出はお金などを出すこと。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D28-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「休憩」を使い、前とは異なる場面で一文を書こう。",
+          "answer": "例：休憩してから学習を再開した。",
+          "explanation": "「休憩」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "week": 5,
+      "title": "総まとめ・表現",
+      "targets": [
+        "慕",
+        "彫",
+        "掲"
+      ],
+      "lessonType": "review",
+      "reviewOf": [
+        20,
+        25,
+        27
+      ],
+      "goal": "慕う・彫刻・掲示を場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D29-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "子どもたちは尊敬する先生を【慕う】。 【 】の読みをひらがなで書こう。",
+          "answer": "したう",
+          "explanation": "「慕う」は「したう」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D29-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "木や石などをけずって立体にした作品を【ちょうこく】という。 【 】を漢字まじりで正しく書こう。",
+          "answer": "彫刻",
+          "explanation": "この場面では「彫刻」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D29-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "知らせを多くの人が見える場所に貼り出すことは□だ。 □に合う語を選ぼう。①掲示　②回収",
+          "answer": "①掲示",
+          "explanation": "掲示は人に見えるように知らせなどを出すこと。回収は集めて取り戻すこと。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D29-Q4",
+          "field": "yoji",
+          "type": "yoji",
+          "prompt": "絶望的な状態から立ち直ること。①起死回生 ②自業自得",
+          "answer": "①起死回生",
+          "explanation": "起死回生は絶望的な状態から立ち直ること。自業自得は自分の行いの報いを受けること。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D29-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「慕う」を使い、前とは異なる場面で一文を書こう。",
+          "answer": "例：昔の師を慕う人の話を読んだ。",
+          "explanation": "「慕う」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "week": 5,
+      "title": "総まとめ・判断",
+      "targets": [
+        "慌",
+        "控",
+        "惜"
+      ],
+      "lessonType": "review",
+      "reviewOf": [
+        24,
+        27
+      ],
+      "goal": "慌てる・控える・惜しいを場面と結び付ける。",
+      "parent": "正誤だけでなく、その場面に合う理由を自分の言葉で説明できるか確かめる。",
+      "tasks": [
+        {
+          "id": "G3-J01-D30-Q1",
+          "field": "yomi",
+          "type": "yomi",
+          "prompt": "急な知らせを聞いて【慌てる】。 【 】の読みをひらがなで書こう。",
+          "answer": "あわてる",
+          "explanation": "「慌てる」は「あわてる」と読む。語の使われる場面も確かめよう。",
+          "response": "kana",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D30-Q2",
+          "field": "kakitori",
+          "type": "kakitori",
+          "prompt": "夜遅い時間の大きな音を【ひかえる】。 【 】を漢字まじりで正しく書こう。",
+          "answer": "控える",
+          "explanation": "この場面では「控える」と書く。漢字・送り仮名を見本と照らし合わせよう。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 3
+        },
+        {
+          "id": "G3-J01-D30-Q3",
+          "field": "usage",
+          "type": "usage",
+          "prompt": "あと少しで成功できそうだった様子は□。 □に合う語を選ぼう。①不要　②惜しい",
+          "answer": "②惜しい",
+          "explanation": "惜しいは残念に感じることなど。不要は必要ないこと。",
+          "response": "choice",
+          "grading": "reference-answer"
+        },
+        {
+          "id": "G3-J01-D30-Q4",
+          "field": "goji",
+          "type": "goji",
+          "prompt": "「学んだ内容を復収する。」【復収】の誤字一字を直し、熟語を書こう。",
+          "answer": "復習",
+          "explanation": "「収」ではなく「習」。学んだ内容を繰り返し学ぶこと。",
+          "response": "write",
+          "grading": "reference-answer",
+          "writeLength": 2
+        },
+        {
+          "id": "G3-J01-D30-Q5",
+          "field": "transfer",
+          "type": "transfer",
+          "prompt": "「慌てる」を使い、前とは異なる場面で一文を書こう。",
+          "answer": "例：忘れ物に気づいても慌てる必要はない。",
+          "explanation": "「慌てる」の意味と用法が伝わる文か確かめよう。見本と同じ文である必要はない。",
+          "response": "sentence",
+          "grading": "example-self-check"
+        }
+      ]
+    }
+  ]
+}
