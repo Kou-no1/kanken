@@ -1,8 +1,8 @@
 {
   "version": 1,
   "cache": "42",
-  "releaseStatus": "draft",
-  "releaseAllowed": false,
+  "releaseStatus": "public-self-check",
+  "releaseAllowed": true,
   "previousProductionCommit": "67ff38a427f99c9086ae173c2bb00dbdaf52fecf",
   "referenceCounts": {
     "pre1": 10510,
@@ -2110,5 +2110,14 @@
     "sampleLinks": 0,
     "onlineOnly": true,
     "privateMaterialsIncluded": false
+  },
+  "approvalDate": "2026-12-19",
+  "sourceCommit": "7f3d165e9cb16b6b12a25427aa37ea9ce2fac9a6",
+  "verifiedCandidateCommit": "7f3d165e9cb16b6b12a25427aa37ea9ce2fac9a6",
+  "browserRegression": {
+    "scope": "Diagnostic grade 4 initial layout and vertical kana at 10 viewport sizes, input handoff, composition and Enter",
+    "passed": 10,
+    "failed": 0,
+    "uncaught": 0
   }
 }
