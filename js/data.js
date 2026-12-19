@@ -45,7 +45,11 @@ export async function loadTitles() {
   return Array.isArray(data) ? data : (data.titles || data.items || []);
 }
 
-export async function loadQuestions(field) {
+export function loadQuestions(field) {
+  return loadQuestionsForProfile(getGradeProfile(), field);
+}
+
+export async function loadQuestionsForProfile(profile, field) {
   const files = {
     yomi: 'q_yomi.json',
     doon: 'q_doon.json',
@@ -70,7 +74,7 @@ export async function loadQuestions(field) {
     kokuji: 'q_kokuji.json', variant: 'q_variant.json', kotowaza: 'q_kotowaza.json', classical: 'q_classical.json'
   };
   if (!files[field]) throw new Error('不明な分野です');
-  const data = await loadJson(`${getDataRoot()}/questions/${files[field]}`);
+  const data = await loadJson(`${profile.dataRoot}/questions/${files[field]}`);
   return Array.isArray(data) ? data : (data.questions || data.items || []);
 }
 

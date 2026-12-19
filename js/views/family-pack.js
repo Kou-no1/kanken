@@ -28,7 +28,7 @@ export async function renderFamilyPack({outlet,signal}){
  const alive=()=>!disposed&&!signal?.aborted;
  let reading,writing,master,exam,rawFocus;
  try{[reading,writing,master,exam,rawFocus]=await Promise.all([loadQuestions('yomi').catch(()=>null),loadQuestions('kakitori').catch(()=>null),profile.grade>=5&&profile.grade<=10?loadKanji().catch(()=>[]):Promise.resolve([]),loadExamConfig(),resolveLearningItems(getFocusCandidates(initial)).catch(()=>null)]);}
- catch{if(alive())outlet.innerHTML='<section class="empty-state" role="alert"><h1>教材を取得できませんでした</h1><a class="secondary-button" href="#/worksheet">復習プリントへ</a></section>';return;}
+ catch{if(alive())outlet.innerHTML='<section class="empty-state" role="alert"><h1>教材を取得できませんでした</h1><a class="secondary-button" href="#/worksheet?mode=review">復習プリントへ</a></section>';return;}
  if(!alive())return;
  focus=schoolWorksheetEvidence(rawFocus||[],profile.grade,master);basics=[...(reading||[]),...schoolWorksheetEvidence(writing||[],profile.grade,master)];
  const root=el('section',undefined,'plan-page worksheet-page family-pack');outlet.replaceChildren(root);

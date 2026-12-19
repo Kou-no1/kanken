@@ -1,12 +1,13 @@
 // 既存教材から個別復習プリントを作る。
+import {renderKanjiPrint} from './kanji-print.js';
 import {worksheetTargets} from '../recovery-lab.js';
 import {eligibleQuestion} from '../worksheet.js';
 // 個別プリントのプレビュー・印刷。同期や採点、SRS更新は行わない。
 import {loadState} from '../store.js';
-import {getGradeProfile} from '../grade-runtime.js';
+import {getGradeProfile,getGradeProfiles} from '../grade-runtime.js';
 import {getFocusCandidates,localDay} from '../focus-training.js';
 import {resolveLearningItems} from '../item-resolver.js';
-import {loadQuestions,loadExamConfig,loadKanji} from '../data.js';
+import {loadQuestionsForProfile,loadQuestions,loadExamConfig,loadKanji} from '../data.js';
 import {prepareWorksheet,splitWorksheet,dailyPracticeOrder,worksheetAnswerStyle,schoolWorksheetEvidence} from '../worksheet.js';
 
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -30,7 +31,20 @@ export function answerPage(rows,index,total,grade,date,count,title){
 }
 export async function renderWorksheet({outlet,signal}){
   outlet.innerHTML='<section class="loading-card" role="status">プリント用の教材を集めています</section>';
-  const date=localDay(),profile=getGradeProfile(),state=loadState();
+  const profile = getGradeProfile();
+  const params = new URLSearchParams(location.hash.split('?')[1] || '');
+  if (!params.has('char') && params.get('mode') !== 'review') {
+    const previous = profile.grade === 2 && getGradeProfiles().find(p => p.grade === 2.5);
+    const [reading, writing, extra] = await Promise.all([
+      loadQuestions('yomi').catch(() => []),
+      loadQuestions('kakitori').catch(() => []),
+      previous ? loadQuestionsForProfile(previous, 'yomi').catch(() => []) : []
+    ]);
+    if (signal?.aborted) return;
+    if (!reading.length && !writing.length) throw new Error('プリント教材を取得できませんでした');
+    return renderKanjiPrint(outlet, [...reading, ...writing], profile.label, signal, extra);
+  }
+  const date=localDay(),state=loadState();
   const [rawFocus,reading,rawWriting,exam,kanji]=await Promise.all([
     resolveLearningItems(getFocusCandidates(state)),
     loadQuestions('yomi').catch(()=>null),
@@ -42,10 +56,10 @@ export async function renderWorksheet({outlet,signal}){
   const focus=schoolWorksheetEvidence(rawFocus,profile.grade,kanji);
   const writing=rawWriting===null?null:schoolWorksheetEvidence(rawWriting,profile.grade,kanji);
   const basics=dailyPracticeOrder([...(reading||[]),...(writing||[])],date);
-  const rawChar=new URLSearchParams(location.hash.split('?')[1]||'').get('char')||'',requested=/^\p{Script=Han}$/u.test(rawChar)?rawChar:'';
+  const rawChar=params.get('char')||'',requested=/^\p{Script=Han}$/u.test(rawChar)?rawChar:'';
   let mode=requested||prepareWorksheet(focus).length?'focus':'basic',field='all',limit=10,withAnswers=true,target=requested||'all';
   outlet.innerHTML='<section class="plan-page worksheet-page" aria-labelledby="worksheet-title"><div class="worksheet-controls"><div class="page-heading"><div><p class="page-eyebrow">'+esc(profile.label)+'・紙で復習</p><h1 id="worksheet-title">わたしの復習プリント</h1></div><a class="secondary-button" href="#/home">ホームへ</a></div>'
-    +'<p>間違えた問題から、自分だけの紙のプリントを作ろう。記録を外部へ送らず、端末内で作ります。</p><a class="secondary-button" href="#/family-pack">7日・30日間の家庭学習パックを作る</a>'
+    +'<p>間違えた問題から、自分だけの紙のプリントを作ろう。記録を外部へ送らず、端末内で作ります。</p><a class="secondary-button" href="#/worksheet">50問・100問の漢字プリントを作る</a><a class="secondary-button" href="#/family-pack">7日・30日間の家庭学習パックを作る</a>'
     +'<article class="card plan-controls"><h2>1. 何を練習する？</h2><div class="plan-options" role="group" aria-label="プリントの種類"><button type="button" data-sheet-mode="focus">苦手だけ<br>過去の誤答</button><button type="button" data-sheet-mode="basic">今日の基本<br>級別練習</button></div>'
     +'<h2>2. 分野を選ぶ</h2><div class="plan-options" role="group" aria-label="分野"><button type="button" data-sheet-field="all">読み＋書き</button><button type="button" data-sheet-field="yomi">読み</button><button type="button" data-sheet-field="kakitori">書き取り</button></div>'
     +'<div data-sheet-target-host></div>'

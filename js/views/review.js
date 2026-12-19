@@ -48,7 +48,7 @@ export async function renderFocus({outlet,signal}) {
     <p>24時間リトライ・要注意の学び直しは通常の復習で扱い、期限を守ります。${blocked?' 現在'+blocked+'件のリトライ・学び直しが登録されています。':''}</p>
     <h3>どの分野を特訓する？</h3><div class="plan-options" data-focus-fields role="group" aria-label="特訓する分野"></div><div data-focus-sets aria-live="polite"></div>
     ${entries.length!==allQuestions.length?`<p class="source-note">教材から解決できた${allQuestions.length}問だけが対象です。未取得・削除済みの問題は出題しません。</p>`:''}
-    <div class="button-row"><a class="secondary-button" href="#/review">今日の復習へ</a><a class="secondary-button" href="#/worksheet">苦手プリントを作る</a><a class="secondary-button" href="#/drill">分野別ドリルへ</a></div></article></section>`;
+    <div class="button-row"><a class="secondary-button" href="#/review">今日の復習へ</a><a class="secondary-button" href="#/worksheet?mode=review">苦手プリントを作る</a><a class="secondary-button" href="#/drill">分野別ドリルへ</a></div></article></section>`;
   function drawFocus(){
     const fieldHost=outlet.querySelector('[data-focus-fields]'),setHost=outlet.querySelector('[data-focus-sets]');
     fieldHost.innerHTML=[['all',questions.length],...fieldCounts].map(([id,count])=>'<button type="button" data-focus-field="'+escapeHtml(id)+'" aria-pressed="'+(id===selected)+'">'+escapeHtml(id==='all'?'すべて':labels.get(id)||'その他の分野')+'<br>'+count+'問</button>').join('');

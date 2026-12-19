@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "cache": "42",
+  "cache": "43",
   "releaseStatus": "public-self-check",
   "releaseAllowed": true,
-  "previousProductionCommit": "67ff38a427f99c9086ae173c2bb00dbdaf52fecf",
+  "previousProductionCommit": "598f4a15ac0c47430a1e27904ca356825a66220d",
   "referenceCounts": {
     "pre1": 10510,
     "one": 19649
@@ -29,24 +29,54 @@
   "upperServiceWorker": false,
   "changes": [
     {
-      "path": "css/diagnostic.css",
-      "before": "140b84fc42c8e7d4a3de87a7eff8778f9ad3fa194bcbe4ccffc8d66938fb8f89",
-      "after": "7496b4d68d7f4828f6b798030d8a62c227fd5ad9e4d99bb1878f2e25bc03961b"
+      "path": "css/plan.css",
+      "before": "7457ac1a92f7455f23c66da4b16707251b818a80a67a81f3566483247490dfd2",
+      "after": "0fe791312f265b091662e8ba2154170e87493b05050de5973cae6f4ac9466847"
     },
     {
-      "path": "js/kanapad.js",
-      "before": "64c57f7c3cf0d1e1c0d3f698d8a91d9da0e23940055b85bafcc4e6573eb88540",
-      "after": "8cc9a8e5977f1fee1cc80ec207dc01843853a9287bb5bd827106365db6274b07"
+      "path": "js/data.js",
+      "before": "37be6d9d121a7b49a736731d7f64629fdcacde50343527e111a8686b2d173aed",
+      "after": "5d7d8dcbdf40d9a1a0861d51f3d15c2fe0c61694463b77d4459e0331cee20bbd"
     },
     {
-      "path": "js/views/diagnostic.js",
-      "before": "67cfc52fda2c449cc3aa70779cb6c5fef80da862f56bbbf53d2183aa56fc64a4",
-      "after": "606cadd262915030ecd4c625507d6bd6a080ab8071204d0036951ca9c1486a58"
+      "path": "js/kanji-print.js",
+      "before": null,
+      "after": "0e826ac619cb5dbc0ea417dac9a2d1681f1189c1d7569c18bdfdbaa6d5c86d82"
+    },
+    {
+      "path": "js/views/family-pack.js",
+      "before": "1328ec689d5b95ee9925e0048ba64f2e53c52a55065d6d2e54ca43d626b00a58",
+      "after": "5fa5feb95a4384277d43cad9f660147ced26e02134e486fb89204bbdd8987057"
+    },
+    {
+      "path": "js/views/home.js",
+      "before": "efabb52a5962ef5e6560901f42551747caf857cf48c058cb6f0fe7d130fac45d",
+      "after": "e1e1cdb6fa37f066e316126505c86d284a5f36a2102b066c6b74d404dff92fcd"
+    },
+    {
+      "path": "js/views/kanji-print.js",
+      "before": null,
+      "after": "2b4fb236b2a571866d566f4d75566020da6da47d3b673cb4ba5f36b45d860816"
+    },
+    {
+      "path": "js/views/review.js",
+      "before": "146865af636b0aca12291f407ea67f1ed8bfc5c9c5a9c1aa310dbc899481cf41",
+      "after": "2ede8521f7165b57e38a78f4041e45b2804649cc739cab6b5519249e771caa3c"
+    },
+    {
+      "path": "js/views/stats.js",
+      "before": "83b2ee0a2e2ee3a1efd97ab61f302d9185e5dbd5dcec8a2b54b0db778d174b6a",
+      "after": "cccfac98c26e8082c076dbd126dbb2196cbabbbd40ff3ecc8c507b675e57a9be"
+    },
+    {
+      "path": "js/views/worksheet.js",
+      "before": "8946a1a951804461964f704a0a00eae4b4485a4ccbe56d3f3adc4bdf01453f80",
+      "after": "ed66dd628cd028262b67794e3f26f07177797a9e8c35db1539e04b11b4ffcc3d"
     },
     {
       "path": "sw.js",
-      "before": "efe64e3e6ad04c62a417e408c29dcce16bb1ffc4b77ae3056a592d5bad6af41a",
-      "after": "121525bab0af022065efda561f07b35512acfaf44a35cc30170878bea6a78438"
+      "before": "121525bab0af022065efda561f07b35512acfaf44a35cc30170878bea6a78438",
+      "after": "c394c35aa18eca6b5c33a997a61dbdf4ce5a8faefc8ee8fec695d7b963a8ae0b"
     }
   ],
   "removedFiles": [],
@@ -143,8 +173,8 @@
     },
     {
       "path": "css/plan.css",
-      "bytes": 12852,
-      "sha256": "7457ac1a92f7455f23c66da4b16707251b818a80a67a81f3566483247490dfd2"
+      "bytes": 15877,
+      "sha256": "0fe791312f265b091662e8ba2154170e87493b05050de5973cae6f4ac9466847"
     },
     {
       "path": "css/stats-settings.css",
@@ -1493,8 +1523,8 @@
     },
     {
       "path": "js/data.js",
-      "bytes": 4380,
-      "sha256": "37be6d9d121a7b49a736731d7f64629fdcacde50343527e111a8686b2d173aed"
+      "bytes": 4504,
+      "sha256": "5d7d8dcbdf40d9a1a0861d51f3d15c2fe0c61694463b77d4459e0331cee20bbd"
     },
     {
       "path": "js/drill-review.js",
@@ -1683,8 +1713,8 @@
     },
     {
       "path": "js/views/family-pack.js",
-      "bytes": 10427,
-      "sha256": "1328ec689d5b95ee9925e0048ba64f2e53c52a55065d6d2e54ca43d626b00a58"
+      "bytes": 10439,
+      "sha256": "5fa5feb95a4384277d43cad9f660147ced26e02134e486fb89204bbdd8987057"
     },
     {
       "path": "js/views/grades.js",
@@ -1693,8 +1723,8 @@
     },
     {
       "path": "js/views/home.js",
-      "bytes": 20139,
-      "sha256": "efabb52a5962ef5e6560901f42551747caf857cf48c058cb6f0fe7d130fac45d"
+      "bytes": 20147,
+      "sha256": "e1e1cdb6fa37f066e316126505c86d284a5f36a2102b066c6b74d404dff92fcd"
     },
     {
       "path": "js/views/mock.js",
@@ -1723,8 +1753,8 @@
     },
     {
       "path": "js/views/review.js",
-      "bytes": 18539,
-      "sha256": "146865af636b0aca12291f407ea67f1ed8bfc5c9c5a9c1aa310dbc899481cf41"
+      "bytes": 18551,
+      "sha256": "2ede8521f7165b57e38a78f4041e45b2804649cc739cab6b5519249e771caa3c"
     },
     {
       "path": "js/views/settings.js",
@@ -1733,8 +1763,8 @@
     },
     {
       "path": "js/views/stats.js",
-      "bytes": 8704,
-      "sha256": "83b2ee0a2e2ee3a1efd97ab61f302d9185e5dbd5dcec8a2b54b0db778d174b6a"
+      "bytes": 8716,
+      "sha256": "cccfac98c26e8082c076dbd126dbb2196cbabbbd40ff3ecc8c507b675e57a9be"
     },
     {
       "path": "js/views/step.js",
@@ -1763,8 +1793,8 @@
     },
     {
       "path": "js/views/worksheet.js",
-      "bytes": 11656,
-      "sha256": "8946a1a951804461964f704a0a00eae4b4485a4ccbe56d3f3adc4bdf01453f80"
+      "bytes": 12522,
+      "sha256": "ed66dd628cd028262b67794e3f26f07177797a9e8c35db1539e04b11b4ffcc3d"
     },
     {
       "path": "js/weakness-analysis.js",
@@ -1788,8 +1818,8 @@
     },
     {
       "path": "sw.js",
-      "bytes": 8007,
-      "sha256": "121525bab0af022065efda561f07b35512acfaf44a35cc30170878bea6a78438"
+      "bytes": 8063,
+      "sha256": "c394c35aa18eca6b5c33a997a61dbdf4ce5a8faefc8ee8fec695d7b963a8ae0b"
     },
     {
       "path": "upper/data/reference-one.json",
@@ -2035,6 +2065,16 @@
       "path": "upper/upper-unicode-note.js",
       "bytes": 1421,
       "sha256": "6650b187fdec742093934a363c35d78424a401b3a1664545706fd1a7166caba5"
+    },
+    {
+      "path": "js/kanji-print.js",
+      "bytes": 5654,
+      "sha256": "0e826ac619cb5dbc0ea417dac9a2d1681f1189c1d7569c18bdfdbaa6d5c86d82"
+    },
+    {
+      "path": "js/views/kanji-print.js",
+      "bytes": 8484,
+      "sha256": "2b4fb236b2a571866d566f4d75566020da6da47d3b673cb4ba5f36b45d860816"
     }
   ],
   "totalBytes": 41202730,
@@ -2112,11 +2152,11 @@
     "privateMaterialsIncluded": false
   },
   "approvalDate": "2026-12-19",
-  "sourceCommit": "7f3d165e9cb16b6b12a25427aa37ea9ce2fac9a6",
-  "verifiedCandidateCommit": "7f3d165e9cb16b6b12a25427aa37ea9ce2fac9a6",
+  "sourceCommit": "f9bea38b4ba24271106addb24ffa1ec930fb1641",
+  "verifiedCandidateCommit": "f9bea38b4ba24271106addb24ffa1ec930fb1641",
   "browserRegression": {
-    "scope": "Diagnostic grade 4 initial layout and vertical kana at 10 viewport sizes, input handoff, composition and Enter",
-    "passed": 10,
+    "scope": "Worksheet generation and key alignment in Chromium, 10 grades (grade 2 with pre-2), 3 formats, 50 and 100 questions",
+    "passed": 60,
     "failed": 0,
     "uncaught": 0
   }
