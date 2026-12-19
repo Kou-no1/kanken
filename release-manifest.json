@@ -1,8 +1,8 @@
 {
   "version": 1,
   "cache": "43",
-  "releaseStatus": "draft",
-  "releaseAllowed": false,
+  "releaseStatus": "public-self-check",
+  "releaseAllowed": true,
   "previousProductionCommit": "598f4a15ac0c47430a1e27904ca356825a66220d",
   "referenceCounts": {
     "pre1": 10510,
@@ -2150,5 +2150,14 @@
     "sampleLinks": 0,
     "onlineOnly": true,
     "privateMaterialsIncluded": false
+  },
+  "approvalDate": "2026-12-19",
+  "sourceCommit": "f9bea38b4ba24271106addb24ffa1ec930fb1641",
+  "verifiedCandidateCommit": "f9bea38b4ba24271106addb24ffa1ec930fb1641",
+  "browserRegression": {
+    "scope": "Worksheet generation and key alignment in Chromium, 10 grades (grade 2 with pre-2), 3 formats, 50 and 100 questions",
+    "passed": 60,
+    "failed": 0,
+    "uncaught": 0
   }
 }
