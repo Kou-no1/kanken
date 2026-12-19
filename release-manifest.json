@@ -1,10 +1,9 @@
 {
   "version": 1,
-  "cache": "41",
+  "cache": "42",
   "releaseStatus": "public-self-check",
   "releaseAllowed": true,
-  "sourceCommit": "b46964ce369f139731a163b180ca7e338247d515",
-  "previousProductionCommit": "918e725639d66dc2114f173e8a0c4d5edce7677e",
+  "previousProductionCommit": "67ff38a427f99c9086ae173c2bb00dbdaf52fecf",
   "referenceCounts": {
     "pre1": 10510,
     "one": 19649
@@ -30,29 +29,24 @@
   "upperServiceWorker": false,
   "changes": [
     {
-      "path": "css/family-guide.css",
-      "before": null,
-      "after": "6bc8beb2c221eb26f2e658d8c95b2d9f72ad1d50a864ed80be68a24fe236571e"
+      "path": "css/diagnostic.css",
+      "before": "140b84fc42c8e7d4a3de87a7eff8778f9ad3fa194bcbe4ccffc8d66938fb8f89",
+      "after": "7496b4d68d7f4828f6b798030d8a62c227fd5ad9e4d99bb1878f2e25bc03961b"
     },
     {
-      "path": "family-guide.html",
-      "before": null,
-      "after": "015ffe7028e4968dcb11ab34e767263dbcec6e905598610312d0c95e4c58a758"
+      "path": "js/kanapad.js",
+      "before": "64c57f7c3cf0d1e1c0d3f698d8a91d9da0e23940055b85bafcc4e6573eb88540",
+      "after": "8cc9a8e5977f1fee1cc80ec207dc01843853a9287bb5bd827106365db6274b07"
     },
     {
-      "path": "js/views/settings.js",
-      "before": "c094c2b40e8dfd78614631e0c333ef00270c2faa474b17b771ae271a78c027da",
-      "after": "ebc5ef25e75412e0972328a3b97bfc473f5f07af69aead4b93cb68fdfd4785c7"
-    },
-    {
-      "path": "js/views/stats.js",
-      "before": "5bab0aefa33dc0b19ef2c6cbad93172135116c8d3d4e739e54e94c861452e17a",
-      "after": "83b2ee0a2e2ee3a1efd97ab61f302d9185e5dbd5dcec8a2b54b0db778d174b6a"
+      "path": "js/views/diagnostic.js",
+      "before": "67cfc52fda2c449cc3aa70779cb6c5fef80da862f56bbbf53d2183aa56fc64a4",
+      "after": "606cadd262915030ecd4c625507d6bd6a080ab8071204d0036951ca9c1486a58"
     },
     {
       "path": "sw.js",
-      "before": "09e0696722d5e73ca76888bdc10273148c754c95915a69b906d71353d83fe891",
-      "after": "efe64e3e6ad04c62a417e408c29dcce16bb1ffc4b77ae3056a592d5bad6af41a"
+      "before": "efe64e3e6ad04c62a417e408c29dcce16bb1ffc4b77ae3056a592d5bad6af41a",
+      "after": "121525bab0af022065efda561f07b35512acfaf44a35cc30170878bea6a78438"
     }
   ],
   "removedFiles": [],
@@ -109,8 +103,8 @@
     },
     {
       "path": "css/diagnostic.css",
-      "bytes": 4812,
-      "sha256": "140b84fc42c8e7d4a3de87a7eff8778f9ad3fa194bcbe4ccffc8d66938fb8f89"
+      "bytes": 8917,
+      "sha256": "7496b4d68d7f4828f6b798030d8a62c227fd5ad9e4d99bb1878f2e25bc03961b"
     },
     {
       "path": "css/drill.css",
@@ -1564,8 +1558,8 @@
     },
     {
       "path": "js/kanapad.js",
-      "bytes": 3885,
-      "sha256": "64c57f7c3cf0d1e1c0d3f698d8a91d9da0e23940055b85bafcc4e6573eb88540"
+      "bytes": 4233,
+      "sha256": "8cc9a8e5977f1fee1cc80ec207dc01843853a9287bb5bd827106365db6274b07"
     },
     {
       "path": "js/learning-nav.js",
@@ -1674,8 +1668,8 @@
     },
     {
       "path": "js/views/diagnostic.js",
-      "bytes": 15844,
-      "sha256": "67cfc52fda2c449cc3aa70779cb6c5fef80da862f56bbbf53d2183aa56fc64a4"
+      "bytes": 17475,
+      "sha256": "606cadd262915030ecd4c625507d6bd6a080ab8071204d0036951ca9c1486a58"
     },
     {
       "path": "js/views/drill-review.js",
@@ -1795,7 +1789,7 @@
     {
       "path": "sw.js",
       "bytes": 8007,
-      "sha256": "efe64e3e6ad04c62a417e408c29dcce16bb1ffc4b77ae3056a592d5bad6af41a"
+      "sha256": "121525bab0af022065efda561f07b35512acfaf44a35cc30170878bea6a78438"
     },
     {
       "path": "upper/data/reference-one.json",
@@ -2117,12 +2111,12 @@
     "onlineOnly": true,
     "privateMaterialsIncluded": false
   },
-  "approvalDate": "2026-12-13",
-  "verifiedCandidateCommit": "5e3a21f9480ff4eeb37fe97c53d120cdb7dfcaf1",
-  "qaCommit": "bc54be146c809736224eb1331833202e8e6e0292",
-  "qaRunId": 49032685695,
+  "approvalDate": "2026-12-19",
+  "sourceCommit": "7f3d165e9cb16b6b12a25427aa37ea9ce2fac9a6",
+  "verifiedCandidateCommit": "7f3d165e9cb16b6b12a25427aa37ea9ce2fac9a6",
   "browserRegression": {
-    "passed": 446,
+    "scope": "Diagnostic grade 4 initial layout and vertical kana at 10 viewport sizes, input handoff, composition and Enter",
+    "passed": 10,
     "failed": 0,
     "uncaught": 0
   }

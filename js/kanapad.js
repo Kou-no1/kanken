@@ -51,9 +51,13 @@ export function createKanaPad(container, input, options = {}) {
   input.autocomplete = 'off';
   input.spellcheck = false;
   container.classList.add('kana-pad');
+  // 五十音表の空きマスを残し、や・ゆ・よを各母音に揃える。
+  const keys = options.vertical
+    ? Array.from('あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもや ゆ よらりるれろわをんー ')
+    : KANA_KEYS;
   container.innerHTML = `
     <div class="kana-grid" aria-label="50音かなパッド">
-      ${KANA_KEYS.map((kana) => `<button type="button" data-kana="${kana}" aria-label="${kana}">${kana}</button>`).join('')}
+      ${keys.map((kana) => kana === ' ' ? '<span aria-hidden="true"></span>' : `<button type="button" data-kana="${kana}" aria-label="${kana}">${kana}</button>`).join('')}
     </div>
     <div class="kana-tools" aria-label="文字の変換と削除">
       <button type="button" data-convert="dakuten">゛<span>濁点</span></button>

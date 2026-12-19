@@ -67,6 +67,30 @@ export async function renderDiagnostic({ outlet, signal }) {
   const questions = await loadBaseYomiQuestions();
   if (signal?.aborted) return undefined;
   let pad = null;
+  let keyboard = false;
+  const modePicker = `
+    <div class="diagnostic-mode" role="group" aria-label="入力方法">
+      <button type="button" data-mode="tap">タップ</button>
+      <button type="button" data-mode="keyboard">キーボード</button>
+    </div>`;
+
+  function bindMode(input) {
+    const buttons = outlet.querySelectorAll('.diagnostic-mode button');
+    function apply() {
+      buttons.forEach(button => button.setAttribute('aria-pressed', String(keyboard === (button.dataset.mode === 'keyboard'))));
+      if (!input) return;
+      outlet.querySelector('.kana-pad-host').hidden = keyboard;
+      input.readOnly = !keyboard;
+      input.inputMode = keyboard ? 'text' : 'none';
+      input.placeholder = keyboard ? 'かなで入力・Enterで回答' : 'よみをタップ';
+      if (keyboard) input.focus({ preventScroll: true });
+    }
+    buttons.forEach(button => button.addEventListener('click', () => {
+      keyboard = button.dataset.mode === 'keyboard';
+      apply();
+    }));
+    apply();
+  }
   let ticker = null;
   let active = false;
   let answered = false;
@@ -123,9 +147,11 @@ export async function renderDiagnostic({ outlet, signal }) {
           <div><h2>知っている読みは、すばやく卒業。</h2><p>既習${profile.baseKanjiCount}字の確認問題を、一問ずつ進めます。3秒以内の正解は既知として外し、3秒を超えた読みや誤答だけを復習へ送ります。</p>
           <dl class="diagnostic-summary"><div><dt>診断済み</dt><dd>${diagnosed}問</dd></div><div><dt>見つかった穴</dt><dd>${data.holes.length}問</dd></div><div><dt>残り</dt><dd>${remaining}問</dd></div></dl>
           <p class="source-note">問題の音訓と用例は、文化庁「常用漢字表」由来です。熟語全体の表層音ではなく、親字の基底の音訓を答えます。</p>
+          ${modePicker}
           <div class="button-row"><button type="button" class="primary-button" data-start-diagnostic>${continued ? '続きから始める' : `${durationMinutes}分診断を始める`}</button><a class="secondary-button" href="#/home">ホームへ</a></div></div>
         </article>
       </section>`;
+    bindMode();
     outlet.querySelector('[data-start-diagnostic]').addEventListener('click', startSession, { once: true });
   }
 
@@ -183,20 +209,28 @@ export async function renderDiagnostic({ outlet, signal }) {
         <div class="progress-track"><span style="width:${(cursor / questions.length) * 100}%"></span></div>
         <article class="card diagnostic-question-card">
           <div class="speed-meter" data-speed-meter><span data-speed-fill></span><strong data-speed-label>3.0秒</strong></div>
-          <p class="question-instruction">用例を手掛かりに、親字の音訓を答えましょう</p>
+          <div class="diagnostic-prompt">
           <h1 id="diagnostic-question">${escapeHtml(question.targetChar)}</h1>
-          <p class="diagnostic-examples">用例：${escapeHtml((question.examples || []).join('・') || question.targetChar)}</p>
-          <label class="kana-answer"><span>よみを入力</span><input type="text" readonly inputmode="none" maxlength="20" aria-label="かなで答える"></label>
+          <p class="diagnostic-examples">この字のよみは？<br>用例：${escapeHtml((question.examples || []).join('・') || question.targetChar)}</p>
+          </div>
+          ${modePicker}
+          <label class="kana-answer"><input type="text" readonly inputmode="none" maxlength="20" aria-label="かなで答える"></label>
           <div class="kana-pad-host"></div>
           <div class="diagnostic-actions"><button type="button" class="secondary-button" data-unknown>わからない</button><button type="button" class="primary-button" data-submit-diagnostic>答える</button></div>
           <div class="feedback" hidden aria-live="polite"></div><div class="question-bottom"></div>
         </article>
       </section>`;
     const input = outlet.querySelector('input');
-    pad = createKanaPad(outlet.querySelector('.kana-pad-host'), input);
+    pad = createKanaPad(outlet.querySelector('.kana-pad-host'), input, { vertical: true });
+    bindMode(input);
+    input.addEventListener('keydown', event => {
+      if (!keyboard || event.key !== 'Enter' || event.isComposing || event.keyCode === 229) return;
+      event.preventDefault();
+      if (!event.repeat) outlet.querySelector('[data-submit-diagnostic]').click();
+    });
     outlet.querySelector('[data-exit-diagnostic]').addEventListener('click', renderLanding, { once: true });
     outlet.querySelector('[data-submit-diagnostic]').addEventListener('click', () => {
-      if (input.value) completeQuestion(question, input.value, false);
+      if (input.value.trim()) completeQuestion(question, input.value.trim(), false);
     });
     outlet.querySelector('[data-unknown]').addEventListener('click', () => completeQuestion(question, '', true), { once: true });
     updateTimers();
@@ -240,6 +274,8 @@ export async function renderDiagnostic({ outlet, signal }) {
     });
     if (!known) addToSrs(`question:${question.id}`, { source: 'diagnostic' });
     pad.setDisabled(true);
+    outlet.querySelector('.kana-answer input').readOnly = true;
+    outlet.querySelectorAll('.diagnostic-mode, .kana-pad-host, .diagnostic-actions').forEach(el => { el.hidden = true; });
     outlet.querySelectorAll('[data-submit-diagnostic], [data-unknown]').forEach((button) => { button.disabled = true; });
     const feedback = outlet.querySelector('.feedback');
     feedback.hidden = false;
@@ -249,6 +285,7 @@ export async function renderDiagnostic({ outlet, signal }) {
       : `<strong>${correct ? '正解ですが、学び直しへ' : '読みの穴を見つけました'}</strong><p>答え：${escapeHtml(question.answer)}（${(responseMs / 1000).toFixed(1)}秒）</p><p>通常のSRSキューに追加しました。</p>`;
     const bottom = outlet.querySelector('.question-bottom');
     bottom.innerHTML = '<button type="button" class="primary-button" data-next-diagnostic>次の問題へ</button>';
+    if (keyboard) bottom.querySelector('button').focus({ preventScroll: true });
     bottom.querySelector('[data-next-diagnostic]').addEventListener('click', renderQuestion, { once: true });
   }
 
