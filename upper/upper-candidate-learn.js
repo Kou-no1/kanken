@@ -1,4 +1,5 @@
 // 出典付き自己確認版の学習画面。級別保存を維持する。
+import {wordDrillPanel} from './word-drill-view.js';
 import {homophonePanel} from './homophone-view.js';
 import {upperUnicodeNote} from './upper-unicode-note.js';
 import {readingContextNote,readingContextPanel} from './upper-reading-context.js';
@@ -85,6 +86,7 @@ function draw(){
  const begin=(cards,type,selection)=>{field='all';sessionSeen.clear();if(type==='mock-review')mockSelection=selection||null;start(cards,type);};
  const startWords=type=>cards=>{field='all';mode='free';sessionSeen.clear();start(cards,type);};
  if(view==='home')area.append(upperHomePanel({pool,grade,state,host,onNavigate:navigate,onStart:(cards,nextMode)=>{field='all';mode=nextMode;limit=10;sessionSeen.clear();start(cards);}}));
+ if(view==='relations'||view==='correction')area.append(wordDrillPanel({grade,pool,topic:view}));
  if(view==='homophones')area.append(homophonePanel({pool,grade}));
  if(view==='fields')area.append(...fieldPanels());
  if(view==='words')area.append(readingContextPanel({pool,grade,onStart:startWords('reading-context')}),idiomContextPanel({pool,grade,onStart:startWords('idiom-context')}));

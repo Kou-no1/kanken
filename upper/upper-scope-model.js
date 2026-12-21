@@ -2,6 +2,7 @@
 import {GRADE_LABELS,FIELD_LABELS,matchesStudyField} from './learn-state.js';
 export const OFFICIAL_OVERVIEW='https://www.kanken.or.jp/kanken/grades/overview/';
 export const OVERVIEW_CHECKED='2026-12-11';
+import {wordDrills} from './word-drills.js';
 import {homophoneItems} from './homophones.js';
 const definitions=[
  ['reading','漢字・漢語の読み',['dict-on','dict-kun','voc-read'],'辞書の読みを自己確認。文章中での使い分け・級別範囲は未確認。'],
@@ -9,9 +10,9 @@ const definitions=[
  ['idioms','四字熟語',['yoji-dict-read','yoji-dict-write'],'表記・読みを練習。一部の読みカードに辞書参照付きの意味・用例・由来の補足があります。意味・文脈・比較・故事・構成の限定的な自己確認も収録（採点・保存なし）。公式形式の意味問題は未確認。'],
  ['special','熟字訓・当て字',['jukujikun','special-gikun','special-ateji'],'辞書・付表の読み候補。公式出題対象は未確認。'],
  ['kokuji','国字',['kokuji-read','kokuji-write'],'読み・表記の出典参照。独自説明・例文は人的校閲未完了。'],
- ['relations','対義語・類義語',[],'校閲を終えた教材のみ追加する予定。現候補では練習できない。'],
+ ['relations','対義語・類義語',[],'対義語と類義語を各12問。四択で意味の関係を確認できます。'],
  ['homophones','同音・同訓異字',[],'同じ読みの二語を例文で比較。独自の二択練習で、結果は保存しません。'],
- ['correction','誤字訂正',[],'誤字を訂正する専用問題は現候補にない。'],
+ ['correction','誤字訂正',[],'文中の誤った一字を見つけ、正しい字に直す二段階の練習です。'],
  ['proverbs','故事成語・諺',[],'意味・典拠を確認した教材は現候補にない。'],
  ['classics','古典的文章',[],'古典の文脈内で読む・書く教材は現候補にない。'],
  ['variants','複数の漢字表記・字体',[],'許容字体や旧字体の公式照合は未完了。現候補に専用問題はない。'],
@@ -23,8 +24,8 @@ export function upperScopeReport(pool,grade){
  const rows=definitions.filter(d=>grade==='one'||d[0]!=='geo').map(([id,label,fields,note])=>{
   const counts=fields.map(field=>({field,label:FIELD_LABELS[field],count:pool.reference.filter(q=>matchesStudyField(q,field,pool.specialGroups)).length})).filter(f=>f.count>0);
   const count=pool.reference.filter(q=>fields.some(f=>matchesStudyField(q,f,pool.specialGroups))).length;
-  if(id==='homophones'){
-   const questions=homophoneItems(pool,grade).length;
+  if(['homophones','relations','correction'].includes(id)){
+   const questions=id==='homophones'?homophoneItems(pool,grade).length:wordDrills(pool,grade,id).length;
    if(questions)return {id,label,count,questions,status:'context-practice',fields:counts,note};
   }
   return {id,label,count,status:count?'reference-practice':'not-included',fields:counts,note};

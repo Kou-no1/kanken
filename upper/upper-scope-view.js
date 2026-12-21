@@ -16,10 +16,10 @@ export function upperScopePanel({pool,grade,onNavigate,onChoose}){
    const grid=el('div',undefined,'learn-grid');
    for(const row of r.rows){
     const card=el('article',undefined,'diagnostic-row');card.dataset.scopeId=row.id;card.dataset.scopeStatus=row.status;
-    card.append(el('h3',row.label),el('strong',row.questions?'例文練習 '+row.questions+'問':row.count?'出典付き練習 '+row.count.toLocaleString('ja-JP')+'枚':'この候補では未収録'),el('p',row.note,'hint'));
+    card.append(el('h3',row.label),el('strong',row.questions?'独自練習 '+row.questions+'問':row.count?'出典付き練習 '+row.count.toLocaleString('ja-JP')+'枚':'この候補では未収録'),el('p',row.note,'hint'));
     if(row.questions){
-     const b=el('button','同音・同訓異字を練習');b.type='button';
-     b.addEventListener('click',()=>onNavigate('homophones'));card.append(b);
+     const b=el('button',row.label+'を練習');b.type='button';
+     b.addEventListener('click',()=>onNavigate(row.id));card.append(b);
     }
     for(const f of row.fields){const b=el('button',f.label+'を練習（'+f.count.toLocaleString('ja-JP')+'枚）');b.type='button';b.dataset.scopeField=f.field;b.addEventListener('click',()=>onChoose(f.field));card.append(b);}
     grid.append(card);
