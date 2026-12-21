@@ -1,3 +1,4 @@
+import {extra} from './exam-extra.js';
 import {series} from './exam-series.js';
 import {content} from './exam-content.js';
 import {wordDrills} from './word-drills.js';
@@ -11,14 +12,15 @@ const lines=(s,points)=>s.split('\n').map(line=>{
  return {prompt,answer,points};
 });
 const bank=list=>list.slice().sort().join('　');
-export const rounds=[1,2,3,4,5];
+export const rounds=Object.freeze(Array.from({length:10},(_,i)=>i+1));
+const serial=n=>String(n).padStart(2,'0');
 export function roundNumber(search){
  const n=Number(new URLSearchParams(search).get('round'));
  return rounds.includes(n)?n:1;
 }
 export function examKey(grade,round){
  if(!['pre1','one'].includes(grade)||!rounds.includes(round))throw Error('模試指定不正');
- return 'kanken_exam_'+grade+'_0'+round+'_v2';
+ return 'kanken_exam_'+grade+'_'+serial(round)+'_v2';
 }
 function expand(raw,passage=false){
  const answers=[];
@@ -32,7 +34,7 @@ function expand(raw,passage=false){
 }
 function form(grade,round){
  if(round===1)return content[grade];
- const data=series[grade][round-2];
+ const data=round<=5?series[grade][round-2]:extra[grade][round-6];
  return {...data,...expand(data.passage,true),on:expand(data.on),kun:expand(data.kun),
   outside:data.outside&&expand(data.outside),sayings:expand(data.sayings),written:expand(data.write)};
 }
@@ -72,7 +74,7 @@ export function buildExam(grade,pool,round=1){
   return {prompt:q.line.replace('＿','【'+katakana(q.card.answer)+'】'),answer:word,points:2};
  }));
  if(pre){
-  add(3,'誤字訂正','文中の誤字を探し、正しい漢字一字だけを書く。各2点。',x.correct.split(' ').map(word=>{
+  add(3,'誤字訂正','文中の誤字を探し、正しい漢字一字だけを書く。各2点。',x.fixes?rows(x.fixes).map(([prompt,answer,note])=>({prompt,answer,note,points:2})):x.correct.split(' ').map(word=>{
    const q=get(word);
    return {prompt:q.line.replace('＿',q.wrong),answer:word[q.position],note:q.wrong+' → '+word,points:2};
   }));
@@ -102,7 +104,9 @@ export function buildExam(grade,pool,round=1){
   add(4,'熟字訓・当て字','読みを書く。1〜5はひらがな、6〜10は片仮名で答える。各1点。',rows(x.special).map(([prompt,answer])=>({prompt,answer,points:1})));
   pair(4);
  }
- const pairs=x.relations.split(' ').map(word=>relations.find(q=>q.word===word));
+ const pairs=x.relationRows?rows(x.relationRows).map(([prompt,word,answer],i)=>({
+  prompt,word,kind:i<5?'対義語':'類義語',card:{answer}
+ })):x.relations.split(' ').map(word=>relations.find(q=>q.word===word));
  add(5,'対義語・類義語','1〜5は対義語、6〜10は類義語。語群から選んで漢字で書く。各2点。',pairs.map(q=>({prompt:q.kind+'　'+q.prompt,answer:q.word,points:2})),bank([...pairs.map(q=>q.word==='懈怠'?'けだい':q.card.answer),'かんれい','きょうじゅ']));
  add(5,'故事・成語・諺','【　】を漢字で書く。送り仮名は含めない。各2点。',lines(x.sayings,2));
  const key=x.passageKey.split(' '),passage=[];
@@ -114,7 +118,7 @@ export function buildExam(grade,pool,round=1){
  add(6,'文章題','〔　〕内の片仮名は漢字で書き（各2点）、漢字は読みを書く（各1点）。送り仮名は含めない。',passage,text);
  const totals=pre?[30,10,10,10,40,10,30,20,20,20]:[30,40,10,30,10,10,20,20,30];
  if(items.length!==130||sections.length!==totals.length||sections.some((s,i)=>s.total!==totals[i])||items.some(q=>!q.answer||!q.prompt||q.prompt.includes('＿')))throw Error('模試の構成が不正です');
- return {grade,round,label:(pre?'準1級':'1級')+'　第'+round+'回',id:grade+'-0'+round+'-v2',items,sections};
+ return {grade,round,label:(pre?'準1級':'1級')+'　第'+round+'回',id:grade+'-'+serial(round)+'-v2',items,sections};
 }
 export function score(exam,marks){
  const bySection=exam.sections.map(s=>s.questions.reduce((sum,q)=>sum+(marks[q.index]===true?q.points:0),0));
