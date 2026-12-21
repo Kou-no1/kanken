@@ -1,4 +1,5 @@
 // 和紙の学習手帳を入口に、次の一歩と六つの目的を選ぶ。文字は実データから表示する。
+import {reviewPlan,reviewWarning} from './drill-review.js';
 import {upperHomePlan,QUICK_LIMIT} from './upper-home-model.js';
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
 const fmt=n=>n.toLocaleString('ja-JP');
@@ -48,6 +49,10 @@ export function upperHomePanel({pool,grade,state,host,onStart,onNavigate}){
  const todayCount=plan.today.length,reviewCount=plan.review.length;
  const todayNote=state?(todayCount?(plan.metrics.due?'復習期限が来た語から優先します。':'まだ確認していない語から始めます。'):'今日のおすすめは確認済みです。分野を選んで自由に練習できます。'):'記録を変更せず、見本を確認できます。';
  s.append(button('today',todayCount?'今日の'+todayCount+'枚を始める':'今日のおすすめは確認済み',todayNote,()=>onStart(plan.today,plan.todayMode),!todayCount,'まずはここから・最大'+QUICK_LIMIT+'枚'));
+ const review=reviewPlan(grade);
+ const reviewButton=shortcut('drill-review','苦手の自動復習　今 '+review.due.length+'問',review.error?reviewWarning:'選択式の苦手 '+review.all.length+'問を保存中。復習の時期が来た問題を優先します。',()=>go('drill-review'),false,'drill-review');
+ reviewButton.style.width='100%';
+ s.append(reviewButton);
  const quick=el('div',undefined,'upper-home-shortcuts');
  quick.append(shortcut('review',state?'期限が来た語を復習する（'+fmt(plan.metrics.due)+'枚）':'記録なしで確認中',state?(reviewCount?'最大'+reviewCount+'枚をすぐに確認':'期限が来たカードはありません'):'保存済み記録を保護しています',()=>onStart(plan.review,'review'),!reviewCount));
  quick.append(shortcut('homophones','同音・同訓異字を練習する','同じ読みの二語を文で使い分ける。6問から。',()=>go('homophones'),false,'homophones'));

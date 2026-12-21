@@ -11,10 +11,10 @@ for(const grade of ['pre1','one']){
  const report=upperScopeReport(pool,grade);
  for(const topic of Object.keys(topics))test(grade+' '+topic,()=>{
   const items=textItems(grade,topic);
-  assert.equal(items.length,12);
-  assert.equal(report.rows.find(r=>r.id===topic).questions,12);
+  assert.equal(items.length,24);
+  assert.equal(report.rows.find(r=>r.id===topic).questions,24);
   assert.deepEqual(readUpperRoute(upperRouteHref('https://example.org/learn.html',grade,topic)),{grade,view:topic});
-  assert.equal(new Set(items.map(q=>q.kind+q.prompt)).size,12);
+  assert.equal(new Set(items.map(q=>q.kind+q.prompt)).size,24);
   for(const q of items){
    assert.ok(q.note && q.source && q.kind && q.answer && q.prompt);
    assert.doesNotMatch(q.note+q.url,/undefined|null/);

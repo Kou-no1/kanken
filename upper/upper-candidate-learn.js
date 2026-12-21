@@ -1,4 +1,5 @@
 // 出典付き自己確認版の学習画面。級別保存を維持する。
+import {reviewHub} from './drill-review-view.js';
 import {wordDrillPanel} from './word-drill-view.js';
 import {homophonePanel} from './homophone-view.js';
 import {upperUnicodeNote} from './upper-unicode-note.js';
@@ -85,6 +86,7 @@ function draw(){
  if(error)area.append(el('p',error,'error'));
  const begin=(cards,type,selection)=>{field='all';sessionSeen.clear();if(type==='mock-review')mockSelection=selection||null;start(cards,type);};
  const startWords=type=>cards=>{field='all';mode='free';sessionSeen.clear();start(cards,type);};
+ if(view==='drill-review')area.append(reviewHub({pool,grade}));
  if(view==='home')area.append(upperHomePanel({pool,grade,state,host,onNavigate:navigate,onStart:(cards,nextMode)=>{field='all';mode=nextMode;limit=10;sessionSeen.clear();start(cards);}}));
  if(['relations','correction','proverbs','classics','variants'].includes(view))area.append(wordDrillPanel({grade,pool,topic:view}));
  if(view==='homophones')area.append(homophonePanel({pool,grade}));

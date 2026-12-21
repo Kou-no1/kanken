@@ -1,8 +1,9 @@
+import {prioritize,saveDrill,reviewPlan,reviewWarning} from './drill-review.js';
 import {topics,textItems} from './text-drills.js';
 import {wordDrills} from './word-drills.js';
 import {el,action,shuffle} from './practice-ui.js';
 
-export function wordDrillPanel({pool,grade,topic}){
+export function wordDrillPanel({pool,grade,topic,reviewItems,returnReview}){
  const config=topics[topic];
  const items=config?textItems(grade,topic):wordDrills(pool,grade,topic);
  const relation=topic==='relations';
@@ -20,31 +21,32 @@ export function wordDrillPanel({pool,grade,topic}){
   const buttons=el('div',null,'learn-grid');
   const guide=config?config[1]:relation?'反対の意味を持つ語、または意味が近い語を四つから選びます。':'文中の【　】には一字だけ誤りがあります。誤った字を見つけてから、正しい字を選びます。両方が合えば正解です。';
   body.replaceChildren(el('p',guide),buttons);
+  body.append(el('p',reviewPlan(grade).error?reviewWarning:'苦手問題は級ごとにこの端末に保存します。期限の来た問題から優先して出題します。','hint'));
   if(!items.length){body.append(el('p','教材を確認できません。再読み込みしてください。'));return;}
   function add(label,list,n){
-   const b=action('',()=>run(shuffle(list).slice(0,n)),'learn-choice');
+   const b=action('',()=>run(prioritize(shuffle(list),grade,topic).slice(0,n)),'learn-choice');
    b.append(el('strong',label),el('small',n+'問'));
    buttons.append(b);
   }
   if(config){
-   for(const side of [0,1])add(config[side+2],items.filter(q=>q.side===side),6);
+   for(const side of [0,1])add(config[side+2],items.filter(q=>q.side===side),items.length/2);
    const all=action('',()=>{
     const order=shuffle(items.filter(q=>q.side===0));
-    run(order.concat(order.map(q=>items.find(other=>other.side===1&&q.pair===other.pair))));
+    run(prioritize(order.concat(order.map(q=>items.find(other=>other.side===1&&q.pair===other.pair))),grade,topic));
    },'learn-choice');
-   all.append(el('strong','両方を練習'),el('small','12問'));
+   all.append(el('strong','両方を練習'),el('small',items.length+'問'));
    buttons.append(all);
-   body.append(el('p','各問の解説から出典を開けます。独自の練習で、結果は保存されません。','hint'));
+   body.append(el('p','各問の解説から出典を開けます。独自の練習です。','hint'));
    return;
   }
   if(relation){
-   for(const kind of ['対義語','類義語'])add(kind+'だけ',items.filter(q=>q.kind===kind),12);
+   for(const kind of ['対義語','類義語'])add(kind+'だけ',items.filter(q=>q.kind===kind),items.length/2);
   }else add('短く練習',items,12);
-  add(relation?'両方を練習':'全問に挑戦',items,24);
+  add(relation?'両方を練習':'全問に挑戦',items,items.length);
   add('まずはお試し',items,6);
-  body.append(el('p','正答語の表記・読みはJMdict、問題と解説は独自編集です。結果はこの画面だけで確認でき、学習記録や検定には反映されません。','hint'));
+  body.append(el('p','正答語の表記・読みはJMdict、問題と解説は独自編集です。カードや検定とは別の記録です。','hint'));
  }
- function reset(){menu();focus(title);}
+ function reset(){if(returnReview)returnReview();else{menu();focus(title);}}
  function run(list){
   const missed=[];
   let index=0;
@@ -53,7 +55,7 @@ export function wordDrillPanel({pool,grade,topic}){
    const heading=el('h3',(index+1)+' / '+list.length+' 問　'+q.kind);
    const prompt=el('p',null,'context-line');
    const step=el('p'),options=el('div',null,'learn-grid'),feedback=el('div');
-   body.replaceChildren(heading,prompt,step,options,feedback,action('練習を選び直す',reset));
+   body.replaceChildren(heading,prompt,step,options,feedback,action(returnReview?'苦手リストへ':'練習を選び直す',reset));
    function choices(values,fn){
     options.replaceChildren();
     for(const value of values){
@@ -61,12 +63,15 @@ export function wordDrillPanel({pool,grade,topic}){
      options.append(b);
     }
    }
+   let earlyMiss='';
    function show(ok,message){
     if(!ok)missed.push(q);
     options.remove();
     step.remove();
     const result=el('h3',ok?'正解！':'もう一度確認しよう');
     feedback.append(result,el('p',message));
+    const saved=earlyMiss||saveDrill(grade,topic,q,ok);
+    if(saved)feedback.append(el('p',saved,'hint'));
     const note=el('p',null,'learn-note');
     const source=el('details');
     if(config){
@@ -107,6 +112,7 @@ export function wordDrillPanel({pool,grade,topic}){
     const bad=q.wrong[q.position],correct=q.word[q.position];
     choices([...q.wrong],letter=>{
      const found=letter===bad;
+     if(!found)earlyMiss=saveDrill(grade,topic,q,false);
      gap.textContent='【'+q.wrong.replace(bad,'□')+'】';
      step.textContent=(found?'その通り！':'「'+letter+'」は合っています。')+'誤りは「'+bad+'」です。② □に入る字を選ぼう。';
      choices(shuffle(q.choices),replacement=>{
@@ -134,11 +140,11 @@ export function wordDrillPanel({pool,grade,topic}){
      body.append(el('p',text+'（'+q.card.answer+'）','learn-note'));
     }
    }else body.append(el('p','全問正解！'));
-   body.append(action('練習を選び直す',reset));
+   body.append(action(returnReview?'苦手リストへ':'練習を選び直す',reset));
    focus(result);
   }
   ask();
  }
- menu();
+ if(reviewItems?.length)run(reviewItems);else menu();
  return section;
 }

@@ -12,14 +12,14 @@ for(const grade of ['pre1','one']){
  const words=new Set(pool.reference.map(q=>q.word));
  for(const topic of ['relations','correction'])test(grade+' '+topic,()=>{
   const items=wordDrills(pool,grade,topic);
-  assert.equal(items.length,24);
-  assert.equal(new Set(items.map(q=>q.word)).size,24);
-  assert.equal(report.rows.find(r=>r.id===topic).questions,24);
+  assert.equal(items.length,48);
+  assert.equal(new Set(items.map(q=>q.word)).size,48);
+  assert.equal(report.rows.find(r=>r.id===topic).questions,48);
   assert.equal(wordDrills(pool,grade==='one'?'pre1':'one',topic).length,0);
   assert.deepEqual(readUpperRoute(upperRouteHref('https://example.org/learn.html',grade,topic)),{grade,view:topic});
   if(topic==='relations'){
-   for(const kind of ['対義語','類義語'])assert.equal(items.filter(q=>q.kind===kind).length,12);
-   assert.equal(new Set(items.map(q=>q.prompt)).size,24);
+   for(const kind of ['対義語','類義語'])assert.equal(items.filter(q=>q.kind===kind).length,24);
+   assert.equal(new Set(items.map(q=>q.prompt)).size,48);
   }
   for(const q of items){
    assert.equal(q.card.word,q.word);
