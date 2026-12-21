@@ -36,12 +36,12 @@ for(const grade of ['pre1','one']){
  });
 }
 for(const grade of ['pre1','one']){
- test(grade+' 全5回の構成・設問の重複・保存先・別回の答案拒否',()=>{
+ test(grade+' 全10回の構成・設問の重複・保存先・別回の答案拒否',()=>{
   const pool=hydrateReferencePool(JSON.parse(readFileSync(new URL('../upper/data/reference-'+grade+'.json',import.meta.url))),grade);
   const first=buildExam(grade,pool);
   const prompts=new Set();
-  assert.deepEqual(rounds,[1,2,3,4,5]);
-  assert.equal(new Set(rounds.map(n=>examKey(grade,n))).size,5);
+  assert.deepEqual(rounds,[1,2,3,4,5,6,7,8,9,10]);
+  assert.equal(new Set(rounds.map(n=>examKey(grade,n))).size,10);
   assert.equal(examKey(grade,1),'kanken_exam_'+grade+'_01_v2');
   for(const n of rounds){
    const e=buildExam(grade,pool,n);
@@ -56,9 +56,9 @@ for(const grade of ['pre1','one']){
    }
    if(n>1)assert.throws(()=>restore(e,JSON.stringify(newAttempt(first,60000))));
   }
-  assert.equal(prompts.size,650);
-  assert.equal(roundNumber('?round=6'),1);
-  assert.throws(()=>buildExam(grade,pool,6));
+  assert.equal(prompts.size,1300);
+  assert.equal(roundNumber('?round=11'),1);
+  assert.throws(()=>buildExam(grade,pool,11));
  });
 }
 test('校閲版の語群と解答の整合、旧答案との分離',()=>{
@@ -90,4 +90,61 @@ test('校閲版の語群と解答の整合、旧答案との分離',()=>{
    assert.equal(score(e,attempt.marks).total,200);
   }
  }
+});
+
+test('第6〜10回の校閲確認：語群・一字訓・訂正箇所・解答の露出',async()=>{
+ const {extra}=await import('../upper/exam-extra.js');
+ for(const grade of ['pre1','one']){
+  const pool=hydrateReferencePool(JSON.parse(readFileSync(new URL('../upper/data/reference-'+grade+'.json',import.meta.url))),grade);
+  for(const round of rounds.slice(5)){
+   const e=buildExam(grade,pool,round);
+   const data=extra[grade][round-6];
+   const section=name=>e.sections.find(s=>s.name===name);
+   assert.equal(examKey(grade,round),'kanken_exam_'+grade+'_'+String(round).padStart(2,'0')+'_v2');
+   for(const q of e.items){
+    assert.doesNotMatch(q.prompt+q.answer,/[?？→]/);
+    if(q.points===2 && /^[一-龥]{2,}$/.test(q.answer)){
+     assert.ok(!e.items.some(other=>other.prompt.includes(q.answer)),e.label+q.no+q.answer);
+    }
+   }
+   for(const [k,name] of [['relationRows','対義語・類義語'],['select','語選択書き取り']]){
+    if(!data[k])continue;
+    const group=section(name).extra.split('　');
+    assert.equal(new Set(group).size,group.length);
+    data[k].split('／').forEach((row,i)=>{
+     const [,answer,hint]=row.split(' ');
+     assert.ok(group.includes(hint));
+     assert.equal(section(name).questions[i].answer,answer);
+    });
+   }
+   const y=section('四字熟語');
+   data.idiom.split(' ').forEach((entry,i)=>{
+    const [word,hint]=entry.split(':');
+    const q=y.questions[i];
+    assert.equal(q.prompt.replace('□□',q.answer),word);
+    assert.ok(y.extra.split('\n')[0].split('　').includes(hint));
+   });
+   const pairs=section('熟語と一字訓').questions;
+   for(let j=1;j<pairs.length;j+=2){
+    const q=pairs[j];
+    assert.ok(pairs[j-1].prompt.includes(q.prompt[0]));
+    assert.ok(q.answer.endsWith(q.prompt.slice(1)));
+   }
+   if(grade==='pre1'){
+    for(const {prompt,note,answer} of section('誤字訂正').questions){
+     const candidates=Array.from(prompt,(_,i)=>prompt.slice(0,i)+answer+prompt.slice(i+1));
+     assert.equal(candidates.filter(s=>s.includes(note)).length,1,note);
+    }
+   }
+  }
+ }
+});
+
+test('準1級第10回の一朝一夕は読みと語義が一致する',()=>{
+ const pool=hydrateReferencePool(JSON.parse(readFileSync(new URL('../upper/data/reference-pre1.json',import.meta.url))),'pre1');
+ const exam=buildExam('pre1',pool,10);
+ const q=exam.items.find(q=>q.note==='一朝一夕');
+ assert.equal(q.answer,'いっちょういっせき');
+ assert.match(q.prompt,/短い期間/);
+ assert.equal(exam.id,'pre1-10-v2');
 });
