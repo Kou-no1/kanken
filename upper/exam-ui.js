@@ -1,14 +1,14 @@
-import {buildExam,newAttempt,restore,score,submit} from './exam-model.js';
+import {roundNumber,rounds,examKey,buildExam,newAttempt,restore,score,submit} from './exam-model.js';
 import {loadReferenceCandidate} from './upper-candidate-pool.js';
 import {el,action} from './practice-ui.js';
 import {labels,renderSheets} from './exam-print.js';
 
 const grade=new URLSearchParams(location.search).get('grade')==='one'?'one':'pre1';
 const app=document.querySelector('#app'),sheets=document.querySelector('#sheets');
-const key='kanken_exam_'+grade+'_01_v1';
+const round=roundNumber(location.search),key=examKey(grade,round);
 const other=document.querySelector('#switch');
 other.textContent=(grade==='one'?'準1級':'1級')+'へ';
-other.href='exam.html?grade='+(grade==='one'?'pre1':'one');
+other.href='exam.html?grade='+(grade==='one'?'pre1':'one')+'&round='+round;
 document.querySelector('#back').href='learn.html?grade='+grade;
 document.querySelector('#practice').href='mock.html?grade='+grade;
 let exam,state,raw=null,unavailable=false,started=false,printKind='questions';
@@ -43,7 +43,7 @@ function clock(){
 function printMenu(){
  const panel=el('section',null,'panel');
  const grid=el('div',null,'action-grid');
- panel.append(el('h2','紙で受ける・PDFに保存'),el('p','A4縦・倍率100％・ヘッダーとフッターなしを推奨。解答用紙は記入用の白紙です。問題6枚、解答用紙2枚、解答例2枚。'),grid);
+ panel.append(el('h2','紙で受ける・PDFに保存'),el('p','A4縦・倍率100％・ヘッダーとフッターなしを推奨。解答用紙は記入用の白紙です。問題6枚、解答用紙2枚、赤字解答付き6枚。'),grid);
  for(const kind of ['set','questions','answers','key']){
   const b=action(labels[kind],()=>{
    if(kind==='key'&&state?.mode==='taking')return;
@@ -62,7 +62,19 @@ function home(){
  started=false;
  const panel=el('section',null,'panel');
  const title=el('h2',exam.label+'　／　60分・130問・200点');
- panel.append(title,el('p','2026年度第2回の大問別配点を参考にした独自の記述式模試です。問題文や一部の解答方法、横書きの紙面は独自構成です。公式合否は判定しません。'));
+ const chooser=el('nav',null,'rounds');
+ chooser.setAttribute('aria-label','模擬検定の回を選ぶ');
+ for(const n of rounds){
+  const a=el('a','第'+n+'回');a.href='exam.html?grade='+grade+'&round='+n;
+  if(n===round)a.setAttribute('aria-current','page');
+  try{
+   const saved=JSON.parse(localStorage.getItem(examKey(grade,n)));
+   const name={taking:saved?.end>Date.now()?'受検中':'採点待ち',marking:'採点中',result:'採点済'};
+   if(saved&&name[saved.mode])a.append(el('small',name[saved.mode]));
+  }catch{}
+  chooser.append(a);
+ }
+ panel.append(title,chooser,el('p','2026年度第2回の大問別配点を参考にした独自の記述式模試です。問題文や一部の解答方法、縦書きの紙面は独自構成です。公式合否は判定しません。'));
  panel.append(el('p','端末で受ける場合は入力欄に記入します。制限時間になると自動提出し、解答例と見比べて自己採点できます。'));
  const row=el('div',null,'row');
  if(state){
@@ -71,10 +83,10 @@ function home(){
   if(state.mode==='taking'){const timer=el('b');timer.id='time';row.append(timer);}
  }
  const start=action(state?'最初から受け直す':'60分で始める',()=>{
-  if(state&&!confirm('この級の第1回の答案と得点を置き換えますか？ 問題は同じです。'))return;
+  if(state&&!confirm(exam.label+'の答案と得点を置き換えますか？ 問題は同じです。'))return;
   state=newAttempt(exam,Date.now());save();work();
  },state?'':'primary');
- start.dataset.begin='';row.append(start);panel.append(row,el('p','各級の最新答案1回分をこのブラウザに保存します。画面を閉じても制限時間は進みます。既存の100問の練習検定とは別の記録です。'));
+ start.dataset.begin='';row.append(start);panel.append(row,el('p','級・回ごとの最新答案をこのブラウザに保存します。画面を閉じても制限時間は進みます。既存の100問の練習検定とは別の記録です。'));
  const details=el('details');
  details.append(el('summary','大問と配点を見る'));
  for(const s of exam.sections)details.append(el('p','（'+s.kanji+'）'+s.name+'　'+s.questions.length+'問 ／ '+s.total+'点'));
@@ -154,7 +166,7 @@ function work(){
   }else{
    row.append(el('span','自分　'+(state.answers[i]||'未記入')));
    const mark=el('div',null,'mark');
-   mark.append(el('strong','解答例　'+q.answer+(q.note?'（'+q.note+'）':'')+'　'+q.points+'点'));
+   row.children[1].append(el('strong','解答例　'+q.answer+(q.note?'（'+q.note+'）':'')+'　'+q.points+'点','red-answer'));
    for(const ok of [true,false]){
     const b=action(ok?'○ 正解':'× 誤答',()=>{
      state.marks[i]=ok;
@@ -184,7 +196,7 @@ function result(){
  panel.append(grid,action('模試トップ',home));
  const missed=exam.items.filter(q=>!state.marks[q.index]);
  const details=el('details');details.append(el('summary','間違い・未記入を確認（'+missed.length+'問）'));
- for(const q of missed)details.append(el('p',q.no+'　'+q.prompt+' → '+q.answer));
+ for(const q of missed){const p=el('p',q.no+'　'+q.prompt);p.append(el('strong','解答例　'+q.answer,'red-answer'));details.append(p);}
  panel.append(details);
  app.replaceChildren(warning,panel,printMenu());
 }
@@ -193,7 +205,7 @@ window.addEventListener('beforeprint',()=>{
 });
 window.addEventListener('afterprint',()=>{printKind='questions';sheets.replaceChildren();});
 try{
- exam=buildExam(grade,await loadReferenceCandidate(grade));
+ exam=buildExam(grade,await loadReferenceCandidate(grade),round);
  try{raw=localStorage.getItem(key);state=restore(exam,raw);}catch{disableSaving();}
  home();setInterval(clock,500);
  window.addEventListener('pageshow',clock);
