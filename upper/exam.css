@@ -1,0 +1,71 @@
+nav,.row,.toolbar{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+nav a{display:inline-flex;align-items:center;min-height:46px}
+main{padding-top:0}
+h1{font-size:clamp(1.5rem,5vw,2rem)}
+h3{font-size:1.05rem}
+.primary{background:#164863;color:white;border:1px solid #123a50}
+.action-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:.65rem;margin:14px 0}
+.action-grid button{min-height:58px}
+.toolbar{position:sticky;top:0;z-index:2;background:var(--paper);padding:8px 0;border-bottom:1px solid var(--line);justify-content:space-between}
+.toolbar b{font-variant-numeric:tabular-nums;font-size:1.3rem}
+.toolbar .urgent,.warning{color:#a62d1b;font-weight:bold}
+.exam-nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,148px),1fr));gap:6px;margin:12px 0}
+.exam-nav button{text-align:left;font-size:.96rem}
+.exam-nav small{display:block;font-weight:400}
+.item{display:grid;grid-template-columns:3.5rem 1fr minmax(170px,31%);align-items:center;gap:8px;border-top:1px solid var(--line);padding:.85rem 0;scroll-margin-top:110px}
+.item span,.extra{font-family:'Noto Serif CJK JP','Yu Mincho',serif;font-size:1.12rem;line-height:1.95;overflow-wrap:anywhere}
+.item input{width:100%;min-width:0}
+.item .mark{grid-column:2/-1;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.mark button{min-width:80px}
+.extra{padding:14px;background:var(--paper);white-space:pre-line}
+#work{scroll-margin-top:100px}
+#sheets{display:none}
+@media(max-width:650px){
+ .item{grid-template-columns:3rem 1fr}
+ .item input{grid-column:1/-1}
+ .item .mark{grid-column:1/-1}
+ .toolbar{font-size:.85rem;gap:4px}
+ .toolbar b{font-size:1rem}
+ .toolbar button{padding:5px;min-height:44px}
+}
+@media(prefers-color-scheme:dark){.toolbar .urgent,.warning{color:#ffb49f}}
+@page{size:A4 portrait;margin:10mm}
+@media print{
+ :root,body{color-scheme:light;background:white;color:#111;margin:0;padding:0}
+ body>header,body>main{display:none!important}
+ #sheets{display:block}
+ .sheet{position:relative;break-after:page;height:275mm;width:100%;font:11pt/1.5 'Noto Serif CJK JP','Yu Mincho',serif}
+ .sheet:last-child{break-after:auto}
+ .folio,.sheet-foot{display:flex;justify-content:space-between;align-items:center;font:10pt/1.6 sans-serif;border-bottom:.5mm solid;padding-bottom:2mm}
+ .folio strong{font-size:13pt}
+ .sheet-foot{position:absolute;bottom:0;width:100%;font-size:8pt;border-top:.25mm solid;border-bottom:0;padding:1mm 0 0}
+ .sheet h2{font:700 12pt/1.6 sans-serif;margin:4mm 0 1mm;background:#eee;border-left:1mm solid;padding-left:2mm}
+ .sheet p{margin:1mm 0 3mm}
+ .sheet .guide,.instructions{font:10pt/1.6 sans-serif}
+ .sheet .instructions{margin:3mm 0}
+ .bank,.passage{white-space:pre-line;padding:2mm;border:.25mm solid;line-height:1.9}
+ .sheet .passage{font-size:14pt;line-height:2.35;padding:6mm}
+ .print-list{display:grid;gap:1.4mm 5mm}
+ .print-list.two{grid-template-columns:1fr 1fr}
+ .print-list>div{display:flex;min-height:7mm;align-items:baseline}
+ .print-list b,.answer-grid b{font:700 9pt sans-serif;flex:none;width:12mm}
+ .answer-grid{display:grid;grid-template-rows:repeat(22,10.9mm);grid-template-columns:repeat(3,1fr);grid-auto-flow:column;column-gap:3mm}
+ .answer-grid>div{display:flex;align-items:center;border:.25mm solid #555;margin-top:-.25mm;min-width:0}
+ .answer-grid b{display:grid;place-items:center;border-right:.25mm solid;height:100%}
+ .answer-grid span{flex:1;text-align:center;line-height:1.15;font-size:10pt;overflow-wrap:anywhere}
+ .answer-grid small{font:8pt sans-serif;padding:0 1mm}
+}
+.exam-nav [aria-current]{background:#164863;color:white}
+.item[data-open] b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+@media(prefers-color-scheme:dark){.toolbar .urgent,.warning{color:#ffb49f}}
+@media print{
+ .sheet{width:99%;margin:auto}
+ .page-1.questions .print-list>div{min-height:11.5mm}
+ .page-2.questions .print-list>div,.page-3.questions .print-list>div,.page-4.questions .print-list>div{min-height:9mm}
+ .sheet .passage{padding:8mm;line-height:2.55}
+ .sheet .print-list{font-size:11.5pt}
+ .sheet .print-list b{font-size:9.5pt}
+ .sheet .bank{word-break:keep-all;overflow-wrap:anywhere}
+ .answer-grid{grid-template-rows:repeat(22,10.7mm)}
+ .answer-grid>div{border:.32mm solid #333}
+}

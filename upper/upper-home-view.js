@@ -53,6 +53,8 @@ export function upperHomePanel({pool,grade,state,host,onStart,onNavigate}){
  const reviewButton=shortcut('drill-review','苦手の自動復習　今 '+review.due.length+'問',review.error?reviewWarning:'選択式の苦手 '+review.all.length+'問を保存中。復習の時期が来た問題を優先します。',()=>go('drill-review'),false,'drill-review');
  reviewButton.style.width='100%';
  s.append(reviewButton);
+ const exam=content(el('a',undefined,'upper-home-choice pack-link'),'mock','本番形式の模擬検定','60分・130問・200点。問題用紙・解答用紙を印刷できます。');
+ exam.href='exam.html?grade='+grade;exam.dataset.homeAction='exam';s.append(exam);
  const quick=el('div',undefined,'upper-home-shortcuts');
  quick.append(shortcut('review',state?'期限が来た語を復習する（'+fmt(plan.metrics.due)+'枚）':'記録なしで確認中',state?(reviewCount?'最大'+reviewCount+'枚をすぐに確認':'期限が来たカードはありません'):'保存済み記録を保護しています',()=>onStart(plan.review,'review'),!reviewCount));
  quick.append(shortcut('homophones','同音・同訓異字を練習する','同じ読みの二語を文で使い分ける。6問から。',()=>go('homophones'),false,'homophones'));

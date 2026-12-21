@@ -95,6 +95,8 @@ function draw(){
  if(view==='plan')area.append(diagnosticPanel({grade,pool,state,settingsCache,onStart:begin}));
  if(view==='final-review')area.append(finalReviewPanel({grade,pool,state,onStart:begin,targetSelection:mockSelection}));
  if(view==='paper'){
+  const examLink=el('a','本番形式の模擬検定｜問題用紙・解答用紙・解答例を印刷','pack-link');
+  examLink.href='exam.html?grade='+grade;area.append(examLink);
   const pack=studyPackPanel({pool,grade,state,host,referenceOnly:true,onNavigate:navigate});area.append(pack,studyBookletPanel({pool,grade}),pocketCardPanel({pool,grade,state}),studyPaperPanel({pool,grade,state}));
   const details=pack.querySelector('details');if(details)details.open=true;
  }
