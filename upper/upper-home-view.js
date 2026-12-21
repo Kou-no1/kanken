@@ -50,6 +50,7 @@ export function upperHomePanel({pool,grade,state,host,onStart,onNavigate}){
  s.append(button('today',todayCount?'今日の'+todayCount+'枚を始める':'今日のおすすめは確認済み',todayNote,()=>onStart(plan.today,plan.todayMode),!todayCount,'まずはここから・最大'+QUICK_LIMIT+'枚'));
  const quick=el('div',undefined,'upper-home-shortcuts');
  quick.append(shortcut('review',state?'期限が来た語を復習する（'+fmt(plan.metrics.due)+'枚）':'記録なしで確認中',state?(reviewCount?'最大'+reviewCount+'枚をすぐに確認':'期限が来たカードはありません'):'保存済み記録を保護しています',()=>onStart(plan.review,'review'),!reviewCount));
+ quick.append(shortcut('homophones','同音・同訓異字を練習する','同じ読みの二語を文で使い分ける。6問から。',()=>go('homophones'),false,'homophones'));
  s.append(quick,el('h3','目的から選ぶ'));
  const tiles=el('div',undefined,'upper-home-grid');
  tiles.append(destination('fields','fields','分野を選んで練習する','読み・書き取り・四字熟語から、好きな内容を。'),destination('words','words','読み・意味・文脈をつなぐ','難読語の用法、四字熟語の意味・故事を確かめる。'),destination('diagnostic','plan','学習の進め方を決める',state?'6分野の自己確認から、今日の練習と計画へ。':'記録を確認できないため診断・計画は利用できません。',!state));

@@ -57,3 +57,8 @@
 .upper-evidence [aria-pressed=true]{outline:3px solid #b87500;outline-offset:-3px}
 .upper-evidence-detail{padding:12px;border:1px solid var(--line);border-radius:12px}
 @media(max-width:480px){.upper-evidence-results,.upper-evidence-metrics,.upper-evidence-source-grid{grid-template-columns:1fr}}
+.homophones .context-line{font-size:clamp(1.2rem,3vw,1.65rem);line-height:1.9}
+.homophones .context-line strong{color:#174e66;background:#fff2c6}
+.homophones .word-choice{min-height:76px;font-size:1.7rem}
+.homophones .learn-grid,.homophones details,.homophones .learn-action{margin-block:1rem}
+.homophones .learn-note strong{font-size:1.2rem}

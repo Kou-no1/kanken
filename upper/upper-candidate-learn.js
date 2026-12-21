@@ -1,4 +1,5 @@
 // 出典付き自己確認版の学習画面。級別保存を維持する。
+import {homophonePanel} from './homophone-view.js';
 import {upperUnicodeNote} from './upper-unicode-note.js';
 import {readingContextNote,readingContextPanel} from './upper-reading-context.js';
 import {idiomContextNote,idiomContextPanel} from './upper-idiom-context.js';
@@ -84,6 +85,7 @@ function draw(){
  const begin=(cards,type,selection)=>{field='all';sessionSeen.clear();if(type==='mock-review')mockSelection=selection||null;start(cards,type);};
  const startWords=type=>cards=>{field='all';mode='free';sessionSeen.clear();start(cards,type);};
  if(view==='home')area.append(upperHomePanel({pool,grade,state,host,onNavigate:navigate,onStart:(cards,nextMode)=>{field='all';mode=nextMode;limit=10;sessionSeen.clear();start(cards);}}));
+ if(view==='homophones')area.append(homophonePanel({pool,grade}));
  if(view==='fields')area.append(...fieldPanels());
  if(view==='words')area.append(readingContextPanel({pool,grade,onStart:startWords('reading-context')}),idiomContextPanel({pool,grade,onStart:startWords('idiom-context')}));
  if(view==='plan')area.append(diagnosticPanel({grade,pool,state,settingsCache,onStart:begin}));
@@ -95,7 +97,7 @@ function draw(){
  if(view==='progress')area.append(upperProgressPanel({pool,grade,state,onStart:(cards,type)=>{field='all';mode=type==='goal'?'recommended':'review';sessionSeen.clear();start(cards);},onPlan:()=>navigate('plan')}));
  if(view==='corrected-appendix')area.append(appendixReviewPanel({pool,grade,state,onStart:startWords('appendix-review')}));
  if(view==='upper-scope'){
-  const scope=upperScopePanel({pool,grade,onChoose:id=>{field=id;sessionSeen.clear();navigate('fields');const target=host.querySelector('[data-field="'+id+'"]');target?.focus({preventScroll:true});target?.scrollIntoView({block:'center',behavior:'auto'});}});
+  const scope=upperScopePanel({pool,grade,onNavigate:navigate,onChoose:id=>{field=id;sessionSeen.clear();navigate('fields');const target=host.querySelector('[data-field="'+id+'"]');target?.focus({preventScroll:true});target?.scrollIntoView({block:'center',behavior:'auto'});}});
   area.append(scope,el('p','この自己確認版は公式の級別範囲・別解・採点を保証しません。意味・用例の校閲前カード、大問別の編集教材、校閲作業画面は含みません。国字の読み・表記は出典参照ですが、説明・例文は独自編集です。','learn-note'));
   const details=scope.querySelector('details');if(details)details.open=true;
   area.append(upperEvidencePanel({pool,grade}));
