@@ -66,3 +66,9 @@
 .word-drill .word-choice{font-family:"BIZ UDPGothic","Yu Gothic",sans-serif}
 .word-drill .learn-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,110px),1fr))}
 .word-drill .learn-grid:has(.learn-choice){grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr))}
+.word-drill[data-drill="proverbs"] .learn-grid:has(.word-choice),
+.word-drill[data-drill="classics"] .learn-grid:has(.word-choice){grid-template-columns:1fr}
+.word-drill:is([data-drill="proverbs"],[data-drill="classics"]) .word-choice{font-size:clamp(1.1rem,3vw,1.4rem);min-height:60px;white-space:normal;overflow-wrap:anywhere}
+.word-drill[data-drill="variants"] .word-choice{font-size:2.5rem}
+.word-drill .context-line small{font-size:1rem}
+.word-drill details a{display:inline-block;padding:12px 0;overflow-wrap:anywhere}

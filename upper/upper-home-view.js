@@ -53,7 +53,10 @@ export function upperHomePanel({pool,grade,state,host,onStart,onNavigate}){
  quick.append(shortcut('homophones','同音・同訓異字を練習する','同じ読みの二語を文で使い分ける。6問から。',()=>go('homophones'),false,'homophones'));
  quick.append(
   shortcut('relations','対義語・類義語を練習する','反対の意味、近い意味の語を四択で探す。',()=>go('relations'),false,'relations'),
-  shortcut('correction','誤字を見つけて直す','文中の一字を見つけて、正しい字に直す。',()=>go('correction'),false,'correction')
+  shortcut('correction','誤字を見つけて直す','文中の一字を見つけて、正しい字に直す。',()=>go('correction'),false,'correction'),
+  shortcut('proverbs','故事成語・ことわざ','場面に合う表現と、その読みを選ぶ。',()=>go('proverbs'),false,'proverbs'),
+  shortcut('classics','古典の一節を読む',(grade==='one'?'『方丈記』':'『枕草子』')+'の読みと意味を確かめる。',()=>go('classics'),false,'classics'),
+  shortcut('variants','旧字体・異体字','二つの字体を見比べて覚える。',()=>go('variants'),false,'variants')
  );
  quick.classList.add('upper-drill-links');
  s.append(quick,el('h3','目的から選ぶ'));

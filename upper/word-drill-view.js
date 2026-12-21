@@ -1,11 +1,14 @@
+import {topics,textItems} from './text-drills.js';
 import {wordDrills} from './word-drills.js';
 import {el,action,shuffle} from './practice-ui.js';
 
 export function wordDrillPanel({pool,grade,topic}){
- const items=wordDrills(pool,grade,topic);
+ const config=topics[topic];
+ const items=config?textItems(grade,topic):wordDrills(pool,grade,topic);
  const relation=topic==='relations';
  const section=el('section',null,'panel homophones word-drill');
- const title=el('h2',relation?'対義語・類義語':'誤字訂正');
+ section.dataset.drill=topic;
+ const title=el('h2',config?config[0]:relation?'対義語・類義語':'誤字訂正');
  const body=el('div');
  section.append(title,body);
  function focus(node){
@@ -15,13 +18,24 @@ export function wordDrillPanel({pool,grade,topic}){
  }
  function menu(){
   const buttons=el('div',null,'learn-grid');
-  const guide=relation?'反対の意味を持つ語、または意味が近い語を四つから選びます。':'文中の【　】には一字だけ誤りがあります。誤った字を見つけてから、正しい字を選びます。両方が合えば正解です。';
+  const guide=config?config[1]:relation?'反対の意味を持つ語、または意味が近い語を四つから選びます。':'文中の【　】には一字だけ誤りがあります。誤った字を見つけてから、正しい字を選びます。両方が合えば正解です。';
   body.replaceChildren(el('p',guide),buttons);
   if(!items.length){body.append(el('p','教材を確認できません。再読み込みしてください。'));return;}
   function add(label,list,n){
    const b=action('',()=>run(shuffle(list).slice(0,n)),'learn-choice');
    b.append(el('strong',label),el('small',n+'問'));
    buttons.append(b);
+  }
+  if(config){
+   for(const side of [0,1])add(config[side+2],items.filter(q=>q.side===side),6);
+   const all=action('',()=>{
+    const order=shuffle(items.filter(q=>q.side===0));
+    run(order.concat(order.map(q=>items.find(other=>other.side===1&&q.pair===other.pair))));
+   },'learn-choice');
+   all.append(el('strong','両方を練習'),el('small','12問'));
+   buttons.append(all);
+   body.append(el('p','各問の解説から出典を開けます。独自の練習で、結果は保存されません。','hint'));
+   return;
   }
   if(relation){
    for(const kind of ['対義語','類義語'])add(kind+'だけ',items.filter(q=>q.kind===kind),12);
@@ -54,16 +68,31 @@ export function wordDrillPanel({pool,grade,topic}){
     const result=el('h3',ok?'正解！':'もう一度確認しよう');
     feedback.append(result,el('p',message));
     const note=el('p',null,'learn-note');
-    note.append(el('strong',q.word+'（'+q.card.answer+'）'),el('br'),q.note);
     const source=el('details');
-    source.append(el('summary','正答語の表記・読みの出典'),el('p','JMdict #'+q.card.sourceIds.join('、#'),'hint'));
+    if(config){
+     note.textContent=q.note;
+     const link=el('a',q.source+'を開く（別タブ）');
+     link.href=q.url;link.target='_blank';link.rel='noopener noreferrer';
+     source.append(el('summary','出典と参考資料'),link);
+    }else{
+     note.append(el('strong',q.word+'（'+q.card.answer+'）'),el('br'),q.note);
+     source.append(el('summary','正答語の表記・読みの出典'),el('p','JMdict #'+q.card.sourceIds.join('、#'),'hint'));
+    }
     feedback.append(note,source,action(index+1===list.length?'結果を見る':'次の問題へ',()=>{
      if(!body.contains(feedback))return;
      if(++index<list.length)ask();else finish();
     },'learn-action'));
     focus(result);
    }
-   if(relation){
+   if(config){
+    prompt.textContent=q.prompt;
+    if(topic==='classics')prompt.prepend(el('small',q.source),el('br'));
+    step.textContent=topic==='variants'?'対応する一字を選ぼう。':topic==='classics'?'【　】の'+q.kind+'を選ぼう。':q.side?'読みを選ぼう。':'この意味に合う表現を選ぼう。';
+    choices(shuffle(q.choices),selected=>{
+     const ok=selected===q.answer;
+     show(ok,(ok?'':'選んだ答えは「'+selected+'」。')+'答えは「'+q.answer+'」です。');
+    });
+   }else if(relation){
     prompt.append(el('strong',q.prompt));
     step.textContent=q.kind==='対義語'?'反対の意味の語を選ぼう。':'意味が最も近い語を選ぼう。';
     choices(shuffle(q.choices),selected=>{
@@ -97,6 +126,10 @@ export function wordDrillPanel({pool,grade,topic}){
    if(missed.length){
     body.append(action('間違えた'+missed.length+'問を解き直す',()=>run(shuffle(missed)),'learn-action'));
     for(const q of missed){
+     if(config){
+      body.append(el('p',q.kind+'　'+q.prompt+' → '+q.answer,'learn-note'));
+      continue;
+     }
      const text=relation?q.kind+'　'+q.prompt+' → '+q.word:q.line.replace('＿','【'+q.word+'】');
      body.append(el('p',text+'（'+q.card.answer+'）','learn-note'));
     }
