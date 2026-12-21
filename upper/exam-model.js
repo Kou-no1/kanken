@@ -18,7 +18,7 @@ export function roundNumber(search){
 }
 export function examKey(grade,round){
  if(!['pre1','one'].includes(grade)||!rounds.includes(round))throw Error('模試指定不正');
- return 'kanken_exam_'+grade+'_0'+round+'_v1';
+ return 'kanken_exam_'+grade+'_0'+round+'_v2';
 }
 function expand(raw,passage=false){
  const answers=[];
@@ -97,13 +97,13 @@ export function buildExam(grade,pool,round=1){
  const options=meanings.map(q=>q.note);
  const distractors=x.distract?x.distract.split(' '):idioms.map(q=>q.word).filter(w=>!options.includes(w)&&!x.idiom.includes(w)).slice(-3);
  add(pre?4:3,'四字熟語','1〜10は語群Ａから選んで□□を漢字二字で埋める。11〜15は意味に合う四字熟語を語群Ｂから選び、全体の読みを書く。各2点。',[...yoji,...meanings],
- 'Ａ　'+bank(hints.length?[...hints,'てんち','ひゃくせん']:(pre?'しゅうしょう けんど しゃくし けんきょう ようとう しょうたん じしつ けんこう もこ じゃくやく きかい しんき':'いっき かんかん きょうしゅ ぎょくせき がりゅう きょくせつ せんきん まいしん さべん そそう けんご しゅうちゅう').split(' '))+'\nＢ　'+bank([...options,...distractors]));
+ 'Ａ　'+bank(hints.length?[...hints,'てんち','ひゃくせん']:(pre?'しゅうしょう けんど しゃくし けんきょう ようとう しょうたん じしつ けんこう もこ じゃくやく きかい しんき':'いっき かんかん きょうしゅ ぎょくせき がりょう きょくせつ せんきん まいしん さべん そそう けんご しゅうちゅう').split(' '))+'\nＢ　'+bank([...options,...distractors]));
  if(!pre){
   add(4,'熟字訓・当て字','読みを書く。1〜5はひらがな、6〜10は片仮名で答える。各1点。',rows(x.special).map(([prompt,answer])=>({prompt,answer,points:1})));
   pair(4);
  }
  const pairs=x.relations.split(' ').map(word=>relations.find(q=>q.word===word));
- add(5,'対義語・類義語','1〜5は対義語、6〜10は類義語。語群から選んで漢字で書く。各2点。',pairs.map(q=>({prompt:q.kind+'　'+q.prompt,answer:q.word,points:2})),bank([...pairs.map(q=>q.card.answer),'かんれい','きょうじゅ']));
+ add(5,'対義語・類義語','1〜5は対義語、6〜10は類義語。語群から選んで漢字で書く。各2点。',pairs.map(q=>({prompt:q.kind+'　'+q.prompt,answer:q.word,points:2})),bank([...pairs.map(q=>q.word==='懈怠'?'けだい':q.card.answer),'かんれい','きょうじゅ']));
  add(5,'故事・成語・諺','【　】を漢字で書く。送り仮名は含めない。各2点。',lines(x.sayings,2));
  const key=x.passageKey.split(' '),passage=[];
  const text=x.passage.replace(/【(.*?)】/g,(_,word)=>{
@@ -114,7 +114,7 @@ export function buildExam(grade,pool,round=1){
  add(6,'文章題','〔　〕内の片仮名は漢字で書き（各2点）、漢字は読みを書く（各1点）。送り仮名は含めない。',passage,text);
  const totals=pre?[30,10,10,10,40,10,30,20,20,20]:[30,40,10,30,10,10,20,20,30];
  if(items.length!==130||sections.length!==totals.length||sections.some((s,i)=>s.total!==totals[i])||items.some(q=>!q.answer||!q.prompt||q.prompt.includes('＿')))throw Error('模試の構成が不正です');
- return {grade,round,label:(pre?'準1級':'1級')+'　第'+round+'回',id:grade+'-0'+round+'-v1',items,sections};
+ return {grade,round,label:(pre?'準1級':'1級')+'　第'+round+'回',id:grade+'-0'+round+'-v2',items,sections};
 }
 export function score(exam,marks){
  const bySection=exam.sections.map(s=>s.questions.reduce((sum,q)=>sum+(marks[q.index]===true?q.points:0),0));

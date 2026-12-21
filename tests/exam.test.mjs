@@ -42,7 +42,7 @@ for(const grade of ['pre1','one']){
   const prompts=new Set();
   assert.deepEqual(rounds,[1,2,3,4,5]);
   assert.equal(new Set(rounds.map(n=>examKey(grade,n))).size,5);
-  assert.equal(examKey(grade,1),'kanken_exam_'+grade+'_01_v1');
+  assert.equal(examKey(grade,1),'kanken_exam_'+grade+'_01_v2');
   for(const n of rounds){
    const e=buildExam(grade,pool,n);
    assert.equal(roundNumber('?round='+n),n);
@@ -61,3 +61,33 @@ for(const grade of ['pre1','one']){
   assert.throws(()=>buildExam(grade,pool,6));
  });
 }
+test('校閲版の語群と解答の整合、旧答案との分離',()=>{
+ for(const g of ['pre1','one']){
+  const pool=hydrateReferencePool(JSON.parse(readFileSync(new URL('../upper/data/reference-'+g+'.json',import.meta.url))),g);
+  for(const n of rounds){
+   const e=buildExam(g,pool,n);
+   assert.throws(()=>restore(e,JSON.stringify({...newAttempt(e,0),id:g+'-0'+n+'-v1'})));
+   const section=name=>e.sections.find(s=>s.name===name);
+   const y=section('四字熟語');
+   const [a,b]=y.extra.split('\n').map(s=>s.split('　').slice(1));
+   const rel=section('対義語・類義語');
+   for(const [group,size] of [[a,12],[b,8],[rel.extra.split('　'),12]]){
+    assert.equal(group.length,size);
+    assert.equal(new Set(group).size,size);
+    if(group!==b)for(const word of group)assert.match(word,/^[ぁ-んー]+$/);
+   }
+   for(const q of y.questions.slice(10))assert.ok(b.includes(q.note));
+   for(const q of y.questions.slice(0,10)){
+    assert.equal(q.prompt.replace('□□',q.answer).length,4);
+    if(q.answer==='画竜')assert.ok(a.includes('がりょう'));
+   }
+   rel.questions.forEach((q,i)=>assert.ok(q.prompt.startsWith(i<5?'対義語':'類義語')));
+   if(g==='one'&&n===3)assert.ok(rel.extra.split('　').includes('けだい'));
+   for(const q of e.sections.at(-1).questions)assert.ok(e.sections.at(-1).extra.includes('〔'+q.no+' '+q.prompt.split('　')[1]+'〕'));
+   const attempt=newAttempt(e,0);
+   attempt.answers=e.items.map(q=>q.answer);
+   submit(e,attempt);
+   assert.equal(score(e,attempt.marks).total,200);
+  }
+ }
+});
