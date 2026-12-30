@@ -11,14 +11,23 @@ const hira=s=>/^[ぁ-ゖー]+$/.test(s);
 const kata=s=>/^[ァ-ヶー]+$/.test(s);
 const kanji=s=>/^[\p{Script=Han}々]+$/u.test(s);
 const hasKanji=s=>/\p{Script=Han}/u.test(s);
+const brackets=s=>(s.match(/[【】]/g)||[]).length;
 const marks=s=>[...s.matchAll(/【([^【】]*)】/g)].map(m=>m[1]);
 
 // 大問名ごとの【　】の中身と解答の文字種。現行の出題指示と実データに合わせる。
 const marked={
  '読み':[hasKanji,hira],
  '表外の読み':[hasKanji,hira],
- '書き取り':[kata,hasKanji],
- '故事・成語・諺':[kata,hasKanji]
+ '書き取り':[kata,kanji],
+ '故事・成語・諺':[kata,kanji]
+};
+// 【　】を使わない大問の解答。i は大問内の0始まりの番号。
+const oneKanji=a=>kanji(a)&&[...a].length===1;
+const unmarked={
+ '誤字訂正':oneKanji,
+ '語選択書き取り':kanji,
+ '対義語・類義語':kanji,
+ '四字熟語':(a,i)=>i<10?kanji(a)&&[...a].length===2:hira(a)
 };
 
 // 第1回の文章題は解答キーが本文と別管理。余分なキーは buildExam が黙って捨てる。
@@ -27,18 +36,24 @@ function passageKeyErrors(grade,form){
  return blanks===keys?[]:[grades[grade]+' 第1回 文章題 passageKey: 空欄'+blanks+'件に対して解答'+keys+'件'];
 }
 
+// 出題指示は「送り仮名を含む語」だが、現行データに送り仮名のない設問が1件ある。
+// 教材の扱いは人の校閲で決める。それ以外の欠落は検出する。
+const noOkurigana=new Set(['pre1 3 三-10 雅 みやび']);
+
 function examErrors(exam){
  const errors=[];
  const at=(s,q,field,reason)=>errors.push(grades[exam.grade]+' 第'+exam.round+'回 '+q.no+'（'+s.name+'） '+field+': '+reason);
  for(const s of exam.sections)s.questions.forEach((q,i)=>{
+  if(!marked[s.name]&&brackets(q.prompt))at(s,q,'prompt','使わない大問に【　】がある');
+  if(unmarked[s.name]&&!unmarked[s.name](q.answer,i))at(s,q,'answer','解答の文字種が不正');
   if(marked[s.name]){
    const [inside,answer]=marked[s.name],found=marks(q.prompt);
-   if(found.length!==1||!inside(found[0]))at(s,q,'prompt','【　】の出題箇所が不正');
+   if(brackets(q.prompt)!==2||found.length!==1||!inside(found[0]))at(s,q,'prompt','【　】の出題箇所が不正');
    if(!answer(q.answer))at(s,q,'answer','解答の文字種が不正');
   }
   if(s.name==='文章題'){
    const [kind,word]=q.prompt.split('　');
-   const ok=kind==='書き'?kata(word)&&hasKanji(q.answer)&&q.points===2:
+   const ok=kind==='書き'?kata(word)&&kanji(q.answer)&&q.points===2:
     kind==='読み'&&hasKanji(word)&&hira(q.answer)&&q.points===1;
    if(!ok)at(s,q,'answer','読み書きの区分と解答が対応しない');
   }
@@ -46,17 +61,20 @@ function examErrors(exam){
   if(s.name==='共通の漢字'){
    const parts=q.prompt.split('｜');
    if(parts.length!==2||parts.some(p=>p.split('□').length!==2))at(s,q,'prompt','二つの文に□が一つずつ必要');
-   if(!kanji(q.answer)||[...q.answer].length!==1)at(s,q,'answer','漢字一字が必要');
+   if(!oneKanji(q.answer))at(s,q,'answer','漢字一字が必要');
   }
   if(s.name==='熟語と一字訓'){
    if(!hira(q.answer))at(s,q,'answer','解答の文字種が不正');
    if(i%2){
-    const [head,...okurigana]=q.prompt;
+    const [head,...rest]=q.prompt,okurigana=rest.join('');
     if(!s.questions[i-1].prompt.includes(head))at(s,q,'prompt','直前の熟語にない漢字');
-    if(!q.answer.endsWith(okurigana.join('')))at(s,q,'answer','送り仮名が設問と一致しない');
+    if(!hira(okurigana)&&!noOkurigana.has([exam.grade,exam.round,q.no,q.prompt,q.answer].join(' ')))at(s,q,'prompt','送り仮名がない、または仮名でない');
+    else if(!q.answer.endsWith(okurigana))at(s,q,'answer','送り仮名が設問と一致しない');
    }
   }
  });
+ // 文章題の本文は組み立て後に〔　〕へ置き換わるため、【　】が残れば対応の崩れ。
+ for(const s of exam.sections)if(brackets(s.extra))errors.push(grades[exam.grade]+' 第'+exam.round+'回 '+s.name+' extra: 【　】が残っている');
  return errors;
 }
 
@@ -84,7 +102,12 @@ const broken=[
  ['当て字の片仮名解答がひらがなになる','one',4,'熟字訓・当て字',5,q=>q.answer='かな','answer: 片仮名の解答が必要'],
  ['共通の漢字の□が欠ける','pre1',5,'共通の漢字',0,q=>q.prompt=q.prompt.replace('□',''),'prompt: 二つの文に□が一つずつ必要'],
  ['一字訓の漢字が直前の熟語と対応しない','one',3,'熟語と一字訓',1,q=>q.prompt='山'+q.prompt.slice(1),'prompt: 直前の熟語にない漢字'],
- ['一字訓の送り仮名が解答と合わない','pre1',3,'熟語と一字訓',1,q=>q.answer+='ん','answer: 送り仮名が設問と一致しない']
+ ['一字訓の送り仮名が解答と合わない','pre1',3,'熟語と一字訓',1,q=>q.answer+='ん','answer: 送り仮名が設問と一致しない'],
+ ['開き括弧が重複する','pre1',1,'読み',0,q=>q.prompt='【'+q.prompt,'prompt: 【　】の出題箇所が不正'],
+ ['送り仮名がすべて欠ける','pre1',1,'熟語と一字訓',1,q=>q.prompt=q.prompt[0],'prompt: 送り仮名がない、または仮名でない'],
+ ['書き取りの解答に数字が混じる','pre1',1,'故事・成語・諺',0,q=>q.answer+='123','answer: 解答の文字種が不正'],
+ ['文章題の解答に英字が混じる','pre1',1,'文章題',0,q=>q.answer+='A','answer: 読み書きの区分と解答が対応しない'],
+ ['四字熟語の解答に数字が混じる','one',1,'四字熟語',0,q=>q.answer+='1','answer: 解答の文字種が不正']
 ];
 for(const [name,grade,round,section,index,damage,expected] of broken)test('壊した複製を検出: '+name,()=>{
  const exam=structuredClone(exams[grade][round-1]);
