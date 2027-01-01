@@ -1,0 +1,2945 @@
+{
+  "schema_version": 1,
+  "generated_at_jst": "2026-12-23 03:16:00",
+  "source": {
+    "repository": "Kou-no1/kanken",
+    "current_main": "a3cbb2146c9167dd5443f141fa5715cb085e7533",
+    "legacy_pr": 3,
+    "legacy_head": "86c4426f2855eee24a95db5b9d371bd773aeb619",
+    "merge_base": "b4c6bba01c8ff79ba63c63a4c2d3b292ccce9c29",
+    "ahead_by": 191,
+    "behind_by": 39
+  },
+  "rules": {
+    "current_overlap": "compare_commitsは非同一ファイルだけを返すため、この291件内の完全一致は0。data/grades/3・2.5・2、upper、tests/exam.test.mjsは差分外で現行mainに反映済み。",
+    "not_adopt": "配信・公開証跡、古いworkflow、production直結、現行本体への直接変更は旧PRから移植しない。",
+    "reimplementation_candidate": "候補は機能単位で現行mainへ再設計し、専用PRで個別検証する。"
+  },
+  "counts": {
+    "total": 291,
+    "採用不要": 20,
+    "再実装候補": 271,
+    "現行重複": 0,
+    "by_family": {
+      "四字熟語・文脈・古典": 42,
+      "診断・復習・品質": 69,
+      "形式・紙教材": 70,
+      "字体・国字・字形": 21,
+      "語彙・辞書・関係語": 42,
+      "その他": 2,
+      "生成・検証基盤": 25
+    }
+  },
+  "files": [
+    {
+      "path": ".github/workflows/advanced-yoji-qa.yml",
+      "git_status": "added",
+      "additions": 136,
+      "deletions": 0,
+      "changes": 136,
+      "category": "採用不要",
+      "family": "対象外",
+      "reason": "古い分岐の配信・公開証跡、workflow、production直結、または現行本体への直接変更。旧PRから移植しない。"
+    },
+    {
+      "path": ".github/workflows/verify-public-release.yml",
+      "git_status": "added",
+      "additions": 26,
+      "deletions": 0,
+      "changes": 26,
+      "category": "採用不要",
+      "family": "対象外",
+      "reason": "古い分岐の配信・公開証跡、workflow、production直結、または現行本体への直接変更。旧PRから移植しない。"
+    },
+    {
+      "path": "css/plan.css",
+      "git_status": "modified",
+      "additions": 39,
+      "deletions": 0,
+      "changes": 39,
+      "category": "採用不要",
+      "family": "対象外",
+      "reason": "古い分岐の配信・公開証跡、workflow、production直結、または現行本体への直接変更。旧PRから移植しない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-CLASSICS.md",
+      "git_status": "added",
+      "additions": 47,
+      "deletions": 0,
+      "changes": 47,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-DIAGNOSTIC.md",
+      "git_status": "added",
+      "additions": 8,
+      "deletions": 0,
+      "changes": 8,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-FINAL-REVIEW.md",
+      "git_status": "added",
+      "additions": 8,
+      "deletions": 0,
+      "changes": 8,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-FORMAT-COMPLETION.md",
+      "git_status": "added",
+      "additions": 7,
+      "deletions": 0,
+      "changes": 7,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-FORMAT-EXTRA.md",
+      "git_status": "added",
+      "additions": 9,
+      "deletions": 0,
+      "changes": 9,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-FORMAT-NAVIGATION.md",
+      "git_status": "added",
+      "additions": 8,
+      "deletions": 0,
+      "changes": 8,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-FORMAT.md",
+      "git_status": "added",
+      "additions": 5,
+      "deletions": 0,
+      "changes": 5,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-GLYPH-AUDIT.md",
+      "git_status": "added",
+      "additions": 17,
+      "deletions": 0,
+      "changes": 17,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-MOCK.md",
+      "git_status": "added",
+      "additions": 6,
+      "deletions": 0,
+      "changes": 6,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-PASSAGES.md",
+      "git_status": "added",
+      "additions": 8,
+      "deletions": 0,
+      "changes": 8,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-QUALITY.md",
+      "git_status": "added",
+      "additions": 14,
+      "deletions": 0,
+      "changes": 14,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-RELATIONS.md",
+      "git_status": "added",
+      "additions": 13,
+      "deletions": 0,
+      "changes": 13,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-REVIEW-EXPANDED.md",
+      "git_status": "added",
+      "additions": 8,
+      "deletions": 0,
+      "changes": 8,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-SAMEKUN-GEO.md",
+      "git_status": "added",
+      "additions": 7,
+      "deletions": 0,
+      "changes": 7,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-SPECIAL.md",
+      "git_status": "added",
+      "additions": 8,
+      "deletions": 0,
+      "changes": 8,
+      "category": "再実装候補",
+      "family": "その他",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-SPELLINGS.md",
+      "git_status": "added",
+      "additions": 7,
+      "deletions": 0,
+      "changes": 7,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-STUDY.md",
+      "git_status": "added",
+      "additions": 15,
+      "deletions": 0,
+      "changes": 15,
+      "category": "再実装候補",
+      "family": "その他",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-VOCAB.md",
+      "git_status": "added",
+      "additions": 15,
+      "deletions": 0,
+      "changes": 15,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-YOJI-CONTEXT.md",
+      "git_status": "added",
+      "additions": 14,
+      "deletions": 0,
+      "changes": 14,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-YOJI-DEEP.md",
+      "git_status": "added",
+      "additions": 75,
+      "deletions": 0,
+      "changes": 75,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-EXTENDED-YOJI.md",
+      "git_status": "added",
+      "additions": 10,
+      "deletions": 0,
+      "changes": 10,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-FORMAT-LITERACY.md",
+      "git_status": "added",
+      "additions": 7,
+      "deletions": 0,
+      "changes": 7,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-FORMAT-RESERVE.md",
+      "git_status": "added",
+      "additions": 9,
+      "deletions": 0,
+      "changes": 9,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-GLYPH-TRIAGE.md",
+      "git_status": "added",
+      "additions": 7,
+      "deletions": 0,
+      "changes": 7,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-PERSONAL-POCKET-CARDS.md",
+      "git_status": "added",
+      "additions": 6,
+      "deletions": 0,
+      "changes": 6,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-POCKET-CARDS-QA.md",
+      "git_status": "added",
+      "additions": 7,
+      "deletions": 0,
+      "changes": 7,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-POCKET-CARDS.md",
+      "git_status": "added",
+      "additions": 7,
+      "deletions": 0,
+      "changes": 7,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-STUDY-PACK.md",
+      "git_status": "added",
+      "additions": 7,
+      "deletions": 0,
+      "changes": 7,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-WORKSHEET-QA.md",
+      "git_status": "added",
+      "additions": 4,
+      "deletions": 0,
+      "changes": 4,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-WORKSHEET-V2.7.md",
+      "git_status": "added",
+      "additions": 12,
+      "deletions": 0,
+      "changes": 12,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/DESIGN-YOJI-STUDIO.md",
+      "git_status": "added",
+      "additions": 6,
+      "deletions": 0,
+      "changes": 6,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/INTEGRATED-RELEASE-CHECKLIST.md",
+      "git_status": "added",
+      "additions": 48,
+      "deletions": 0,
+      "changes": 48,
+      "category": "採用不要",
+      "family": "対象外",
+      "reason": "古い分岐の配信・公開証跡、workflow、production直結、または現行本体への直接変更。旧PRから移植しない。"
+    },
+    {
+      "path": "docs/PRODUCTION-RELEASE-2026-12-12.md",
+      "git_status": "added",
+      "additions": 55,
+      "deletions": 0,
+      "changes": 55,
+      "category": "採用不要",
+      "family": "対象外",
+      "reason": "古い分岐の配信・公開証跡、workflow、production直結、または現行本体への直接変更。旧PRから移植しない。"
+    },
+    {
+      "path": "docs/RELEASE-CANDIDATE.md",
+      "git_status": "modified",
+      "additions": 10,
+      "deletions": 0,
+      "changes": 10,
+      "category": "採用不要",
+      "family": "対象外",
+      "reason": "古い分岐の配信・公開証跡、workflow、production直結、または現行本体への直接変更。旧PRから移植しない。"
+    },
+    {
+      "path": "docs/UPPER-REFERENCE-CANDIDATE.md",
+      "git_status": "added",
+      "additions": 142,
+      "deletions": 0,
+      "changes": 142,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "docs/UPPER-RELEASE-AUDIT.md",
+      "git_status": "added",
+      "additions": 10,
+      "deletions": 0,
+      "changes": 10,
+      "category": "採用不要",
+      "family": "対象外",
+      "reason": "古い分岐の配信・公開証跡、workflow、production直結、または現行本体への直接変更。旧PRから移植しない。"
+    },
+    {
+      "path": "docs/production-release-host-2026-12-12.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "採用不要",
+      "family": "対象外",
+      "reason": "古い分岐の配信・公開証跡、workflow、production直結、または現行本体への直接変更。旧PRから移植しない。"
+    },
+    {
+      "path": "js/views/worksheet.js",
+      "git_status": "modified",
+      "additions": 19,
+      "deletions": 12,
+      "changes": 31,
+      "category": "採用不要",
+      "family": "対象外",
+      "reason": "古い分岐の配信・公開証跡、workflow、production直結、または現行本体への直接変更。旧PRから移植しない。"
+    },
+    {
+      "path": "js/worksheet.js",
+      "git_status": "modified",
+      "additions": 26,
+      "deletions": 0,
+      "changes": 26,
+      "category": "採用不要",
+      "family": "対象外",
+      "reason": "古い分岐の配信・公開証跡、workflow、production直結、または現行本体への直接変更。旧PRから移植しない。"
+    },
+    {
+      "path": "sw.js",
+      "git_status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "category": "採用不要",
+      "family": "対象外",
+      "reason": "古い分岐の配信・公開証跡、workflow、production直結、または現行本体への直接変更。旧PRから移植しない。"
+    },
+    {
+      "path": "tools/build-extended-correction.mjs",
+      "git_status": "added",
+      "additions": 28,
+      "deletions": 0,
+      "changes": 28,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/build-extended-format-completion.mjs",
+      "git_status": "added",
+      "additions": 26,
+      "deletions": 0,
+      "changes": 26,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/build-extended-format-extra.mjs",
+      "git_status": "added",
+      "additions": 26,
+      "deletions": 0,
+      "changes": 26,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/build-extended-integrated-candidate.mjs",
+      "git_status": "added",
+      "additions": 100,
+      "deletions": 0,
+      "changes": 100,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/build-extended-production.mjs",
+      "git_status": "added",
+      "additions": 153,
+      "deletions": 0,
+      "changes": 153,
+      "category": "採用不要",
+      "family": "対象外",
+      "reason": "古い分岐の配信・公開証跡、workflow、production直結、または現行本体への直接変更。旧PRから移植しない。"
+    },
+    {
+      "path": "tools/build-extended-reference-candidate.mjs",
+      "git_status": "added",
+      "additions": 47,
+      "deletions": 0,
+      "changes": 47,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/build-extended-relations.mjs",
+      "git_status": "added",
+      "additions": 28,
+      "deletions": 0,
+      "changes": 28,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/build-extended-samekun.mjs",
+      "git_status": "added",
+      "additions": 29,
+      "deletions": 0,
+      "changes": 29,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/build-extended-special.mjs",
+      "git_status": "added",
+      "additions": 34,
+      "deletions": 0,
+      "changes": 34,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/build-extended-spellings.mjs",
+      "git_status": "added",
+      "additions": 31,
+      "deletions": 0,
+      "changes": 31,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/build-extended-vocab.mjs",
+      "git_status": "added",
+      "additions": 42,
+      "deletions": 0,
+      "changes": 42,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/build-extended-yoji.mjs",
+      "git_status": "added",
+      "additions": 33,
+      "deletions": 0,
+      "changes": 33,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/build-glyph-audit.mjs",
+      "git_status": "added",
+      "additions": 11,
+      "deletions": 0,
+      "changes": 11,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/candidate-learn.html",
+      "git_status": "added",
+      "additions": 3,
+      "deletions": 0,
+      "changes": 3,
+      "category": "採用不要",
+      "family": "対象外",
+      "reason": "古い分岐の配信・公開証跡、workflow、production直結、または現行本体への直接変更。旧PRから移植しない。"
+    },
+    {
+      "path": "tools/extended-preview/candidate-mock.html",
+      "git_status": "added",
+      "additions": 3,
+      "deletions": 0,
+      "changes": 3,
+      "category": "採用不要",
+      "family": "対象外",
+      "reason": "古い分岐の配信・公開証跡、workflow、production直結、または現行本体への直接変更。旧PRから移植しない。"
+    },
+    {
+      "path": "tools/extended-preview/candidate-sources.html",
+      "git_status": "added",
+      "additions": 3,
+      "deletions": 0,
+      "changes": 3,
+      "category": "採用不要",
+      "family": "対象外",
+      "reason": "古い分岐の配信・公開証跡、workflow、production直結、または現行本体への直接変更。旧PRから移植しない。"
+    },
+    {
+      "path": "tools/extended-preview/character-compare-model.js",
+      "git_status": "added",
+      "additions": 34,
+      "deletions": 0,
+      "changes": 34,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/character-compare-view.js",
+      "git_status": "added",
+      "additions": 47,
+      "deletions": 0,
+      "changes": 47,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/classics-model.js",
+      "git_status": "added",
+      "additions": 53,
+      "deletions": 0,
+      "changes": 53,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/correction-model.js",
+      "git_status": "added",
+      "additions": 59,
+      "deletions": 0,
+      "changes": 59,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/classics-drafts.json",
+      "git_status": "added",
+      "additions": 486,
+      "deletions": 0,
+      "changes": 486,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/correction-drafts.json",
+      "git_status": "added",
+      "additions": 239,
+      "deletions": 0,
+      "changes": 239,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/correction-one.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/correction-pre1.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/format-completion-drafts.json",
+      "git_status": "added",
+      "additions": 1453,
+      "deletions": 0,
+      "changes": 1453,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/format-completion-one.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/format-completion-pre1.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/format-extra-drafts.json",
+      "git_status": "added",
+      "additions": 417,
+      "deletions": 0,
+      "changes": 417,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/format-extra-one.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/format-extra-pre1.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/geo-names.json",
+      "git_status": "added",
+      "additions": 379,
+      "deletions": 0,
+      "changes": 379,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/glyph-audit.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/glyph-official-notes.json",
+      "git_status": "added",
+      "additions": 60,
+      "deletions": 0,
+      "changes": 60,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/kokuji-reference.json",
+      "git_status": "added",
+      "additions": 200,
+      "deletions": 0,
+      "changes": 200,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/one-practice.json",
+      "git_status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/passages-drafts.json",
+      "git_status": "added",
+      "additions": 479,
+      "deletions": 0,
+      "changes": 479,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/pre1-practice.json",
+      "git_status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/relations-drafts.json",
+      "git_status": "added",
+      "additions": 1535,
+      "deletions": 0,
+      "changes": 1535,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/relations-one.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/relations-pre1.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/samekun-drafts.json",
+      "git_status": "added",
+      "additions": 244,
+      "deletions": 0,
+      "changes": 244,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/samekun-one.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/samekun-pre1.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/special-one.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/special-pre1.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/special-summary.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/spellings-one.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/spellings-pre1.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/vocab-one.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/vocab-pre1.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/vocab-summary.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/yoji-context-drafts.json",
+      "git_status": "added",
+      "additions": 2561,
+      "deletions": 0,
+      "changes": 2561,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/yoji-deep-drafts.json",
+      "git_status": "added",
+      "additions": 238,
+      "deletions": 0,
+      "changes": 238,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/yoji-one.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/yoji-pre1.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/data/yoji-summary.json",
+      "git_status": "added",
+      "additions": 1,
+      "deletions": 0,
+      "changes": 1,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/diagnostic-model.js",
+      "git_status": "added",
+      "additions": 102,
+      "deletions": 0,
+      "changes": 102,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/diagnostic-view.js",
+      "git_status": "added",
+      "additions": 98,
+      "deletions": 0,
+      "changes": 98,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/domain-focus.js",
+      "git_status": "added",
+      "additions": 26,
+      "deletions": 0,
+      "changes": 26,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/final-review-model.js",
+      "git_status": "added",
+      "additions": 68,
+      "deletions": 0,
+      "changes": 68,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/final-review-print.js",
+      "git_status": "added",
+      "additions": 37,
+      "deletions": 0,
+      "changes": 37,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/final-review-view.js",
+      "git_status": "added",
+      "additions": 59,
+      "deletions": 0,
+      "changes": 59,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/format-completion-model.js",
+      "git_status": "added",
+      "additions": 87,
+      "deletions": 0,
+      "changes": 87,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/format-extra-model.js",
+      "git_status": "added",
+      "additions": 104,
+      "deletions": 0,
+      "changes": 104,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/format-literacy-model.js",
+      "git_status": "added",
+      "additions": 182,
+      "deletions": 0,
+      "changes": 182,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/format-model.js",
+      "git_status": "added",
+      "additions": 105,
+      "deletions": 0,
+      "changes": 105,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/format-reserve-model.js",
+      "git_status": "added",
+      "additions": 297,
+      "deletions": 0,
+      "changes": 297,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/format-retry.js",
+      "git_status": "added",
+      "additions": 30,
+      "deletions": 0,
+      "changes": 30,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/format.css",
+      "git_status": "added",
+      "additions": 14,
+      "deletions": 0,
+      "changes": 14,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/format.html",
+      "git_status": "added",
+      "additions": 5,
+      "deletions": 0,
+      "changes": 5,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/format.js",
+      "git_status": "added",
+      "additions": 159,
+      "deletions": 0,
+      "changes": 159,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/geo-model.js",
+      "git_status": "added",
+      "additions": 15,
+      "deletions": 0,
+      "changes": 15,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/glyph-audit-model.js",
+      "git_status": "added",
+      "additions": 78,
+      "deletions": 0,
+      "changes": 78,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/glyph-audit.css",
+      "git_status": "added",
+      "additions": 5,
+      "deletions": 0,
+      "changes": 5,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/glyph-audit.html",
+      "git_status": "added",
+      "additions": 3,
+      "deletions": 0,
+      "changes": 3,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/glyph-audit.js",
+      "git_status": "added",
+      "additions": 61,
+      "deletions": 0,
+      "changes": 61,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/glyph-study-model.js",
+      "git_status": "added",
+      "additions": 15,
+      "deletions": 0,
+      "changes": 15,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/glyph-triage-model.js",
+      "git_status": "added",
+      "additions": 33,
+      "deletions": 0,
+      "changes": 33,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/glyph-triage-view.js",
+      "git_status": "added",
+      "additions": 39,
+      "deletions": 0,
+      "changes": 39,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/index.html",
+      "git_status": "modified",
+      "additions": 1,
+      "deletions": 1,
+      "changes": 2,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/kokuji-model.js",
+      "git_status": "added",
+      "additions": 18,
+      "deletions": 0,
+      "changes": 18,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/learn-model.js",
+      "git_status": "added",
+      "additions": 60,
+      "deletions": 0,
+      "changes": 60,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/learn-state.js",
+      "git_status": "added",
+      "additions": 41,
+      "deletions": 0,
+      "changes": 41,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/learn.css",
+      "git_status": "added",
+      "additions": 35,
+      "deletions": 0,
+      "changes": 35,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/learn.html",
+      "git_status": "added",
+      "additions": 4,
+      "deletions": 0,
+      "changes": 4,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/learn.js",
+      "git_status": "added",
+      "additions": 213,
+      "deletions": 0,
+      "changes": 213,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/mock-analysis-model.js",
+      "git_status": "added",
+      "additions": 36,
+      "deletions": 0,
+      "changes": 36,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/mock-analysis-view.js",
+      "git_status": "added",
+      "additions": 46,
+      "deletions": 0,
+      "changes": 46,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/mock-model.js",
+      "git_status": "added",
+      "additions": 101,
+      "deletions": 0,
+      "changes": 101,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/mock-ui.js",
+      "git_status": "added",
+      "additions": 114,
+      "deletions": 0,
+      "changes": 114,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/mock.css",
+      "git_status": "added",
+      "additions": 2,
+      "deletions": 0,
+      "changes": 2,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/mock.html",
+      "git_status": "added",
+      "additions": 4,
+      "deletions": 0,
+      "changes": 4,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/mock.js",
+      "git_status": "added",
+      "additions": 8,
+      "deletions": 0,
+      "changes": 8,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/passages-model.js",
+      "git_status": "added",
+      "additions": 40,
+      "deletions": 0,
+      "changes": 40,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/pocket-card-model.js",
+      "git_status": "added",
+      "additions": 63,
+      "deletions": 0,
+      "changes": 63,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/pocket-card-print.js",
+      "git_status": "added",
+      "additions": 25,
+      "deletions": 0,
+      "changes": 25,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/pocket-card-view.js",
+      "git_status": "added",
+      "additions": 46,
+      "deletions": 0,
+      "changes": 46,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/preview.css",
+      "git_status": "modified",
+      "additions": 3,
+      "deletions": 0,
+      "changes": 3,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/relation-audit-model.js",
+      "git_status": "added",
+      "additions": 39,
+      "deletions": 0,
+      "changes": 39,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/relation-audit-view.js",
+      "git_status": "added",
+      "additions": 61,
+      "deletions": 0,
+      "changes": 61,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/relations-model.js",
+      "git_status": "added",
+      "additions": 86,
+      "deletions": 0,
+      "changes": 86,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/review-coverage-view.js",
+      "git_status": "added",
+      "additions": 24,
+      "deletions": 0,
+      "changes": 24,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/review-expanded.js",
+      "git_status": "added",
+      "additions": 83,
+      "deletions": 0,
+      "changes": 83,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/review-handoff.js",
+      "git_status": "modified",
+      "additions": 4,
+      "deletions": 1,
+      "changes": 5,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/review-queue.js",
+      "git_status": "modified",
+      "additions": 8,
+      "deletions": 2,
+      "changes": 10,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/review.css",
+      "git_status": "modified",
+      "additions": 3,
+      "deletions": 0,
+      "changes": 3,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/review.html",
+      "git_status": "modified",
+      "additions": 2,
+      "deletions": 1,
+      "changes": 3,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/review.js",
+      "git_status": "modified",
+      "additions": 19,
+      "deletions": 11,
+      "changes": 30,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/samekun-model.js",
+      "git_status": "added",
+      "additions": 11,
+      "deletions": 0,
+      "changes": 11,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/special-reading-model.js",
+      "git_status": "added",
+      "additions": 76,
+      "deletions": 0,
+      "changes": 76,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/spelling-model.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/spellings.css",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/spellings.html",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/spellings.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/story-atlas-model.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/story-atlas-view.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/study-booklet-model.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/study-booklet-view.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/study-pack-model.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/study-pack-print.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/study-pack-view.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/study-paper-model.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/study-paper-print.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/study-paper-view.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/upper-appendix-corrections.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/upper-appendix-review.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/upper-audit-model.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/upper-audit-view.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/upper-candidate-learn.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/upper-candidate-mock.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/upper-candidate-pool.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/upper-home-model.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/upper-home-view.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/upper-idiom-context.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/upper-idiom-origins.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/upper-idiom-practice.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/upper-progress-model.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/upper-progress-view.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/upper-reading-context.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/upper-scope-model.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/upper-scope-view.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/upper-unicode-note.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/vocab-model.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/word-journey-view.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/word-journey.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/word-themes.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/yoji-context-model.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/yoji-deep-model.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/yoji-model.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/yoji-studio-model.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/extended-preview/yoji-studio-view.js",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/lib/chrome-harness.mjs",
+      "git_status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/lib/extended-appendix.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/lib/extended-index.mjs",
+      "git_status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/lib/production-host-probe.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/lib/upper-priority-review.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/lib/upper-source-audit.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/lib/visual-evidence.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-classics.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-context-review.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-diagnostic.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-final-package.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-final-review.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-format-completion.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-format-extra.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-format-retry.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-format.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-integrated-candidate.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-integrated-upgrade.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-mock.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-passages.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-personal-pocket-cards.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-pocket-cards.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-production-host.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "採用不要",
+      "family": "対象外",
+      "reason": "古い分岐の配信・公開証跡、workflow、production直結、または現行本体への直接変更。旧PRから移植しない。"
+    },
+    {
+      "path": "tools/qa-extended-production-release-host.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "採用不要",
+      "family": "対象外",
+      "reason": "古い分岐の配信・公開証跡、workflow、production直結、または現行本体への直接変更。旧PRから移植しない。"
+    },
+    {
+      "path": "tools/qa-extended-production-v29.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "採用不要",
+      "family": "対象外",
+      "reason": "古い分岐の配信・公開証跡、workflow、production直結、または現行本体への直接変更。旧PRから移植しない。"
+    },
+    {
+      "path": "tools/qa-extended-quality.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-reference-candidate.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-relations.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-review-expanded.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-samekun-geo.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-source-audit.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-spellings.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-study-booklet.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-study-pack.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-study-paper.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-study.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-visual-evidence.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-word-journey.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-extended-yoji-studio.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-glyph-audit.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/qa-worksheet.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/stage-extended-production.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "採用不要",
+      "family": "対象外",
+      "reason": "古い分岐の配信・公開証跡、workflow、production直結、または現行本体への直接変更。旧PRから移植しない。"
+    },
+    {
+      "path": "tools/test-extended-appendix-review.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-character-compare.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-classics.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-diagnostic.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-domain-focus.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-final-review-print.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-final-review.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-format-completion.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-format-extra.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-format-literacy.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-format-navigation.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-format-reserve.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-format-retry.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-format.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-idiom-context.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-idiom-practice.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-mock.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-passages.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-personal-pocket-cards.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-pocket-cards.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-priority-review.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-production-host.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "採用不要",
+      "family": "対象外",
+      "reason": "古い分岐の配信・公開証跡、workflow、production直結、または現行本体への直接変更。旧PRから移植しない。"
+    },
+    {
+      "path": "tools/test-extended-quality.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-reading-context.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-reference-candidate.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-relation-audit.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-relations.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-review-expanded.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-samekun-geo.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-source-audit.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-special.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-spellings.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-story-atlas.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-study-booklet-data.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-study-booklet-print.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-study-booklet.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-study-pack.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-study-paper-data.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-study-paper-print.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-study-paper.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-study.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-upper-audit.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-upper-home.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-upper-progress.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "診断・復習・品質",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-vocab.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "語彙・辞書・関係語",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-word-journey.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-yoji-context.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-yoji-deep.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-yoji-studio.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-extended-yoji.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "四字熟語・文脈・古典",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-glyph-audit.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-glyph-triage.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "字体・国字・字形",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-service-worker.mjs",
+      "git_status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "生成・検証基盤",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-worksheet-school-evidence.mjs",
+      "git_status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    },
+    {
+      "path": "tools/test-worksheet.mjs",
+      "git_status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "category": "再実装候補",
+      "family": "形式・紙教材",
+      "reason": "現行mainの契約へ機能単位で再設計・再試験する候補。旧PRのcommitやファイルを直接cherry-pickしない。"
+    }
+  ]
+}
